@@ -1,0 +1,248 @@
+{
+  "id": "בית",
+  "lemme": "בית",
+  "nikud": "בַּיִת",
+  "prononciation": "BA-yit",
+  "nature": "nom",
+  "racine": "ב-י-ת",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "בתים",
+      "nikud": "בָּתִּים"
+    },
+    {
+      "type": "etat_construit",
+      "he": "בית",
+      "nikud": "בֵּית"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "בתי",
+      "nikud": "בָּתֵּי"
+    },
+    {
+      "type": "autre",
+      "he": "הביתה",
+      "nikud": "הַבַּיְתָה",
+      "note": "vers la maison, à la maison (avec mouvement)"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 60
+  },
+  "themes": [
+    "maison",
+    "famille"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מבנה שגרים בו.",
+        "fr": "Bâtiment où l'on habite."
+      },
+      "traductions": {
+        "fr": [
+          "maison"
+        ],
+        "en": [
+          "house"
+        ],
+        "es": [
+          "casa"
+        ],
+        "ru": [
+          "дом"
+        ],
+        "ar": [
+          "بيت",
+          "منزل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הם בנו בית חדש במושב.",
+          "fr": "Ils ont construit une nouvelle maison au moshav."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "המקום שאדם חי בו עם משפחתו.",
+        "fr": "L'endroit où l'on vit avec les siens, le foyer."
+      },
+      "traductions": {
+        "fr": [
+          "chez-soi",
+          "foyer",
+          "domicile"
+        ],
+        "en": [
+          "home"
+        ],
+        "es": [
+          "hogar",
+          "casa"
+        ],
+        "ru": [
+          "дом",
+          "очаг"
+        ],
+        "ar": [
+          "بيت",
+          "دار"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני בבית כל הערב.",
+          "fr": "Je suis à la maison toute la soirée."
+        },
+        {
+          "he": "ברוכים הבאים הביתה!",
+          "fr": "Bienvenue à la maison !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מוסד או מקום שנועד למטרה מסוימת (בצירופים).",
+        "fr": "Établissement ou lieu destiné à un usage précis (dans les mots composés)."
+      },
+      "traductions": {
+        "fr": [
+          "établissement",
+          "maison (de)"
+        ],
+        "en": [
+          "institution",
+          "house (of)"
+        ],
+        "es": [
+          "casa (de)",
+          "institución"
+        ],
+        "ru": [
+          "учреждение",
+          "дом"
+        ],
+        "ar": [
+          "دار",
+          "بيت"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "בית החולים נמצא ליד בית הספר.",
+          "fr": "L'hôpital se trouve près de l'école."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "דירה",
+      "note": "appartement",
+      "ref": null
+    },
+    {
+      "mot": "מגורים",
+      "note": "logement, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "משפחה",
+      "ref": null
+    },
+    {
+      "mot": "חדר",
+      "ref": null
+    },
+    {
+      "mot": "דלת",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בית ספר",
+      "fr": "école",
+      "litteral": "maison du livre"
+    },
+    {
+      "he": "בית חולים",
+      "fr": "hôpital",
+      "litteral": "maison des malades"
+    },
+    {
+      "he": "בית כנסת",
+      "fr": "synagogue",
+      "litteral": "maison de l'assemblée"
+    },
+    {
+      "he": "בית קפה",
+      "fr": "café (le lieu)"
+    },
+    {
+      "he": "בית מרקחת",
+      "fr": "pharmacie"
+    },
+    {
+      "he": "בית משפט",
+      "fr": "tribunal"
+    },
+    {
+      "he": "בעל הבית",
+      "fr": "le propriétaire ; le patron",
+      "litteral": "le maître de la maison"
+    },
+    {
+      "he": "שלום בית",
+      "fr": "la paix du ménage"
+    }
+  ],
+  "humour": {
+    "he": "אין כמו בבית, במיוחד כשהאורחים הולכים.",
+    "fr": "On n'est nulle part aussi bien que chez soi, surtout quand les invités s'en vont."
+  },
+  "note": "Nom masculin malgré sa finale en ת. Pluriel irrégulier : בָּתִּים (ba-TIM). À l'état construit : בֵּית (beit), d'où בית ספר.",
+  "image": {
+    "sujet": "a small cozy house with a red roof, a door and two windows, a tree beside it",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בי/בית.json",
+    "page": "mots/ב/בי/index.json",
+    "precedent": {
+      "mot": "ב",
+      "id": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    "suivant": {
+      "mot": "גדול",
+      "id": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    "racine": "racines/ב-י-ת.json",
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

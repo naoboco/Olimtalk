@@ -1,0 +1,249 @@
+{
+  "id": "ב",
+  "lemme": "ב",
+  "nikud": "בְּ",
+  "prononciation": "be",
+  "nature": "preposition",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true
+  },
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "בי",
+      "nikud": "בִּי",
+      "note": "en moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "בך",
+      "nikud": "בְּךָ",
+      "note": "en toi (à un homme) ; à une femme : בָּךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "בו",
+      "nikud": "בּוֹ",
+      "note": "en lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "בה",
+      "nikud": "בָּהּ",
+      "note": "en elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "בנו",
+      "nikud": "בָּנוּ",
+      "note": "en nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "בהם",
+      "nikud": "בָּהֶם",
+      "note": "en eux"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 7
+  },
+  "themes": [
+    "grammaire",
+    "lieux",
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת מקום.",
+        "fr": "Indique le lieu où l'on se trouve."
+      },
+      "traductions": {
+        "fr": [
+          "dans",
+          "à",
+          "en"
+        ],
+        "en": [
+          "in",
+          "at"
+        ],
+        "es": [
+          "en"
+        ],
+        "ru": [
+          "в",
+          "на"
+        ],
+        "ar": [
+          "في",
+          "بـ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני גר בתל אביב.",
+          "fr": "J'habite à Tel-Aviv."
+        },
+        {
+          "he": "הספר בתיק.",
+          "fr": "Le livre est dans le sac."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת יחס המציינת זמן.",
+        "fr": "Indique le moment."
+      },
+      "traductions": {
+        "fr": [
+          "à",
+          "en",
+          "le (jour)"
+        ],
+        "en": [
+          "at",
+          "on",
+          "in"
+        ],
+        "es": [
+          "a",
+          "en"
+        ],
+        "ru": [
+          "в"
+        ],
+        "ar": [
+          "في"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ניפגש בשמונה.",
+          "fr": "On se retrouve à huit heures."
+        },
+        {
+          "he": "בשבת אנחנו נחים.",
+          "fr": "Le shabbat, nous nous reposons."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת יחס המציינת אמצעי או כלי.",
+        "fr": "Indique le moyen ou l'instrument."
+      },
+      "traductions": {
+        "fr": [
+          "en",
+          "avec",
+          "par"
+        ],
+        "en": [
+          "by",
+          "with"
+        ],
+        "es": [
+          "en",
+          "con"
+        ],
+        "ru": [
+          "на",
+          "с помощью"
+        ],
+        "ar": [
+          "بـ",
+          "بواسطة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "נסענו באוטובוס.",
+          "fr": "Nous y sommes allés en bus."
+        },
+        {
+          "he": "הוא כותב בעט.",
+          "fr": "Il écrit au stylo."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "בתוך",
+      "note": "à l'intérieur de",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ל",
+      "ref": null
+    },
+    {
+      "mot": "מ",
+      "ref": null
+    },
+    {
+      "mot": "על",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בבקשה",
+      "fr": "s'il vous plaît ; je vous en prie"
+    },
+    {
+      "he": "בסדר",
+      "fr": "d'accord, ça va"
+    },
+    {
+      "he": "בבית",
+      "fr": "à la maison"
+    },
+    {
+      "he": "בכיף",
+      "fr": "avec plaisir (familier)"
+    }
+  ],
+  "humour": {
+    "he": "בישראל הכול בסדר, בעיקר מה שלא.",
+    "fr": "En Israël, tout est « beseder », surtout ce qui ne l'est pas."
+  },
+  "note": "S'écrit collé au mot qui suit. Avec l'article ה, les deux fusionnent : בַּבַּיִת (à la maison). Devant un shva, בְּ devient בִּ : בִּשְׁבִיל.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ב/ב/ב.json",
+    "page": "mots/ב/ב/index.json",
+    "precedent": {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    "suivant": {
+      "mot": "בית",
+      "id": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

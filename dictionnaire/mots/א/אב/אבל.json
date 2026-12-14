@@ -1,0 +1,118 @@
+{
+  "id": "אבל",
+  "lemme": "אבל",
+  "nikud": "אֲבָל",
+  "prononciation": "a-VAL",
+  "nature": "conjonction",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 20
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique",
+    "note": "Dans la Bible, le mot veut surtout dire « en vérité » ; le sens « mais » s'impose dans les livres tardifs et dans l'hébreu de la Michna."
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת חיבור המציינת ניגוד או הסתייגות.",
+        "fr": "Mot de liaison qui introduit une opposition ou une réserve."
+      },
+      "traductions": {
+        "fr": [
+          "mais"
+        ],
+        "en": [
+          "but"
+        ],
+        "es": [
+          "pero"
+        ],
+        "ru": [
+          "но"
+        ],
+        "ar": [
+          "لكن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "רציתי לבוא, אבל לא היה לי זמן.",
+          "fr": "Je voulais venir, mais je n'ai pas eu le temps."
+        },
+        {
+          "he": "הדירה קטנה אבל נעימה.",
+          "fr": "L'appartement est petit mais agréable."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אך",
+      "note": "plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "אולם",
+      "note": "cependant, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אלא",
+      "ref": null
+    },
+    {
+      "mot": "למרות",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כן, אבל…",
+      "fr": "oui, mais…"
+    },
+    {
+      "he": "בלי אבל",
+      "fr": "il n'y a pas de « mais »",
+      "litteral": "sans mais"
+    }
+  ],
+  "humour": {
+    "he": "כל מה שנאמר לפני ה'אבל' לא נחשב.",
+    "fr": "Tout ce qui est dit avant le « mais » ne compte pas."
+  },
+  "note": "Homographe : אֵבֶל (É-vel) signifie « deuil ». Sans nikud, les deux s'écrivent אבל.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אב/אבל.json",
+    "page": "mots/א/אב/index.json",
+    "precedent": null,
+    "suivant": {
+      "mot": "אהב",
+      "id": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

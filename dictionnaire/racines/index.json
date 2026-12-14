@@ -1,0 +1,35 @@
+{
+  "total": 6,
+  "racines": [
+    {
+      "racine": "א-ה-ב",
+      "mots": 2,
+      "ref": "racines/א-ה-ב.json"
+    },
+    {
+      "racine": "ב-י-ת",
+      "mots": 1,
+      "ref": "racines/ב-י-ת.json"
+    },
+    {
+      "racine": "ג-ד-ל",
+      "mots": 1,
+      "ref": "racines/ג-ד-ל.json"
+    },
+    {
+      "racine": "ד-ב-ר",
+      "mots": 1,
+      "ref": "racines/ד-ב-ר.json"
+    },
+    {
+      "racine": "ק-ט-נ",
+      "mots": 1,
+      "ref": "racines/ק-ט-נ.json"
+    },
+    {
+      "racine": "ש-ל-מ",
+      "mots": 1,
+      "ref": "racines/ש-ל-מ.json"
+    }
+  ]
+}

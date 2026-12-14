@@ -1,0 +1,23 @@
+{
+  "page": "את",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/את/page.md",
+  "fiches": [
+    {
+      "id": "את",
+      "lemme": "את",
+      "nikud": "אֶת",
+      "nature": "particule",
+      "glose": "(ne se traduit pas)",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "id": "את-2",
+      "lemme": "את",
+      "nikud": "אַתְּ",
+      "nature": "pronom",
+      "glose": "tu (à une femme), toi (à une femme)",
+      "ref": "mots/א/את/את-2.json"
+    }
+  ]
+}

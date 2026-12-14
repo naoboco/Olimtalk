@@ -1,0 +1,15 @@
+{
+  "page": "למ",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/למ/page.md",
+  "fiches": [
+    {
+      "id": "למה",
+      "lemme": "למה",
+      "nikud": "לָמָּה",
+      "nature": "adverbe",
+      "glose": "pourquoi",
+      "ref": "mots/ל/למ/למה.json"
+    }
+  ]
+}

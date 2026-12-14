@@ -1,0 +1,15 @@
+{
+  "page": "של",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/של/page.md",
+  "fiches": [
+    {
+      "id": "שלום",
+      "lemme": "שלום",
+      "nikud": "שָׁלוֹם",
+      "nature": "nom",
+      "glose": "paix",
+      "ref": "mots/ש/של/שלום.json"
+    }
+  ]
+}

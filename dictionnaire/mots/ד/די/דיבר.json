@@ -1,0 +1,187 @@
+{
+  "id": "דיבר",
+  "lemme": "דיבר",
+  "nikud": "דִּבֵּר",
+  "prononciation": "di-BER",
+  "nature": "verbe",
+  "racine": "ד-ב-ר",
+  "grammaire": {
+    "binyan": "piel",
+    "regit": [
+      "עם",
+      "על",
+      "אל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לדבר",
+      "nikud": "לְדַבֵּר"
+    },
+    {
+      "type": "present",
+      "he": "מדבר",
+      "nikud": "מְדַבֵּר"
+    },
+    {
+      "type": "present_feminin",
+      "he": "מדברת",
+      "nikud": "מְדַבֶּרֶת"
+    },
+    {
+      "type": "futur",
+      "he": "ידבר",
+      "nikud": "יְדַבֵּר"
+    },
+    {
+      "type": "imperatif",
+      "he": "דבר",
+      "nikud": "דַּבֵּר"
+    },
+    {
+      "type": "nom_action",
+      "he": "דיבור",
+      "nikud": "דִּבּוּר"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 63
+  },
+  "themes": [
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אמר דברים בקול; השתמש בשפה.",
+        "fr": "S'exprimer par la parole ; savoir se servir d'une langue."
+      },
+      "traductions": {
+        "fr": [
+          "parler"
+        ],
+        "en": [
+          "to speak",
+          "to talk"
+        ],
+        "es": [
+          "hablar"
+        ],
+        "ru": [
+          "говорить",
+          "разговаривать"
+        ],
+        "ar": [
+          "تكلم",
+          "تحدث"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מדבר קצת עברית.",
+          "fr": "Je parle un peu hébreu."
+        },
+        {
+          "he": "דיברתי עם הרופא בטלפון.",
+          "fr": "J'ai parlé avec le médecin au téléphone."
+        },
+        {
+          "he": "על מה אתם מדברים?",
+          "fr": "De quoi parlez-vous ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שוחח",
+      "note": "converser, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "פטפט",
+      "note": "bavarder",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שתק",
+      "note": "se taire",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "דבר",
+      "ref": null
+    },
+    {
+      "mot": "אמר",
+      "ref": null
+    },
+    {
+      "mot": "שפה",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לדבר לעניין",
+      "fr": "aller droit au fait",
+      "litteral": "parler au sujet"
+    },
+    {
+      "he": "לדבר אל הקיר",
+      "fr": "parler à un mur"
+    },
+    {
+      "he": "לדבר דוגרי",
+      "fr": "parler franchement, sans détour (argot, de l'arabe)"
+    },
+    {
+      "he": "אין על מה לדבר",
+      "fr": "il n'en est pas question",
+      "litteral": "il n'y a pas de quoi parler"
+    }
+  ],
+  "humour": {
+    "he": "הוא מדבר שש שפות ולא יודע לשתוק באף אחת.",
+    "fr": "Il parle six langues et ne sait se taire dans aucune."
+  },
+  "note": "Ne pas confondre avec אמר : דיבר, c'est parler ; אמר, c'est dire quelque chose. On écrit דיבר sans nikud et דִּבֵּר avec.",
+  "image": {
+    "sujet": "two people facing each other, each with an empty speech bubble",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ד/די/דיבר.json",
+    "page": "mots/ד/די/index.json",
+    "precedent": {
+      "mot": "גדול",
+      "id": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    "suivant": {
+      "mot": "למה",
+      "id": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    "racine": "racines/ד-ב-ר.json",
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

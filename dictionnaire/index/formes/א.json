@@ -1,0 +1,100 @@
+{
+  "אבל": [
+    {
+      "id": "אבל",
+      "type": "lemme"
+    }
+  ],
+  "אהב": [
+    {
+      "id": "אהב",
+      "type": "lemme"
+    }
+  ],
+  "אהבה": [
+    {
+      "id": "אהב",
+      "type": "nom_action"
+    },
+    {
+      "id": "אהבה",
+      "type": "lemme"
+    }
+  ],
+  "אהבות": [
+    {
+      "id": "אהבה",
+      "type": "pluriel"
+    }
+  ],
+  "אהבת": [
+    {
+      "id": "אהבה",
+      "type": "etat_construit"
+    }
+  ],
+  "אהוב": [
+    {
+      "id": "אהב",
+      "type": "participe_passif"
+    }
+  ],
+  "אוהב": [
+    {
+      "id": "אהב",
+      "type": "present"
+    }
+  ],
+  "אוהבת": [
+    {
+      "id": "אהב",
+      "type": "present_feminin"
+    }
+  ],
+  "אותה": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אותו": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אותי": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אותך": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אותם": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אותנו": [
+    {
+      "id": "את",
+      "type": "avec_suffixe"
+    }
+  ],
+  "את": [
+    {
+      "id": "את",
+      "type": "lemme"
+    },
+    {
+      "id": "את-2",
+      "type": "lemme"
+    }
+  ]
+}

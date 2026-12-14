@@ -1,0 +1,66 @@
+{
+  "ב": [
+    {
+      "id": "ב",
+      "type": "lemme"
+    }
+  ],
+  "בה": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בהם": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בו": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בי": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בית": [
+    {
+      "id": "בית",
+      "type": "lemme"
+    },
+    {
+      "id": "בית",
+      "type": "etat_construit"
+    }
+  ],
+  "בך": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בנו": [
+    {
+      "id": "ב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "בתי": [
+    {
+      "id": "בית",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "בתים": [
+    {
+      "id": "בית",
+      "type": "pluriel"
+    }
+  ]
+}

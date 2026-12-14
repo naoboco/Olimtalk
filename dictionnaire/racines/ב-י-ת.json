@@ -1,0 +1,13 @@
+{
+  "racine": "ב-י-ת",
+  "mots": [
+    {
+      "id": "בית",
+      "lemme": "בית",
+      "nikud": "בַּיִת",
+      "nature": "nom",
+      "glose": "maison",
+      "ref": "mots/ב/בי/בית.json"
+    }
+  ]
+}

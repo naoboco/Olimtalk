@@ -1,0 +1,30 @@
+{
+  "דבור": [
+    {
+      "id": "דיבר",
+      "type": "nom_action"
+    }
+  ],
+  "דבר": [
+    {
+      "id": "דיבר",
+      "type": "orthographe_grammaticale"
+    },
+    {
+      "id": "דיבר",
+      "type": "imperatif"
+    }
+  ],
+  "דיבור": [
+    {
+      "id": "דיבר",
+      "type": "nom_action"
+    }
+  ],
+  "דיבר": [
+    {
+      "id": "דיבר",
+      "type": "lemme"
+    }
+  ]
+}

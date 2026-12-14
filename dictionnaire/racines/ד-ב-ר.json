@@ -1,0 +1,14 @@
+{
+  "racine": "ד-ב-ר",
+  "mots": [
+    {
+      "id": "דיבר",
+      "lemme": "דיבר",
+      "nikud": "דִּבֵּר",
+      "nature": "verbe",
+      "glose": "parler",
+      "ref": "mots/ד/די/דיבר.json",
+      "binyan": "piel"
+    }
+  ]
+}

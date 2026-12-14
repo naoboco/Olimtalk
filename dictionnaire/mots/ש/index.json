@@ -1,0 +1,14 @@
+{
+  "lettre": "ש",
+  "nom": "shin",
+  "fiches": 1,
+  "pages": [
+    {
+      "page": "של",
+      "fiches": 1,
+      "premier": "שלום",
+      "dernier": "שלום",
+      "ref": "mots/ש/של/index.json"
+    }
+  ]
+}

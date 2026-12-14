@@ -1,0 +1,122 @@
+{
+  "id": "למה",
+  "lemme": "למה",
+  "nikud": "לָמָּה",
+  "prononciation": "LA-ma",
+  "nature": "adverbe",
+  "nature_detail": "adverbe interrogatif",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 44
+  },
+  "themes": [
+    "grammaire",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה: מאיזו סיבה?",
+        "fr": "Mot interrogatif : pour quelle raison ?"
+      },
+      "traductions": {
+        "fr": [
+          "pourquoi"
+        ],
+        "en": [
+          "why"
+        ],
+        "es": [
+          "por qué"
+        ],
+        "ru": [
+          "почему",
+          "зачем"
+        ],
+        "ar": [
+          "لماذا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "למה אתה לא בא?",
+          "fr": "Pourquoi tu ne viens pas ?"
+        },
+        {
+          "he": "למה לא?",
+          "fr": "Pourquoi pas ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מדוע",
+      "note": "plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "כי",
+      "ref": null
+    },
+    {
+      "mot": "מה",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "למה לא?",
+      "fr": "pourquoi pas ?"
+    },
+    {
+      "he": "למה מה?",
+      "fr": "et pourquoi donc ? (argot, sur un ton de défi)"
+    },
+    {
+      "he": "למה? ככה!",
+      "fr": "pourquoi ? parce que !"
+    }
+  ],
+  "humour": {
+    "he": "\"למה? ככה.\" התשובה הרשמית של כל הורה עייף.",
+    "fr": "« Pourquoi ? Parce que. » La réponse officielle de tout parent fatigué."
+  },
+  "note": "L'accent tombe sur la première syllabe : LA-ma. La réponse commence par כי (parce que).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ל/למ/למה.json",
+    "page": "mots/ל/למ/index.json",
+    "precedent": {
+      "mot": "דיבר",
+      "id": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    "suivant": {
+      "mot": "קטן",
+      "id": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

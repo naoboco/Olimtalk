@@ -1,0 +1,22 @@
+{
+  "racine": "א-ה-ב",
+  "mots": [
+    {
+      "id": "אהב",
+      "lemme": "אהב",
+      "nikud": "אָהַב",
+      "nature": "verbe",
+      "glose": "aimer",
+      "ref": "mots/א/אה/אהב.json",
+      "binyan": "paal"
+    },
+    {
+      "id": "אהבה",
+      "lemme": "אהבה",
+      "nikud": "אַהֲבָה",
+      "nature": "nom",
+      "glose": "amour",
+      "ref": "mots/א/אה/אהבה.json"
+    }
+  ]
+}

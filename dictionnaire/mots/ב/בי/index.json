@@ -1,0 +1,15 @@
+{
+  "page": "בי",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בי/page.md",
+  "fiches": [
+    {
+      "id": "בית",
+      "lemme": "בית",
+      "nikud": "בַּיִת",
+      "nature": "nom",
+      "glose": "maison",
+      "ref": "mots/ב/בי/בית.json"
+    }
+  ]
+}

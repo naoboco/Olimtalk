@@ -1,0 +1,15 @@
+{
+  "page": "די",
+  "lettre": "mots/ד/index.json",
+  "lisible": "mots/ד/די/page.md",
+  "fiches": [
+    {
+      "id": "דיבר",
+      "lemme": "דיבר",
+      "nikud": "דִּבֵּר",
+      "nature": "verbe",
+      "glose": "parler",
+      "ref": "mots/ד/די/דיבר.json"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "גדול",
+  "lemme": "גדול",
+  "nikud": "גָּדוֹל",
+  "prononciation": "ga-DOL",
+  "nature": "adjectif",
+  "racine": "ג-ד-ל",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "גדולה",
+      "nikud": "גְּדוֹלָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "גדולים",
+      "nikud": "גְּדוֹלִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "גדולות",
+      "nikud": "גְּדוֹלוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 108
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שמידותיו רבות; ההפך מקטן.",
+        "fr": "De dimensions importantes ; le contraire de petit."
+      },
+      "traductions": {
+        "fr": [
+          "grand",
+          "gros"
+        ],
+        "en": [
+          "big",
+          "large"
+        ],
+        "es": [
+          "grande"
+        ],
+        "ru": [
+          "большой"
+        ],
+        "ar": [
+          "كبير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש להם בית גדול עם גינה.",
+          "fr": "Ils ont une grande maison avec un jardin."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מבוגר יותר; בוגר.",
+        "fr": "Plus âgé ; adulte."
+      },
+      "traductions": {
+        "fr": [
+          "aîné",
+          "grand (âge)"
+        ],
+        "en": [
+          "older",
+          "grown-up"
+        ],
+        "es": [
+          "mayor"
+        ],
+        "ru": [
+          "старший",
+          "взрослый"
+        ],
+        "ar": [
+          "أكبر",
+          "كبير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אחי הגדול גר בחיפה.",
+          "fr": "Mon grand frère habite à Haïfa."
+        },
+        {
+          "he": "מה אתה רוצה להיות כשתהיה גדול?",
+          "fr": "Que veux-tu faire quand tu seras grand ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "חשוב, בעל ערך רב.",
+        "fr": "Important, remarquable."
+      },
+      "traductions": {
+        "fr": [
+          "grand",
+          "important"
+        ],
+        "en": [
+          "great"
+        ],
+        "es": [
+          "gran"
+        ],
+        "ru": [
+          "великий"
+        ],
+        "ar": [
+          "عظيم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא סופר גדול.",
+          "fr": "C'est un grand écrivain."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ענקי",
+      "note": "géant",
+      "ref": null
+    },
+    {
+      "mot": "עצום",
+      "note": "énorme",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "גדל",
+      "note": "grandir",
+      "ref": null
+    },
+    {
+      "mot": "גודל",
+      "note": "taille",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ראש גדול",
+      "fr": "quelqu'un qui prend des initiatives et voit plus loin que sa tâche",
+      "litteral": "grosse tête"
+    },
+    {
+      "he": "גדול עליי",
+      "fr": "c'est trop pour moi (familier)",
+      "litteral": "grand sur moi"
+    },
+    {
+      "he": "אח גדול",
+      "fr": "grand frère"
+    },
+    {
+      "he": "גדול!",
+      "fr": "génial ! (familier)"
+    }
+  ],
+  "humour": {
+    "he": "כולם רוצים בית גדול, עד שצריך לנקות אותו.",
+    "fr": "Tout le monde veut une grande maison, jusqu'au jour où il faut la nettoyer."
+  },
+  "image": {
+    "sujet": "a big elephant standing next to a tiny mouse, the elephant in bright color and the mouse faded",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ג/גד/גדול.json",
+    "page": "mots/ג/גד/index.json",
+    "precedent": {
+      "mot": "בית",
+      "id": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    "suivant": {
+      "mot": "דיבר",
+      "id": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    "racine": "racines/ג-ד-ל.json",
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

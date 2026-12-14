@@ -1,0 +1,14 @@
+{
+  "lettre": "ל",
+  "nom": "lamed",
+  "fiches": 1,
+  "pages": [
+    {
+      "page": "למ",
+      "fiches": 1,
+      "premier": "למה",
+      "dernier": "למה",
+      "ref": "mots/ל/למ/index.json"
+    }
+  ]
+}

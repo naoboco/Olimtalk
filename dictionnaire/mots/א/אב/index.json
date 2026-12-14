@@ -1,0 +1,15 @@
+{
+  "page": "אב",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אב/page.md",
+  "fiches": [
+    {
+      "id": "אבל",
+      "lemme": "אבל",
+      "nikud": "אֲבָל",
+      "nature": "conjonction",
+      "glose": "mais",
+      "ref": "mots/א/אב/אבל.json"
+    }
+  ]
+}

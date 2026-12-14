@@ -1,0 +1,15 @@
+{
+  "page": "ב",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/ב/page.md",
+  "fiches": [
+    {
+      "id": "ב",
+      "lemme": "ב",
+      "nikud": "בְּ",
+      "nature": "preposition",
+      "glose": "dans, à, en",
+      "ref": "mots/ב/ב/ב.json"
+    }
+  ]
+}

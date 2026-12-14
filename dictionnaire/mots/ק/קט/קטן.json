@@ -1,0 +1,213 @@
+{
+  "id": "קטן",
+  "lemme": "קטן",
+  "nikud": "קָטָן",
+  "prononciation": "ka-TAN",
+  "nature": "adjectif",
+  "racine": "ק-ט-נ",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "קטנה",
+      "nikud": "קְטַנָּה"
+    },
+    {
+      "type": "pluriel",
+      "he": "קטנים",
+      "nikud": "קְטַנִּים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "קטנות",
+      "nikud": "קְטַנּוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 133
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שמידותיו מעטות; ההפך מגדול.",
+        "fr": "De faibles dimensions ; le contraire de grand."
+      },
+      "traductions": {
+        "fr": [
+          "petit"
+        ],
+        "en": [
+          "small",
+          "little"
+        ],
+        "es": [
+          "pequeño"
+        ],
+        "ru": [
+          "маленький"
+        ],
+        "ar": [
+          "صغير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו גרים בדירה קטנה.",
+          "fr": "Nous habitons un petit appartement."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "צעיר; שנולד אחרי האחרים.",
+        "fr": "Jeune ; né après les autres."
+      },
+      "traductions": {
+        "fr": [
+          "petit",
+          "jeune",
+          "cadet"
+        ],
+        "en": [
+          "young",
+          "younger"
+        ],
+        "es": [
+          "pequeño",
+          "menor"
+        ],
+        "ru": [
+          "младший",
+          "маленький"
+        ],
+        "ar": [
+          "صغير",
+          "أصغر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אחותי הקטנה עוד בגן.",
+          "fr": "Ma petite sœur est encore à la maternelle."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לא חשוב; מועט בערכו.",
+        "fr": "Peu important, léger."
+      },
+      "traductions": {
+        "fr": [
+          "petit",
+          "mineur"
+        ],
+        "en": [
+          "minor",
+          "slight"
+        ],
+        "es": [
+          "pequeño",
+          "menor"
+        ],
+        "ru": [
+          "небольшой",
+          "незначительный"
+        ],
+        "ar": [
+          "بسيط",
+          "صغير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זו רק בעיה קטנה.",
+          "fr": "Ce n'est qu'un petit problème."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "זעיר",
+      "note": "minuscule",
+      "ref": null
+    },
+    {
+      "mot": "קטנטן",
+      "note": "tout petit, affectueux",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "קצת",
+      "ref": null
+    },
+    {
+      "mot": "צעיר",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ראש קטן",
+      "fr": "quelqu'un qui s'en tient au strict minimum et ne prend aucune initiative",
+      "litteral": "petite tête"
+    },
+    {
+      "he": "קטן עליי",
+      "fr": "c'est facile pour moi (familier)",
+      "litteral": "petit sur moi"
+    },
+    {
+      "he": "כסף קטן",
+      "fr": "petite monnaie"
+    }
+  ],
+  "humour": {
+    "he": "ילדים קטנים, צרות קטנות; ילדים גדולים, צרות גדולות.",
+    "fr": "Petits enfants, petits soucis ; grands enfants, grands soucis."
+  },
+  "image": {
+    "sujet": "a tiny mouse standing next to a big elephant, the mouse in bright color and the elephant faded",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ק/קט/קטן.json",
+    "page": "mots/ק/קט/index.json",
+    "precedent": {
+      "mot": "למה",
+      "id": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    "suivant": {
+      "mot": "שלום",
+      "id": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    "racine": "racines/ק-ט-נ.json",
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

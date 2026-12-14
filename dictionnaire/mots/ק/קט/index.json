@@ -1,0 +1,15 @@
+{
+  "page": "קט",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קט/page.md",
+  "fiches": [
+    {
+      "id": "קטן",
+      "lemme": "קטן",
+      "nikud": "קָטָן",
+      "nature": "adjectif",
+      "glose": "petit",
+      "ref": "mots/ק/קט/קטן.json"
+    }
+  ]
+}

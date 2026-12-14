@@ -1,0 +1,78 @@
+{
+  "titre": "Dictionnaire hébreu d'OlimTalk",
+  "mode_d_emploi": "LISEZMOI.md",
+  "guide_de_redaction": "GUIDE-REDACTION.md",
+  "schema": "schema/mot.schema.json",
+  "langues": [
+    "he",
+    "fr",
+    "en",
+    "es",
+    "ru",
+    "ar"
+  ],
+  "fiches": 12,
+  "racines": 6,
+  "lettres": [
+    {
+      "lettre": "א",
+      "nom": "alef",
+      "fiches": 5,
+      "pages": 3,
+      "ref": "mots/א/index.json"
+    },
+    {
+      "lettre": "ב",
+      "nom": "bet",
+      "fiches": 2,
+      "pages": 2,
+      "ref": "mots/ב/index.json"
+    },
+    {
+      "lettre": "ג",
+      "nom": "guimel",
+      "fiches": 1,
+      "pages": 1,
+      "ref": "mots/ג/index.json"
+    },
+    {
+      "lettre": "ד",
+      "nom": "dalet",
+      "fiches": 1,
+      "pages": 1,
+      "ref": "mots/ד/index.json"
+    },
+    {
+      "lettre": "ל",
+      "nom": "lamed",
+      "fiches": 1,
+      "pages": 1,
+      "ref": "mots/ל/index.json"
+    },
+    {
+      "lettre": "ק",
+      "nom": "qof",
+      "fiches": 1,
+      "pages": 1,
+      "ref": "mots/ק/index.json"
+    },
+    {
+      "lettre": "ש",
+      "nom": "shin",
+      "fiches": 1,
+      "pages": 1,
+      "ref": "mots/ש/index.json"
+    }
+  ],
+  "index": {
+    "formes": "index/formes/<première lettre>.json",
+    "traductions": "index/traductions/<fr|en|es|ru|ar>/<initiale>.json",
+    "racines": "racines/index.json",
+    "natures": "index/natures.json",
+    "themes": "index/themes.json",
+    "niveaux": "index/niveaux.json",
+    "frequence": "index/frequence.json",
+    "liens_manquants": "index/liens-manquants.json",
+    "images_a_produire": "index/images-a-produire.json"
+  }
+}

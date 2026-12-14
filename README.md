@@ -225,6 +225,8 @@ web/src/           interface React (Vite), commune au site et aux applications
 android/, ios/     projets natifs (Capacitor)
 assets/            images sources des icônes et de l'écran de démarrage
 docs/PUBLIER.md    publication sur l'App Store et Google Play
+dictionnaire/      dictionnaire hébreu lisible par une IA : un fichier par mot, traduit en fr / en / es / ru / ar
+                   (voir dictionnaire/LISEZMOI.md ; pas encore branché à l'application)
 ```
 
 ## Limites connues et suite possible

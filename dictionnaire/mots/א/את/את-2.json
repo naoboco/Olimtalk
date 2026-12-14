@@ -1,0 +1,117 @@
+{
+  "id": "את-2",
+  "lemme": "את",
+  "nikud": "אַתְּ",
+  "prononciation": "at",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 2e personne du féminin singulier",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף לנוכחת: האישה או הילדה שמדברים אליה.",
+        "fr": "Pronom par lequel on s'adresse à une femme ou à une fille."
+      },
+      "traductions": {
+        "fr": [
+          "tu (à une femme)",
+          "toi (à une femme)"
+        ],
+        "en": [
+          "you (to a woman)"
+        ],
+        "es": [
+          "tú (a una mujer)"
+        ],
+        "ru": [
+          "ты (женщине)"
+        ],
+        "ar": [
+          "أنتِ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "את באה איתנו?",
+          "fr": "Tu viens avec nous ?"
+        },
+        {
+          "he": "מאיפה את?",
+          "fr": "D'où viens-tu ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אתה",
+      "ref": null
+    },
+    {
+      "mot": "אני",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה את אומרת!",
+      "fr": "sans blague ! (à une femme)",
+      "litteral": "qu'est-ce que tu dis !"
+    }
+  ],
+  "humour": {
+    "he": "\"את צודקת\": המשפט הכי קצר לשלום בית.",
+    "fr": "« Tu as raison » : la phrase la plus courte pour avoir la paix à la maison."
+  },
+  "note": "S'écrit comme את, la marque du complément d'objet : seul le contexte distingue אַתְּ (at) de אֶת (ett).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/את/את-2.json",
+    "page": "mots/א/את/index.json",
+    "precedent": {
+      "mot": "את",
+      "id": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    "suivant": {
+      "mot": "ב",
+      "id": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "את",
+        "id": "את",
+        "nature": "particule",
+        "ref": "mots/א/את/את.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

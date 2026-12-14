@@ -1,0 +1,204 @@
+{
+  "id": "אהב",
+  "lemme": "אהב",
+  "nikud": "אָהַב",
+  "prononciation": "a-HAV",
+  "nature": "verbe",
+  "racine": "א-ה-ב",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״א",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לאהוב",
+      "nikud": "לֶאֱהֹב"
+    },
+    {
+      "type": "present",
+      "he": "אוהב",
+      "nikud": "אוֹהֵב"
+    },
+    {
+      "type": "present_feminin",
+      "he": "אוהבת",
+      "nikud": "אוֹהֶבֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יאהב",
+      "nikud": "יֹאהַב"
+    },
+    {
+      "type": "participe_passif",
+      "he": "אהוב",
+      "nikud": "אָהוּב"
+    },
+    {
+      "type": "nom_action",
+      "he": "אהבה",
+      "nikud": "אַהֲבָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 79
+  },
+  "themes": [
+    "emotions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הרגיש אהבה כלפי מישהו.",
+        "fr": "Éprouver de l'amour pour quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "aimer"
+        ],
+        "en": [
+          "to love"
+        ],
+        "es": [
+          "amar",
+          "querer"
+        ],
+        "ru": [
+          "любить"
+        ],
+        "ar": [
+          "أحب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני אוהב אותך.",
+          "fr": "Je t'aime."
+        },
+        {
+          "he": "היא אוהבת את הילדים שלה.",
+          "fr": "Elle aime ses enfants."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מצא הנאה בדבר או בפעולה.",
+        "fr": "Trouver du plaisir à une chose ou à une activité, apprécier."
+      },
+      "traductions": {
+        "fr": [
+          "aimer",
+          "apprécier"
+        ],
+        "en": [
+          "to like",
+          "to enjoy"
+        ],
+        "es": [
+          "gustar"
+        ],
+        "ru": [
+          "любить",
+          "нравиться"
+        ],
+        "ar": [
+          "أحب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו אוהבים לטייל בשבת.",
+          "fr": "Nous aimons nous promener le shabbat."
+        },
+        {
+          "he": "אתה אוהב חומוס?",
+          "fr": "Tu aimes le houmous ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "חיבב",
+      "note": "avoir de la sympathie pour",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שנא",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אהבה",
+      "ref": "mots/א/אה/אהבה.json"
+    },
+    {
+      "mot": "התאהב",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ואהבת לרעך כמוך",
+      "nikud": "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ",
+      "fr": "Tu aimeras ton prochain comme toi-même (Lévitique 19, 18)"
+    },
+    {
+      "he": "אוהב לא אוהב",
+      "fr": "il m'aime, il ne m'aime pas (en effeuillant une fleur)"
+    }
+  ],
+  "humour": {
+    "he": "אני אוהב עבודה: אני יכול להסתכל עליה שעות.",
+    "fr": "J'adore le travail : je peux le regarder pendant des heures."
+  },
+  "note": "Le verbe s'accorde avec la personne qui parle : אני אוהב אותך (un homme), אני אוהבת אותך (une femme).",
+  "image": {
+    "sujet": "a smiling person hugging a big red heart",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אה/אהב.json",
+    "page": "mots/א/אה/index.json",
+    "precedent": {
+      "mot": "אבל",
+      "id": "אבל",
+      "ref": "mots/א/אב/אבל.json"
+    },
+    "suivant": {
+      "mot": "אהבה",
+      "id": "אהבה",
+      "ref": "mots/א/אה/אהבה.json"
+    },
+    "racine": "racines/א-ה-ב.json",
+    "famille": [
+      {
+        "mot": "אהבה",
+        "id": "אהבה",
+        "nature": "nom",
+        "ref": "mots/א/אה/אהבה.json"
+      }
+    ],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

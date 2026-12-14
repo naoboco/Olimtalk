@@ -1,0 +1,27 @@
+name: Dictionary
+
+# Checks the Hebrew dictionary on every change to it: each entry is valid, and the indexes,
+# root files and readable pages are the ones its tool would write from the entries.
+
+on:
+  push:
+    paths:
+      - 'dictionnaire/**'
+      - '.github/workflows/dictionnaire.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: dictionnaire-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Entries and indexes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # No install: the dictionary tools use nothing but Node.
+      - run: node dictionnaire/outils/construire.mjs --verifier

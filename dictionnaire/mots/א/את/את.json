@@ -1,0 +1,138 @@
+{
+  "id": "את",
+  "lemme": "את",
+  "nikud": "אֶת",
+  "prononciation": "et",
+  "nature": "particule",
+  "nature_detail": "marque du complément d'objet direct défini",
+  "racine": null,
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "אותי",
+      "nikud": "אוֹתִי",
+      "note": "moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אותך",
+      "nikud": "אוֹתְךָ",
+      "note": "toi (à un homme) ; à une femme : אוֹתָךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אותו",
+      "nikud": "אוֹתוֹ",
+      "note": "lui, le"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אותה",
+      "nikud": "אוֹתָהּ",
+      "note": "elle, la"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אותנו",
+      "nikud": "אוֹתָנוּ",
+      "note": "nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אותם",
+      "nikud": "אוֹתָם",
+      "note": "eux, les"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 3
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס הבאה לפני מושא ישיר מיודע.",
+        "fr": "Petit mot placé devant un complément d'objet direct défini (précédé de ה, nom propre ou possessif). Il ne se traduit pas."
+      },
+      "traductions": {
+        "fr": [
+          "(ne se traduit pas)"
+        ],
+        "en": [
+          "(not translated)"
+        ],
+        "es": [
+          "(no se traduce)"
+        ],
+        "ru": [
+          "(не переводится)"
+        ],
+        "ar": [
+          "(لا تترجم)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ראיתי את הסרט אתמול.",
+          "fr": "J'ai vu le film hier."
+        },
+        {
+          "he": "אני מכיר את דנה.",
+          "fr": "Je connais Dana."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "expressions": [
+    {
+      "he": "את זה",
+      "fr": "ça, cela (complément) : אני רוצה את זה, je veux ça"
+    }
+  ],
+  "humour": {
+    "he": "כולם שוכחים את ה'את', חוץ מהמורה.",
+    "fr": "Tout le monde oublie le « ett », sauf la prof."
+  },
+  "note": "Piège classique du francophone : קניתי ספר (j'ai acheté un livre, indéfini, sans את) mais קניתי את הספר (j'ai acheté le livre). Avec un pronom, את devient אותי, אותך, אותו…",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/את/את.json",
+    "page": "mots/א/את/index.json",
+    "precedent": {
+      "mot": "אהבה",
+      "id": "אהבה",
+      "ref": "mots/א/אה/אהבה.json"
+    },
+    "suivant": {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "את",
+        "id": "את-2",
+        "nature": "pronom",
+        "ref": "mots/א/את/את-2.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

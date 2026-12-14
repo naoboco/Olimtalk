@@ -19,7 +19,10 @@
     "test": "tsx --test server/test/*.test.ts shared/*.test.ts web/src/lib/*.test.tsx web/src/lib/*.test.ts",
     "build:app": "OLIMTALK_TARGET=app vite build --config web/vite.config.ts && cap sync",
     "android": "cap open android",
-    "ios": "cap open ios"
+    "ios": "cap open ios",
+    "dico": "node dictionnaire/outils/construire.mjs",
+    "dico:verifier": "node dictionnaire/outils/construire.mjs --verifier",
+    "dico:suivant": "node dictionnaire/outils/suivant.mjs"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,14 @@
+{
+  "lettre": "ג",
+  "nom": "guimel",
+  "fiches": 1,
+  "pages": [
+    {
+      "page": "גד",
+      "fiches": 1,
+      "premier": "גדול",
+      "dernier": "גדול",
+      "ref": "mots/ג/גד/index.json"
+    }
+  ]
+}

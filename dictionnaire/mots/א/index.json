@@ -1,0 +1,28 @@
+{
+  "lettre": "א",
+  "nom": "alef",
+  "fiches": 5,
+  "pages": [
+    {
+      "page": "אב",
+      "fiches": 1,
+      "premier": "אבל",
+      "dernier": "אבל",
+      "ref": "mots/א/אב/index.json"
+    },
+    {
+      "page": "אה",
+      "fiches": 2,
+      "premier": "אהב",
+      "dernier": "אהבה",
+      "ref": "mots/א/אה/index.json"
+    },
+    {
+      "page": "את",
+      "fiches": 2,
+      "premier": "את",
+      "dernier": "את",
+      "ref": "mots/א/את/index.json"
+    }
+  ]
+}

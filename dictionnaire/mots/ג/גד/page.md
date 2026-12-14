@@ -1,0 +1,46 @@
+# גד — 1 fiche
+
+[Sommaire](../../../SOMMAIRE.md) · lettre ג (guimel) · page écrite par `outils/construire.mjs`, ne pas la modifier à la main
+
+---
+
+<a id="גדול"></a>
+
+## גָּדוֹל · גדול
+
+`ga-DOL` — **adjectif** · racine ג-ד-ל · palier 0 · fréquence 108
+
+1. **grand, gros** — De dimensions importantes ; le contraire de petit.
+   - שמידותיו רבות; ההפך מקטן.
+   - en : big, large · es : grande · ru : большой · ar : كبير
+   - *יש להם בית גדול עם גינה.* — Ils ont une grande maison avec un jardin.
+2. **aîné, grand (âge)** — Plus âgé ; adulte.
+   - מבוגר יותר; בוגר.
+   - en : older, grown-up · es : mayor · ru : старший, взрослый · ar : أكبر, كبير
+   - *אחי הגדול גר בחיפה.* — Mon grand frère habite à Haïfa.
+   - *מה אתה רוצה להיות כשתהיה גדול?* — Que veux-tu faire quand tu seras grand ?
+3. **grand, important** — Important, remarquable.
+   - חשוב, בעל ערך רב.
+   - en : great · es : gran · ru : великий · ar : عظيم
+   - *הוא סופר גדול.* — C'est un grand écrivain.
+
+**Formes** : féminin גְּדוֹלָה · pluriel גְּדוֹלִים · féminin pluriel גְּדוֹלוֹת
+
+**Synonymes** : ענקי (géant) · עצום (énorme)
+
+**Contraires** : [קטן](../../ק/קט/page.md#קטן)
+
+**Voir aussi** : גדל (grandir) · גודל (taille)
+
+**Expressions**
+
+- ראש גדול — quelqu'un qui prend des initiatives et voit plus loin que sa tâche (mot à mot : grosse tête)
+- גדול עליי — c'est trop pour moi (familier) (mot à mot : grand sur moi)
+- אח גדול — grand frère
+- גדול! — génial ! (familier)
+
+**Pour sourire** : כולם רוצים בית גדול, עד שצריך לנקות אותו. — Tout le monde veut une grande maison, jusqu'au jour où il faut la nettoyer.
+
+**Origine** : biblique
+
+Fiche : [גדול.json](גדול.json) · non relue

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "אהב",
+    "sujet": "a smiling person hugging a big red heart",
+    "cible": "images/א/אהב.webp"
+  },
+  {
+    "id": "אהבה",
+    "sujet": "two hands forming a heart shape around a small red heart",
+    "cible": "images/א/אהבה.webp"
+  },
+  {
+    "id": "בית",
+    "sujet": "a small cozy house with a red roof, a door and two windows, a tree beside it",
+    "cible": "images/ב/בית.webp"
+  },
+  {
+    "id": "גדול",
+    "sujet": "a big elephant standing next to a tiny mouse, the elephant in bright color and the mouse faded",
+    "cible": "images/ג/גדול.webp"
+  },
+  {
+    "id": "דיבר",
+    "sujet": "two people facing each other, each with an empty speech bubble",
+    "cible": "images/ד/דיבר.webp"
+  },
+  {
+    "id": "קטן",
+    "sujet": "a tiny mouse standing next to a big elephant, the mouse in bright color and the elephant faded",
+    "cible": "images/ק/קטן.webp"
+  },
+  {
+    "id": "שלום",
+    "sujet": "a white dove carrying an olive branch",
+    "cible": "images/ש/שלום.webp"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "lettre": "ב",
+  "nom": "bet",
+  "fiches": 2,
+  "pages": [
+    {
+      "page": "ב",
+      "fiches": 1,
+      "premier": "ב",
+      "dernier": "ב",
+      "ref": "mots/ב/ב/index.json"
+    },
+    {
+      "page": "בי",
+      "fiches": 1,
+      "premier": "בית",
+      "dernier": "בית",
+      "ref": "mots/ב/בי/index.json"
+    }
+  ]
+}

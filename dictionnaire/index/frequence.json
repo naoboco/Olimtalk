@@ -1,0 +1,86 @@
+[
+  {
+    "rang": 1,
+    "id": "את-2",
+    "lemme": "את",
+    "glose": "tu (à une femme), toi (à une femme)",
+    "ref": "mots/א/את/את-2.json"
+  },
+  {
+    "rang": 3,
+    "id": "את",
+    "lemme": "את",
+    "glose": "(ne se traduit pas)",
+    "ref": "mots/א/את/את.json"
+  },
+  {
+    "rang": 7,
+    "id": "ב",
+    "lemme": "ב",
+    "glose": "dans, à, en",
+    "ref": "mots/ב/ב/ב.json"
+  },
+  {
+    "rang": 20,
+    "id": "אבל",
+    "lemme": "אבל",
+    "glose": "mais",
+    "ref": "mots/א/אב/אבל.json"
+  },
+  {
+    "rang": 44,
+    "id": "למה",
+    "lemme": "למה",
+    "glose": "pourquoi",
+    "ref": "mots/ל/למ/למה.json"
+  },
+  {
+    "rang": 60,
+    "id": "בית",
+    "lemme": "בית",
+    "glose": "maison",
+    "ref": "mots/ב/בי/בית.json"
+  },
+  {
+    "rang": 63,
+    "id": "דיבר",
+    "lemme": "דיבר",
+    "glose": "parler",
+    "ref": "mots/ד/די/דיבר.json"
+  },
+  {
+    "rang": 79,
+    "id": "אהב",
+    "lemme": "אהב",
+    "glose": "aimer",
+    "ref": "mots/א/אה/אהב.json"
+  },
+  {
+    "rang": 108,
+    "id": "גדול",
+    "lemme": "גדול",
+    "glose": "grand, gros",
+    "ref": "mots/ג/גד/גדול.json"
+  },
+  {
+    "rang": 133,
+    "id": "קטן",
+    "lemme": "קטן",
+    "glose": "petit",
+    "ref": "mots/ק/קט/קטן.json"
+  },
+  {
+    "rang": 152,
+    "id": "שלום",
+    "lemme": "שלום",
+    "glose": "paix",
+    "ref": "mots/ש/של/שלום.json"
+  },
+  {
+    "rang": 379,
+    "id": "אהבה",
+    "lemme": "אהבה",
+    "glose": "amour",
+    "ref": "mots/א/אה/אהבה.json"
+  }
+]

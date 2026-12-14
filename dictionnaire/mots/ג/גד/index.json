@@ -1,0 +1,15 @@
+{
+  "page": "גד",
+  "lettre": "mots/ג/index.json",
+  "lisible": "mots/ג/גד/page.md",
+  "fiches": [
+    {
+      "id": "גדול",
+      "lemme": "גדול",
+      "nikud": "גָּדוֹל",
+      "nature": "adjectif",
+      "glose": "grand, gros",
+      "ref": "mots/ג/גד/גדול.json"
+    }
+  ]
+}

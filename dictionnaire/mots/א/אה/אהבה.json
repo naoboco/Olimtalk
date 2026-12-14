@@ -1,0 +1,157 @@
+{
+  "id": "אהבה",
+  "lemme": "אהבה",
+  "nikud": "אַהֲבָה",
+  "prononciation": "a-ha-VA",
+  "nature": "nom",
+  "racine": "א-ה-ב",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "אהבות",
+      "nikud": "אֲהָבוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "אהבת",
+      "nikud": "אַהֲבַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 379
+  },
+  "themes": [
+    "emotions",
+    "famille"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "רגש חזק של חיבה וקרבה כלפי אדם, מקום או דבר.",
+        "fr": "Sentiment profond d'attachement et de tendresse envers une personne, un lieu ou une chose."
+      },
+      "traductions": {
+        "fr": [
+          "amour"
+        ],
+        "en": [
+          "love"
+        ],
+        "es": [
+          "amor"
+        ],
+        "ru": [
+          "любовь"
+        ],
+        "ar": [
+          "حب",
+          "محبة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האהבה שלו למשפחה חזקה מאוד.",
+          "fr": "Son amour pour sa famille est très fort."
+        },
+        {
+          "he": "זה סיפור על אהבה ראשונה.",
+          "fr": "C'est l'histoire d'un premier amour."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "חיבה",
+      "note": "affection",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שנאה",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    {
+      "mot": "אהוב",
+      "ref": null
+    },
+    {
+      "mot": "התאהב",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אהבה ממבט ראשון",
+      "fr": "coup de foudre",
+      "litteral": "amour au premier regard"
+    },
+    {
+      "he": "אהבת חינם",
+      "fr": "amour gratuit, sans condition (le contraire de שנאת חינם, la haine gratuite)"
+    },
+    {
+      "he": "באהבה",
+      "fr": "avec plaisir, de bon cœur",
+      "litteral": "avec amour"
+    },
+    {
+      "he": "מכתב אהבה",
+      "fr": "lettre d'amour"
+    }
+  ],
+  "humour": {
+    "he": "אהבה היא עיוורת, אבל השכנים רואים הכול.",
+    "fr": "L'amour est aveugle, mais les voisins voient tout."
+  },
+  "image": {
+    "sujet": "two hands forming a heart shape around a small red heart",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אה/אהבה.json",
+    "page": "mots/א/אה/index.json",
+    "precedent": {
+      "mot": "אהב",
+      "id": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    "suivant": {
+      "mot": "את",
+      "id": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    "racine": "racines/א-ה-ב.json",
+    "famille": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "nature": "verbe",
+        "ref": "mots/א/אה/אהב.json"
+      }
+    ],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

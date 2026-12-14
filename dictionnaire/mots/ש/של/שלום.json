@@ -1,0 +1,228 @@
+{
+  "id": "שלום",
+  "lemme": "שלום",
+  "nikud": "שָׁלוֹם",
+  "prononciation": "sha-LOM",
+  "nature": "nom",
+  "racine": "ש-ל-מ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "etat_construit",
+      "he": "שלום",
+      "nikud": "שְׁלוֹם"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 152
+  },
+  "themes": [
+    "politesse",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מצב של שקט וביטחון, בלי מלחמה או ריב.",
+        "fr": "État de calme et de sécurité, sans guerre ni dispute."
+      },
+      "traductions": {
+        "fr": [
+          "paix"
+        ],
+        "en": [
+          "peace"
+        ],
+        "es": [
+          "paz"
+        ],
+        "ru": [
+          "мир"
+        ],
+        "ar": [
+          "سلام"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כולם רוצים שלום.",
+          "fr": "Tout le monde veut la paix."
+        },
+        {
+          "he": "הסכם שלום נחתם בין שתי המדינות.",
+          "fr": "Un accord de paix a été signé entre les deux pays."
+        }
+      ]
+    },
+    {
+      "nature": "interjection",
+      "definition": {
+        "he": "מילת ברכה בפגישה או בפרידה.",
+        "fr": "Mot de salutation, à l'arrivée comme au départ."
+      },
+      "traductions": {
+        "fr": [
+          "bonjour",
+          "salut",
+          "au revoir"
+        ],
+        "en": [
+          "hello",
+          "goodbye"
+        ],
+        "es": [
+          "hola",
+          "adiós"
+        ],
+        "ru": [
+          "здравствуйте",
+          "привет",
+          "до свидания"
+        ],
+        "ar": [
+          "مرحبا",
+          "السلام عليكم",
+          "مع السلامة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שלום, קוראים לי דוד.",
+          "fr": "Bonjour, je m'appelle David."
+        },
+        {
+          "he": "שלום ולהתראות!",
+          "fr": "Au revoir et à bientôt !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מצבו של אדם; בריאותו והרגשתו.",
+        "fr": "L'état d'une personne, la façon dont elle va (dans les formules de politesse)."
+      },
+      "traductions": {
+        "fr": [
+          "état (comment on va)"
+        ],
+        "en": [
+          "well-being"
+        ],
+        "es": [
+          "bienestar"
+        ],
+        "ru": [
+          "благополучие"
+        ],
+        "ar": [
+          "حال"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה שלומך?",
+          "fr": "Comment vas-tu ?"
+        },
+        {
+          "he": "דרישת שלום לאימא!",
+          "fr": "Le bonjour à ta mère !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שלווה",
+      "note": "sérénité",
+      "ref": null
+    },
+    {
+      "mot": "היי",
+      "note": "salut, familier",
+      "ref": null
+    },
+    {
+      "mot": "אהלן",
+      "note": "salut, argot venu de l'arabe",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מלחמה",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "להתראות",
+      "ref": null
+    },
+    {
+      "mot": "שלם",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה שלומך?",
+      "fr": "comment vas-tu ?",
+      "litteral": "quelle est ta paix ?"
+    },
+    {
+      "he": "שבת שלום",
+      "fr": "bon shabbat"
+    },
+    {
+      "he": "שלום עליכם",
+      "fr": "la paix soit sur vous (salutation traditionnelle)"
+    },
+    {
+      "he": "דרישת שלום",
+      "fr": "le bonjour, les salutations (abrégé ד״ש)"
+    },
+    {
+      "he": "שלום בית",
+      "fr": "la paix du ménage"
+    },
+    {
+      "he": "עליו השלום",
+      "fr": "paix à son âme"
+    }
+  ],
+  "humour": {
+    "he": "במזרח התיכון אומרים שלום גם כשנפגשים וגם כשנפרדים, ליתר ביטחון.",
+    "fr": "Au Moyen-Orient, on dit « paix » en arrivant et en partant. Par précaution."
+  },
+  "image": {
+    "sujet": "a white dove carrying an olive branch",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/של/שלום.json",
+    "page": "mots/ש/של/index.json",
+    "precedent": {
+      "mot": "קטן",
+      "id": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    "suivant": null,
+    "racine": "racines/ש-ל-מ.json",
+    "famille": [],
+    "homographes": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}
