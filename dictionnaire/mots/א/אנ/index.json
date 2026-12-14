@@ -1,0 +1,23 @@
+{
+  "page": "אנ",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אנ/page.md",
+  "fiches": [
+    {
+      "id": "אנחנו",
+      "lemme": "אנחנו",
+      "nikud": "אֲנַחְנוּ",
+      "nature": "pronom",
+      "glose": "nous",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    {
+      "id": "אני",
+      "lemme": "אני",
+      "nikud": "אֲנִי",
+      "nature": "pronom",
+      "glose": "je, moi",
+      "ref": "mots/א/אנ/אני.json"
+    }
+  ]
+}

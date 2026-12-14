@@ -1,0 +1,262 @@
+{
+  "id": "שם-2",
+  "lemme": "שם",
+  "nikud": "שֵׁם",
+  "prononciation": "shem",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "שמות",
+      "nikud": "שֵׁמוֹת"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "שמות",
+      "nikud": "שְׁמוֹת"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שמי",
+      "nikud": "שְׁמִי",
+      "note": "mon nom"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שמך",
+      "nikud": "שִׁמְךָ",
+      "note": "ton nom (à un homme) ; à une femme : שְׁמֵךְ"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": null,
+  "themes": [
+    "personnes",
+    "communication",
+    "administration"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "המילה שבה קוראים לאדם, למקום או לדבר.",
+        "fr": "Mot par lequel on désigne une personne, un lieu ou une chose."
+      },
+      "traductions": {
+        "fr": [
+          "nom",
+          "prénom"
+        ],
+        "en": [
+          "name"
+        ],
+        "es": [
+          "nombre"
+        ],
+        "ru": [
+          "имя",
+          "название"
+        ],
+        "ar": [
+          "اسم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה השם שלך?",
+          "fr": "Quel est ton nom ?"
+        },
+        {
+          "he": "שמי דניאל.",
+          "fr": "Je m'appelle Daniel."
+        },
+        {
+          "he": "צריך לכתוב כאן שם פרטי ושם משפחה.",
+          "fr": "Il faut écrire ici le prénom et le nom de famille."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מה שאנשים חושבים ואומרים על אדם או על מקום; מוניטין.",
+        "fr": "Ce que l'on pense et dit de quelqu'un ou d'un lieu ; réputation."
+      },
+      "traductions": {
+        "fr": [
+          "réputation",
+          "renom"
+        ],
+        "en": [
+          "reputation",
+          "name"
+        ],
+        "es": [
+          "reputación",
+          "fama"
+        ],
+        "ru": [
+          "репутация",
+          "имя"
+        ],
+        "ar": [
+          "سمعة",
+          "صيت"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "למסעדה הזאת יש שם טוב.",
+          "fr": "Ce restaurant a bonne réputation."
+        }
+      ]
+    },
+    {
+      "registre": "technique",
+      "definition": {
+        "he": "בדקדוק: מילה שמציינת אדם, דבר או תכונה (שם עצם, שם תואר).",
+        "fr": "En grammaire : mot qui désigne un être, une chose ou une qualité."
+      },
+      "traductions": {
+        "fr": [
+          "nom (grammaire)",
+          "substantif"
+        ],
+        "en": [
+          "noun"
+        ],
+        "es": [
+          "sustantivo",
+          "nombre"
+        ],
+        "ru": [
+          "имя существительное"
+        ],
+        "ar": [
+          "اسم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המילה \"בית\" היא שם עצם.",
+          "fr": "Le mot בית est un nom."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כינוי",
+      "note": "surnom, appellation",
+      "ref": null
+    },
+    {
+      "mot": "מוניטין",
+      "note": "réputation (sens 2)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "שם",
+      "note": "שָׁם, là-bas",
+      "ref": "mots/ש/שמ/שם.json"
+    },
+    {
+      "mot": "קרא",
+      "note": "appeler, nommer ; lire",
+      "ref": null
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "שם פרטי",
+      "fr": "prénom"
+    },
+    {
+      "he": "שם משפחה",
+      "fr": "nom de famille"
+    },
+    {
+      "he": "השם",
+      "fr": "Dieu",
+      "litteral": "le Nom"
+    },
+    {
+      "he": "ברוך השם",
+      "fr": "Dieu merci",
+      "litteral": "béni soit le Nom"
+    },
+    {
+      "he": "בשם",
+      "fr": "au nom de"
+    },
+    {
+      "he": "על שם",
+      "fr": "du nom de, en mémoire de"
+    },
+    {
+      "he": "שם עצם",
+      "fr": "nom, substantif (grammaire)"
+    },
+    {
+      "he": "שם טוב",
+      "fr": "bonne réputation"
+    }
+  ],
+  "humour": {
+    "he": "יש לי זיכרון מצוין לפנים; רק השמות מתעקשים להישאר אנונימיים.",
+    "fr": "J'ai une excellente mémoire des visages ; ce sont les noms qui tiennent à rester anonymes."
+  },
+  "note": "Trois mots s'écrivent שם : שֵׁם (shem, le nom), שָׁם (sham, là-bas) et שָׂם (sam, « il a mis », du verbe לשים). Pour demander son nom à quelqu'un, איך קוראים לך ? (comment t'appelle-t-on ?) est plus courant que מה שמך ?, plus formel.",
+  "image": {
+    "sujet": "a blank name tag sticker pinned on a shirt, with no writing on it",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שמ/שם-2.json",
+    "page": "mots/ש/שמ/index.json",
+    "precedent": {
+      "mot": "שם",
+      "id": "שם",
+      "ref": "mots/ש/שמ/שם.json"
+    },
+    "suivant": {
+      "mot": "שמע",
+      "id": "שמע",
+      "ref": "mots/ש/שמ/שמע.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "שם",
+        "id": "שם",
+        "nature": "adverbe",
+        "ref": "mots/ש/שמ/שם.json"
+      }
+    ],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

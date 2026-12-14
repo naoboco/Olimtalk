@@ -1,0 +1,197 @@
+{
+  "id": "אחד",
+  "lemme": "אחד",
+  "nikud": "אֶחָד",
+  "prononciation": "e-KHAD",
+  "nature": "numeral",
+  "nature_detail": "nombre cardinal, masculin",
+  "racine": "א-ח-ד",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "אחת",
+      "nikud": "אַחַת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "אחד",
+      "nikud": "אַחַד",
+      "note": "dans אחד עשר, onze"
+    },
+    {
+      "type": "pluriel",
+      "he": "אחדים",
+      "nikud": "אֲחָדִים",
+      "note": "quelques"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 42
+  },
+  "themes": [
+    "nombres"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "המספר 1, בזכר.",
+        "fr": "Le nombre 1, au masculin."
+      },
+      "traductions": {
+        "fr": [
+          "un"
+        ],
+        "en": [
+          "one"
+        ],
+        "es": [
+          "uno",
+          "un"
+        ],
+        "ru": [
+          "один"
+        ],
+        "ar": [
+          "واحد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי רק שקל אחד.",
+          "fr": "Je n'ai qu'un seul shekel."
+        },
+        {
+          "he": "כרטיס אחד לירושלים, בבקשה.",
+          "fr": "Un billet pour Jérusalem, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "nature": "pronom",
+      "definition": {
+        "he": "אדם או דבר מתוך קבוצה.",
+        "fr": "Une personne ou une chose parmi d'autres."
+      },
+      "traductions": {
+        "fr": [
+          "l'un (de)",
+          "quelqu'un"
+        ],
+        "en": [
+          "one (of)",
+          "someone"
+        ],
+        "es": [
+          "uno (de)",
+          "alguien"
+        ],
+        "ru": [
+          "один (из)",
+          "кто-то"
+        ],
+        "ar": [
+          "أحد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אחד מהילדים שכח את התיק.",
+          "fr": "L'un des enfants a oublié son sac."
+        },
+        {
+          "he": "כל אחד משלם על עצמו.",
+          "fr": "Chacun paie pour soi."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "יחיד",
+      "note": "unique, seul",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ראשון",
+      "note": "premier",
+      "ref": null
+    },
+    {
+      "mot": "שניים",
+      "note": "deux",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אף אחד",
+      "fr": "personne (avec une négation)"
+    },
+    {
+      "he": "כל אחד",
+      "fr": "chacun"
+    },
+    {
+      "he": "אחד אחד",
+      "fr": "un par un"
+    },
+    {
+      "he": "אחד על אחד",
+      "fr": "en tête à tête ; un contre un"
+    },
+    {
+      "he": "פה אחד",
+      "fr": "à l'unanimité",
+      "litteral": "d'une seule bouche"
+    },
+    {
+      "he": "יום אחד",
+      "fr": "un jour"
+    }
+  ],
+  "humour": {
+    "he": "אף אחד לא מושלם. אני, למשל, צנוע מדי.",
+    "fr": "Personne n'est parfait. Moi, par exemple, je suis trop modeste."
+  },
+  "note": "Contrairement aux autres nombres, אחד se place après le nom : יום אחד, « un jour ». Féminin : אחת (a-KHAT), qui sert aussi à compter et à dire l'heure : השעה אחת, « il est une heure ».",
+  "image": {
+    "sujet": "a single red apple next to a hand raising one index finger",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אח/אחד.json",
+    "page": "mots/א/אח/index.json",
+    "precedent": {
+      "mot": "אז",
+      "id": "אז",
+      "ref": "mots/א/אז/אז.json"
+    },
+    "suivant": {
+      "mot": "אחר",
+      "id": "אחר",
+      "ref": "mots/א/אח/אחר.json"
+    },
+    "racine": "racines/א-ח-ד.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

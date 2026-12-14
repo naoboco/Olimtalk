@@ -1,0 +1,15 @@
+{
+  "page": "מא",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מא/page.md",
+  "fiches": [
+    {
+      "id": "מאוד",
+      "lemme": "מאוד",
+      "nikud": "מְאֹד",
+      "nature": "adverbe",
+      "glose": "très, beaucoup",
+      "ref": "mots/מ/מא/מאוד.json"
+    }
+  ]
+}

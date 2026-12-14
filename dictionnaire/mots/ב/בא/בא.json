@@ -1,0 +1,291 @@
+{
+  "id": "בא",
+  "lemme": "בא",
+  "nikud": "בָּא",
+  "prononciation": "BA",
+  "nature": "verbe",
+  "racine": "ב-ו-א",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ע״ו, ל״א",
+    "regit": [
+      "ל",
+      "אל",
+      "מ"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לבוא",
+      "nikud": "לָבוֹא"
+    },
+    {
+      "type": "present",
+      "he": "בא",
+      "nikud": "בָּא"
+    },
+    {
+      "type": "present_feminin",
+      "he": "באה",
+      "nikud": "בָּאָה"
+    },
+    {
+      "type": "futur",
+      "he": "יבוא",
+      "nikud": "יָבוֹא"
+    },
+    {
+      "type": "imperatif",
+      "he": "בוא",
+      "nikud": "בּוֹא"
+    },
+    {
+      "type": "autre",
+      "he": "הבא",
+      "nikud": "הַבָּא",
+      "note": "le prochain, le suivant"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 45
+  },
+  "themes": [
+    "mouvement"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הגיע למקום שהמדבר נמצא בו או הולך אליו.",
+        "fr": "Se rendre à l'endroit où se trouve, ou va, la personne qui parle."
+      },
+      "traductions": {
+        "fr": [
+          "venir",
+          "arriver"
+        ],
+        "en": [
+          "to come"
+        ],
+        "es": [
+          "venir",
+          "llegar"
+        ],
+        "ru": [
+          "приходить",
+          "прийти"
+        ],
+        "ar": [
+          "جاء",
+          "أتى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מתי אתה בא לבקר?",
+          "fr": "Quand viens-tu nous voir ?"
+        },
+        {
+          "he": "היא באה מצרפת לפני שנה.",
+          "fr": "Elle est venue de France il y a un an."
+        },
+        {
+          "he": "בוא הנה רגע!",
+          "fr": "Viens ici une seconde !"
+        }
+      ]
+    },
+    {
+      "registre": "familier",
+      "definition": {
+        "he": "בצירוף 'בא לי': מתחשק לי, יש לי חשק.",
+        "fr": "Dans בא לי : avoir envie de."
+      },
+      "traductions": {
+        "fr": [
+          "avoir envie (de)"
+        ],
+        "en": [
+          "to feel like"
+        ],
+        "es": [
+          "apetecer",
+          "tener ganas"
+        ],
+        "ru": [
+          "хотеться"
+        ],
+        "ar": [
+          "اشتهى",
+          "رغب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "בא לי גלידה.",
+          "fr": "J'ai envie d'une glace."
+        },
+        {
+          "he": "לא בא לי לצאת היום.",
+          "fr": "Je n'ai pas envie de sortir aujourd'hui."
+        }
+      ]
+    },
+    {
+      "nature": "adjectif",
+      "definition": {
+        "he": "שיגיע מיד אחרי זה (בצורה 'הבא').",
+        "fr": "Qui vient juste après (sous la forme הבא)."
+      },
+      "traductions": {
+        "fr": [
+          "prochain",
+          "suivant"
+        ],
+        "en": [
+          "next",
+          "coming"
+        ],
+        "es": [
+          "próximo",
+          "siguiente"
+        ],
+        "ru": [
+          "следующий",
+          "будущий"
+        ],
+        "ar": [
+          "قادم",
+          "مقبل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ניפגש בשבוע הבא.",
+          "fr": "On se voit la semaine prochaine."
+        },
+        {
+          "he": "מי הבא בתור?",
+          "fr": "Qui est le suivant ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הגיע",
+      "note": "arriver",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "הלך",
+      "note": "partir, s'en aller",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "יצא",
+      "note": "sortir",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "הביא",
+      "note": "apporter, de la même racine",
+      "ref": null
+    },
+    {
+      "mot": "חזר",
+      "note": "revenir",
+      "ref": null
+    },
+    {
+      "mot": "נסע",
+      "ref": "mots/נ/נס/נסע.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ברוך הבא",
+      "fr": "bienvenue",
+      "litteral": "béni soit celui qui vient"
+    },
+    {
+      "he": "בא לי",
+      "fr": "j'ai envie (familier)",
+      "litteral": "ça me vient"
+    },
+    {
+      "he": "בוא נלך",
+      "fr": "allons-y",
+      "litteral": "viens, allons"
+    },
+    {
+      "he": "בוא נגיד",
+      "fr": "disons, mettons"
+    },
+    {
+      "he": "בא בחשבון",
+      "fr": "envisageable, qui entre en ligne de compte"
+    },
+    {
+      "he": "לא בא בחשבון",
+      "fr": "hors de question"
+    },
+    {
+      "he": "השבוע הבא",
+      "fr": "la semaine prochaine"
+    },
+    {
+      "he": "העולם הבא",
+      "fr": "le monde à venir, l'au-delà"
+    }
+  ],
+  "humour": {
+    "he": "בא לי לעשות ספורט, אז נשכבתי עד שזה עבר.",
+    "fr": "J'ai eu envie de faire du sport, alors je me suis allongé jusqu'à ce que ça passe."
+  },
+  "note": "בא s'écrit de la même façon au passé (il est venu) et au présent (il vient). « J'ai envie de » se dit בא לי, mot à mot « ça me vient ».",
+  "image": {
+    "sujet": "a person walking toward an open door, seen arriving",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בא/בא.json",
+    "page": "mots/ב/בא/index.json",
+    "precedent": {
+      "mot": "ב",
+      "id": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    "suivant": {
+      "mot": "בבקשה",
+      "id": "בבקשה",
+      "ref": "mots/ב/בב/בבקשה.json"
+    },
+    "racine": "racines/ב-ו-א.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

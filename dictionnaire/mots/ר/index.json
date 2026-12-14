@@ -1,0 +1,42 @@
+{
+  "lettre": "ר",
+  "nom": "resh",
+  "fiches": 6,
+  "pages": [
+    {
+      "page": "רא",
+      "fiches": 2,
+      "premier": "ראה",
+      "dernier": "ראש",
+      "ref": "mots/ר/רא/index.json"
+    },
+    {
+      "page": "רו",
+      "fiches": 1,
+      "premier": "רופא",
+      "dernier": "רופא",
+      "ref": "mots/ר/רו/index.json"
+    },
+    {
+      "page": "רע",
+      "fiches": 1,
+      "premier": "רע",
+      "dernier": "רע",
+      "ref": "mots/ר/רע/index.json"
+    },
+    {
+      "page": "רצ",
+      "fiches": 1,
+      "premier": "רצה",
+      "dernier": "רצה",
+      "ref": "mots/ר/רצ/index.json"
+    },
+    {
+      "page": "רק",
+      "fiches": 1,
+      "premier": "רק",
+      "dernier": "רק",
+      "ref": "mots/ר/רק/index.json"
+    }
+  ]
+}

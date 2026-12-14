@@ -1,0 +1,154 @@
+{
+  "id": "מאוד",
+  "lemme": "מאוד",
+  "nikud": "מְאֹד",
+  "prononciation": "me-OD",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 84
+  },
+  "themes": [
+    "grammaire",
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "במידה רבה; מילה שמחזקת תואר או פועל.",
+        "fr": "À un haut degré ; renforce un adjectif ou un verbe."
+      },
+      "traductions": {
+        "fr": [
+          "très",
+          "beaucoup"
+        ],
+        "en": [
+          "very",
+          "very much"
+        ],
+        "es": [
+          "muy",
+          "mucho"
+        ],
+        "ru": [
+          "очень"
+        ],
+        "ar": [
+          "جدا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האוכל טעים מאוד.",
+          "fr": "La nourriture est très bonne."
+        },
+        {
+          "he": "תודה רבה, עזרת לי מאוד.",
+          "fr": "Merci beaucoup, tu m'as beaucoup aidé."
+        },
+        {
+          "he": "אני מאוד עייף היום.",
+          "fr": "Je suis très fatigué aujourd'hui."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ממש",
+      "note": "vraiment, familier",
+      "ref": null
+    },
+    {
+      "mot": "נורא",
+      "note": "terriblement, familier",
+      "ref": null
+    },
+    {
+      "mot": "ביותר",
+      "note": "extrêmement, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    {
+      "mot": "מעט",
+      "note": "peu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    {
+      "mot": "יותר",
+      "note": "plus",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "טוב מאוד",
+      "fr": "très bien"
+    },
+    {
+      "he": "נעים מאוד",
+      "fr": "enchanté",
+      "litteral": "très agréable"
+    },
+    {
+      "he": "מאוד מאוד",
+      "fr": "vraiment très"
+    },
+    {
+      "he": "עד מאוד",
+      "fr": "extrêmement (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "הכול דחוף מאוד, חוץ ממה שביקשת אתה.",
+    "fr": "Tout est très urgent, sauf ce que tu as demandé, toi."
+  },
+  "note": "מאוד se place en principe après l'adjectif (טוב מאוד) ; dans la langue parlée, on l'entend aussi devant (מאוד טוב). On écrit מאוד sans nikud et מְאֹד avec.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/מ/מא/מאוד.json",
+    "page": "mots/מ/מא/index.json",
+    "precedent": {
+      "mot": "מ",
+      "id": "מ",
+      "ref": "mots/מ/מ/מ.json"
+    },
+    "suivant": {
+      "mot": "מה",
+      "id": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

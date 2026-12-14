@@ -1,0 +1,212 @@
+{
+  "id": "של",
+  "lemme": "של",
+  "nikud": "שֶׁל",
+  "prononciation": "shel",
+  "nature": "preposition",
+  "nature_detail": "préposition de possession",
+  "racine": null,
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "שלי",
+      "nikud": "שֶׁלִּי",
+      "note": "à moi : mon, ma, mes"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלך",
+      "nikud": "שֶׁלְּךָ",
+      "note": "à toi (à un homme) ; à une femme : שֶׁלָּךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלו",
+      "nikud": "שֶׁלּוֹ",
+      "note": "à lui : son, sa, ses"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלה",
+      "nikud": "שֶׁלָּהּ",
+      "note": "à elle : son, sa, ses"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלנו",
+      "nikud": "שֶׁלָּנוּ",
+      "note": "à nous : notre, nos"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלכם",
+      "nikud": "שֶׁלָּכֶם",
+      "note": "à vous : votre, vos"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "שלהם",
+      "nikud": "שֶׁלָּהֶם",
+      "note": "à eux : leur, leurs"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 8
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "mishnaique",
+    "note": "formé de ש et de ל ; déjà quelques emplois dans la Bible (כרמי שלי, Cantique des cantiques)"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת שייכות: למי הדבר שייך.",
+        "fr": "Indique l'appartenance : à qui est la chose."
+      },
+      "traductions": {
+        "fr": [
+          "de",
+          "à (appartenance)"
+        ],
+        "en": [
+          "of",
+          "'s"
+        ],
+        "es": [
+          "de"
+        ],
+        "ru": [
+          "(родительный падеж)"
+        ],
+        "ar": [
+          "لـ",
+          "(الإضافة)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה הספר של דנה.",
+          "fr": "C'est le livre de Dana."
+        },
+        {
+          "he": "הדירה של ההורים שלי בחיפה.",
+          "fr": "L'appartement de mes parents est à Haïfa."
+        },
+        {
+          "he": "של מי התיק הזה?",
+          "fr": "À qui est ce sac ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת סוג, תוכן או חומר.",
+        "fr": "Indique le genre, le contenu ou la matière."
+      },
+      "traductions": {
+        "fr": [
+          "de"
+        ],
+        "en": [
+          "of"
+        ],
+        "es": [
+          "de"
+        ],
+        "ru": [
+          "из",
+          "(родительный падеж)"
+        ],
+        "ar": [
+          "من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זו רק שאלה של זמן.",
+          "fr": "Ce n'est qu'une question de temps."
+        },
+        {
+          "he": "קיבלתי זר של פרחים.",
+          "fr": "J'ai reçu un bouquet de fleurs."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ש",
+      "ref": "mots/ש/ש/ש.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "יש",
+      "note": "יש לי : j'ai",
+      "ref": "mots/י/יש/יש.json"
+    },
+    {
+      "mot": "שייך",
+      "note": "appartenant à",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "של מי?",
+      "fr": "à qui ?"
+    },
+    {
+      "he": "משלי",
+      "fr": "à moi, bien à moi : חדר משלי, une chambre à moi"
+    },
+    {
+      "he": "אחד משלנו",
+      "fr": "l'un des nôtres"
+    },
+    {
+      "he": "בשל",
+      "fr": "à cause de, en raison de (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "מה ששלי שלי, ומה ששלך, על זה עוד נדבר.",
+    "fr": "Ce qui est à moi est à moi ; ce qui est à toi, nous en reparlerons."
+  },
+  "note": "L'hébreu courant n'a pas d'adjectif possessif : on place של avec son suffixe après le nom, qui garde l'article : הבית שלי (ma maison, mot à mot « la maison de moi »). L'ordre est celui du français pour le complément du nom : הספר של דנה.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ש/של/של.json",
+    "page": "mots/ש/של/index.json",
+    "precedent": {
+      "mot": "שאל",
+      "id": "שאל",
+      "ref": "mots/ש/שא/שאל.json"
+    },
+    "suivant": {
+      "mot": "שלום",
+      "id": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "כנ",
+  "lettre": "mots/כ/index.json",
+  "lisible": "mots/כ/כנ/page.md",
+  "fiches": [
+    {
+      "id": "כן",
+      "lemme": "כן",
+      "nikud": "כֵּן",
+      "nature": "adverbe",
+      "glose": "oui",
+      "ref": "mots/כ/כנ/כן.json"
+    }
+  ]
+}

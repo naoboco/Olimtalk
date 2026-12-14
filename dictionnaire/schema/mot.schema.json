@@ -5,7 +5,25 @@
   "description": "Une fiche = un mot (un lexème). Le bloc « navigation » est écrit par l'outil construire.mjs, jamais à la main.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "lemme", "nikud", "prononciation", "nature", "racine", "registre", "niveau", "frequence", "themes", "sens", "synonymes", "antonymes", "expressions", "humour", "image", "meta"],
+  "required": [
+    "id",
+    "lemme",
+    "nikud",
+    "prononciation",
+    "nature",
+    "racine",
+    "registre",
+    "niveau",
+    "frequence",
+    "themes",
+    "sens",
+    "synonymes",
+    "antonymes",
+    "expressions",
+    "humour",
+    "image",
+    "meta"
+  ],
   "properties": {
     "id": {
       "type": "string",
@@ -18,18 +36,33 @@
       "description": "Entrée de dictionnaire, sans nikud, en orthographe pleine (règles 2017 de l'Académie). Verbe : 3e personne du masculin singulier du passé."
     },
     "nikud": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "description": "Le lemme vocalisé, en orthographe grammaticale (celle des dictionnaires). null en cas de doute plutôt qu'une vocalisation devinée."
     },
     "prononciation": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^[a-zA-Z' -]+$",
       "description": "Syllabes séparées par des tirets, syllabe accentuée en MAJUSCULES : a-ha-VA. Voyelles a e i o u (u = « ou »), kh = ח/כ, sh, ts."
     },
-    "nature": { "$ref": "#/$defs/nature" },
-    "nature_detail": { "type": "string", "minLength": 1, "description": "Précision libre en français : « pronom interrogatif », « marque du complément d'objet »…" },
+    "nature": {
+      "$ref": "#/$defs/nature"
+    },
+    "nature_detail": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Précision libre en français : « pronom interrogatif », « marque du complément d'objet »…"
+    },
     "racine": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^[אבגדהוזחטיכלמנסעפצקרשת](-[אבגדהוזחטיכלמנסעפצקרשת]){1,4}$",
       "description": "Lettres de la racine séparées par des tirets, sans lettres finales : א-ה-ב. null pour un emprunt ou un mot sans racine."
     },
@@ -37,13 +70,50 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "genre": { "enum": ["masculin", "feminin", "masculin_et_feminin"] },
-        "nombre": { "enum": ["singulier", "pluriel", "duel"], "description": "Seulement si le mot n'existe qu'à ce nombre (מים, חיים)." },
-        "binyan": { "enum": ["paal", "nifal", "piel", "pual", "hifil", "hufal", "hitpael"] },
-        "gizra": { "type": "string", "description": "Classe de la racine quand elle est faible : ל״ה, ע״ו, פ״י, פ״נ…" },
-        "regit": { "type": "array", "items": { "type": "string" }, "description": "Prépositions régies par le verbe ou l'adjectif : את, ב, ל, על…" },
-        "prefixe": { "type": "boolean", "description": "true si le mot s'écrit collé au mot suivant (ה, ו, ב, ל, כ, מ, ש)." },
-        "invariable": { "type": "boolean" }
+        "genre": {
+          "enum": [
+            "masculin",
+            "feminin",
+            "masculin_et_feminin"
+          ]
+        },
+        "nombre": {
+          "enum": [
+            "singulier",
+            "pluriel",
+            "duel"
+          ],
+          "description": "Seulement si le mot n'existe qu'à ce nombre (מים, חיים)."
+        },
+        "binyan": {
+          "enum": [
+            "paal",
+            "nifal",
+            "piel",
+            "pual",
+            "hifil",
+            "hufal",
+            "hitpael"
+          ]
+        },
+        "gizra": {
+          "type": "string",
+          "description": "Classe de la racine quand elle est faible : ל״ה, ע״ו, פ״י, פ״נ…"
+        },
+        "regit": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Prépositions régies par le verbe ou l'adjectif : את, ב, ל, על…"
+        },
+        "prefixe": {
+          "type": "boolean",
+          "description": "true si le mot s'écrit collé au mot suivant (ה, ו, ב, ל, כ, מ, ש)."
+        },
+        "invariable": {
+          "type": "boolean"
+        }
       }
     },
     "formes": {
@@ -52,39 +122,113 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["type", "he"],
+        "required": [
+          "type",
+          "he"
+        ],
         "properties": {
-          "type": { "enum": ["feminin", "pluriel", "pluriel_feminin", "duel", "etat_construit", "etat_construit_pluriel", "infinitif", "present", "present_feminin", "futur", "imperatif", "nom_action", "participe_passif", "avec_suffixe", "variante", "abreviation", "autre"] },
-          "he": { "type": "string", "minLength": 1 },
-          "nikud": { "type": "string", "minLength": 1 },
-          "note": { "type": "string" }
+          "type": {
+            "enum": [
+              "feminin",
+              "pluriel",
+              "pluriel_feminin",
+              "duel",
+              "etat_construit",
+              "etat_construit_pluriel",
+              "infinitif",
+              "present",
+              "present_feminin",
+              "futur",
+              "imperatif",
+              "nom_action",
+              "participe_passif",
+              "avec_suffixe",
+              "variante",
+              "abreviation",
+              "autre"
+            ]
+          },
+          "he": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nikud": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string"
+          }
         }
       }
     },
-    "registre": { "$ref": "#/$defs/registre" },
+    "conjugaison": {
+      "$ref": "#/$defs/conjugaison"
+    },
+    "registre": {
+      "$ref": "#/$defs/registre"
+    },
     "niveau": {
-      "type": "integer", "minimum": 0, "maximum": 6,
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6,
       "description": "Palier d'apprentissage : 0 survie, 1 A1, 2 A2, 3 B1, 4 B2, 5 C1, 6 C2."
     },
     "frequence": {
-      "type": ["object", "null"],
+      "type": [
+        "object",
+        "null"
+      ],
       "additionalProperties": false,
-      "required": ["source", "rang"],
+      "required": [
+        "source",
+        "rang"
+      ],
       "properties": {
-        "source": { "enum": ["fdosh"] },
-        "rang": { "type": "integer", "minimum": 1 },
-        "lemme_source": { "type": "string", "description": "Le lemme tel qu'il figure dans la liste de fréquence, s'il diffère du nôtre (כול pour כל)." }
+        "source": {
+          "enum": [
+            "fdosh"
+          ]
+        },
+        "rang": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lemme_source": {
+          "type": "string",
+          "description": "Le lemme tel qu'il figure dans la liste de fréquence, s'il diffère du nôtre (כול pour כל)."
+        }
       }
     },
-    "themes": { "type": "array", "items": { "type": "string", "pattern": "^[a-z_]+$" } },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z_]+$"
+      }
+    },
     "origine": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["periode"],
+      "required": [
+        "periode"
+      ],
       "properties": {
-        "periode": { "enum": ["biblique", "mishnaique", "medievale", "moderne"] },
-        "emprunt": { "type": "string", "description": "Langue d'origine si le mot est un emprunt : arabe, araméen, yiddish, anglais, grec…" },
-        "note": { "type": "string" }
+        "periode": {
+          "enum": [
+            "biblique",
+            "mishnaique",
+            "medievale",
+            "moderne"
+          ]
+        },
+        "emprunt": {
+          "type": "string",
+          "description": "Langue d'origine si le mot est un emprunt : arabe, araméen, yiddish, anglais, grec…"
+        },
+        "note": {
+          "type": "string"
+        }
       }
     },
     "sens": {
@@ -93,101 +237,538 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["definition", "traductions", "exemples"],
+        "required": [
+          "definition",
+          "traductions",
+          "exemples"
+        ],
         "properties": {
-          "nature": { "$ref": "#/$defs/nature" },
-          "registre": { "$ref": "#/$defs/registre" },
-          "definition": { "$ref": "#/$defs/texte" },
+          "nature": {
+            "$ref": "#/$defs/nature"
+          },
+          "registre": {
+            "$ref": "#/$defs/registre"
+          },
+          "definition": {
+            "$ref": "#/$defs/texte"
+          },
           "traductions": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["fr", "en", "es", "ru", "ar"],
+            "required": [
+              "fr",
+              "en",
+              "es",
+              "ru",
+              "ar"
+            ],
             "properties": {
-              "fr": { "$ref": "#/$defs/liste_mots" },
-              "en": { "$ref": "#/$defs/liste_mots" },
-              "es": { "$ref": "#/$defs/liste_mots" },
-              "ru": { "$ref": "#/$defs/liste_mots" },
-              "ar": { "$ref": "#/$defs/liste_mots" }
+              "fr": {
+                "$ref": "#/$defs/liste_mots"
+              },
+              "en": {
+                "$ref": "#/$defs/liste_mots"
+              },
+              "es": {
+                "$ref": "#/$defs/liste_mots"
+              },
+              "ru": {
+                "$ref": "#/$defs/liste_mots"
+              },
+              "ar": {
+                "$ref": "#/$defs/liste_mots"
+              }
             }
           },
-          "exemples": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/texte" } },
-          "note": { "type": "string" }
+          "exemples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/texte"
+            }
+          },
+          "note": {
+            "type": "string"
+          }
         }
       }
     },
-    "synonymes": { "type": "array", "items": { "$ref": "#/$defs/lien" } },
-    "antonymes": { "type": "array", "items": { "$ref": "#/$defs/lien" } },
-    "voir_aussi": { "type": "array", "items": { "$ref": "#/$defs/lien" } },
+    "histoire": {
+      "type": "array",
+      "description": "Phrases d'exemple qui emploient le mot en racontant un fait de l'histoire d'Israël.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "annee",
+          "repere",
+          "he",
+          "fr"
+        ],
+        "properties": {
+          "annee": {
+            "type": "integer",
+            "minimum": 1800,
+            "maximum": 2100
+          },
+          "repere": {
+            "type": "string",
+            "minLength": 3,
+            "description": "L'événement ou la personne, en quelques mots de français."
+          },
+          "he": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fr": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "synonymes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lien"
+      }
+    },
+    "antonymes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lien"
+      }
+    },
+    "voir_aussi": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lien"
+      }
+    },
     "expressions": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["he", "fr"],
+        "required": [
+          "he",
+          "fr"
+        ],
         "properties": {
-          "he": { "type": "string", "minLength": 1 },
-          "nikud": { "type": "string", "minLength": 1 },
-          "fr": { "type": "string", "minLength": 1 },
-          "litteral": { "type": "string", "description": "Traduction mot à mot en français, quand elle éclaire l'expression." },
-          "id": { "type": "string" },
-          "ref": { "type": ["string", "null"] }
+          "he": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nikud": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "litteral": {
+            "type": "string",
+            "description": "Traduction mot à mot en français, quand elle éclaire l'expression."
+          },
+          "id": {
+            "type": "string"
+          },
+          "ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
         }
       }
     },
     "humour": {
       "description": "Une phrase amusante ou cynique qui emploie le mot.",
-      "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/texte" }]
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/texte"
+        }
+      ]
     },
-    "note": { "type": "string", "description": "Piège, faux ami ou remarque d'usage, en français." },
-    "image": {
-      "type": ["object", "null"],
-      "additionalProperties": false,
-      "required": ["sujet", "fichier"],
-      "properties": {
-        "sujet": { "type": "string", "minLength": 3, "description": "Ce que l'image doit montrer, en anglais, sans texte ni lettres." },
-        "fichier": { "type": ["string", "null"], "description": "Chemin de l'image une fois produite, sinon null." }
+    "note": {
+      "type": "string",
+      "description": "Piège, faux ami ou remarque d'usage, en français."
+    },
+    "regles": {
+      "type": "array",
+      "description": "Règles de grammaire à lier à cette fiche, en plus de celles que l'outil déduit (binyan, genre, préfixe…).",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
       }
     },
-    "navigation": { "type": "object", "description": "Écrit par construire.mjs : chemin de la fiche, page, mots voisins, famille de la racine, homographes." },
+    "image": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "sujet",
+        "fichier"
+      ],
+      "properties": {
+        "sujet": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Ce que l'image doit montrer, en anglais, sans texte ni lettres."
+        },
+        "fichier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Chemin de l'image une fois produite, sinon null."
+        }
+      }
+    },
+    "navigation": {
+      "type": "object",
+      "description": "Écrit par construire.mjs : chemin de la fiche, page, mots voisins, famille de la racine, homographes, règles de grammaire."
+    },
     "meta": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["schema", "source", "relu", "cree"],
+      "required": [
+        "schema",
+        "source",
+        "relu",
+        "cree"
+      ],
       "properties": {
-        "schema": { "const": 1 },
-        "source": { "enum": ["ia", "humain"] },
-        "relu": { "type": "boolean", "description": "true quand une personne compétente a relu la fiche." },
-        "cree": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        "schema": {
+          "const": 1
+        },
+        "source": {
+          "enum": [
+            "ia",
+            "humain"
+          ]
+        },
+        "relu": {
+          "type": "boolean",
+          "description": "true quand une personne compétente a relu la fiche."
+        },
+        "cree": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
       }
     }
   },
   "$defs": {
-    "nature": { "enum": ["nom", "nom_propre", "verbe", "adjectif", "adverbe", "pronom", "preposition", "conjonction", "interjection", "particule", "article", "numeral", "locution", "abreviation"] },
-    "registre": { "enum": ["courant", "familier", "argot", "soutenu", "litteraire", "biblique", "administratif", "technique", "vulgaire"] },
+    "nature": {
+      "enum": [
+        "nom",
+        "nom_propre",
+        "verbe",
+        "adjectif",
+        "adverbe",
+        "pronom",
+        "preposition",
+        "conjonction",
+        "interjection",
+        "particule",
+        "article",
+        "numeral",
+        "locution",
+        "abreviation"
+      ]
+    },
+    "registre": {
+      "enum": [
+        "courant",
+        "familier",
+        "argot",
+        "soutenu",
+        "litteraire",
+        "biblique",
+        "administratif",
+        "technique",
+        "vulgaire"
+      ]
+    },
     "texte": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["he", "fr"],
+      "required": [
+        "he",
+        "fr"
+      ],
       "properties": {
-        "he": { "type": "string", "minLength": 1 },
-        "nikud": { "type": "string", "minLength": 1 },
-        "fr": { "type": "string", "minLength": 1 },
-        "en": { "type": "string", "minLength": 1 },
-        "es": { "type": "string", "minLength": 1 },
-        "ru": { "type": "string", "minLength": 1 },
-        "ar": { "type": "string", "minLength": 1 }
+        "he": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nikud": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "es": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ru": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ar": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
-    "liste_mots": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "liste_mots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "lien": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["mot"],
+      "required": [
+        "mot"
+      ],
       "properties": {
-        "mot": { "type": "string", "minLength": 1, "description": "Le lemme du mot visé, sans nikud." },
-        "id": { "type": "string", "description": "À préciser seulement pour viser un homographe (ספר-2)." },
-        "note": { "type": "string" },
-        "ref": { "type": ["string", "null"], "description": "Écrit par construire.mjs : chemin de la fiche visée, ou null tant qu'elle n'existe pas." }
+        "mot": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Le lemme du mot visé, sans nikud."
+        },
+        "id": {
+          "type": "string",
+          "description": "À préciser seulement pour viser un homographe (ספר-2)."
+        },
+        "note": {
+          "type": "string"
+        },
+        "ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Écrit par construire.mjs : chemin de la fiche visée, ou null tant qu'elle n'existe pas."
+        }
+      }
+    },
+    "forme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "he",
+        "nikud"
+      ],
+      "properties": {
+        "he": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nikud": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "conjugaison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "passe",
+        "futur",
+        "exemples"
+      ],
+      "description": "Tableau de conjugaison. Clés des personnes : 1s je, 2ms tu (m.), 2fs tu (f.), 3ms il, 3fs elle, 1p nous, 2mp vous (m.), 2fp vous (f.), 3p ils et elles ; au futur 2p et 3p valent pour les deux genres. Pas d'infinitif ni d'impératif aux binyanim passifs.",
+      "properties": {
+        "infinitif": {
+          "$ref": "#/$defs/forme"
+        },
+        "present": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ms",
+            "fs",
+            "mp",
+            "fp"
+          ],
+          "properties": {
+            "ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "mp": {
+              "$ref": "#/$defs/forme"
+            },
+            "fp": {
+              "$ref": "#/$defs/forme"
+            }
+          }
+        },
+        "passe": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "1s",
+            "2ms",
+            "2fs",
+            "3ms",
+            "3fs",
+            "1p",
+            "2mp",
+            "2fp",
+            "3p"
+          ],
+          "properties": {
+            "1s": {
+              "$ref": "#/$defs/forme"
+            },
+            "2ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "2fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "3ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "3fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "1p": {
+              "$ref": "#/$defs/forme"
+            },
+            "2mp": {
+              "$ref": "#/$defs/forme"
+            },
+            "2fp": {
+              "$ref": "#/$defs/forme"
+            },
+            "3p": {
+              "$ref": "#/$defs/forme"
+            }
+          }
+        },
+        "futur": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "1s",
+            "2ms",
+            "2fs",
+            "3ms",
+            "3fs",
+            "1p",
+            "2p",
+            "3p"
+          ],
+          "properties": {
+            "1s": {
+              "$ref": "#/$defs/forme"
+            },
+            "2ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "2fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "3ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "3fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "1p": {
+              "$ref": "#/$defs/forme"
+            },
+            "2p": {
+              "$ref": "#/$defs/forme"
+            },
+            "3p": {
+              "$ref": "#/$defs/forme"
+            }
+          }
+        },
+        "imperatif": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ms",
+            "fs",
+            "p"
+          ],
+          "properties": {
+            "ms": {
+              "$ref": "#/$defs/forme"
+            },
+            "fs": {
+              "$ref": "#/$defs/forme"
+            },
+            "p": {
+              "$ref": "#/$defs/forme"
+            }
+          }
+        },
+        "exemples": {
+          "type": "array",
+          "minItems": 3,
+          "description": "Phrases types, au moins une au passé, une au présent, une au futur.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "temps",
+              "he",
+              "fr"
+            ],
+            "properties": {
+              "temps": {
+                "enum": [
+                  "infinitif",
+                  "present",
+                  "passe",
+                  "futur",
+                  "imperatif"
+                ]
+              },
+              "he": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "note": {
+          "type": "string",
+          "description": "Irrégularité à signaler, en français."
+        }
       }
     }
   }

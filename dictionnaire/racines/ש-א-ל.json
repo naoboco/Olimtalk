@@ -1,0 +1,14 @@
+{
+  "racine": "ש-א-ל",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "שאל",
+      "nikud": "שָׁאַל",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "demander, poser une question, interroger",
+      "ref": "mots/ש/שא/שאל.json"
+    }
+  ]
+}

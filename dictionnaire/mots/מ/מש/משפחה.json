@@ -1,0 +1,190 @@
+{
+  "id": "משפחה",
+  "lemme": "משפחה",
+  "nikud": "מִשְׁפָּחָה",
+  "prononciation": "mish-pa-KHA",
+  "nature": "nom",
+  "racine": "ש-פ-ח",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "משפחות",
+      "nikud": "מִשְׁפָּחוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "משפחת",
+      "nikud": "מִשְׁפַּחַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 190
+  },
+  "themes": [
+    "famille",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "קבוצת אנשים הקשורים זה לזה בקשרי דם או נישואים: הורים, ילדים וקרובים.",
+        "fr": "Ensemble de personnes liées par le sang ou le mariage : parents, enfants et proches."
+      },
+      "traductions": {
+        "fr": [
+          "famille"
+        ],
+        "en": [
+          "family"
+        ],
+        "es": [
+          "familia"
+        ],
+        "ru": [
+          "семья"
+        ],
+        "ar": [
+          "عائلة",
+          "أسرة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כל המשפחה באה לארוחת שישי.",
+          "fr": "Toute la famille est venue au dîner du vendredi."
+        },
+        {
+          "he": "יש לי משפחה גדולה בצרפת.",
+          "fr": "J'ai une grande famille en France."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "קבוצה של דברים בעלי מקור או תכונות משותפים.",
+        "fr": "Groupe de choses qui ont une origine ou des caractères communs."
+      },
+      "traductions": {
+        "fr": [
+          "famille (groupe)"
+        ],
+        "en": [
+          "family (group)"
+        ],
+        "es": [
+          "familia (grupo)"
+        ],
+        "ru": [
+          "семейство"
+        ],
+        "ar": [
+          "فصيلة",
+          "عائلة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "העברית והערבית שייכות לאותה משפחת שפות.",
+          "fr": "L'hébreu et l'arabe appartiennent à la même famille de langues."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "חמולה",
+      "note": "clan, grande famille (familier, de l'arabe)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אבא",
+      "ref": "mots/א/אב/אבא.json"
+    },
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "שם משפחה",
+      "fr": "nom de famille"
+    },
+    {
+      "he": "בן משפחה",
+      "fr": "membre de la famille"
+    },
+    {
+      "he": "קרוב משפחה",
+      "fr": "parent, proche"
+    },
+    {
+      "he": "רופא משפחה",
+      "fr": "médecin de famille"
+    },
+    {
+      "he": "מצב משפחתי",
+      "fr": "situation familiale (sur les formulaires)"
+    },
+    {
+      "he": "משפחה חד־הורית",
+      "fr": "famille monoparentale"
+    },
+    {
+      "he": "משפחה מורחבת",
+      "fr": "famille élargie"
+    }
+  ],
+  "humour": {
+    "he": "משפחה לא בוחרים, אבל בארוחת שישי אפשר לבחור איפה לשבת.",
+    "fr": "On ne choisit pas sa famille, mais au dîner du vendredi on peut choisir où s'asseoir."
+  },
+  "image": {
+    "sujet": "a family of four, two parents and two children, standing together and smiling",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/מ/מש/משפחה.json",
+    "page": "mots/מ/מש/index.json",
+    "precedent": {
+      "mot": "מקום",
+      "id": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    },
+    "suivant": {
+      "mot": "נכון",
+      "id": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    "racine": "racines/ש-פ-ח.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

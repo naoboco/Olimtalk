@@ -1,0 +1,15 @@
+{
+  "page": "סל",
+  "lettre": "mots/ס/index.json",
+  "lisible": "mots/ס/סל/page.md",
+  "fiches": [
+    {
+      "id": "סליחה",
+      "lemme": "סליחה",
+      "nikud": "סְלִיחָה",
+      "nature": "nom",
+      "glose": "pardon, excusez-moi",
+      "ref": "mots/ס/סל/סליחה.json"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "זמן",
+  "lemme": "זמן",
+  "nikud": "זְמַן",
+  "prononciation": "zman",
+  "nature": "nom",
+  "racine": "ז-מ-נ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "זמנים",
+      "nikud": "זְמַנִּים"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 48
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique",
+    "note": "dans les livres tardifs de la Bible (Ecclésiaste, Esther)"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "משך; מה שנמדד בשעות, בימים ובשנים.",
+        "fr": "La durée, ce qui se mesure en heures, en jours et en années."
+      },
+      "traductions": {
+        "fr": [
+          "temps"
+        ],
+        "en": [
+          "time"
+        ],
+        "es": [
+          "tiempo"
+        ],
+        "ru": [
+          "время"
+        ],
+        "ar": [
+          "وقت",
+          "زمن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין לי זמן עכשיו.",
+          "fr": "Je n'ai pas le temps maintenant."
+        },
+        {
+          "he": "כמה זמן אתה בארץ?",
+          "fr": "Depuis combien de temps es-tu en Israël ?"
+        },
+        {
+          "he": "הזמן עובר מהר.",
+          "fr": "Le temps passe vite."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מועד קבוע או תקופה.",
+        "fr": "Moment fixé, période, époque."
+      },
+      "traductions": {
+        "fr": [
+          "moment",
+          "époque"
+        ],
+        "en": [
+          "time",
+          "period"
+        ],
+        "es": [
+          "momento",
+          "época"
+        ],
+        "ru": [
+          "время",
+          "срок"
+        ],
+        "ar": [
+          "موعد",
+          "زمان"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הגיע הזמן ללכת.",
+          "fr": "Il est temps de partir."
+        },
+        {
+          "he": "בזמן המלחמה הם גרו בצרפת.",
+          "fr": "Pendant la guerre, ils vivaient en France."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "צורת הפועל המציינת עבר, הווה או עתיד.",
+        "fr": "Temps du verbe : passé, présent, futur."
+      },
+      "traductions": {
+        "fr": [
+          "temps (du verbe)"
+        ],
+        "en": [
+          "tense"
+        ],
+        "es": [
+          "tiempo (verbal)"
+        ],
+        "ru": [
+          "время (глагола)"
+        ],
+        "ar": [
+          "زمن (الفعل)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "באיזה זמן הפועל הזה?",
+          "fr": "À quel temps est ce verbe ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "עת",
+      "note": "temps, moment ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "תקופה",
+      "note": "période",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    {
+      "mot": "פעם",
+      "note": "une fois",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    {
+      "mot": "הזמין",
+      "note": "inviter, commander ; même racine",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כל הזמן",
+      "fr": "tout le temps"
+    },
+    {
+      "he": "בזמן",
+      "fr": "à l'heure, à temps"
+    },
+    {
+      "he": "מזמן",
+      "fr": "il y a longtemps, depuis longtemps"
+    },
+    {
+      "he": "הרבה זמן",
+      "fr": "longtemps"
+    },
+    {
+      "he": "זמן פנוי",
+      "fr": "temps libre"
+    },
+    {
+      "he": "הגיע הזמן",
+      "fr": "il est temps",
+      "litteral": "le temps est arrivé"
+    },
+    {
+      "he": "יש זמן",
+      "fr": "on a le temps, rien ne presse"
+    },
+    {
+      "he": "חבל על הזמן",
+      "fr": "c'est une perte de temps ; en argot, tout le contraire : génial, formidable",
+      "litteral": "dommage pour le temps"
+    }
+  ],
+  "humour": {
+    "he": "בישראל \"עוד חמש דקות\" זה לא זמן, זו תקווה.",
+    "fr": "En Israël, « encore cinq minutes » n'est pas une durée, c'est un espoir."
+  },
+  "note": "Le temps qu'il fait se dit מזג אוויר, jamais זמן. « Une fois » se dit פעם et « l'heure » שעה : מה השעה? (quelle heure est-il ?).",
+  "image": {
+    "sujet": "an hourglass with sand flowing, next to a round wall clock without numbers",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ז/זמ/זמן.json",
+    "page": "mots/ז/זמ/index.json",
+    "precedent": {
+      "mot": "זכר",
+      "id": "זכר",
+      "ref": "mots/ז/זכ/זכר.json"
+    },
+    "suivant": {
+      "mot": "חבר",
+      "id": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    },
+    "racine": "racines/ז-מ-נ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

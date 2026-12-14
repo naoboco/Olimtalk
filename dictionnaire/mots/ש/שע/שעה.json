@@ -1,0 +1,213 @@
+{
+  "id": "שעה",
+  "lemme": "שעה",
+  "nikud": "שָׁעָה",
+  "prononciation": "sha-A",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "שעות",
+      "nikud": "שָׁעוֹת"
+    },
+    {
+      "type": "duel",
+      "he": "שעתיים",
+      "nikud": "שְׁעָתַיִם",
+      "note": "deux heures (durée)"
+    },
+    {
+      "type": "etat_construit",
+      "he": "שעת",
+      "nikud": "שְׁעַת"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "שעות",
+      "nikud": "שְׁעוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 157
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "mishnaique",
+    "emprunt": "araméen"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "פרק זמן של שישים דקות.",
+        "fr": "Durée de soixante minutes."
+      },
+      "traductions": {
+        "fr": [
+          "heure"
+        ],
+        "en": [
+          "hour"
+        ],
+        "es": [
+          "hora"
+        ],
+        "ru": [
+          "час"
+        ],
+        "ar": [
+          "ساعة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "חיכיתי שעה בתור.",
+          "fr": "J'ai attendu une heure dans la file."
+        },
+        {
+          "he": "הנסיעה לירושלים לוקחת שעה וחצי.",
+          "fr": "Le trajet jusqu'à Jérusalem prend une heure et demie."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "נקודת זמן ביום, לפי השעון.",
+        "fr": "Moment de la journée indiqué par l'horloge."
+      },
+      "traductions": {
+        "fr": [
+          "heure (moment)"
+        ],
+        "en": [
+          "time",
+          "o'clock"
+        ],
+        "es": [
+          "hora"
+        ],
+        "ru": [
+          "время",
+          "час"
+        ],
+        "ar": [
+          "ساعة",
+          "وقت"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה השעה?",
+          "fr": "Quelle heure est-il ?"
+        },
+        {
+          "he": "ניפגש בשעה שמונה.",
+          "fr": "On se retrouve à huit heures."
+        },
+        {
+          "he": "באיזו שעה נפתח הבנק?",
+          "fr": "À quelle heure ouvre la banque ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "דקה",
+      "note": "minute",
+      "ref": null
+    },
+    {
+      "mot": "שעון",
+      "note": "montre, horloge",
+      "ref": null
+    },
+    {
+      "mot": "זמן",
+      "ref": "mots/ז/זמ/זמן.json"
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "רגע",
+      "note": "instant",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה השעה?",
+      "fr": "quelle heure est-il ?"
+    },
+    {
+      "he": "חצי שעה",
+      "fr": "une demi-heure"
+    },
+    {
+      "he": "שעות נוספות",
+      "fr": "heures supplémentaires"
+    },
+    {
+      "he": "שעות קבלה",
+      "fr": "horaires d'accueil du public"
+    },
+    {
+      "he": "שעת חירום",
+      "fr": "situation d'urgence, état d'urgence"
+    },
+    {
+      "he": "בשעה טובה!",
+      "fr": "félicitations ! (pour une heureuse nouvelle)",
+      "litteral": "à la bonne heure"
+    },
+    {
+      "he": "לפי שעה",
+      "fr": "pour l'instant ; à l'heure (tarif)"
+    }
+  ],
+  "humour": {
+    "he": "הטכנאי יגיע בין שמונה לשתים עשרה; הוא רק לא אמר באיזו שעה של איזה יום.",
+    "fr": "Le technicien passera entre huit heures et midi ; il n'a simplement pas dit à quelle heure de quel jour."
+  },
+  "note": "« Deux heures » de durée se dit שעתיים ; « à deux heures » se dit בשעה שתיים ou simplement בשתיים. Ne pas confondre שעה (l'heure) et שעון (la montre, l'horloge).",
+  "image": {
+    "sujet": "a round wall clock with two hands and no numbers",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שע/שעה.json",
+    "page": "mots/ש/שע/index.json",
+    "precedent": {
+      "mot": "שנה",
+      "id": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    "suivant": {
+      "mot": "תודה",
+      "id": "תודה",
+      "ref": "mots/ת/תו/תודה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

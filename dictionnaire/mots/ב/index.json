@@ -1,7 +1,7 @@
 {
   "lettre": "ב",
   "nom": "bet",
-  "fiches": 2,
+  "fiches": 8,
   "pages": [
     {
       "page": "ב",
@@ -11,11 +11,53 @@
       "ref": "mots/ב/ב/index.json"
     },
     {
+      "page": "בא",
+      "fiches": 1,
+      "premier": "בא",
+      "dernier": "בא",
+      "ref": "mots/ב/בא/index.json"
+    },
+    {
+      "page": "בב",
+      "fiches": 1,
+      "premier": "בבקשה",
+      "dernier": "בבקשה",
+      "ref": "mots/ב/בב/index.json"
+    },
+    {
+      "page": "בו",
+      "fiches": 1,
+      "premier": "בוקר",
+      "dernier": "בוקר",
+      "ref": "mots/ב/בו/index.json"
+    },
+    {
       "page": "בי",
       "fiches": 1,
       "premier": "בית",
       "dernier": "בית",
       "ref": "mots/ב/בי/index.json"
+    },
+    {
+      "page": "בנ",
+      "fiches": 1,
+      "premier": "בן",
+      "dernier": "בן",
+      "ref": "mots/ב/בנ/index.json"
+    },
+    {
+      "page": "בס",
+      "fiches": 1,
+      "premier": "בסדר",
+      "dernier": "בסדר",
+      "ref": "mots/ב/בס/index.json"
+    },
+    {
+      "page": "בע",
+      "fiches": 1,
+      "premier": "בעיה",
+      "dernier": "בעיה",
+      "ref": "mots/ב/בע/index.json"
     }
   ]
 }

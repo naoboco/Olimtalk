@@ -1,0 +1,204 @@
+{
+  "id": "תשובה",
+  "lemme": "תשובה",
+  "nikud": "תְּשׁוּבָה",
+  "prononciation": "tshu-VA",
+  "nature": "nom",
+  "racine": "ש-ו-ב",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "תשובות",
+      "nikud": "תְּשׁוּבוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "תשובת",
+      "nikud": "תְּשׁוּבַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 658
+  },
+  "themes": [
+    "communication",
+    "religion"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מה שאומרים או כותבים אחרי ששואלים שאלה.",
+        "fr": "Ce que l'on dit ou écrit après qu'une question a été posée."
+      },
+      "traductions": {
+        "fr": [
+          "réponse"
+        ],
+        "en": [
+          "answer",
+          "reply"
+        ],
+        "es": [
+          "respuesta"
+        ],
+        "ru": [
+          "ответ"
+        ],
+        "ar": [
+          "جواب",
+          "إجابة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עוד לא קיבלתי תשובה מהבנק.",
+          "fr": "Je n'ai pas encore reçu de réponse de la banque."
+        },
+        {
+          "he": "זאת התשובה הנכונה.",
+          "fr": "C'est la bonne réponse."
+        },
+        {
+          "he": "אני מחכה לתשובה שלך.",
+          "fr": "J'attends ta réponse."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "חרטה על מעשים רעים וחזרה לדרך הטובה; חזרה לשמירת מצוות.",
+        "fr": "Regret de ses fautes et retour vers le bien ; retour à la pratique religieuse."
+      },
+      "traductions": {
+        "fr": [
+          "repentir",
+          "retour (à la religion)"
+        ],
+        "en": [
+          "repentance"
+        ],
+        "es": [
+          "arrepentimiento"
+        ],
+        "ru": [
+          "раскаяние",
+          "покаяние"
+        ],
+        "ar": [
+          "توبة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא חזר בתשובה לפני עשר שנים.",
+          "fr": "Il est revenu à la pratique religieuse il y a dix ans."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מענה",
+      "note": "réponse, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "תגובה",
+      "note": "réaction",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שאלה",
+      "note": "question",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "שאל",
+      "ref": "mots/ש/שא/שאל.json"
+    },
+    {
+      "mot": "ענה",
+      "note": "répondre",
+      "ref": null
+    },
+    {
+      "mot": "השיב",
+      "note": "répondre, rendre",
+      "ref": null
+    },
+    {
+      "mot": "חזר",
+      "note": "revenir",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "חזר בתשובה",
+      "fr": "revenir à la pratique religieuse",
+      "litteral": "revenir en repentir"
+    },
+    {
+      "he": "בעל תשובה",
+      "fr": "juif revenu à la pratique religieuse"
+    },
+    {
+      "he": "שאלות ותשובות",
+      "fr": "questions et réponses ; consultations rabbiniques (abrégé שו״ת)"
+    },
+    {
+      "he": "עשרת ימי תשובה",
+      "fr": "les dix jours de pénitence, de Roch Hachana à Kippour"
+    },
+    {
+      "he": "תשובה ניצחת",
+      "fr": "réponse imparable"
+    },
+    {
+      "he": "אין תשובה",
+      "fr": "pas de réponse, ça ne répond pas"
+    }
+  ],
+  "humour": {
+    "he": "יש לי תשובה לכל שאלה; חבל ששואלים אותי תמיד שאלות אחרות.",
+    "fr": "J'ai réponse à tout ; dommage qu'on me pose toujours d'autres questions."
+  },
+  "note": "Même racine que שב (revenir) : la réponse « retourne » vers celui qui a posé la question, et le repentir est un « retour ». Répondre se dit ענה (courant) ou השיב (soutenu).",
+  "image": {
+    "sujet": "two speech bubbles facing each other, the first with a question mark and the second with a green check mark",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ת/תש/תשובה.json",
+    "page": "mots/ת/תש/index.json",
+    "precedent": {
+      "mot": "תמיד",
+      "id": "תמיד",
+      "ref": "mots/ת/תמ/תמיד.json"
+    },
+    "suivant": null,
+    "racine": "racines/ש-ו-ב.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "נתן",
+  "lemme": "נתן",
+  "nikud": "נָתַן",
+  "prononciation": "na-TAN",
+  "nature": "verbe",
+  "racine": "נ-ת-נ",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״נ",
+    "regit": [
+      "את",
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לתת",
+      "nikud": "לָתֵת"
+    },
+    {
+      "type": "present",
+      "he": "נותן",
+      "nikud": "נוֹתֵן"
+    },
+    {
+      "type": "present_feminin",
+      "he": "נותנת",
+      "nikud": "נוֹתֶנֶת"
+    },
+    {
+      "type": "futur",
+      "he": "ייתן",
+      "nikud": "יִתֵּן"
+    },
+    {
+      "type": "imperatif",
+      "he": "תן",
+      "nikud": "תֵּן"
+    },
+    {
+      "type": "nom_action",
+      "he": "נתינה",
+      "nikud": "נְתִינָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 112
+  },
+  "themes": [
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "העביר דבר לידי אדם אחר.",
+        "fr": "Remettre quelque chose à quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "donner"
+        ],
+        "en": [
+          "to give"
+        ],
+        "es": [
+          "dar"
+        ],
+        "ru": [
+          "давать",
+          "дать"
+        ],
+        "ar": [
+          "أعطى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תן לי בבקשה את המלח.",
+          "fr": "Donne-moi le sel, s'il te plaît."
+        },
+        {
+          "he": "נתתי לה מתנה ליום ההולדת.",
+          "fr": "Je lui ai offert un cadeau pour son anniversaire."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הרשה; אפשר למישהו לעשות דבר.",
+        "fr": "Permettre, laisser quelqu'un faire quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "laisser",
+          "permettre"
+        ],
+        "en": [
+          "to let",
+          "to allow"
+        ],
+        "es": [
+          "dejar",
+          "permitir"
+        ],
+        "ru": [
+          "позволять",
+          "давать (возможность)"
+        ],
+        "ar": [
+          "سمح",
+          "ترك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תן לי לחשוב רגע.",
+          "fr": "Laisse-moi réfléchir un instant."
+        },
+        {
+          "he": "ההורים לא נותנים לו לצאת בערב.",
+          "fr": "Ses parents ne le laissent pas sortir le soir."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "העניק",
+      "note": "accorder, offrir, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "מסר",
+      "note": "remettre",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "לקח",
+      "ref": "mots/ל/לק/לקח.json"
+    },
+    {
+      "mot": "קיבל",
+      "note": "recevoir",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "מתנה",
+      "note": "cadeau",
+      "ref": null
+    },
+    {
+      "mot": "הביא",
+      "note": "apporter",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לתת יד",
+      "fr": "donner un coup de main",
+      "litteral": "donner la main"
+    },
+    {
+      "he": "לתת דוגמה",
+      "fr": "donner un exemple"
+    },
+    {
+      "he": "לתת עצה",
+      "fr": "donner un conseil"
+    },
+    {
+      "he": "תן לי",
+      "fr": "donne-moi ; laisse-moi"
+    },
+    {
+      "he": "לתת כבוד",
+      "fr": "témoigner du respect"
+    },
+    {
+      "he": "לתת טרמפ",
+      "fr": "prendre quelqu'un en voiture, le déposer"
+    },
+    {
+      "he": "מי ייתן",
+      "fr": "si seulement, pourvu que (soutenu)",
+      "litteral": "qui donnera"
+    }
+  ],
+  "humour": {
+    "he": "כולם אוהבים לתת עצות; לקבל אותן, קצת פחות.",
+    "fr": "Tout le monde aime donner des conseils ; en recevoir, un peu moins."
+  },
+  "note": "Verbe irrégulier : le נ initial tombe au futur, à l'impératif et à l'infinitif (יִתֵּן, תֵּן, לָתֵת), et le נ final s'assimile au passé : נָתַתִּי (j'ai donné).",
+  "image": {
+    "sujet": "one hand giving a wrapped gift box to another hand",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/נ/נת/נתן.json",
+    "page": "mots/נ/נת/index.json",
+    "precedent": {
+      "mot": "נסע",
+      "id": "נסע",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    "suivant": {
+      "mot": "סוף",
+      "id": "סוף",
+      "ref": "mots/ס/סו/סוף.json"
+    },
+    "racine": "racines/נ-ת-נ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

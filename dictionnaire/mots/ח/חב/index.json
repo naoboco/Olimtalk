@@ -1,0 +1,15 @@
+{
+  "page": "חב",
+  "lettre": "mots/ח/index.json",
+  "lisible": "mots/ח/חב/page.md",
+  "fiches": [
+    {
+      "id": "חבר",
+      "lemme": "חבר",
+      "nikud": "חָבֵר",
+      "nature": "nom",
+      "glose": "ami, copain",
+      "ref": "mots/ח/חב/חבר.json"
+    }
+  ]
+}

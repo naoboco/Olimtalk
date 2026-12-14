@@ -1,0 +1,15 @@
+{
+  "page": "רק",
+  "lettre": "mots/ר/index.json",
+  "lisible": "mots/ר/רק/page.md",
+  "fiches": [
+    {
+      "id": "רק",
+      "lemme": "רק",
+      "nikud": "רַק",
+      "nature": "adverbe",
+      "glose": "seulement, ne… que, juste",
+      "ref": "mots/ר/רק/רק.json"
+    }
+  ]
+}

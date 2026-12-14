@@ -1,0 +1,218 @@
+{
+  "id": "איש",
+  "lemme": "איש",
+  "nikud": "אִישׁ",
+  "prononciation": "ISH",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "אנשים",
+      "nikud": "אֲנָשִׁים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "אנשי",
+      "nikud": "אַנְשֵׁי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 34
+  },
+  "themes": [
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אדם בוגר ממין זכר.",
+        "fr": "Être humain adulte de sexe masculin."
+      },
+      "traductions": {
+        "fr": [
+          "homme"
+        ],
+        "en": [
+          "man"
+        ],
+        "es": [
+          "hombre"
+        ],
+        "ru": [
+          "мужчина"
+        ],
+        "ar": [
+          "رجل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איש אחד שאל אותי איפה התחנה.",
+          "fr": "Un homme m'a demandé où était la station."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "אדם כלשהו; ברבים: בני אדם.",
+        "fr": "Une personne quelconque ; au pluriel, les gens."
+      },
+      "traductions": {
+        "fr": [
+          "personne",
+          "gens (au pluriel)"
+        ],
+        "en": [
+          "person",
+          "people (plural)"
+        ],
+        "es": [
+          "persona",
+          "gente (en plural)"
+        ],
+        "ru": [
+          "человек",
+          "люди (мн. ч.)"
+        ],
+        "ar": [
+          "شخص",
+          "ناس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא איש טוב.",
+          "fr": "C'est quelqu'un de bien."
+        },
+        {
+          "he": "הרבה אנשים חיכו בתור.",
+          "fr": "Beaucoup de gens attendaient dans la file."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "אף אחד (במשפט שלילה).",
+        "fr": "Personne, nul (dans une phrase négative)."
+      },
+      "traductions": {
+        "fr": [
+          "personne (ne…)"
+        ],
+        "en": [
+          "nobody",
+          "no one"
+        ],
+        "es": [
+          "nadie"
+        ],
+        "ru": [
+          "никто"
+        ],
+        "ar": [
+          "لا أحد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איש לא ידע על זה.",
+          "fr": "Personne n'était au courant."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "גבר",
+      "note": "homme, par opposition à femme",
+      "ref": null
+    },
+    {
+      "mot": "אדם",
+      "note": "être humain, personne",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "איש עסקים",
+      "fr": "homme d'affaires"
+    },
+    {
+      "he": "איש מקצוע",
+      "fr": "professionnel, homme de métier"
+    },
+    {
+      "he": "איש צוות",
+      "fr": "membre de l'équipe"
+    },
+    {
+      "he": "אנשי קשר",
+      "fr": "contacts (dans le téléphone)"
+    },
+    {
+      "he": "כאיש אחד",
+      "fr": "comme un seul homme"
+    }
+  ],
+  "humour": {
+    "he": "כל איש חושב שהוא נהג מצוין. הכביש חושב אחרת.",
+    "fr": "Tout homme se croit excellent conducteur. La route est d'un autre avis."
+  },
+  "note": "Pluriel irrégulier : אֲנָשִׁים (a-na-SHIM), qui veut dire « des hommes » mais surtout « des gens ».",
+  "image": {
+    "sujet": "an adult man standing, simple friendly figure",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אי/איש.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "איפה",
+      "id": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    "suivant": {
+      "mot": "אישה",
+      "id": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

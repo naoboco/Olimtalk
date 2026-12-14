@@ -1,0 +1,21 @@
+{
+  "lettre": "צ",
+  "nom": "tsadi",
+  "fiches": 2,
+  "pages": [
+    {
+      "page": "צע",
+      "fiches": 1,
+      "premier": "צעיר",
+      "dernier": "צעיר",
+      "ref": "mots/צ/צע/index.json"
+    },
+    {
+      "page": "צר",
+      "fiches": 1,
+      "premier": "צריך",
+      "dernier": "צריך",
+      "ref": "mots/צ/צר/index.json"
+    }
+  ]
+}

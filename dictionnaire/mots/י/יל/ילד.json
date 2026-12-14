@@ -1,0 +1,236 @@
+{
+  "id": "ילד",
+  "lemme": "ילד",
+  "nikud": "יֶלֶד",
+  "prononciation": "YE-led",
+  "nature": "nom",
+  "racine": "י-ל-ד",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "ילדה",
+      "nikud": "יַלְדָּה"
+    },
+    {
+      "type": "pluriel",
+      "he": "ילדים",
+      "nikud": "יְלָדִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "ילדות",
+      "nikud": "יְלָדוֹת"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ילדי",
+      "nikud": "יַלְדֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 78
+  },
+  "themes": [
+    "famille",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אדם צעיר, שעוד לא גדל; בן צעיר.",
+        "fr": "Jeune être humain, qui n'a pas encore grandi ; jeune garçon."
+      },
+      "traductions": {
+        "fr": [
+          "enfant",
+          "garçon"
+        ],
+        "en": [
+          "child",
+          "boy",
+          "kid"
+        ],
+        "es": [
+          "niño"
+        ],
+        "ru": [
+          "ребёнок",
+          "мальчик"
+        ],
+        "ar": [
+          "ولد",
+          "طفل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הילדים משחקים בגינה.",
+          "fr": "Les enfants jouent au jardin."
+        },
+        {
+          "he": "כשהייתי ילד גרנו בליון.",
+          "fr": "Quand j'étais enfant, nous habitions à Lyon."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בן או בת של מישהו, בכל גיל.",
+        "fr": "Fils ou fille de quelqu'un, à tout âge."
+      },
+      "traductions": {
+        "fr": [
+          "enfant (fils ou fille)"
+        ],
+        "en": [
+          "child (son or daughter)"
+        ],
+        "es": [
+          "hijo"
+        ],
+        "ru": [
+          "ребёнок",
+          "дети"
+        ],
+        "ar": [
+          "ابن",
+          "ولد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש להם שלושה ילדים.",
+          "fr": "Ils ont trois enfants."
+        },
+        {
+          "he": "הילדים שלי כבר גדולים.",
+          "fr": "Mes enfants sont déjà grands."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "בן",
+      "note": "fils ; garçon",
+      "ref": "mots/ב/בנ/בן.json"
+    },
+    {
+      "mot": "נער",
+      "note": "adolescent, jeune garçon",
+      "ref": null
+    },
+    {
+      "mot": "פעוט",
+      "note": "tout-petit",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מבוגר",
+      "note": "adulte",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "תינוק",
+      "ref": "mots/ת/תי/תינוק.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "ילדות",
+      "note": "enfance",
+      "ref": null
+    },
+    {
+      "mot": "נולד",
+      "note": "naître ; même racine",
+      "ref": null
+    },
+    {
+      "mot": "הורה",
+      "note": "parent",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "גן ילדים",
+      "fr": "jardin d'enfants, école maternelle"
+    },
+    {
+      "he": "רופא ילדים",
+      "fr": "pédiatre",
+      "litteral": "médecin d'enfants"
+    },
+    {
+      "he": "קצבת ילדים",
+      "fr": "allocations familiales"
+    },
+    {
+      "he": "ילד טוב",
+      "fr": "un enfant sage, un bon garçon"
+    },
+    {
+      "he": "ילד טוב ירושלים",
+      "fr": "garçon modèle, trop sage (souvent moqueur)",
+      "litteral": "bon garçon de Jérusalem"
+    },
+    {
+      "he": "ילד שמנת",
+      "fr": "enfant gâté, fils à papa",
+      "litteral": "enfant de crème"
+    },
+    {
+      "he": "משחק ילדים",
+      "fr": "jeu d'enfant"
+    }
+  ],
+  "humour": {
+    "he": "ילדים הם ברכה. במיוחד כשהם ישנים.",
+    "fr": "Les enfants sont une bénédiction. Surtout quand ils dorment."
+  },
+  "note": "Au pluriel, ילדים désigne aussi bien des garçons que des enfants des deux sexes. L'accent est sur la première syllabe au singulier (YE-led) et passe à la fin au féminin et au pluriel : yal-DA, ye-la-DIM.",
+  "image": {
+    "sujet": "a happy young boy playing with a ball on green grass",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/י/יל/ילד.json",
+    "page": "mots/י/יל/index.json",
+    "precedent": {
+      "mot": "יכול",
+      "id": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    "suivant": {
+      "mot": "יפה",
+      "id": "יפה",
+      "ref": "mots/י/יפ/יפה.json"
+    },
+    "racine": "racines/י-ל-ד.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "יכ",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יכ/page.md",
+  "fiches": [
+    {
+      "id": "יכול",
+      "lemme": "יכול",
+      "nikud": "יָכֹל",
+      "nature": "verbe",
+      "glose": "pouvoir",
+      "ref": "mots/י/יכ/יכול.json"
+    }
+  ]
+}

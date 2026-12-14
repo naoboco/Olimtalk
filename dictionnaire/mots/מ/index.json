@@ -1,0 +1,56 @@
+{
+  "lettre": "מ",
+  "nom": "mem",
+  "fiches": 9,
+  "pages": [
+    {
+      "page": "מ",
+      "fiches": 1,
+      "premier": "מ",
+      "dernier": "מ",
+      "ref": "mots/מ/מ/index.json"
+    },
+    {
+      "page": "מא",
+      "fiches": 1,
+      "premier": "מאוד",
+      "dernier": "מאוד",
+      "ref": "mots/מ/מא/index.json"
+    },
+    {
+      "page": "מה",
+      "fiches": 1,
+      "premier": "מה",
+      "dernier": "מה",
+      "ref": "mots/מ/מה/index.json"
+    },
+    {
+      "page": "מי",
+      "fiches": 3,
+      "premier": "מי",
+      "dernier": "מים",
+      "ref": "mots/מ/מי/index.json"
+    },
+    {
+      "page": "מצ",
+      "fiches": 1,
+      "premier": "מצא",
+      "dernier": "מצא",
+      "ref": "mots/מ/מצ/index.json"
+    },
+    {
+      "page": "מק",
+      "fiches": 1,
+      "premier": "מקום",
+      "dernier": "מקום",
+      "ref": "mots/מ/מק/index.json"
+    },
+    {
+      "page": "מש",
+      "fiches": 1,
+      "premier": "משפחה",
+      "dernier": "משפחה",
+      "ref": "mots/מ/מש/index.json"
+    }
+  ]
+}

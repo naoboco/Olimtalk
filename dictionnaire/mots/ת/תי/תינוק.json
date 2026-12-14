@@ -1,0 +1,177 @@
+{
+  "id": "תינוק",
+  "lemme": "תינוק",
+  "nikud": "תִּינוֹק",
+  "prononciation": "ti-NOK",
+  "nature": "nom",
+  "racine": "י-נ-ק",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "תינוקת",
+      "nikud": "תִּינֹקֶת"
+    },
+    {
+      "type": "pluriel",
+      "he": "תינוקות",
+      "nikud": "תִּינוֹקוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 405
+  },
+  "themes": [
+    "famille",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "ילד קטן מאוד, בחודשים או בשנים הראשונות של חייו.",
+        "fr": "Très jeune enfant, dans ses premiers mois ou ses premières années."
+      },
+      "traductions": {
+        "fr": [
+          "bébé",
+          "nourrisson"
+        ],
+        "en": [
+          "baby",
+          "infant"
+        ],
+        "es": [
+          "bebé"
+        ],
+        "ru": [
+          "младенец",
+          "малыш"
+        ],
+        "ar": [
+          "رضيع",
+          "طفل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "התינוק ישן סוף סוף.",
+          "fr": "Le bébé dort enfin."
+        },
+        {
+          "he": "נולדה להם תינוקת לפני שבוע.",
+          "fr": "Ils ont eu une petite fille il y a une semaine."
+        },
+        {
+          "he": "התינוק בוכה כי הוא רעב.",
+          "fr": "Le bébé pleure parce qu'il a faim."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "עולל",
+      "note": "nourrisson, littéraire",
+      "ref": null
+    },
+    {
+      "mot": "פעוט",
+      "note": "tout-petit, bambin",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מבוגר",
+      "note": "adulte",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "mot": "אבא",
+      "ref": "mots/א/אב/אבא.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "צעיר",
+      "ref": "mots/צ/צע/צעיר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "תינוק בן יומו",
+      "fr": "nouveau-né",
+      "litteral": "bébé d'un jour"
+    },
+    {
+      "he": "עגלת תינוק",
+      "fr": "poussette, landau"
+    },
+    {
+      "he": "מזון תינוקות",
+      "fr": "aliments pour bébés"
+    },
+    {
+      "he": "ישן כמו תינוק",
+      "fr": "dormir comme un bébé"
+    },
+    {
+      "he": "תינוקות של בית רבן",
+      "fr": "les jeunes écoliers qui étudient la Torah (soutenu)",
+      "litteral": "les bébés de la maison de leur maître"
+    }
+  ],
+  "humour": {
+    "he": "מי שאומר שהוא ישן כמו תינוק, כנראה שאין לו תינוק.",
+    "fr": "Celui qui dit qu'il dort comme un bébé n'en a visiblement pas."
+  },
+  "note": "Masculin, mais pluriel en ־ות : תינוקות (ti-no-KOT), qui vaut aussi pour les filles. Une petite fille est une תינוקת (ti-NO-ket).",
+  "image": {
+    "sujet": "a smiling baby in a diaper sitting and holding a rattle",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ת/תי/תינוק.json",
+    "page": "mots/ת/תי/index.json",
+    "precedent": {
+      "mot": "תור",
+      "id": "תור",
+      "ref": "mots/ת/תו/תור.json"
+    },
+    "suivant": {
+      "mot": "תמיד",
+      "id": "תמיד",
+      "ref": "mots/ת/תמ/תמיד.json"
+    },
+    "racine": "racines/י-נ-ק.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

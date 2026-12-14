@@ -1,0 +1,179 @@
+{
+  "id": "קרה",
+  "lemme": "קרה",
+  "nikud": "קָרָה",
+  "prononciation": "ka-RA",
+  "nature": "verbe",
+  "racine": "ק-ר-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה",
+    "regit": [
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לקרות",
+      "nikud": "לִקְרוֹת"
+    },
+    {
+      "type": "present",
+      "he": "קורה",
+      "nikud": "קוֹרֶה"
+    },
+    {
+      "type": "present_feminin",
+      "he": "קורה",
+      "nikud": "קוֹרָה"
+    },
+    {
+      "type": "futur",
+      "he": "יקרה",
+      "nikud": "יִקְרֶה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 62
+  },
+  "themes": [
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "התרחש; היה במציאות.",
+        "fr": "Se produire, avoir lieu."
+      },
+      "traductions": {
+        "fr": [
+          "arriver",
+          "se passer",
+          "se produire"
+        ],
+        "en": [
+          "to happen",
+          "to occur"
+        ],
+        "es": [
+          "pasar",
+          "ocurrir",
+          "suceder"
+        ],
+        "ru": [
+          "случаться",
+          "происходить"
+        ],
+        "ar": [
+          "حدث",
+          "حصل",
+          "جرى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה קרה?",
+          "fr": "Qu'est-ce qui s'est passé ?"
+        },
+        {
+          "he": "זה קורה לכולם.",
+          "fr": "Ça arrive à tout le monde."
+        },
+        {
+          "he": "אל תדאג, לא יקרה כלום.",
+          "fr": "Ne t'inquiète pas, il n'arrivera rien."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "התרחש",
+      "note": "se produire, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "אירע",
+      "note": "survenir, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "מקרה",
+      "note": "cas, hasard",
+      "ref": null
+    },
+    {
+      "mot": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה קרה?",
+      "fr": "que s'est-il passé ? qu'est-ce qu'il y a ?"
+    },
+    {
+      "he": "מה קורה?",
+      "fr": "quoi de neuf ? ça va ? (familier)",
+      "litteral": "qu'est-ce qui se passe ?"
+    },
+    {
+      "he": "לא קרה כלום",
+      "fr": "ce n'est rien, il n'y a pas de mal"
+    },
+    {
+      "he": "קורה",
+      "fr": "ça arrive"
+    },
+    {
+      "he": "מה שלא יקרה",
+      "fr": "quoi qu'il arrive"
+    }
+  ],
+  "humour": {
+    "he": "\"מה קרה?\" שואלים בישראל גם כשלא קרה שום דבר.",
+    "fr": "En Israël, on demande « qu'est-ce qui s'est passé ? » même quand il ne s'est rien passé."
+  },
+  "note": "Ne pas confondre avec קרא (lire, appeler), qui s'entend presque pareil au passé mais s'écrit avec א. « Il m'est arrivé quelque chose » : קרה לי משהו, avec ל.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ק/קר/קרה.json",
+    "page": "mots/ק/קר/index.json",
+    "precedent": {
+      "mot": "קצת",
+      "id": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    "suivant": {
+      "mot": "קשה",
+      "id": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    "racine": "racines/ק-ר-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

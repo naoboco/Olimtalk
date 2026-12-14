@@ -1,0 +1,204 @@
+{
+  "id": "בבקשה",
+  "lemme": "בבקשה",
+  "nikud": "בְּבַקָּשָׁה",
+  "prononciation": "be-va-ka-SHA",
+  "nature": "interjection",
+  "nature_detail": "formule de politesse",
+  "racine": "ב-ק-ש",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 130
+  },
+  "themes": [
+    "politesse"
+  ],
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת נימוס שמוסיפים לבקשה.",
+        "fr": "Mot de politesse que l'on ajoute à une demande."
+      },
+      "traductions": {
+        "fr": [
+          "s'il vous plaît",
+          "s'il te plaît"
+        ],
+        "en": [
+          "please"
+        ],
+        "es": [
+          "por favor"
+        ],
+        "ru": [
+          "пожалуйста"
+        ],
+        "ar": [
+          "من فضلك",
+          "لو سمحت"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קפה אחד, בבקשה.",
+          "fr": "Un café, s'il vous plaît."
+        },
+        {
+          "he": "תסגור את הדלת, בבקשה.",
+          "fr": "Ferme la porte, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "תשובה מנומסת לתודה.",
+        "fr": "Réponse polie à un remerciement."
+      },
+      "traductions": {
+        "fr": [
+          "de rien",
+          "je vous en prie"
+        ],
+        "en": [
+          "you're welcome"
+        ],
+        "es": [
+          "de nada"
+        ],
+        "ru": [
+          "пожалуйста",
+          "не за что"
+        ],
+        "ar": [
+          "عفوا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תודה רבה! בבקשה.",
+          "fr": "Merci beaucoup ! De rien."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילה שאומרים כשנותנים דבר או מזמינים מישהו לעשות משהו.",
+        "fr": "Se dit en tendant quelque chose ou en invitant quelqu'un à faire quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "tenez",
+          "voici",
+          "allez-y"
+        ],
+        "en": [
+          "here you are",
+          "go ahead"
+        ],
+        "es": [
+          "aquí tiene",
+          "adelante"
+        ],
+        "ru": [
+          "пожалуйста",
+          "вот"
+        ],
+        "ar": [
+          "تفضل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "בבקשה, הקפה שלך.",
+          "fr": "Tenez, votre café."
+        },
+        {
+          "he": "בבקשה, שבו.",
+          "fr": "Je vous en prie, asseyez-vous."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "נא",
+      "note": "je vous prie, soutenu, surtout à l'écrit",
+      "ref": null
+    },
+    {
+      "mot": "אנא",
+      "note": "de grâce, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "תודה",
+      "ref": "mots/ת/תו/תודה.json"
+    },
+    {
+      "mot": "סליחה",
+      "ref": "mots/ס/סל/סליחה.json"
+    },
+    {
+      "mot": "ביקש",
+      "note": "demander",
+      "ref": null
+    },
+    {
+      "mot": "בקשה",
+      "note": "demande",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כן, בבקשה",
+      "fr": "oui, volontiers"
+    },
+    {
+      "he": "בבקשה ממך",
+      "fr": "je t'en prie, s'il te plaît (en insistant)"
+    },
+    {
+      "he": "בבקשה לא להפריע",
+      "fr": "prière de ne pas déranger"
+    }
+  ],
+  "humour": {
+    "he": "בבקשה ותודה: שתי מילים שלא עולות כסף, ולכן קשה כל כך למצוא אותן.",
+    "fr": "« S'il vous plaît » et « merci » : deux mots qui ne coûtent rien, et c'est pourquoi on les trouve si difficilement."
+  },
+  "note": "Le même mot sert à demander (s'il vous plaît), à répondre à un merci (de rien) et à tendre quelque chose (tenez). Formé de ב et de בקשה (demande) : le second ב se prononce v.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ב/בב/בבקשה.json",
+    "page": "mots/ב/בב/index.json",
+    "precedent": {
+      "mot": "בא",
+      "id": "בא",
+      "ref": "mots/ב/בא/בא.json"
+    },
+    "suivant": {
+      "mot": "בוקר",
+      "id": "בוקר",
+      "ref": "mots/ב/בו/בוקר.json"
+    },
+    "racine": "racines/ב-ק-ש.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

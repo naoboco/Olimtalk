@@ -1,0 +1,15 @@
+{
+  "page": "עש",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עש/page.md",
+  "fiches": [
+    {
+      "id": "עשה",
+      "lemme": "עשה",
+      "nikud": "עָשָׂה",
+      "nature": "verbe",
+      "glose": "faire",
+      "ref": "mots/ע/עש/עשה.json"
+    }
+  ]
+}

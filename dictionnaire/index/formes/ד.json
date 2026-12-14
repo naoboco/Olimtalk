@@ -7,12 +7,94 @@
   ],
   "דבר": [
     {
+      "id": "דבר",
+      "type": "lemme"
+    },
+    {
+      "id": "דבר",
+      "type": "etat_construit"
+    },
+    {
       "id": "דיבר",
       "type": "orthographe_grammaticale"
     },
     {
       "id": "דיבר",
       "type": "imperatif"
+    },
+    {
+      "id": "דיבר",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "דיבר",
+      "type": "imperatif ms"
+    }
+  ],
+  "דברה": [
+    {
+      "id": "דיבר",
+      "type": "passe 3fs"
+    }
+  ],
+  "דברו": [
+    {
+      "id": "דיבר",
+      "type": "passe 3p"
+    },
+    {
+      "id": "דיבר",
+      "type": "imperatif p"
+    }
+  ],
+  "דברי": [
+    {
+      "id": "דבר",
+      "type": "etat_construit_pluriel"
+    },
+    {
+      "id": "דיבר",
+      "type": "imperatif fs"
+    }
+  ],
+  "דברים": [
+    {
+      "id": "דבר",
+      "type": "pluriel"
+    }
+  ],
+  "דברנו": [
+    {
+      "id": "דיבר",
+      "type": "passe 1p"
+    }
+  ],
+  "דברת": [
+    {
+      "id": "דיבר",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "דיבר",
+      "type": "passe 2fs"
+    }
+  ],
+  "דברתי": [
+    {
+      "id": "דיבר",
+      "type": "passe 1s"
+    }
+  ],
+  "דברתם": [
+    {
+      "id": "דיבר",
+      "type": "passe 2mp"
+    }
+  ],
+  "דברתן": [
+    {
+      "id": "דיבר",
+      "type": "passe 2fp"
     }
   ],
   "דיבור": [
@@ -25,6 +107,84 @@
     {
       "id": "דיבר",
       "type": "lemme"
+    },
+    {
+      "id": "דיבר",
+      "type": "passe 3ms"
+    }
+  ],
+  "דיברה": [
+    {
+      "id": "דיבר",
+      "type": "passe 3fs"
+    }
+  ],
+  "דיברו": [
+    {
+      "id": "דיבר",
+      "type": "passe 3p"
+    }
+  ],
+  "דיברנו": [
+    {
+      "id": "דיבר",
+      "type": "passe 1p"
+    }
+  ],
+  "דיברת": [
+    {
+      "id": "דיבר",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "דיבר",
+      "type": "passe 2fs"
+    }
+  ],
+  "דיברתי": [
+    {
+      "id": "דיבר",
+      "type": "passe 1s"
+    }
+  ],
+  "דיברתם": [
+    {
+      "id": "דיבר",
+      "type": "passe 2mp"
+    }
+  ],
+  "דיברתן": [
+    {
+      "id": "דיבר",
+      "type": "passe 2fp"
+    }
+  ],
+  "דע": [
+    {
+      "id": "ידע",
+      "type": "imperatif"
+    }
+  ],
+  "דרך": [
+    {
+      "id": "דרך",
+      "type": "lemme"
+    }
+  ],
+  "דרכי": [
+    {
+      "id": "דרך",
+      "type": "etat_construit_pluriel"
+    },
+    {
+      "id": "דרך",
+      "type": "avec_suffixe"
+    }
+  ],
+  "דרכים": [
+    {
+      "id": "דרך",
+      "type": "pluriel"
     }
   ]
 }

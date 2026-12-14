@@ -1,14 +1,244 @@
 {
+  "מ": [
+    {
+      "id": "מ",
+      "type": "lemme"
+    }
+  ],
+  "מאד": [
+    {
+      "id": "מאוד",
+      "type": "orthographe_grammaticale"
+    }
+  ],
+  "מאוד": [
+    {
+      "id": "מאוד",
+      "type": "lemme"
+    }
+  ],
+  "מאיתנו": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "מאתנו": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "מבין": [
+    {
+      "id": "הבין",
+      "type": "present"
+    }
+  ],
+  "מבינה": [
+    {
+      "id": "הבין",
+      "type": "present_feminin"
+    }
+  ],
   "מדבר": [
     {
       "id": "דיבר",
       "type": "present"
+    },
+    {
+      "id": "דיבר",
+      "type": "present ms"
+    }
+  ],
+  "מדברות": [
+    {
+      "id": "דיבר",
+      "type": "present fp"
+    }
+  ],
+  "מדברים": [
+    {
+      "id": "דיבר",
+      "type": "present mp"
     }
   ],
   "מדברת": [
     {
       "id": "דיבר",
       "type": "present_feminin"
+    },
+    {
+      "id": "דיבר",
+      "type": "present fs"
+    }
+  ],
+  "מה": [
+    {
+      "id": "מה",
+      "type": "lemme"
+    }
+  ],
+  "מהם": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "מוצא": [
+    {
+      "id": "מצא",
+      "type": "present"
+    }
+  ],
+  "מוצאת": [
+    {
+      "id": "מצא",
+      "type": "present_feminin"
+    }
+  ],
+  "מי": [
+    {
+      "id": "מי",
+      "type": "lemme"
+    },
+    {
+      "id": "מים",
+      "type": "etat_construit"
+    }
+  ],
+  "מילה": [
+    {
+      "id": "מילה",
+      "type": "lemme"
+    }
+  ],
+  "מילות": [
+    {
+      "id": "מילה",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "מילים": [
+    {
+      "id": "מילה",
+      "type": "pluriel"
+    }
+  ],
+  "מילת": [
+    {
+      "id": "מילה",
+      "type": "etat_construit"
+    }
+  ],
+  "מים": [
+    {
+      "id": "מים",
+      "type": "lemme"
+    }
+  ],
+  "מלה": [
+    {
+      "id": "מילה",
+      "type": "orthographe_grammaticale"
+    }
+  ],
+  "מלות": [
+    {
+      "id": "מילה",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "מלים": [
+    {
+      "id": "מילה",
+      "type": "pluriel"
+    }
+  ],
+  "מלת": [
+    {
+      "id": "מילה",
+      "type": "etat_construit"
+    }
+  ],
+  "ממך": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ממנה": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ממנו": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ממני": [
+    {
+      "id": "מ",
+      "type": "avec_suffixe"
+    }
+  ],
+  "מן": [
+    {
+      "id": "מ",
+      "type": "variante"
+    }
+  ],
+  "מצא": [
+    {
+      "id": "מצא",
+      "type": "lemme"
+    },
+    {
+      "id": "מצא",
+      "type": "imperatif"
+    }
+  ],
+  "מציאה": [
+    {
+      "id": "מצא",
+      "type": "nom_action"
+    }
+  ],
+  "מקום": [
+    {
+      "id": "מקום",
+      "type": "lemme"
+    },
+    {
+      "id": "מקום",
+      "type": "etat_construit"
+    }
+  ],
+  "מקומות": [
+    {
+      "id": "מקום",
+      "type": "pluriel"
+    }
+  ],
+  "משפחה": [
+    {
+      "id": "משפחה",
+      "type": "lemme"
+    }
+  ],
+  "משפחות": [
+    {
+      "id": "משפחה",
+      "type": "pluriel"
+    }
+  ],
+  "משפחת": [
+    {
+      "id": "משפחה",
+      "type": "etat_construit"
     }
   ]
 }

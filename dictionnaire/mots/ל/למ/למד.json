@@ -1,0 +1,198 @@
+{
+  "id": "למד",
+  "lemme": "למד",
+  "nikud": "לָמַד",
+  "prononciation": "la-MAD",
+  "nature": "verbe",
+  "racine": "ל-מ-ד",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "ללמוד",
+      "nikud": "לִלְמֹד"
+    },
+    {
+      "type": "present",
+      "he": "לומד",
+      "nikud": "לוֹמֵד"
+    },
+    {
+      "type": "present_feminin",
+      "he": "לומדת",
+      "nikud": "לוֹמֶדֶת"
+    },
+    {
+      "type": "futur",
+      "he": "ילמד",
+      "nikud": "יִלְמַד"
+    },
+    {
+      "type": "imperatif",
+      "he": "למד",
+      "nikud": "לְמַד"
+    },
+    {
+      "type": "nom_action",
+      "he": "למידה",
+      "nikud": "לְמִידָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 303
+  },
+  "themes": [
+    "ecole",
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "רכש ידע או מיומנות; עסק בלימודים.",
+        "fr": "Acquérir un savoir ou un savoir-faire ; faire des études."
+      },
+      "traductions": {
+        "fr": [
+          "apprendre",
+          "étudier"
+        ],
+        "en": [
+          "to learn",
+          "to study"
+        ],
+        "es": [
+          "aprender",
+          "estudiar"
+        ],
+        "ru": [
+          "учить",
+          "учиться",
+          "изучать"
+        ],
+        "ar": [
+          "تعلم",
+          "درس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לומד עברית באולפן.",
+          "fr": "J'apprends l'hébreu à l'oulpan."
+        },
+        {
+          "he": "היא לומדת רפואה באוניברסיטה.",
+          "fr": "Elle étudie la médecine à l'université."
+        },
+        {
+          "he": "למדתי הרבה מהטעות הזאת.",
+          "fr": "J'ai beaucoup appris de cette erreur."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שינן",
+      "note": "apprendre par cœur",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שכח",
+      "note": "oublier",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "לימד",
+      "note": "enseigner",
+      "ref": null
+    },
+    {
+      "mot": "תלמיד",
+      "note": "élève",
+      "ref": null
+    },
+    {
+      "mot": "לימודים",
+      "note": "études",
+      "ref": null
+    },
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ללמוד בעל פה",
+      "fr": "apprendre par cœur",
+      "litteral": "apprendre sur la bouche"
+    },
+    {
+      "he": "ללמוד לקח",
+      "fr": "tirer une leçon"
+    },
+    {
+      "he": "ללמוד על בשרו",
+      "fr": "apprendre à ses dépens",
+      "litteral": "apprendre sur sa chair"
+    },
+    {
+      "he": "ללמוד למבחן",
+      "fr": "réviser pour un examen"
+    }
+  ],
+  "humour": {
+    "he": "כולם רוצים לדעת עברית; ללמוד רוצים קצת פחות.",
+    "fr": "Tout le monde veut savoir l'hébreu ; l'apprendre, on en a un peu moins envie."
+  },
+  "note": "למד, c'est apprendre (du côté de l'élève). Enseigner se dit לימד (לְלַמֵּד), même racine au pi'el : « apprendre quelque chose à quelqu'un » se traduit donc par לימד, jamais par למד.",
+  "image": {
+    "sujet": "a student sitting at a desk reading an open book under a small lamp",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ל/למ/למד.json",
+    "page": "mots/ל/למ/index.json",
+    "precedent": {
+      "mot": "לילה",
+      "id": "לילה",
+      "ref": "mots/ל/לי/לילה.json"
+    },
+    "suivant": {
+      "mot": "למה",
+      "id": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    "racine": "racines/ל-מ-ד.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

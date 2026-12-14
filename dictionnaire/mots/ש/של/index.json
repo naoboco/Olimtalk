@@ -4,6 +4,14 @@
   "lisible": "mots/ש/של/page.md",
   "fiches": [
     {
+      "id": "של",
+      "lemme": "של",
+      "nikud": "שֶׁל",
+      "nature": "preposition",
+      "glose": "de, à (appartenance)",
+      "ref": "mots/ש/של/של.json"
+    },
+    {
       "id": "שלום",
       "lemme": "שלום",
       "nikud": "שָׁלוֹם",

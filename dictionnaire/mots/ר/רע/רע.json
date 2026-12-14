@@ -1,0 +1,234 @@
+{
+  "id": "רע",
+  "lemme": "רע",
+  "nikud": "רַע",
+  "prononciation": "ra",
+  "nature": "adjectif",
+  "racine": "ר-ע-ע",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "רעה",
+      "nikud": "רָעָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "רעים",
+      "nikud": "רָעִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "רעות",
+      "nikud": "רָעוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 220
+  },
+  "themes": [
+    "qualites",
+    "emotions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "לא טוב; באיכות ירודה.",
+        "fr": "Qui n'est pas bon ; de mauvaise qualité."
+      },
+      "traductions": {
+        "fr": [
+          "mauvais"
+        ],
+        "en": [
+          "bad"
+        ],
+        "es": [
+          "malo"
+        ],
+        "ru": [
+          "плохой"
+        ],
+        "ar": [
+          "سيئ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי חדשות רעות.",
+          "fr": "J'ai de mauvaises nouvelles."
+        },
+        {
+          "he": "זה רעיון רע.",
+          "fr": "C'est une mauvaise idée."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שעושה דברים רעים לאחרים; מרושע.",
+        "fr": "Qui fait du mal aux autres."
+      },
+      "traductions": {
+        "fr": [
+          "méchant",
+          "mauvais"
+        ],
+        "en": [
+          "evil",
+          "mean",
+          "wicked"
+        ],
+        "es": [
+          "malo",
+          "malvado"
+        ],
+        "ru": [
+          "злой"
+        ],
+        "ar": [
+          "شرير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא לא אדם רע, הוא רק עייף.",
+          "fr": "Ce n'est pas un homme méchant, il est seulement fatigué."
+        }
+      ]
+    },
+    {
+      "nature": "nom",
+      "definition": {
+        "he": "דבר שאינו טוב; גם כתואר הפועל: בצורה לא טובה.",
+        "fr": "Ce qui est mauvais, le mal ; s'emploie aussi comme adverbe : mal."
+      },
+      "traductions": {
+        "fr": [
+          "mal"
+        ],
+        "en": [
+          "evil",
+          "harm",
+          "badly"
+        ],
+        "es": [
+          "mal"
+        ],
+        "ru": [
+          "зло",
+          "плохо"
+        ],
+        "ar": [
+          "شر",
+          "سوء"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מרגיש רע היום.",
+          "fr": "Je me sens mal aujourd'hui."
+        },
+        {
+          "he": "לא קרה שום דבר רע.",
+          "fr": "Il n'est rien arrivé de mal."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "גרוע",
+      "note": "très mauvais, pire",
+      "ref": null
+    },
+    {
+      "mot": "מרושע",
+      "note": "méchant, malveillant",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "רוע",
+      "note": "la méchanceté, le mal",
+      "ref": null
+    },
+    {
+      "mot": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לא רע",
+      "fr": "pas mal"
+    },
+    {
+      "he": "רע לי",
+      "fr": "je me sens mal, je suis malheureux"
+    },
+    {
+      "he": "עין הרע",
+      "fr": "le mauvais œil"
+    },
+    {
+      "he": "בלי עין הרע",
+      "fr": "touchons du bois",
+      "litteral": "sans mauvais œil"
+    },
+    {
+      "he": "לשון הרע",
+      "fr": "médisance",
+      "litteral": "la langue du mal"
+    },
+    {
+      "he": "יצר הרע",
+      "fr": "le mauvais penchant"
+    }
+  ],
+  "humour": {
+    "he": "אין חדשות רעות: יש רק חדשות שעוד לא התרגלנו אליהן.",
+    "fr": "Il n'y a pas de mauvaises nouvelles : seulement des nouvelles auxquelles on ne s'est pas encore habitué."
+  },
+  "note": "Ne pas confondre avec רֵעַ (RÉ-a), « ami, prochain », mot soutenu qui s'écrit aussi רע (ואהבת לרעך כמוך), ni avec רעב (affamé).",
+  "image": {
+    "sujet": "a hand giving a thumbs-down sign",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ר/רע/רע.json",
+    "page": "mots/ר/רע/index.json",
+    "precedent": {
+      "mot": "רופא",
+      "id": "רופא",
+      "ref": "mots/ר/רו/רופא.json"
+    },
+    "suivant": {
+      "mot": "רצה",
+      "id": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    "racine": "racines/ר-ע-ע.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

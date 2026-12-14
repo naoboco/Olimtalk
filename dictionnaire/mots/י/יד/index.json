@@ -1,0 +1,23 @@
+{
+  "page": "יד",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יד/page.md",
+  "fiches": [
+    {
+      "id": "יד",
+      "lemme": "יד",
+      "nikud": "יָד",
+      "nature": "nom",
+      "glose": "main",
+      "ref": "mots/י/יד/יד.json"
+    },
+    {
+      "id": "ידע",
+      "lemme": "ידע",
+      "nikud": "יָדַע",
+      "nature": "verbe",
+      "glose": "savoir",
+      "ref": "mots/י/יד/ידע.json"
+    }
+  ]
+}

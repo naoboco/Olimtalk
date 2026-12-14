@@ -1,0 +1,15 @@
+{
+  "page": "חד",
+  "lettre": "mots/ח/index.json",
+  "lisible": "mots/ח/חד/page.md",
+  "fiches": [
+    {
+      "id": "חדש",
+      "lemme": "חדש",
+      "nikud": "חָדָשׁ",
+      "nature": "adjectif",
+      "glose": "nouveau, neuf",
+      "ref": "mots/ח/חד/חדש.json"
+    }
+  ]
+}

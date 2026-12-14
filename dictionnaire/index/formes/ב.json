@@ -5,6 +5,28 @@
       "type": "lemme"
     }
   ],
+  "בא": [
+    {
+      "id": "בא",
+      "type": "lemme"
+    },
+    {
+      "id": "בא",
+      "type": "present"
+    }
+  ],
+  "באה": [
+    {
+      "id": "בא",
+      "type": "present_feminin"
+    }
+  ],
+  "בבקשה": [
+    {
+      "id": "בבקשה",
+      "type": "lemme"
+    }
+  ],
   "בה": [
     {
       "id": "ב",
@@ -21,6 +43,18 @@
     {
       "id": "ב",
       "type": "avec_suffixe"
+    }
+  ],
+  "בוא": [
+    {
+      "id": "בא",
+      "type": "imperatif"
+    }
+  ],
+  "בוקר": [
+    {
+      "id": "בוקר",
+      "type": "lemme"
     }
   ],
   "בי": [
@@ -45,10 +79,80 @@
       "type": "avec_suffixe"
     }
   ],
+  "בן": [
+    {
+      "id": "בן",
+      "type": "lemme"
+    },
+    {
+      "id": "בן",
+      "type": "etat_construit"
+    }
+  ],
   "בנו": [
     {
       "id": "ב",
       "type": "avec_suffixe"
+    }
+  ],
+  "בני": [
+    {
+      "id": "בן",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "בנים": [
+    {
+      "id": "בן",
+      "type": "pluriel"
+    }
+  ],
+  "בסדר": [
+    {
+      "id": "בסדר",
+      "type": "lemme"
+    }
+  ],
+  "בעיה": [
+    {
+      "id": "בעיה",
+      "type": "lemme"
+    }
+  ],
+  "בעיות": [
+    {
+      "id": "בעיה",
+      "type": "pluriel"
+    }
+  ],
+  "בעיית": [
+    {
+      "id": "בעיה",
+      "type": "etat_construit"
+    }
+  ],
+  "בעית": [
+    {
+      "id": "בעיה",
+      "type": "etat_construit"
+    }
+  ],
+  "בקר": [
+    {
+      "id": "בוקר",
+      "type": "orthographe_grammaticale"
+    }
+  ],
+  "בקרים": [
+    {
+      "id": "בוקר",
+      "type": "pluriel"
+    }
+  ],
+  "בת": [
+    {
+      "id": "בן",
+      "type": "feminin"
     }
   ],
   "בתי": [

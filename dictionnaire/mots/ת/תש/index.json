@@ -1,0 +1,15 @@
+{
+  "page": "תש",
+  "lettre": "mots/ת/index.json",
+  "lisible": "mots/ת/תש/page.md",
+  "fiches": [
+    {
+      "id": "תשובה",
+      "lemme": "תשובה",
+      "nikud": "תְּשׁוּבָה",
+      "nature": "nom",
+      "glose": "réponse",
+      "ref": "mots/ת/תש/תשובה.json"
+    }
+  ]
+}

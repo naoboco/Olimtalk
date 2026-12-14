@@ -134,6 +134,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1964,
+      "repere": "Inauguration de l'Aqueduc national",
+      "he": "המוביל הארצי, שנחנך ב-1964, היה מפעל המים הגדול ביותר בישראל.",
+      "fr": "L'Aqueduc national, inauguré en 1964, fut le plus grand ouvrage hydraulique d'Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ענקי",
@@ -196,18 +204,19 @@
     "chemin": "mots/ג/גד/גדול.json",
     "page": "mots/ג/גד/index.json",
     "precedent": {
-      "mot": "בית",
-      "id": "בית",
-      "ref": "mots/ב/בי/בית.json"
+      "mot": "בעיה",
+      "id": "בעיה",
+      "ref": "mots/ב/בע/בעיה.json"
     },
     "suivant": {
-      "mot": "דיבר",
-      "id": "דיבר",
-      "ref": "mots/ד/די/דיבר.json"
+      "mot": "גם",
+      "id": "גם",
+      "ref": "mots/ג/גמ/גם.json"
     },
     "racine": "racines/ג-ד-ל.json",
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

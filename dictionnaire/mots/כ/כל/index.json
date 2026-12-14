@@ -1,0 +1,15 @@
+{
+  "page": "כל",
+  "lettre": "mots/כ/index.json",
+  "lisible": "mots/כ/כל/page.md",
+  "fiches": [
+    {
+      "id": "כל",
+      "lemme": "כל",
+      "nikud": "כָּל",
+      "nature": "pronom",
+      "glose": "chaque, tout",
+      "ref": "mots/כ/כל/כל.json"
+    }
+  ]
+}

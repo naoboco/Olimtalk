@@ -138,6 +138,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1979,
+      "repere": "Traité de paix avec l'Égypte, Begin et Sadate",
+      "he": "בשנת 1979 חתמו מנחם בגין ואנואר סאדאת על הסכם השלום בין ישראל למצרים.",
+      "fr": "En 1979, Menahem Begin et Anouar el-Sadate signent le traité de paix entre Israël et l'Égypte."
+    }
+  ],
   "synonymes": [
     {
       "mot": "שלווה",
@@ -210,14 +218,19 @@
     "chemin": "mots/ש/של/שלום.json",
     "page": "mots/ש/של/index.json",
     "precedent": {
-      "mot": "קטן",
-      "id": "קטן",
-      "ref": "mots/ק/קט/קטן.json"
+      "mot": "של",
+      "id": "של",
+      "ref": "mots/ש/של/של.json"
     },
-    "suivant": null,
+    "suivant": {
+      "mot": "שם",
+      "id": "שם",
+      "ref": "mots/ש/שמ/שם.json"
+    },
     "racine": "racines/ש-ל-מ.json",
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

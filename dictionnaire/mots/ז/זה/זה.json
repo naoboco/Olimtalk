@@ -1,0 +1,238 @@
+{
+  "id": "זה",
+  "lemme": "זה",
+  "nikud": "זֶה",
+  "prononciation": "ze",
+  "nature": "pronom",
+  "nature_detail": "pronom et adjectif démonstratif, masculin singulier",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "זאת",
+      "nikud": "זֹאת",
+      "note": "féminin singulier ; on dit aussi זו"
+    },
+    {
+      "type": "feminin",
+      "he": "זו",
+      "nikud": "זוֹ"
+    },
+    {
+      "type": "pluriel",
+      "he": "אלה",
+      "nikud": "אֵלֶּה",
+      "note": "pluriel des deux genres ; on dit aussi אלו"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 6
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי רומז לדבר או לאדם קרוב.",
+        "fr": "Désigne une chose ou une personne proche : ceci, ça, celui-ci."
+      },
+      "traductions": {
+        "fr": [
+          "ceci",
+          "ça",
+          "celui-ci"
+        ],
+        "en": [
+          "this",
+          "it"
+        ],
+        "es": [
+          "esto",
+          "este"
+        ],
+        "ru": [
+          "это",
+          "этот"
+        ],
+        "ar": [
+          "هذا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה זה?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "he": "זה הבן שלי.",
+          "fr": "Voici mon fils."
+        },
+        {
+          "he": "אני רוצה את זה.",
+          "fr": "Je veux celui-ci."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "אחרי שם מיודע: מציין את הדבר הקרוב.",
+        "fr": "Après un nom défini : ce, cet."
+      },
+      "traductions": {
+        "fr": [
+          "ce",
+          "cet"
+        ],
+        "en": [
+          "this"
+        ],
+        "es": [
+          "este"
+        ],
+        "ru": [
+          "этот"
+        ],
+        "ar": [
+          "هذا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הספר הזה מעניין מאוד.",
+          "fr": "Ce livre est très intéressant."
+        },
+        {
+          "he": "בשבוע הזה אני עסוק.",
+          "fr": "Cette semaine, je suis occupé."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פותח משפט שמתאר מצב או דבר: זה + תואר או שם.",
+        "fr": "Sert de présentatif : « c'est »."
+      },
+      "traductions": {
+        "fr": [
+          "c'est"
+        ],
+        "en": [
+          "it is",
+          "that is"
+        ],
+        "es": [
+          "es",
+          "eso es"
+        ],
+        "ru": [
+          "это"
+        ],
+        "ar": [
+          "هذا",
+          "إنه"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה לא נכון.",
+          "fr": "Ce n'est pas vrai."
+        },
+        {
+          "he": "זה קשה, אבל אפשרי.",
+          "fr": "C'est difficile, mais possible."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "ככה",
+      "note": "comme ça",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה זה?",
+      "fr": "qu'est-ce que c'est ?"
+    },
+    {
+      "he": "מי זה?",
+      "fr": "qui est-ce ?"
+    },
+    {
+      "he": "זה הכול",
+      "fr": "c'est tout"
+    },
+    {
+      "he": "זהו זה",
+      "fr": "ça y est, c'est fini"
+    },
+    {
+      "he": "זה לא זה",
+      "fr": "ce n'est pas ça, ça ne va pas"
+    },
+    {
+      "he": "זה בסדר",
+      "fr": "ça va, ce n'est rien"
+    },
+    {
+      "he": "זה את זה",
+      "fr": "l'un l'autre"
+    },
+    {
+      "he": "מה זה משנה?",
+      "fr": "qu'est-ce que ça change ?"
+    }
+  ],
+  "humour": {
+    "he": "\"זה לא אני, זה הוא\": המשפט הראשון שכל ילד לומד.",
+    "fr": "« C'est pas moi, c'est lui » : la première phrase que tout enfant apprend."
+  },
+  "note": "Adjectif, זה suit le nom et prend l'article comme lui : הילד הזה (cet enfant), הילדה הזאת, הילדים האלה. Pronom, il se place en tête et sans article : זה ילד (c'est un enfant).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ז/זה/זה.json",
+    "page": "mots/ז/זה/index.json",
+    "precedent": {
+      "mot": "ותיק",
+      "id": "ותיק",
+      "ref": "mots/ו/ות/ותיק.json"
+    },
+    "suivant": {
+      "mot": "זכר",
+      "id": "זכר",
+      "ref": "mots/ז/זכ/זכר.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

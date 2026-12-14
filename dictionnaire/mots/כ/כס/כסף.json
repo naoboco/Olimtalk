@@ -1,0 +1,205 @@
+{
+  "id": "כסף",
+  "lemme": "כסף",
+  "nikud": "כֶּסֶף",
+  "prononciation": "KE-sef",
+  "nature": "nom",
+  "racine": "כ-ס-פ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "כספים",
+      "nikud": "כְּסָפִים",
+      "note": "fonds, sommes d'argent"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "כספי",
+      "nikud": "כַּסְפִּי",
+      "note": "mon argent (soutenu) ; couramment : הכסף שלי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 156
+  },
+  "themes": [
+    "argent"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מטבעות ושטרות שמשלמים בהם; ממון.",
+        "fr": "Pièces et billets avec lesquels on paie ; la richesse."
+      },
+      "traductions": {
+        "fr": [
+          "argent"
+        ],
+        "en": [
+          "money"
+        ],
+        "es": [
+          "dinero"
+        ],
+        "ru": [
+          "деньги"
+        ],
+        "ar": [
+          "مال",
+          "نقود"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין לי כסף קטן.",
+          "fr": "Je n'ai pas de monnaie."
+        },
+        {
+          "he": "כמה כסף זה עולה?",
+          "fr": "Combien ça coûte ?"
+        },
+        {
+          "he": "הוא מרוויח הרבה כסף.",
+          "fr": "Il gagne beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מתכת יקרה בצבע לבן מבריק.",
+        "fr": "Métal précieux, blanc et brillant."
+      },
+      "traductions": {
+        "fr": [
+          "argent (métal)"
+        ],
+        "en": [
+          "silver"
+        ],
+        "es": [
+          "plata"
+        ],
+        "ru": [
+          "серебро"
+        ],
+        "ar": [
+          "فضة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קיבלתי שרשרת מכסף.",
+          "fr": "J'ai reçu une chaîne en argent."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ממון",
+      "note": "fortune, argent ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "מזומן",
+      "note": "espèces, liquide",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "שקל",
+      "note": "shekel",
+      "ref": null
+    },
+    {
+      "mot": "בנק",
+      "note": "banque",
+      "ref": null
+    },
+    {
+      "mot": "שילם",
+      "note": "payer",
+      "ref": null
+    },
+    {
+      "mot": "זהב",
+      "note": "or",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כסף קטן",
+      "fr": "petite monnaie ; au figuré, une broutille"
+    },
+    {
+      "he": "כסף מזומן",
+      "fr": "argent liquide"
+    },
+    {
+      "he": "בלי כסף",
+      "fr": "gratuitement, sans payer"
+    },
+    {
+      "he": "חבל על הכסף",
+      "fr": "c'est de l'argent jeté",
+      "litteral": "dommage pour l'argent"
+    },
+    {
+      "he": "לעשות כסף",
+      "fr": "faire de l'argent"
+    },
+    {
+      "he": "כסף לא גדל על העצים",
+      "fr": "l'argent ne pousse pas sur les arbres"
+    },
+    {
+      "he": "כספומט",
+      "fr": "distributeur automatique de billets (de כסף et אוטומט)"
+    }
+  ],
+  "humour": {
+    "he": "כסף לא קונה אושר, אבל עדיף לבכות במונית מאשר באוטובוס.",
+    "fr": "L'argent ne fait pas le bonheur, mais mieux vaut pleurer dans un taxi que dans un bus."
+  },
+  "note": "Toujours au singulier pour l'argent que l'on dépense : הרבה כסף. Le pluriel כספים appartient à la langue des finances et de l'administration (כספי ציבור, fonds publics). Accent sur la première syllabe : KE-sef.",
+  "image": {
+    "sujet": "a stack of coins and a few banknotes without any text or numbers",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/כ/כס/כסף.json",
+    "page": "mots/כ/כס/index.json",
+    "precedent": {
+      "mot": "כן",
+      "id": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    },
+    "suivant": {
+      "mot": "ל",
+      "id": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    "racine": "racines/כ-ס-פ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

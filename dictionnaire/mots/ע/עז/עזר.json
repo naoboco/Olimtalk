@@ -1,0 +1,239 @@
+{
+  "id": "עזר",
+  "lemme": "עזר",
+  "nikud": "עָזַר",
+  "prononciation": "a-ZAR",
+  "nature": "verbe",
+  "racine": "ע-ז-ר",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לעזור",
+      "nikud": "לַעֲזֹר"
+    },
+    {
+      "type": "present",
+      "he": "עוזר",
+      "nikud": "עוֹזֵר"
+    },
+    {
+      "type": "present_feminin",
+      "he": "עוזרת",
+      "nikud": "עוֹזֶרֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יעזור",
+      "nikud": "יַעֲזֹר"
+    },
+    {
+      "type": "imperatif",
+      "he": "עזור",
+      "nikud": "עֲזֹר"
+    },
+    {
+      "type": "nom_action",
+      "he": "עזרה",
+      "nikud": "עֶזְרָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 119
+  },
+  "themes": [
+    "actions",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "נתן סיוע למישהו כדי שיצליח לעשות דבר.",
+        "fr": "Apporter son concours à quelqu'un pour qu'il réussisse à faire quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "aider"
+        ],
+        "en": [
+          "to help"
+        ],
+        "es": [
+          "ayudar"
+        ],
+        "ru": [
+          "помогать",
+          "помочь"
+        ],
+        "ar": [
+          "ساعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה יכול לעזור לי, בבקשה?",
+          "fr": "Peux-tu m'aider, s'il te plaît ?"
+        },
+        {
+          "he": "השכנים עזרו לנו לעבור דירה.",
+          "fr": "Les voisins nous ont aidés à déménager."
+        },
+        {
+          "he": "אפשר לעזור לך?",
+          "fr": "Puis-je vous aider ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הועיל; שיפר את המצב.",
+        "fr": "Être utile, améliorer la situation."
+      },
+      "traductions": {
+        "fr": [
+          "servir",
+          "être utile",
+          "faire de l'effet"
+        ],
+        "en": [
+          "to help (be useful)",
+          "to work"
+        ],
+        "es": [
+          "servir",
+          "ayudar"
+        ],
+        "ru": [
+          "помогать (быть полезным)"
+        ],
+        "ar": [
+          "نفع",
+          "أفاد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "התרופה לא עזרה.",
+          "fr": "Le médicament n'a pas fait effet."
+        },
+        {
+          "he": "זה לא יעזור.",
+          "fr": "Ça ne servira à rien."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "סייע",
+      "note": "assister, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "תמך",
+      "note": "soutenir",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "הפריע",
+      "note": "gêner, déranger",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "עזרה",
+      "note": "aide",
+      "ref": null
+    },
+    {
+      "mot": "עוזר",
+      "note": "assistant",
+      "ref": null
+    },
+    {
+      "mot": "הציל",
+      "note": "sauver",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אפשר לעזור?",
+      "fr": "puis-je vous aider ?"
+    },
+    {
+      "he": "זה לא יעזור",
+      "fr": "ça ne servira à rien"
+    },
+    {
+      "he": "שום דבר לא עוזר",
+      "fr": "rien n'y fait"
+    },
+    {
+      "he": "עזרה ראשונה",
+      "fr": "premiers secours"
+    },
+    {
+      "he": "בעזרת השם",
+      "fr": "si Dieu veut",
+      "litteral": "avec l'aide du Nom"
+    },
+    {
+      "he": "לעזור בבית",
+      "fr": "aider à la maison"
+    }
+  ],
+  "humour": {
+    "he": "'אפשר לעזור?' שואל המוכר, בדיוק ברגע שרצית רק להסתכל.",
+    "fr": "« Je peux vous aider ? » demande le vendeur, pile au moment où vous vouliez seulement regarder."
+  },
+  "note": "Piège classique : עזר se construit avec ל, jamais avec את. On dit עזרתי לו (je l'ai aidé, mot à mot « j'ai aidé à lui »), לעזור לחבר.",
+  "image": {
+    "sujet": "one person helping another carry a heavy cardboard box",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ע/עז/עזר.json",
+    "page": "mots/ע/עז/index.json",
+    "precedent": {
+      "mot": "עולה",
+      "id": "עולה",
+      "ref": "mots/ע/עו/עולה.json"
+    },
+    "suivant": {
+      "mot": "עיר",
+      "id": "עיר",
+      "ref": "mots/ע/עי/עיר.json"
+    },
+    "racine": "racines/ע-ז-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

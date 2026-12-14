@@ -1,0 +1,225 @@
+{
+  "id": "מה",
+  "lemme": "מה",
+  "nikud": "מָה",
+  "prononciation": "ma",
+  "nature": "pronom",
+  "nature_detail": "pronom interrogatif",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 11
+  },
+  "themes": [
+    "grammaire",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה על דבר או על פעולה.",
+        "fr": "Mot interrogatif qui porte sur une chose ou une action."
+      },
+      "traductions": {
+        "fr": [
+          "quoi",
+          "que",
+          "qu'est-ce que"
+        ],
+        "en": [
+          "what"
+        ],
+        "es": [
+          "qué"
+        ],
+        "ru": [
+          "что"
+        ],
+        "ar": [
+          "ماذا",
+          "ما"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אתה רוצה לשתות?",
+          "fr": "Que veux-tu boire ?"
+        },
+        {
+          "he": "מה זה?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "he": "מה השעה?",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בצירוף 'מה ש': הדבר אשר.",
+        "fr": "Suivi de ש : ce que, ce qui."
+      },
+      "traductions": {
+        "fr": [
+          "ce que",
+          "ce qui"
+        ],
+        "en": [
+          "what (that which)"
+        ],
+        "es": [
+          "lo que"
+        ],
+        "ru": [
+          "то, что"
+        ],
+        "ar": [
+          "ما"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה בדיוק מה שרציתי.",
+          "fr": "C'est exactement ce que je voulais."
+        },
+        {
+          "he": "תעשה מה שאתה רוצה.",
+          "fr": "Fais ce que tu veux."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת קריאה להדגשה: כמה, עד כמה.",
+        "fr": "Dans une exclamation : comme, que."
+      },
+      "traductions": {
+        "fr": [
+          "comme",
+          "que (exclamation)"
+        ],
+        "en": [
+          "how",
+          "what a"
+        ],
+        "es": [
+          "qué (exclamación)"
+        ],
+        "ru": [
+          "как",
+          "какой"
+        ],
+        "ar": [
+          "ما (للتعجب)",
+          "كم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה טוב שבאת!",
+          "fr": "Comme c'est bien que tu sois venu !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    {
+      "mot": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    {
+      "mot": "איך",
+      "ref": "mots/א/אי/איך.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    {
+      "mot": "איזה",
+      "note": "quel",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה נשמע?",
+      "fr": "quoi de neuf ? ça va ?",
+      "litteral": "qu'entend-on ?"
+    },
+    {
+      "he": "מה שלומך?",
+      "fr": "comment vas-tu ?"
+    },
+    {
+      "he": "מה קורה?",
+      "fr": "qu'est-ce qui se passe ? ça va ? (familier)"
+    },
+    {
+      "he": "מה פתאום!",
+      "fr": "pas du tout ! quelle idée !",
+      "litteral": "quoi soudain !"
+    },
+    {
+      "he": "מה זאת אומרת?",
+      "fr": "qu'est-ce que ça veut dire ?"
+    },
+    {
+      "he": "מה הבעיה?",
+      "fr": "où est le problème ?"
+    },
+    {
+      "he": "אז מה?",
+      "fr": "et alors ?"
+    },
+    {
+      "he": "מה יש?",
+      "fr": "qu'est-ce qu'il y a ?"
+    }
+  ],
+  "humour": {
+    "he": "'מה נשמע?' זו לא שאלה, זו ברכה. מי שעונה באמת מעכב את התור.",
+    "fr": "« Ma nishma ? » n'est pas une question, c'est un salut. Celui qui répond pour de bon retarde la file."
+  },
+  "note": "« Quelle heure est-il ? » se dit מה השעה ?, mais « quel livre ? » se dit איזה ספר ? : devant un nom, le français « quel » correspond à איזה, pas à מה.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/מ/מה/מה.json",
+    "page": "mots/מ/מה/index.json",
+    "precedent": {
+      "mot": "מאוד",
+      "id": "מאוד",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    "suivant": {
+      "mot": "מי",
+      "id": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

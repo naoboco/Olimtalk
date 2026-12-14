@@ -1,0 +1,208 @@
+{
+  "id": "צריך",
+  "lemme": "צריך",
+  "nikud": "צָרִיךְ",
+  "prononciation": "tsa-RIKH",
+  "nature": "adjectif",
+  "nature_detail": "adjectif employé comme un verbe : avoir besoin, devoir",
+  "racine": "צ-ר-כ",
+  "grammaire": {
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "צריכה",
+      "nikud": "צְרִיכָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "צריכים",
+      "nikud": "צְרִיכִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "צריכות",
+      "nikud": "צְרִיכוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 28
+  },
+  "themes": [
+    "grammaire",
+    "actions"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שחסר לו דבר; שיש לו צורך במשהו.",
+        "fr": "Qui a besoin de quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "avoir besoin de"
+        ],
+        "en": [
+          "to need"
+        ],
+        "es": [
+          "necesitar"
+        ],
+        "ru": [
+          "нуждаться",
+          "нужно"
+        ],
+        "ar": [
+          "احتاج",
+          "بحاجة إلى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני צריך עזרה.",
+          "fr": "J'ai besoin d'aide."
+        },
+        {
+          "he": "את צריכה משהו מהסופר?",
+          "fr": "Tu as besoin de quelque chose au supermarché ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "חייב לעשות דבר; מוכרח.",
+        "fr": "Qui doit faire quelque chose ; sans sujet : il faut."
+      },
+      "traductions": {
+        "fr": [
+          "devoir",
+          "falloir"
+        ],
+        "en": [
+          "to have to",
+          "must",
+          "should"
+        ],
+        "es": [
+          "tener que",
+          "deber"
+        ],
+        "ru": [
+          "должен",
+          "надо"
+        ],
+        "ar": [
+          "يجب",
+          "لازم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו צריכים ללכת עכשיו.",
+          "fr": "Nous devons partir maintenant."
+        },
+        {
+          "he": "צריך לקבוע תור מראש.",
+          "fr": "Il faut prendre rendez-vous à l'avance."
+        },
+        {
+          "he": "לא הייתי צריך לומר את זה.",
+          "fr": "Je n'aurais pas dû dire ça."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "חייב",
+      "note": "obligé de, plus fort",
+      "ref": null
+    },
+    {
+      "mot": "זקוק",
+      "note": "avoir besoin de, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "צורך",
+      "note": "besoin",
+      "ref": null
+    },
+    {
+      "mot": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    {
+      "mot": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "אפשר",
+      "ref": "mots/א/אפ/אפשר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כמו שצריך",
+      "fr": "comme il faut"
+    },
+    {
+      "he": "לא צריך",
+      "fr": "pas besoin ; non merci"
+    },
+    {
+      "he": "אם צריך",
+      "fr": "s'il le faut"
+    },
+    {
+      "he": "מי צריך את זה?",
+      "fr": "qui a besoin de ça ? à quoi bon ?"
+    },
+    {
+      "he": "צריך עיון",
+      "fr": "la question reste ouverte, cela demande réflexion (soutenu, langue du Talmud)"
+    }
+  ],
+  "humour": {
+    "he": "אני לא צריך הרבה: רק קצת יותר ממה שיש לי.",
+    "fr": "Je n'ai pas besoin de grand-chose : juste un peu plus que ce que j'ai."
+  },
+  "note": "Ce n'est pas un verbe mais un adjectif : il s'accorde (צריך, צריכה, צריכים, צריכות) et passe au passé et au futur avec היה : הייתי צריך (j'ai dû, j'aurais dû), אהיה צריך (je devrai). Sans sujet, צריך signifie « il faut ».",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/צ/צר/צריך.json",
+    "page": "mots/צ/צר/index.json",
+    "precedent": {
+      "mot": "צעיר",
+      "id": "צעיר",
+      "ref": "mots/צ/צע/צעיר.json"
+    },
+    "suivant": {
+      "mot": "קטן",
+      "id": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    "racine": "racines/צ-ר-כ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

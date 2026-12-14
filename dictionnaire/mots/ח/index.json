@@ -1,0 +1,35 @@
+{
+  "lettre": "ח",
+  "nom": "het",
+  "fiches": 4,
+  "pages": [
+    {
+      "page": "חב",
+      "fiches": 1,
+      "premier": "חבר",
+      "dernier": "חבר",
+      "ref": "mots/ח/חב/index.json"
+    },
+    {
+      "page": "חד",
+      "fiches": 1,
+      "premier": "חדש",
+      "dernier": "חדש",
+      "ref": "mots/ח/חד/index.json"
+    },
+    {
+      "page": "חי",
+      "fiches": 1,
+      "premier": "חיים",
+      "dernier": "חיים",
+      "ref": "mots/ח/חי/index.json"
+    },
+    {
+      "page": "חש",
+      "fiches": 1,
+      "premier": "חשב",
+      "dernier": "חשב",
+      "ref": "mots/ח/חש/index.json"
+    }
+  ]
+}

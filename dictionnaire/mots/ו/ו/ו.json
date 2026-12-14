@@ -1,0 +1,175 @@
+{
+  "id": "ו",
+  "lemme": "ו",
+  "nikud": "וְ",
+  "prononciation": "ve",
+  "nature": "conjonction",
+  "nature_detail": "conjonction de coordination, préfixe",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true,
+    "invariable": true
+  },
+  "formes": [
+    {
+      "type": "variante",
+      "he": "ו",
+      "nikud": "וּ",
+      "note": "se lit « ou » devant ב, ו, מ, פ et devant un shva : וּמָה, וּשְׁמוֹ"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 12
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת חיבור המחברת בין מילים או בין משפטים.",
+        "fr": "Mot de liaison qui relie deux mots ou deux phrases."
+      },
+      "traductions": {
+        "fr": [
+          "et"
+        ],
+        "en": [
+          "and"
+        ],
+        "es": [
+          "y"
+        ],
+        "ru": [
+          "и"
+        ],
+        "ar": [
+          "و"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קניתי לחם וחלב.",
+          "fr": "J'ai acheté du pain et du lait."
+        },
+        {
+          "he": "הוא בא מצרפת והיא מארגנטינה.",
+          "fr": "Il vient de France et elle d'Argentine."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת ניגוד קל בין שני חלקי המשפט.",
+        "fr": "Marque une légère opposition entre deux parties de la phrase."
+      },
+      "traductions": {
+        "fr": [
+          "alors que",
+          "mais"
+        ],
+        "en": [
+          "while",
+          "but"
+        ],
+        "es": [
+          "mientras que",
+          "pero"
+        ],
+        "ru": [
+          "а"
+        ],
+        "ar": [
+          "و",
+          "أما"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני עובד והוא ישן.",
+          "fr": "Moi je travaille, et lui il dort."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "וכן",
+      "note": "ainsi que, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "גם",
+      "ref": "mots/ג/גמ/גם.json"
+    },
+    {
+      "mot": "או",
+      "ref": "mots/א/או/או.json"
+    },
+    {
+      "mot": "אבל",
+      "ref": "mots/א/אב/אבל.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "וכולי",
+      "fr": "et cetera (abrégé וכו׳)"
+    },
+    {
+      "he": "ועוד",
+      "fr": "et plus encore ; plus (dans un calcul)"
+    },
+    {
+      "he": "ובכן",
+      "fr": "eh bien"
+    },
+    {
+      "he": "וזהו",
+      "fr": "et voilà, c'est tout"
+    },
+    {
+      "he": "ועוד איך!",
+      "fr": "et comment !"
+    }
+  ],
+  "humour": {
+    "he": "הוא מדבר בלי נקודות, רק עם וי״ו החיבור: ו... ו... ו..., עד שכולם נרדמים.",
+    "fr": "Il parle sans points, seulement avec des « et » : et… et… et…, jusqu'à ce que tout le monde s'endorme."
+  },
+  "note": "S'écrit collé au mot. Se prononce « vé » en général, « ou » devant ב, ו, מ, פ et devant un shva ; à l'oral, beaucoup disent « vé » partout.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ו/ו/ו.json",
+    "page": "mots/ו/ו/index.json",
+    "precedent": {
+      "mot": "הרבה",
+      "id": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    "suivant": {
+      "mot": "ותיק",
+      "id": "ותיק",
+      "ref": "mots/ו/ות/ותיק.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "page": "רא",
+  "lettre": "mots/ר/index.json",
+  "lisible": "mots/ר/רא/page.md",
+  "fiches": [
+    {
+      "id": "ראה",
+      "lemme": "ראה",
+      "nikud": "רָאָה",
+      "nature": "verbe",
+      "glose": "voir",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    {
+      "id": "ראש",
+      "lemme": "ראש",
+      "nikud": "רֹאשׁ",
+      "nature": "nom",
+      "glose": "tête",
+      "ref": "mots/ר/רא/ראש.json"
+    }
+  ]
+}

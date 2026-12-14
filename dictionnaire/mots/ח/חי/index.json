@@ -1,0 +1,15 @@
+{
+  "page": "חי",
+  "lettre": "mots/ח/index.json",
+  "lisible": "mots/ח/חי/page.md",
+  "fiches": [
+    {
+      "id": "חיים",
+      "lemme": "חיים",
+      "nikud": "חַיִּים",
+      "nature": "nom",
+      "glose": "vie",
+      "ref": "mots/ח/חי/חיים.json"
+    }
+  ]
+}

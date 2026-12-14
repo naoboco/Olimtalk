@@ -1,0 +1,15 @@
+{
+  "page": "כי",
+  "lettre": "mots/כ/index.json",
+  "lisible": "mots/כ/כי/page.md",
+  "fiches": [
+    {
+      "id": "כי",
+      "lemme": "כי",
+      "nikud": "כִּי",
+      "nature": "conjonction",
+      "glose": "parce que, car",
+      "ref": "mots/כ/כי/כי.json"
+    }
+  ]
+}

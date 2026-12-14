@@ -1,4 +1,30 @@
 {
+  "קונה": [
+    {
+      "id": "קנה",
+      "type": "present"
+    },
+    {
+      "id": "קנה",
+      "type": "present_feminin"
+    }
+  ],
+  "קורה": [
+    {
+      "id": "קרה",
+      "type": "present"
+    },
+    {
+      "id": "קרה",
+      "type": "present_feminin"
+    }
+  ],
+  "קח": [
+    {
+      "id": "לקח",
+      "type": "imperatif"
+    }
+  ],
   "קטן": [
     {
       "id": "קטן",
@@ -20,6 +46,86 @@
   "קטנים": [
     {
       "id": "קטן",
+      "type": "pluriel"
+    }
+  ],
+  "קל": [
+    {
+      "id": "קל",
+      "type": "lemme"
+    }
+  ],
+  "קלה": [
+    {
+      "id": "קל",
+      "type": "feminin"
+    }
+  ],
+  "קלות": [
+    {
+      "id": "קל",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "קלים": [
+    {
+      "id": "קל",
+      "type": "pluriel"
+    }
+  ],
+  "קנה": [
+    {
+      "id": "קנה",
+      "type": "lemme"
+    },
+    {
+      "id": "קנה",
+      "type": "imperatif"
+    }
+  ],
+  "קניה": [
+    {
+      "id": "קנה",
+      "type": "nom_action"
+    }
+  ],
+  "קנייה": [
+    {
+      "id": "קנה",
+      "type": "nom_action"
+    }
+  ],
+  "קצת": [
+    {
+      "id": "קצת",
+      "type": "lemme"
+    }
+  ],
+  "קרה": [
+    {
+      "id": "קרה",
+      "type": "lemme"
+    }
+  ],
+  "קשה": [
+    {
+      "id": "קשה",
+      "type": "lemme"
+    },
+    {
+      "id": "קשה",
+      "type": "feminin"
+    }
+  ],
+  "קשות": [
+    {
+      "id": "קשה",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "קשים": [
+    {
+      "id": "קשה",
       "type": "pluriel"
     }
   ]

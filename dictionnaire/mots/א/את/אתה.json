@@ -1,0 +1,129 @@
+{
+  "id": "אתה",
+  "lemme": "אתה",
+  "nikud": "אַתָּה",
+  "prononciation": "a-TA",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 2e personne du masculin singulier",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף לנוכח: הגבר או הילד שמדברים אליו.",
+        "fr": "Pronom par lequel on s'adresse à un homme ou à un garçon."
+      },
+      "traductions": {
+        "fr": [
+          "tu (à un homme)",
+          "toi (à un homme)"
+        ],
+        "en": [
+          "you (to a man)"
+        ],
+        "es": [
+          "tú (a un hombre)"
+        ],
+        "ru": [
+          "ты (мужчине)"
+        ],
+        "ar": [
+          "أنتَ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה מדבר עברית?",
+          "fr": "Tu parles hébreu ?"
+        },
+        {
+          "he": "מה אתה עושה היום בערב?",
+          "fr": "Que fais-tu ce soir ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "mot": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    },
+    {
+      "mot": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    {
+      "mot": "אתם",
+      "note": "vous, à plusieurs",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה אתה אומר!",
+      "fr": "sans blague ! (à un homme)",
+      "litteral": "qu'est-ce que tu dis !"
+    },
+    {
+      "he": "אתה בסדר?",
+      "fr": "ça va ? tu vas bien ?"
+    },
+    {
+      "he": "מי אתה בכלל?",
+      "fr": "mais tu es qui, toi ? (ton de défi)"
+    }
+  ],
+  "humour": {
+    "he": "אתה צודק, אבל אני הבוס.",
+    "fr": "Tu as raison, mais c'est moi le patron."
+  },
+  "note": "L'hébreu n'a pas de vouvoiement : on dit אתה à son médecin, à son patron comme à un inconnu. À une femme : את.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/את/אתה.json",
+    "page": "mots/א/את/index.json",
+    "precedent": {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    "suivant": {
+      "mot": "ב",
+      "id": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

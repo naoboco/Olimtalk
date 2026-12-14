@@ -1,0 +1,190 @@
+{
+  "id": "תודה",
+  "lemme": "תודה",
+  "nikud": "תּוֹדָה",
+  "prononciation": "to-DA",
+  "nature": "nom",
+  "racine": "י-ד-ה",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "תודות",
+      "nikud": "תּוֹדוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "תודת",
+      "nikud": "תּוֹדַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 75
+  },
+  "themes": [
+    "politesse"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "nature": "interjection",
+      "definition": {
+        "he": "מילה שאומרים כדי להביע הכרת טובה.",
+        "fr": "Mot que l'on dit pour exprimer sa reconnaissance."
+      },
+      "traductions": {
+        "fr": [
+          "merci"
+        ],
+        "en": [
+          "thank you",
+          "thanks"
+        ],
+        "es": [
+          "gracias"
+        ],
+        "ru": [
+          "спасибо"
+        ],
+        "ar": [
+          "شكرا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תודה על העזרה!",
+          "fr": "Merci pour ton aide !"
+        },
+        {
+          "he": "לא, תודה.",
+          "fr": "Non, merci."
+        },
+        {
+          "he": "תודה רבה, זה מאוד נחמד מצידך.",
+          "fr": "Merci beaucoup, c'est très gentil de ta part."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הכרת טובה; דברים שאומרים כדי להודות למישהו.",
+        "fr": "Reconnaissance ; paroles par lesquelles on remercie."
+      },
+      "traductions": {
+        "fr": [
+          "remerciement",
+          "gratitude"
+        ],
+        "en": [
+          "thanks",
+          "gratitude"
+        ],
+        "es": [
+          "agradecimiento",
+          "gratitud"
+        ],
+        "ru": [
+          "благодарность"
+        ],
+        "ar": [
+          "شكر",
+          "امتنان"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קיבלנו מכתב תודה מהשכנים.",
+          "fr": "Nous avons reçu une lettre de remerciement des voisins."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "בבקשה",
+      "ref": "mots/ב/בב/בבקשה.json"
+    },
+    {
+      "mot": "סליחה",
+      "ref": "mots/ס/סל/סליחה.json"
+    },
+    {
+      "mot": "הודה",
+      "note": "remercier ; avouer",
+      "ref": null
+    },
+    {
+      "mot": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "תודה רבה",
+      "fr": "merci beaucoup"
+    },
+    {
+      "he": "תודה מראש",
+      "fr": "merci d'avance"
+    },
+    {
+      "he": "תודה לאל",
+      "fr": "Dieu merci"
+    },
+    {
+      "he": "הכרת תודה",
+      "fr": "gratitude"
+    },
+    {
+      "he": "אסיר תודה",
+      "fr": "très reconnaissant",
+      "litteral": "prisonnier de gratitude"
+    },
+    {
+      "he": "מכתב תודה",
+      "fr": "lettre de remerciement"
+    }
+  ],
+  "humour": {
+    "he": "תודה שהתקשרתם. שיחתכם חשובה לנו; אנא המתינו עוד ארבעים דקות.",
+    "fr": "Merci de votre appel. Votre appel est important pour nous ; veuillez patienter encore quarante minutes."
+  },
+  "note": "On remercie « sur » quelque chose : תודה על העזרה (préposition על). On répond בבקשה, על לא דבר ou, familièrement, בכיף. Le verbe correspondant est הודה ל : אני מודה לך, je te remercie.",
+  "image": {
+    "sujet": "one person handing a small gift to another who holds a hand on the heart in gratitude",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ת/תו/תודה.json",
+    "page": "mots/ת/תו/index.json",
+    "precedent": {
+      "mot": "שעה",
+      "id": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    "suivant": {
+      "mot": "תור",
+      "id": "תור",
+      "ref": "mots/ת/תו/תור.json"
+    },
+    "racine": "racines/י-ד-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

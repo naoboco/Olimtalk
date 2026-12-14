@@ -1,0 +1,28 @@
+{
+  "lettre": "ז",
+  "nom": "zayin",
+  "fiches": 3,
+  "pages": [
+    {
+      "page": "זה",
+      "fiches": 1,
+      "premier": "זה",
+      "dernier": "זה",
+      "ref": "mots/ז/זה/index.json"
+    },
+    {
+      "page": "זכ",
+      "fiches": 1,
+      "premier": "זכר",
+      "dernier": "זכר",
+      "ref": "mots/ז/זכ/index.json"
+    },
+    {
+      "page": "זמ",
+      "fiches": 1,
+      "premier": "זמן",
+      "dernier": "זמן",
+      "ref": "mots/ז/זמ/index.json"
+    }
+  ]
+}

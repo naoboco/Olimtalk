@@ -4,6 +4,14 @@
   "lisible": "mots/א/אב/page.md",
   "fiches": [
     {
+      "id": "אבא",
+      "lemme": "אבא",
+      "nikud": "אַבָּא",
+      "nature": "nom",
+      "glose": "papa, père",
+      "ref": "mots/א/אב/אבא.json"
+    },
+    {
       "id": "אבל",
       "lemme": "אבל",
       "nikud": "אֲבָל",

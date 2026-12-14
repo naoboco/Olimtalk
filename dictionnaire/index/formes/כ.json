@@ -1,0 +1,90 @@
+{
+  "כול": [
+    {
+      "id": "כל",
+      "type": "variante"
+    }
+  ],
+  "כולו": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כולם": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כולנו": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כי": [
+    {
+      "id": "כי",
+      "type": "lemme"
+    }
+  ],
+  "כל": [
+    {
+      "id": "כל",
+      "type": "lemme"
+    },
+    {
+      "id": "כל",
+      "type": "variante"
+    }
+  ],
+  "כלו": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כלם": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כלנו": [
+    {
+      "id": "כל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כמה": [
+    {
+      "id": "כמה",
+      "type": "lemme"
+    }
+  ],
+  "כן": [
+    {
+      "id": "כן",
+      "type": "lemme"
+    }
+  ],
+  "כסף": [
+    {
+      "id": "כסף",
+      "type": "lemme"
+    }
+  ],
+  "כספי": [
+    {
+      "id": "כסף",
+      "type": "avec_suffixe"
+    }
+  ],
+  "כספים": [
+    {
+      "id": "כסף",
+      "type": "pluriel"
+    }
+  ]
+}

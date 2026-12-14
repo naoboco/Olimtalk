@@ -1,0 +1,125 @@
+{
+  "id": "אנחנו",
+  "lemme": "אנחנו",
+  "nikud": "אֲנַחְנוּ",
+  "prononciation": "a-NAKH-nu",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 1re personne du pluriel",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin_et_feminin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף למדברים: המדבר ואחרים איתו.",
+        "fr": "Pronom qui désigne la personne qui parle et ceux qui sont avec elle."
+      },
+      "traductions": {
+        "fr": [
+          "nous"
+        ],
+        "en": [
+          "we"
+        ],
+        "es": [
+          "nosotros"
+        ],
+        "ru": [
+          "мы"
+        ],
+        "ar": [
+          "نحن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו גרים בנתניה.",
+          "fr": "Nous habitons à Netanya."
+        },
+        {
+          "he": "אנחנו לא מבינים את המכתב.",
+          "fr": "Nous ne comprenons pas la lettre."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אנו",
+      "note": "soutenu, surtout à l'écrit",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    },
+    {
+      "mot": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    {
+      "mot": "אתם",
+      "note": "vous, à plusieurs",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "גם אנחנו",
+      "fr": "nous aussi"
+    },
+    {
+      "he": "אנחנו על המפה",
+      "fr": "nous existons, on compte avec nous (mot du basketteur Tal Brody en 1977, passé en proverbe)",
+      "litteral": "nous sommes sur la carte"
+    }
+  ],
+  "humour": {
+    "he": "'אנחנו נחזור אליך': בתרגום חופשי, אל תחכה ליד הטלפון.",
+    "fr": "« Nous vous rappellerons » : en traduction libre, n'attendez pas près du téléphone."
+  },
+  "note": "Au présent, le verbe se met au pluriel : אנחנו גרים (des hommes ou un groupe mixte), אנחנו גרות (des femmes).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אנ/אנחנו.json",
+    "page": "mots/א/אנ/index.json",
+    "precedent": {
+      "mot": "אמת",
+      "id": "אמת",
+      "ref": "mots/א/אמ/אמת.json"
+    },
+    "suivant": {
+      "mot": "אני",
+      "id": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

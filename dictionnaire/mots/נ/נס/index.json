@@ -1,0 +1,15 @@
+{
+  "page": "נס",
+  "lettre": "mots/נ/index.json",
+  "lisible": "mots/נ/נס/page.md",
+  "fiches": [
+    {
+      "id": "נסע",
+      "lemme": "נסע",
+      "nikud": "נָסַע",
+      "nature": "verbe",
+      "glose": "aller (en véhicule), voyager, rouler",
+      "ref": "mots/נ/נס/נסע.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "page": "מה",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מה/page.md",
+  "fiches": [
+    {
+      "id": "מה",
+      "lemme": "מה",
+      "nikud": "מָה",
+      "nature": "pronom",
+      "glose": "quoi, que, qu'est-ce que",
+      "ref": "mots/מ/מה/מה.json"
+    }
+  ]
+}

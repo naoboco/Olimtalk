@@ -1,0 +1,15 @@
+{
+  "page": "המ",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/המ/page.md",
+  "fiches": [
+    {
+      "id": "הם",
+      "lemme": "הם",
+      "nikud": "הֵם",
+      "nature": "pronom",
+      "glose": "ils, eux",
+      "ref": "mots/ה/המ/הם.json"
+    }
+  ]
+}

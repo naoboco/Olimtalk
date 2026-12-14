@@ -1,0 +1,15 @@
+{
+  "page": "טל",
+  "lettre": "mots/ט/index.json",
+  "lisible": "mots/ט/טל/page.md",
+  "fiches": [
+    {
+      "id": "טלפון",
+      "lemme": "טלפון",
+      "nikud": "טֵלֵפוֹן",
+      "nature": "nom",
+      "glose": "téléphone",
+      "ref": "mots/ט/טל/טלפון.json"
+    }
+  ]
+}

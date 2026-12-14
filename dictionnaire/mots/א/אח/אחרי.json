@@ -1,0 +1,228 @@
+{
+  "id": "אחרי",
+  "lemme": "אחרי",
+  "nikud": "אַחֲרֵי",
+  "prononciation": "a-kha-REI",
+  "nature": "preposition",
+  "racine": "א-ח-ר",
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "אחריי",
+      "nikud": "אַחֲרַי",
+      "note": "après moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אחריך",
+      "nikud": "אַחֲרֶיךָ",
+      "note": "après toi (à un homme) ; à une femme : אַחֲרַיִךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אחריו",
+      "nikud": "אַחֲרָיו",
+      "note": "après lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אחריה",
+      "nikud": "אַחֲרֶיהָ",
+      "note": "après elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אחרינו",
+      "nikud": "אַחֲרֵינוּ",
+      "note": "après nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אחריהם",
+      "nikud": "אַחֲרֵיהֶם",
+      "note": "après eux"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 143
+  },
+  "themes": [
+    "grammaire",
+    "temps",
+    "lieux"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "בזמן מאוחר יותר ממשהו.",
+        "fr": "Plus tard que ; à la suite de (dans le temps)."
+      },
+      "traductions": {
+        "fr": [
+          "après"
+        ],
+        "en": [
+          "after"
+        ],
+        "es": [
+          "después de"
+        ],
+        "ru": [
+          "после"
+        ],
+        "ar": [
+          "بعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ניפגש אחרי העבודה.",
+          "fr": "On se retrouve après le travail."
+        },
+        {
+          "he": "אחרי החגים נתחיל.",
+          "fr": "Nous commencerons après les fêtes."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מאחור; בעקבות מישהו או משהו.",
+        "fr": "Derrière ; à la suite de quelqu'un ou de quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "derrière",
+          "à la suite de"
+        ],
+        "en": [
+          "behind",
+          "after"
+        ],
+        "es": [
+          "detrás de",
+          "tras"
+        ],
+        "ru": [
+          "за",
+          "вслед за"
+        ],
+        "ar": [
+          "خلف",
+          "وراء"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "לך אחריי, אני מכיר את הדרך.",
+          "fr": "Suis-moi, je connais le chemin."
+        },
+        {
+          "he": "אתה אחריי בתור.",
+          "fr": "Tu es après moi dans la file."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "לאחר",
+      "note": "plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "מאחורי",
+      "note": "derrière, pour le lieu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "לפני",
+      "note": "avant ; devant",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אחר",
+      "ref": "mots/א/אח/אחר.json"
+    },
+    {
+      "mot": "אחר כך",
+      "note": "ensuite",
+      "ref": null
+    },
+    {
+      "mot": "אחרון",
+      "note": "dernier",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אחרי ש",
+      "fr": "après que (suivi d'un verbe conjugué)"
+    },
+    {
+      "he": "אחרי הצוהריים",
+      "fr": "l'après-midi"
+    },
+    {
+      "he": "אחרי הכול",
+      "fr": "après tout"
+    },
+    {
+      "he": "אחרי החגים",
+      "fr": "après les fêtes ; façon israélienne de dire « plus tard, on verra »"
+    },
+    {
+      "he": "אחריך",
+      "fr": "après vous (politesse)"
+    }
+  ],
+  "humour": {
+    "he": "אחרי החגים: התאריך הרשמי של כל מה שלא ייעשה.",
+    "fr": "« Après les fêtes » : la date officielle de tout ce qui ne se fera pas."
+  },
+  "note": "Devant un verbe conjugué, il faut ש : אחרי שאכלנו, « après que nous avons mangé ». Avec les pronoms : אחריי, אחריך, אחריו.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אח/אחרי.json",
+    "page": "mots/א/אח/index.json",
+    "precedent": {
+      "mot": "אחר",
+      "id": "אחר",
+      "ref": "mots/א/אח/אחר.json"
+    },
+    "suivant": {
+      "mot": "איך",
+      "id": "איך",
+      "ref": "mots/א/אי/איך.json"
+    },
+    "racine": "racines/א-ח-ר.json",
+    "famille": [
+      {
+        "mot": "אחר",
+        "nikud": "אַחֵר",
+        "nature": "adjectif",
+        "fr": "autre, différent",
+        "ref": "mots/א/אח/אחר.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

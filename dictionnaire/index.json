@@ -2,7 +2,11 @@
   "titre": "Dictionnaire hébreu d'OlimTalk",
   "mode_d_emploi": "LISEZMOI.md",
   "guide_de_redaction": "GUIDE-REDACTION.md",
-  "schema": "schema/mot.schema.json",
+  "schemas": {
+    "fiche": "schema/mot.schema.json",
+    "racine": "schema/racine.schema.json",
+    "regle": "schema/regle.schema.json"
+  },
   "langues": [
     "he",
     "fr",
@@ -11,63 +15,172 @@
     "ru",
     "ar"
   ],
-  "fiches": 12,
-  "racines": 6,
+  "fiches": 136,
+  "racines": 77,
+  "regles_de_grammaire": 1,
   "lettres": [
     {
       "lettre": "א",
       "nom": "alef",
-      "fiches": 5,
-      "pages": 3,
+      "fiches": 27,
+      "pages": 11,
       "ref": "mots/א/index.json"
     },
     {
       "lettre": "ב",
       "nom": "bet",
-      "fiches": 2,
-      "pages": 2,
+      "fiches": 8,
+      "pages": 8,
       "ref": "mots/ב/index.json"
     },
     {
       "lettre": "ג",
       "nom": "guimel",
-      "fiches": 1,
-      "pages": 1,
+      "fiches": 2,
+      "pages": 2,
       "ref": "mots/ג/index.json"
     },
     {
       "lettre": "ד",
       "nom": "dalet",
-      "fiches": 1,
-      "pages": 1,
+      "fiches": 3,
+      "pages": 3,
       "ref": "mots/ד/index.json"
+    },
+    {
+      "lettre": "ה",
+      "nom": "hé",
+      "fiches": 9,
+      "pages": 7,
+      "ref": "mots/ה/index.json"
+    },
+    {
+      "lettre": "ו",
+      "nom": "vav",
+      "fiches": 2,
+      "pages": 2,
+      "ref": "mots/ו/index.json"
+    },
+    {
+      "lettre": "ז",
+      "nom": "zayin",
+      "fiches": 3,
+      "pages": 3,
+      "ref": "mots/ז/index.json"
+    },
+    {
+      "lettre": "ח",
+      "nom": "het",
+      "fiches": 4,
+      "pages": 4,
+      "ref": "mots/ח/index.json"
+    },
+    {
+      "lettre": "ט",
+      "nom": "tet",
+      "fiches": 3,
+      "pages": 3,
+      "ref": "mots/ט/index.json"
+    },
+    {
+      "lettre": "י",
+      "nom": "yod",
+      "fiches": 7,
+      "pages": 6,
+      "ref": "mots/י/index.json"
+    },
+    {
+      "lettre": "כ",
+      "nom": "kaf",
+      "fiches": 5,
+      "pages": 5,
+      "ref": "mots/כ/index.json"
     },
     {
       "lettre": "ל",
       "nom": "lamed",
-      "fiches": 1,
-      "pages": 1,
+      "fiches": 7,
+      "pages": 6,
       "ref": "mots/ל/index.json"
+    },
+    {
+      "lettre": "מ",
+      "nom": "mem",
+      "fiches": 9,
+      "pages": 7,
+      "ref": "mots/מ/index.json"
+    },
+    {
+      "lettre": "נ",
+      "nom": "noun",
+      "fiches": 3,
+      "pages": 3,
+      "ref": "mots/נ/index.json"
+    },
+    {
+      "lettre": "ס",
+      "nom": "samekh",
+      "fiches": 3,
+      "pages": 3,
+      "ref": "mots/ס/index.json"
+    },
+    {
+      "lettre": "ע",
+      "nom": "ayin",
+      "fiches": 9,
+      "pages": 8,
+      "ref": "mots/ע/index.json"
+    },
+    {
+      "lettre": "פ",
+      "nom": "pé",
+      "fiches": 4,
+      "pages": 3,
+      "ref": "mots/פ/index.json"
+    },
+    {
+      "lettre": "צ",
+      "nom": "tsadi",
+      "fiches": 2,
+      "pages": 2,
+      "ref": "mots/צ/index.json"
     },
     {
       "lettre": "ק",
       "nom": "qof",
-      "fiches": 1,
-      "pages": 1,
+      "fiches": 6,
+      "pages": 6,
       "ref": "mots/ק/index.json"
+    },
+    {
+      "lettre": "ר",
+      "nom": "resh",
+      "fiches": 6,
+      "pages": 5,
+      "ref": "mots/ר/index.json"
     },
     {
       "lettre": "ש",
       "nom": "shin",
-      "fiches": 1,
-      "pages": 1,
+      "fiches": 9,
+      "pages": 6,
       "ref": "mots/ש/index.json"
+    },
+    {
+      "lettre": "ת",
+      "nom": "tav",
+      "fiches": 5,
+      "pages": 4,
+      "ref": "mots/ת/index.json"
     }
   ],
   "index": {
     "formes": "index/formes/<première lettre>.json",
     "traductions": "index/traductions/<fr|en|es|ru|ar>/<initiale>.json",
     "racines": "racines/index.json",
+    "grammaire": "grammaire/index.json",
+    "histoire": "index/histoire.json",
+    "binyanim": "index/binyanim.json",
     "natures": "index/natures.json",
     "themes": "index/themes.json",
     "niveaux": "index/niveaux.json",

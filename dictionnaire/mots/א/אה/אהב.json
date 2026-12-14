@@ -44,6 +44,139 @@
       "nikud": "אַהֲבָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לאהוב",
+      "nikud": "לֶאֱהֹב"
+    },
+    "present": {
+      "ms": {
+        "he": "אוהב",
+        "nikud": "אוֹהֵב"
+      },
+      "fs": {
+        "he": "אוהבת",
+        "nikud": "אוֹהֶבֶת"
+      },
+      "mp": {
+        "he": "אוהבים",
+        "nikud": "אוֹהֲבִים"
+      },
+      "fp": {
+        "he": "אוהבות",
+        "nikud": "אוֹהֲבוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "אהבתי",
+        "nikud": "אָהַבְתִּי"
+      },
+      "2ms": {
+        "he": "אהבת",
+        "nikud": "אָהַבְתָּ"
+      },
+      "2fs": {
+        "he": "אהבת",
+        "nikud": "אָהַבְתְּ"
+      },
+      "3ms": {
+        "he": "אהב",
+        "nikud": "אָהַב"
+      },
+      "3fs": {
+        "he": "אהבה",
+        "nikud": "אָהֲבָה"
+      },
+      "1p": {
+        "he": "אהבנו",
+        "nikud": "אָהַבְנוּ"
+      },
+      "2mp": {
+        "he": "אהבתם",
+        "nikud": "אֲהַבְתֶּם"
+      },
+      "2fp": {
+        "he": "אהבתן",
+        "nikud": "אֲהַבְתֶּן"
+      },
+      "3p": {
+        "he": "אהבו",
+        "nikud": "אָהֲבוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אוהב",
+        "nikud": "אֹהַב"
+      },
+      "2ms": {
+        "he": "תאהב",
+        "nikud": "תֹּאהַב"
+      },
+      "2fs": {
+        "he": "תאהבי",
+        "nikud": "תֹּאהֲבִי"
+      },
+      "3ms": {
+        "he": "יאהב",
+        "nikud": "יֹאהַב"
+      },
+      "3fs": {
+        "he": "תאהב",
+        "nikud": "תֹּאהַב"
+      },
+      "1p": {
+        "he": "נאהב",
+        "nikud": "נֹאהַב"
+      },
+      "2p": {
+        "he": "תאהבו",
+        "nikud": "תֹּאהֲבוּ"
+      },
+      "3p": {
+        "he": "יאהבו",
+        "nikud": "יֹאהֲבוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "אהוב",
+        "nikud": "אֱהֹב"
+      },
+      "fs": {
+        "he": "אהבי",
+        "nikud": "אֶהֱבִי"
+      },
+      "p": {
+        "he": "אהבו",
+        "nikud": "אֶהֱבוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "תמיד אהבתי את הים.",
+        "fr": "J'ai toujours aimé la mer."
+      },
+      {
+        "temps": "present",
+        "he": "הם אוהבים לבשל יחד.",
+        "fr": "Ils aiment cuisiner ensemble."
+      },
+      {
+        "temps": "futur",
+        "he": "אתם תאהבו את השכונה הזאת.",
+        "fr": "Vous allez aimer ce quartier."
+      },
+      {
+        "temps": "infinitif",
+        "he": "קל לאהוב את תל אביב בקיץ.",
+        "fr": "Il est facile d'aimer Tel-Aviv en été."
+      }
+    ],
+    "note": "Racine en א : au futur, le א ne se prononce plus (yo-HAV) et, à la première personne, les deux א n'en font qu'un : אֹהַב, écrit אוהב comme le présent."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -128,6 +261,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1978,
+      "repere": "Victoire d'Izhar Cohen à l'Eurovision",
+      "he": "ב-1978 זכה יזהר כהן באירוויזיון עם \"אבניבי\", שיר שכל המדינה אהבה.",
+      "fr": "En 1978, Izhar Cohen remporte l'Eurovision avec « A-Ba-Ni-Bi », une chanson que tout le pays a aimée."
+    }
+  ],
   "synonymes": [
     {
       "mot": "חיבב",
@@ -187,13 +328,65 @@
     "racine": "racines/א-ה-ב.json",
     "famille": [
       {
+        "mot": "נאהב",
+        "nikud": "נֶאֱהַב",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être aimé",
+        "ref": null
+      },
+      {
+        "mot": "התאהב",
+        "nikud": "הִתְאַהֵב",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "tomber amoureux",
+        "ref": null
+      },
+      {
         "mot": "אהבה",
-        "id": "אהבה",
+        "nikud": "אַהֲבָה",
         "nature": "nom",
+        "fr": "amour",
         "ref": "mots/א/אה/אהבה.json"
+      },
+      {
+        "mot": "אהוב",
+        "nikud": "אָהוּב",
+        "nature": "adjectif",
+        "fr": "aimé, bien-aimé",
+        "ref": null
+      },
+      {
+        "mot": "מאוהב",
+        "nikud": "מְאֹהָב",
+        "nature": "adjectif",
+        "fr": "amoureux",
+        "ref": null
+      },
+      {
+        "mot": "מאהב",
+        "nikud": "מְאַהֵב",
+        "nature": "nom",
+        "fr": "amant",
+        "ref": null
+      },
+      {
+        "mot": "אוהב",
+        "nikud": "אוֹהֵב",
+        "nature": "nom",
+        "fr": "ami, celui qui aime ; amateur (de)",
+        "ref": null
       }
     ],
-    "homographes": []
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

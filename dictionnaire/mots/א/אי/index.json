@@ -1,0 +1,55 @@
+{
+  "page": "אי",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אי/page.md",
+  "fiches": [
+    {
+      "id": "איך",
+      "lemme": "איך",
+      "nikud": "אֵיךְ",
+      "nature": "adverbe",
+      "glose": "comment",
+      "ref": "mots/א/אי/איך.json"
+    },
+    {
+      "id": "אימא",
+      "lemme": "אימא",
+      "nikud": "אִמָּא",
+      "nature": "nom",
+      "glose": "maman, mère",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "id": "אין",
+      "lemme": "אין",
+      "nikud": "אֵין",
+      "nature": "particule",
+      "glose": "il n'y a pas",
+      "ref": "mots/א/אי/אין.json"
+    },
+    {
+      "id": "איפה",
+      "lemme": "איפה",
+      "nikud": "אֵיפֹה",
+      "nature": "adverbe",
+      "glose": "où",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    {
+      "id": "איש",
+      "lemme": "איש",
+      "nikud": "אִישׁ",
+      "nature": "nom",
+      "glose": "homme",
+      "ref": "mots/א/אי/איש.json"
+    },
+    {
+      "id": "אישה",
+      "lemme": "אישה",
+      "nikud": "אִשָּׁה",
+      "nature": "nom",
+      "glose": "femme",
+      "ref": "mots/א/אי/אישה.json"
+    }
+  ]
+}

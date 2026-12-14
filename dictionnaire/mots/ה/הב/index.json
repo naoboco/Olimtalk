@@ -1,0 +1,15 @@
+{
+  "page": "הב",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/הב/page.md",
+  "fiches": [
+    {
+      "id": "הבין",
+      "lemme": "הבין",
+      "nikud": "הֵבִין",
+      "nature": "verbe",
+      "glose": "comprendre",
+      "ref": "mots/ה/הב/הבין.json"
+    }
+  ]
+}

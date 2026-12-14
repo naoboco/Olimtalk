@@ -1,0 +1,15 @@
+{
+  "page": "עכ",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עכ/page.md",
+  "fiches": [
+    {
+      "id": "עכשיו",
+      "lemme": "עכשיו",
+      "nikud": "עַכְשָׁו",
+      "nature": "adverbe",
+      "glose": "maintenant, à présent",
+      "ref": "mots/ע/עכ/עכשיו.json"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "בן",
+  "lemme": "בן",
+  "nikud": "בֵּן",
+  "prononciation": "BEN",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "בנים",
+      "nikud": "בָּנִים"
+    },
+    {
+      "type": "etat_construit",
+      "he": "בן",
+      "nikud": "בֶּן"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "בני",
+      "nikud": "בְּנֵי"
+    },
+    {
+      "type": "feminin",
+      "he": "בת",
+      "nikud": "בַּת",
+      "note": "fille"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 81
+  },
+  "themes": [
+    "famille",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "ילד זכר ביחס להוריו.",
+        "fr": "Enfant de sexe masculin, par rapport à ses parents."
+      },
+      "traductions": {
+        "fr": [
+          "fils"
+        ],
+        "en": [
+          "son"
+        ],
+        "es": [
+          "hijo"
+        ],
+        "ru": [
+          "сын"
+        ],
+        "ar": [
+          "ابن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הבן שלי בצבא.",
+          "fr": "Mon fils est à l'armée."
+        },
+        {
+          "he": "יש להם שני בנים ובת.",
+          "fr": "Ils ont deux fils et une fille."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "ילד או נער ממין זכר.",
+        "fr": "Enfant ou adolescent de sexe masculin."
+      },
+      "traductions": {
+        "fr": [
+          "garçon"
+        ],
+        "en": [
+          "boy"
+        ],
+        "es": [
+          "niño",
+          "chico"
+        ],
+        "ru": [
+          "мальчик"
+        ],
+        "ar": [
+          "ولد",
+          "صبي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הבנים משחקים כדורגל בחצר.",
+          "fr": "Les garçons jouent au football dans la cour."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לפני מספר: שגילו כך וכך.",
+        "fr": "Devant un nombre : âgé de."
+      },
+      "traductions": {
+        "fr": [
+          "âgé de"
+        ],
+        "en": [
+          "aged",
+          "years old"
+        ],
+        "es": [
+          "de (tantos) años"
+        ],
+        "ru": [
+          "в возрасте",
+          "(стольких) лет"
+        ],
+        "ar": [
+          "عمره",
+          "بعمر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא בן שלושים.",
+          "fr": "Il a trente ans."
+        },
+        {
+          "he": "בן כמה אתה?",
+          "fr": "Quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מי ששייך לקבוצה, למקום או לסוג (בצירופים).",
+        "fr": "Qui appartient à un groupe, à un lieu ou à une catégorie (dans les mots composés)."
+      },
+      "traductions": {
+        "fr": [
+          "membre (de)",
+          "natif (de)"
+        ],
+        "en": [
+          "member (of)",
+          "native (of)"
+        ],
+        "es": [
+          "miembro (de)",
+          "natural (de)"
+        ],
+        "ru": [
+          "член",
+          "уроженец"
+        ],
+        "ar": [
+          "ابن",
+          "من أهل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא בן קיבוץ.",
+          "fr": "Il a grandi au kibboutz."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ילד",
+      "note": "enfant, garçon",
+      "ref": "mots/י/יל/ילד.json"
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "בת",
+      "note": "fille",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אבא",
+      "ref": "mots/א/אב/אבא.json"
+    },
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "אח",
+      "note": "frère",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בן אדם",
+      "fr": "être humain ; quelqu'un",
+      "litteral": "fils d'Adam"
+    },
+    {
+      "he": "בן זוג",
+      "fr": "conjoint, compagnon"
+    },
+    {
+      "he": "בן דוד",
+      "fr": "cousin",
+      "litteral": "fils de l'oncle"
+    },
+    {
+      "he": "בן כמה אתה?",
+      "fr": "quel âge as-tu ? (à un homme)"
+    },
+    {
+      "he": "בן יחיד",
+      "fr": "fils unique"
+    },
+    {
+      "he": "בני ישראל",
+      "fr": "les enfants d'Israël"
+    },
+    {
+      "he": "בן בית",
+      "fr": "un familier de la maison",
+      "litteral": "fils de la maison"
+    },
+    {
+      "he": "בן לילה",
+      "fr": "du jour au lendemain",
+      "litteral": "fils d'une nuit"
+    }
+  ],
+  "humour": {
+    "he": "בן שלוש רוצה להיות גדול; בן ארבעים רוצה לישון בצוהריים.",
+    "fr": "À trois ans, on veut être grand ; à quarante, on veut faire la sieste."
+  },
+  "note": "Pour dire l'âge, pas de verbe « avoir » : הוא בן עשר (il a dix ans), היא בת עשר (elle a dix ans). À l'état construit : בֶּן (ben) au singulier, בְּנֵי (bnei) au pluriel.",
+  "image": {
+    "sujet": "a father and his young son standing side by side, the boy in bright color and the father faded",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בנ/בן.json",
+    "page": "mots/ב/בנ/index.json",
+    "precedent": {
+      "mot": "בית",
+      "id": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    "suivant": {
+      "mot": "בסדר",
+      "id": "בסדר",
+      "ref": "mots/ב/בס/בסדר.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

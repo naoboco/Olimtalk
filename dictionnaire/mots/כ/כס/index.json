@@ -1,0 +1,15 @@
+{
+  "page": "כס",
+  "lettre": "mots/כ/index.json",
+  "lisible": "mots/כ/כס/page.md",
+  "fiches": [
+    {
+      "id": "כסף",
+      "lemme": "כסף",
+      "nikud": "כֶּסֶף",
+      "nature": "nom",
+      "glose": "argent",
+      "ref": "mots/כ/כס/כסף.json"
+    }
+  ]
+}

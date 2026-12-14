@@ -1,0 +1,15 @@
+{
+  "page": "עב",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עב/page.md",
+  "fiches": [
+    {
+      "id": "עבודה",
+      "lemme": "עבודה",
+      "nikud": "עֲבוֹדָה",
+      "nature": "nom",
+      "glose": "travail",
+      "ref": "mots/ע/עב/עבודה.json"
+    }
+  ]
+}

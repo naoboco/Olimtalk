@@ -1,0 +1,201 @@
+{
+  "id": "בעיה",
+  "lemme": "בעיה",
+  "nikud": "בְּעָיָה",
+  "prononciation": "be-a-YA",
+  "nature": "nom",
+  "racine": "ב-ע-ה",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "בעיות",
+      "nikud": "בְּעָיוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "בעיית",
+      "nikud": "בְּעָיַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 147
+  },
+  "themes": [
+    "pensee",
+    "societe"
+  ],
+  "sens": [
+    {
+      "definition": {
+        "he": "מצב קשה שצריך למצוא לו פתרון; קושי.",
+        "fr": "Situation difficile à laquelle il faut trouver une solution ; difficulté."
+      },
+      "traductions": {
+        "fr": [
+          "problème",
+          "difficulté"
+        ],
+        "en": [
+          "problem",
+          "trouble"
+        ],
+        "es": [
+          "problema"
+        ],
+        "ru": [
+          "проблема"
+        ],
+        "ar": [
+          "مشكلة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי בעיה עם המחשב.",
+          "fr": "J'ai un problème avec l'ordinateur."
+        },
+        {
+          "he": "אין בעיה, אני אעזור לך.",
+          "fr": "Pas de problème, je vais t'aider."
+        },
+        {
+          "he": "זאת לא בעיה שלי.",
+          "fr": "Ce n'est pas mon problème."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שאלה או תרגיל שצריך לפתור.",
+        "fr": "Question ou exercice à résoudre."
+      },
+      "traductions": {
+        "fr": [
+          "problème (exercice)"
+        ],
+        "en": [
+          "problem (exercise)"
+        ],
+        "es": [
+          "problema (ejercicio)"
+        ],
+        "ru": [
+          "задача"
+        ],
+        "ar": [
+          "مسألة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "התלמידים פתרו בעיה בחשבון.",
+          "fr": "Les élèves ont résolu un problème d'arithmétique."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "קושי",
+      "note": "difficulté",
+      "ref": null
+    },
+    {
+      "mot": "צרה",
+      "note": "ennui, malheur",
+      "ref": null
+    },
+    {
+      "mot": "תקלה",
+      "note": "panne, incident",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "פתרון",
+      "note": "solution",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "תשובה",
+      "ref": "mots/ת/תש/תשובה.json"
+    },
+    {
+      "mot": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    {
+      "mot": "שאלה",
+      "note": "question",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אין בעיה",
+      "fr": "pas de problème"
+    },
+    {
+      "he": "מה הבעיה?",
+      "fr": "quel est le problème ? où est le problème ?"
+    },
+    {
+      "he": "בעיה שלך",
+      "fr": "c'est ton problème"
+    },
+    {
+      "he": "לעשות בעיות",
+      "fr": "faire des histoires, créer des problèmes"
+    },
+    {
+      "he": "לפתור בעיה",
+      "fr": "résoudre un problème"
+    },
+    {
+      "he": "בלי בעיות",
+      "fr": "sans problème"
+    }
+  ],
+  "humour": {
+    "he": "לכל בעיה יש פתרון; לכל פתרון יש בעיה חדשה.",
+    "fr": "À tout problème sa solution ; à toute solution son nouveau problème."
+  },
+  "note": "Trois syllabes : be-a-YA. Le ע ne s'entend presque pas, mais il sépare bien les deux voyelles.",
+  "image": {
+    "sujet": "a person scratching their head in front of a tangled knot of string",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בע/בעיה.json",
+    "page": "mots/ב/בע/index.json",
+    "precedent": {
+      "mot": "בסדר",
+      "id": "בסדר",
+      "ref": "mots/ב/בס/בסדר.json"
+    },
+    "suivant": {
+      "mot": "גדול",
+      "id": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    "racine": "racines/ב-ע-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

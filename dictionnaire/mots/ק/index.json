@@ -1,7 +1,7 @@
 {
   "lettre": "ק",
   "nom": "qof",
-  "fiches": 1,
+  "fiches": 6,
   "pages": [
     {
       "page": "קט",
@@ -9,6 +9,41 @@
       "premier": "קטן",
       "dernier": "קטן",
       "ref": "mots/ק/קט/index.json"
+    },
+    {
+      "page": "קל",
+      "fiches": 1,
+      "premier": "קל",
+      "dernier": "קל",
+      "ref": "mots/ק/קל/index.json"
+    },
+    {
+      "page": "קנ",
+      "fiches": 1,
+      "premier": "קנה",
+      "dernier": "קנה",
+      "ref": "mots/ק/קנ/index.json"
+    },
+    {
+      "page": "קצ",
+      "fiches": 1,
+      "premier": "קצת",
+      "dernier": "קצת",
+      "ref": "mots/ק/קצ/index.json"
+    },
+    {
+      "page": "קר",
+      "fiches": 1,
+      "premier": "קרה",
+      "dernier": "קרה",
+      "ref": "mots/ק/קר/index.json"
+    },
+    {
+      "page": "קש",
+      "fiches": 1,
+      "premier": "קשה",
+      "dernier": "קשה",
+      "ref": "mots/ק/קש/index.json"
     }
   ]
 }

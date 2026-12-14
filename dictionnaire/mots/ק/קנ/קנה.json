@@ -1,0 +1,259 @@
+{
+  "id": "קנה",
+  "lemme": "קנה",
+  "nikud": "קָנָה",
+  "prononciation": "ka-NA",
+  "nature": "verbe",
+  "racine": "ק-נ-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לקנות",
+      "nikud": "לִקְנוֹת"
+    },
+    {
+      "type": "present",
+      "he": "קונה",
+      "nikud": "קוֹנֶה"
+    },
+    {
+      "type": "present_feminin",
+      "he": "קונה",
+      "nikud": "קוֹנָה"
+    },
+    {
+      "type": "futur",
+      "he": "יקנה",
+      "nikud": "יִקְנֶה"
+    },
+    {
+      "type": "imperatif",
+      "he": "קנה",
+      "nikud": "קְנֵה"
+    },
+    {
+      "type": "nom_action",
+      "he": "קנייה",
+      "nikud": "קְנִיָּה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 327
+  },
+  "themes": [
+    "argent",
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "קיבל דבר תמורת כסף.",
+        "fr": "Obtenir quelque chose contre de l'argent."
+      },
+      "traductions": {
+        "fr": [
+          "acheter"
+        ],
+        "en": [
+          "to buy",
+          "to purchase"
+        ],
+        "es": [
+          "comprar"
+        ],
+        "ru": [
+          "покупать",
+          "купить"
+        ],
+        "ar": [
+          "اشترى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קניתי לחם וחלב בסופר.",
+          "fr": "J'ai acheté du pain et du lait au supermarché."
+        },
+        {
+          "he": "איפה קונים כרטיס לאוטובוס?",
+          "fr": "Où achète-t-on un ticket de bus ?"
+        },
+        {
+          "he": "הם רוצים לקנות דירה.",
+          "fr": "Ils veulent acheter un appartement."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "השיג לעצמו (ידע, שם טוב).",
+        "fr": "Acquérir (un savoir, une réputation)."
+      },
+      "traductions": {
+        "fr": [
+          "acquérir",
+          "gagner"
+        ],
+        "en": [
+          "to acquire",
+          "to gain"
+        ],
+        "es": [
+          "adquirir"
+        ],
+        "ru": [
+          "приобретать"
+        ],
+        "ar": [
+          "اكتسب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "במשך השנים היא קנתה לה שם של מורה מצוינת.",
+          "fr": "Au fil des années, elle s'est fait une réputation d'excellente enseignante."
+        }
+      ]
+    },
+    {
+      "registre": "argot",
+      "definition": {
+        "he": "האמין למה שסיפרו לו.",
+        "fr": "Croire ce qu'on vous raconte, gober."
+      },
+      "traductions": {
+        "fr": [
+          "gober",
+          "croire"
+        ],
+        "en": [
+          "to buy (believe)",
+          "to fall for"
+        ],
+        "es": [
+          "tragarse",
+          "creerse"
+        ],
+        "ru": [
+          "купиться",
+          "поверить"
+        ],
+        "ar": [
+          "صدق"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא קונה את הסיפור הזה.",
+          "fr": "Je ne gobe pas cette histoire."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "רכש",
+      "note": "acquérir, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מכר",
+      "note": "vendre",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "כסף",
+      "ref": "mots/כ/כס/כסף.json"
+    },
+    {
+      "mot": "שילם",
+      "note": "payer",
+      "ref": null
+    },
+    {
+      "mot": "חנות",
+      "note": "magasin",
+      "ref": null
+    },
+    {
+      "mot": "קניון",
+      "note": "centre commercial",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לעשות קניות",
+      "fr": "faire les courses"
+    },
+    {
+      "he": "קנה לו שם",
+      "fr": "se faire un nom"
+    },
+    {
+      "he": "קנה את עולמו",
+      "fr": "s'assurer la gloire ou le salut par un acte (soutenu)",
+      "litteral": "il a acquis son monde"
+    },
+    {
+      "he": "לא קונה את זה",
+      "fr": "je n'y crois pas (argot)",
+      "litteral": "je n'achète pas ça"
+    }
+  ],
+  "humour": {
+    "he": "הלכתי לקנות חלב וחזרתי עם שלוש שקיות, בלי חלב.",
+    "fr": "Je suis parti acheter du lait et je suis revenu avec trois sacs, sans lait."
+  },
+  "image": {
+    "sujet": "a customer at a shop counter handing coins to a seller and receiving a shopping bag",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ק/קנ/קנה.json",
+    "page": "mots/ק/קנ/index.json",
+    "precedent": {
+      "mot": "קל",
+      "id": "קל",
+      "ref": "mots/ק/קל/קל.json"
+    },
+    "suivant": {
+      "mot": "קצת",
+      "id": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    "racine": "racines/ק-נ-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

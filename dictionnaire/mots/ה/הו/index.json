@@ -1,0 +1,15 @@
+{
+  "page": "הו",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/הו/page.md",
+  "fiches": [
+    {
+      "id": "הוא",
+      "lemme": "הוא",
+      "nikud": "הוּא",
+      "nature": "pronom",
+      "glose": "il, lui",
+      "ref": "mots/ה/הו/הוא.json"
+    }
+  ]
+}

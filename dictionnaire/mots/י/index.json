@@ -1,0 +1,49 @@
+{
+  "lettre": "י",
+  "nom": "yod",
+  "fiches": 7,
+  "pages": [
+    {
+      "page": "יד",
+      "fiches": 2,
+      "premier": "יד",
+      "dernier": "ידע",
+      "ref": "mots/י/יד/index.json"
+    },
+    {
+      "page": "יו",
+      "fiches": 1,
+      "premier": "יום",
+      "dernier": "יום",
+      "ref": "mots/י/יו/index.json"
+    },
+    {
+      "page": "יכ",
+      "fiches": 1,
+      "premier": "יכול",
+      "dernier": "יכול",
+      "ref": "mots/י/יכ/index.json"
+    },
+    {
+      "page": "יל",
+      "fiches": 1,
+      "premier": "ילד",
+      "dernier": "ילד",
+      "ref": "mots/י/יל/index.json"
+    },
+    {
+      "page": "יפ",
+      "fiches": 1,
+      "premier": "יפה",
+      "dernier": "יפה",
+      "ref": "mots/י/יפ/index.json"
+    },
+    {
+      "page": "יש",
+      "fiches": 1,
+      "premier": "יש",
+      "dernier": "יש",
+      "ref": "mots/י/יש/index.json"
+    }
+  ]
+}

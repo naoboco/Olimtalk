@@ -1,0 +1,15 @@
+{
+  "page": "צע",
+  "lettre": "mots/צ/index.json",
+  "lisible": "mots/צ/צע/page.md",
+  "fiches": [
+    {
+      "id": "צעיר",
+      "lemme": "צעיר",
+      "nikud": "צָעִיר",
+      "nature": "adjectif",
+      "glose": "jeune, cadet",
+      "ref": "mots/צ/צע/צעיר.json"
+    }
+  ]
+}

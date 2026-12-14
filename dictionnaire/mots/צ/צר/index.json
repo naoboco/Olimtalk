@@ -1,0 +1,15 @@
+{
+  "page": "צר",
+  "lettre": "mots/צ/index.json",
+  "lisible": "mots/צ/צר/page.md",
+  "fiches": [
+    {
+      "id": "צריך",
+      "lemme": "צריך",
+      "nikud": "צָרִיךְ",
+      "nature": "adjectif",
+      "glose": "avoir besoin de",
+      "ref": "mots/צ/צר/צריך.json"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "עבודה",
+  "lemme": "עבודה",
+  "nikud": "עֲבוֹדָה",
+  "prononciation": "a-vo-DA",
+  "nature": "nom",
+  "racine": "ע-ב-ד",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "עבודות",
+      "nikud": "עֲבוֹדוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "עבודת",
+      "nikud": "עֲבוֹדַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 115
+  },
+  "themes": [
+    "travail"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "פעולה שאדם עושה במאמץ כדי להשיג תוצאה.",
+        "fr": "Activité qui demande un effort et vise un résultat."
+      },
+      "traductions": {
+        "fr": [
+          "travail"
+        ],
+        "en": [
+          "work"
+        ],
+        "es": [
+          "trabajo"
+        ],
+        "ru": [
+          "работа"
+        ],
+        "ar": [
+          "عمل",
+          "شغل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי הרבה עבודה השבוע.",
+          "fr": "J'ai beaucoup de travail cette semaine."
+        },
+        {
+          "he": "כל הכבוד, עבודה יפה!",
+          "fr": "Bravo, beau travail !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "משרה, או מקום שבו אדם עובד ומקבל שכר.",
+        "fr": "Emploi ; lieu où l'on travaille contre un salaire."
+      },
+      "traductions": {
+        "fr": [
+          "emploi",
+          "travail",
+          "boulot"
+        ],
+        "en": [
+          "job",
+          "work"
+        ],
+        "es": [
+          "empleo",
+          "trabajo"
+        ],
+        "ru": [
+          "работа",
+          "место работы"
+        ],
+        "ar": [
+          "وظيفة",
+          "عمل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מחפש עבודה בתל אביב.",
+          "fr": "Je cherche un emploi à Tel-Aviv."
+        },
+        {
+          "he": "היא עוד בעבודה.",
+          "fr": "Elle est encore au travail."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "חיבור או מטלה שתלמיד או סטודנט מגיש.",
+        "fr": "Devoir ou mémoire qu'un élève ou un étudiant doit rendre."
+      },
+      "traductions": {
+        "fr": [
+          "devoir",
+          "mémoire (travail écrit)"
+        ],
+        "en": [
+          "paper",
+          "assignment"
+        ],
+        "es": [
+          "trabajo (escrito)",
+          "tarea"
+        ],
+        "ru": [
+          "работа (письменная)",
+          "задание"
+        ],
+        "ar": [
+          "بحث",
+          "واجب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "צריך להגיש את העבודה עד יום חמישי.",
+          "fr": "Il faut rendre le devoir avant jeudi."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "משרה",
+      "note": "poste",
+      "ref": null
+    },
+    {
+      "mot": "תעסוקה",
+      "note": "emploi, terme administratif",
+      "ref": null
+    },
+    {
+      "mot": "מלאכה",
+      "note": "ouvrage, artisanat",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "חופשה",
+      "note": "congé, vacances",
+      "ref": null
+    },
+    {
+      "mot": "מנוחה",
+      "note": "repos",
+      "ref": null
+    },
+    {
+      "mot": "אבטלה",
+      "note": "chômage",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "עבד",
+      "note": "travailler",
+      "ref": null
+    },
+    {
+      "mot": "עובד",
+      "note": "employé, travailleur",
+      "ref": null
+    },
+    {
+      "mot": "משכורת",
+      "note": "salaire",
+      "ref": null
+    },
+    {
+      "mot": "עשה",
+      "ref": "mots/ע/עש/עשה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מקום עבודה",
+      "fr": "lieu de travail"
+    },
+    {
+      "he": "ראיון עבודה",
+      "fr": "entretien d'embauche"
+    },
+    {
+      "he": "חוזה עבודה",
+      "fr": "contrat de travail"
+    },
+    {
+      "he": "שעות עבודה",
+      "fr": "heures de travail"
+    },
+    {
+      "he": "עבודת צוות",
+      "fr": "travail d'équipe"
+    },
+    {
+      "he": "עבודת יד",
+      "fr": "fait main, artisanal"
+    },
+    {
+      "he": "מפלגת העבודה",
+      "fr": "le Parti travailliste"
+    },
+    {
+      "he": "עבודה זרה",
+      "fr": "idolâtrie",
+      "litteral": "culte étranger"
+    }
+  ],
+  "humour": {
+    "he": "העבודה לא תברח; ההפסקה, לעומת זאת, נגמרת מהר.",
+    "fr": "Le travail ne se sauvera pas ; la pause, en revanche, passe vite."
+  },
+  "note": "עבודה a aussi un sens religieux ancien, « culte, service divin », d'où עבודה זרה, l'idolâtrie. Sur les formulaires, « emploi » se dit souvent תעסוקה.",
+  "image": {
+    "sujet": "a desk with a laptop, a notebook and a cup of coffee",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ע/עב/עבודה.json",
+    "page": "mots/ע/עב/index.json",
+    "precedent": {
+      "mot": "ספר",
+      "id": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    "suivant": {
+      "mot": "עוד",
+      "id": "עוד",
+      "ref": "mots/ע/עו/עוד.json"
+    },
+    "racine": "racines/ע-ב-ד.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

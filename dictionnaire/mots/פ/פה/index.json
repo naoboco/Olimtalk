@@ -1,0 +1,23 @@
+{
+  "page": "פה",
+  "lettre": "mots/פ/index.json",
+  "lisible": "mots/פ/פה/page.md",
+  "fiches": [
+    {
+      "id": "פה",
+      "lemme": "פה",
+      "nikud": "פֹּה",
+      "nature": "adverbe",
+      "glose": "ici",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    {
+      "id": "פה-2",
+      "lemme": "פה",
+      "nikud": "פֶּה",
+      "nature": "nom",
+      "glose": "bouche",
+      "ref": "mots/פ/פה/פה-2.json"
+    }
+  ]
+}

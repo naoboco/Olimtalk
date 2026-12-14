@@ -1,0 +1,15 @@
+{
+  "page": "שע",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/שע/page.md",
+  "fiches": [
+    {
+      "id": "שעה",
+      "lemme": "שעה",
+      "nikud": "שָׁעָה",
+      "nature": "nom",
+      "glose": "heure",
+      "ref": "mots/ש/שע/שעה.json"
+    }
+  ]
+}

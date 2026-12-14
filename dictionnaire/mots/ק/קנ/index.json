@@ -1,0 +1,15 @@
+{
+  "page": "קנ",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קנ/page.md",
+  "fiches": [
+    {
+      "id": "קנה",
+      "lemme": "קנה",
+      "nikud": "קָנָה",
+      "nature": "verbe",
+      "glose": "acheter",
+      "ref": "mots/ק/קנ/קנה.json"
+    }
+  ]
+}

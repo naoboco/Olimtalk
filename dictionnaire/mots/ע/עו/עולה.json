@@ -1,0 +1,221 @@
+{
+  "id": "עולה",
+  "lemme": "עולה",
+  "nikud": "עוֹלֶה",
+  "prononciation": "o-LE",
+  "nature": "nom",
+  "nature_detail": "participe du verbe עלה employé comme nom",
+  "racine": "ע-ל-ה",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "עולה",
+      "nikud": "עוֹלָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "עולים",
+      "nikud": "עוֹלִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "עולות",
+      "nikud": "עוֹלוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 2604
+  },
+  "themes": [
+    "administration",
+    "societe",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique",
+    "note": "Le sens « immigrant en Israël » prolonge l'emploi biblique de עלה, « monter » vers la terre d'Israël (Esdras 2, 1)."
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "יהודי שבא לגור בישראל ממדינה אחרת.",
+        "fr": "Juif venu d'un autre pays s'installer en Israël."
+      },
+      "traductions": {
+        "fr": [
+          "immigrant (en Israël)",
+          "olé"
+        ],
+        "en": [
+          "immigrant (to Israel)",
+          "oleh"
+        ],
+        "es": [
+          "inmigrante (a Israel)",
+          "olé"
+        ],
+        "ru": [
+          "репатриант",
+          "оле"
+        ],
+        "ar": [
+          "مهاجر (إلى إسرائيل)",
+          "قادم جديد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני עולה חדש מצרפת.",
+          "fr": "Je suis un nouvel immigrant venu de France."
+        },
+        {
+          "he": "העולים לומדים עברית באולפן.",
+          "fr": "Les immigrants apprennent l'hébreu à l'oulpan."
+        },
+        {
+          "he": "היא עולה ותיקה, כבר עשרים שנה בארץ.",
+          "fr": "C'est une immigrante de longue date : elle est dans le pays depuis vingt ans."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מי שעולה לירושלים בחג, או מי שנקרא לקרוא בתורה בבית הכנסת.",
+        "fr": "Pèlerin qui monte à Jérusalem pour une fête ; fidèle appelé à la lecture de la Torah à la synagogue."
+      },
+      "traductions": {
+        "fr": [
+          "pèlerin",
+          "appelé à la Torah"
+        ],
+        "en": [
+          "pilgrim",
+          "person called up to the Torah"
+        ],
+        "es": [
+          "peregrino",
+          "llamado a la Torá"
+        ],
+        "ru": [
+          "паломник",
+          "вызванный к Торе"
+        ],
+        "ar": [
+          "حاج",
+          "المدعو لقراءة التوراة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "בשבת היו שבעה עולים לתורה.",
+          "fr": "Le shabbat, sept fidèles ont été appelés à la Torah."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מהגר",
+      "note": "immigrant en général, sans l'idée de retour en Israël",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "יורד",
+      "note": "Israélien parti vivre à l'étranger ; mot à mot « celui qui descend »",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "עלייה",
+      "note": "alyah, immigration en Israël ; montée",
+      "ref": null
+    },
+    {
+      "mot": "עלה",
+      "note": "monter ; immigrer en Israël ; coûter",
+      "ref": null
+    },
+    {
+      "mot": "ותיק",
+      "ref": "mots/ו/ות/ותיק.json"
+    },
+    {
+      "mot": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    },
+    {
+      "mot": "אולפן",
+      "note": "oulpan, cours d'hébreu",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עולה חדש",
+      "fr": "nouvel immigrant"
+    },
+    {
+      "he": "עולה ותיק",
+      "fr": "immigrant de longue date"
+    },
+    {
+      "he": "תעודת עולה",
+      "fr": "carnet d'immigrant"
+    },
+    {
+      "he": "עולים חדשים",
+      "fr": "nouveaux immigrants"
+    },
+    {
+      "he": "עולה רגל",
+      "fr": "pèlerin",
+      "litteral": "qui monte à pied"
+    },
+    {
+      "he": "עולה לתורה",
+      "fr": "fidèle appelé à la lecture de la Torah"
+    }
+  ],
+  "humour": {
+    "he": "עולה חדש נשאר 'חדש' עד שהוא מתחיל להתלונן כמו כולם.",
+    "fr": "Un nouvel immigrant reste « nouveau » jusqu'au jour où il se met à râler comme tout le monde."
+  },
+  "note": "Mot à mot « celui qui monte » : on « monte » en Israël (עלייה) et l'on en « descend » (ירידה). Au féminin, le mot s'écrit de la même façon, עולה, mais se lit o-LA. La même forme est aussi le présent du verbe עלה : המחיר עולה (le prix monte), כמה זה עולה ? (combien ça coûte ?).",
+  "image": {
+    "sujet": "a person with a suitcase walking down the stairs of an airplane, arriving in a sunny country",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ע/עו/עולה.json",
+    "page": "mots/ע/עו/index.json",
+    "precedent": {
+      "mot": "עוד",
+      "id": "עוד",
+      "ref": "mots/ע/עו/עוד.json"
+    },
+    "suivant": {
+      "mot": "עזר",
+      "id": "עזר",
+      "ref": "mots/ע/עז/עזר.json"
+    },
+    "racine": "racines/ע-ל-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

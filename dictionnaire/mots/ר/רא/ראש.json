@@ -1,0 +1,261 @@
+{
+  "id": "ראש",
+  "lemme": "ראש",
+  "nikud": "רֹאשׁ",
+  "prononciation": "rosh",
+  "nature": "nom",
+  "racine": "ר-א-ש",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "ראשים",
+      "nikud": "רָאשִׁים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ראשי",
+      "nikud": "רָאשֵׁי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 173
+  },
+  "themes": [
+    "corps",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "החלק העליון של הגוף, שבו המוח, העיניים והפה.",
+        "fr": "Partie supérieure du corps, où se trouvent le cerveau, les yeux et la bouche."
+      },
+      "traductions": {
+        "fr": [
+          "tête"
+        ],
+        "en": [
+          "head"
+        ],
+        "es": [
+          "cabeza"
+        ],
+        "ru": [
+          "голова"
+        ],
+        "ar": [
+          "رأس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כואב לי הראש.",
+          "fr": "J'ai mal à la tête."
+        },
+        {
+          "he": "שים כובע על הראש, יש שמש חזקה.",
+          "fr": "Mets un chapeau sur la tête, le soleil tape fort."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מי שעומד בראש קבוצה, ארגון או מדינה.",
+        "fr": "Personne qui dirige un groupe, une organisation ou un pays."
+      },
+      "traductions": {
+        "fr": [
+          "chef",
+          "dirigeant"
+        ],
+        "en": [
+          "head",
+          "leader",
+          "chief"
+        ],
+        "es": [
+          "jefe",
+          "cabeza"
+        ],
+        "ru": [
+          "глава",
+          "руководитель"
+        ],
+        "ar": [
+          "رئيس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ראש העיר ביקר בבית הספר שלנו.",
+          "fr": "Le maire a visité notre école."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "ההתחלה או החלק העליון של דבר.",
+        "fr": "Le début ou la partie la plus haute de quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "début",
+          "sommet",
+          "tête (de)"
+        ],
+        "en": [
+          "beginning",
+          "top"
+        ],
+        "es": [
+          "principio",
+          "cima"
+        ],
+        "ru": [
+          "начало",
+          "вершина"
+        ],
+        "ar": [
+          "بداية",
+          "قمة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עלינו עד ראש ההר.",
+          "fr": "Nous sommes montés jusqu'au sommet de la montagne."
+        },
+        {
+          "he": "ראש השנה חל בסתיו.",
+          "fr": "Roch Hachana tombe en automne."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מנהיג",
+      "note": "dirigeant (sens 2)",
+      "ref": null
+    },
+    {
+      "mot": "פסגה",
+      "note": "sommet (sens 3)",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "סוף",
+      "note": "fin (sens 3)",
+      "ref": "mots/ס/סו/סוף.json"
+    },
+    {
+      "mot": "זנב",
+      "note": "queue",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ראשון",
+      "note": "premier",
+      "ref": null
+    },
+    {
+      "mot": "גוף",
+      "note": "corps",
+      "ref": null
+    },
+    {
+      "mot": "מוח",
+      "note": "cerveau",
+      "ref": null
+    },
+    {
+      "mot": "פה",
+      "id": "פה-2",
+      "note": "bouche",
+      "ref": "mots/פ/פה/פה-2.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ראש השנה",
+      "fr": "Roch Hachana, le nouvel an juif",
+      "litteral": "tête de l'année"
+    },
+    {
+      "he": "ראש הממשלה",
+      "fr": "le Premier ministre"
+    },
+    {
+      "he": "ראש העיר",
+      "fr": "le maire"
+    },
+    {
+      "he": "כאב ראש",
+      "fr": "mal de tête ; casse-tête"
+    },
+    {
+      "he": "ראש גדול",
+      "fr": "quelqu'un qui prend des initiatives",
+      "litteral": "grosse tête"
+    },
+    {
+      "he": "ראש קטן",
+      "fr": "quelqu'un qui s'en tient au strict minimum",
+      "litteral": "petite tête"
+    },
+    {
+      "he": "ראש חודש",
+      "fr": "le premier jour du mois hébraïque"
+    },
+    {
+      "he": "בראש ובראשונה",
+      "fr": "avant tout, en premier lieu"
+    }
+  ],
+  "humour": {
+    "he": "יש לי ראש טוב לשפות; רק הפה לא משתף פעולה.",
+    "fr": "J'ai une bonne tête pour les langues ; c'est seulement la bouche qui ne coopère pas."
+  },
+  "note": "Le א ne se prononce pas : rosh. Pluriel irrégulier : רָאשִׁים (ra-SHIM). À l'état construit, ראש forme d'innombrables titres : ראש הממשלה, ראש העיר, ראש המחלקה (chef de service).",
+  "image": {
+    "sujet": "a human head in profile, simple cartoon style",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ר/רא/ראש.json",
+    "page": "mots/ר/רא/index.json",
+    "precedent": {
+      "mot": "ראה",
+      "id": "ראה",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    "suivant": {
+      "mot": "רופא",
+      "id": "רופא",
+      "ref": "mots/ר/רו/רופא.json"
+    },
+    "racine": "racines/ר-א-ש.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

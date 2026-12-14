@@ -1,0 +1,152 @@
+{
+  "id": "מים",
+  "lemme": "מים",
+  "nikud": "מַיִם",
+  "prononciation": "MA-yim",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin",
+    "nombre": "pluriel"
+  },
+  "formes": [
+    {
+      "type": "etat_construit",
+      "he": "מי",
+      "nikud": "מֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 390
+  },
+  "themes": [
+    "nourriture",
+    "nature"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "נוזל שקוף, בלי צבע ובלי טעם, ששותים אותו ושממלא את הים והנהרות.",
+        "fr": "Liquide transparent, sans couleur ni goût, que l'on boit et qui remplit mers et rivières."
+      },
+      "traductions": {
+        "fr": [
+          "eau"
+        ],
+        "en": [
+          "water"
+        ],
+        "es": [
+          "agua"
+        ],
+        "ru": [
+          "вода"
+        ],
+        "ar": [
+          "ماء",
+          "مياه"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אפשר לקבל כוס מים, בבקשה?",
+          "fr": "Puis-je avoir un verre d'eau, s'il vous plaît ?"
+        },
+        {
+          "he": "המים בכינרת קרים בחורף.",
+          "fr": "L'eau du lac de Tibériade est froide en hiver."
+        },
+        {
+          "he": "אין מים חמים בדירה.",
+          "fr": "Il n'y a pas d'eau chaude dans l'appartement."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ים",
+      "note": "mer",
+      "ref": null
+    },
+    {
+      "mot": "גשם",
+      "note": "pluie",
+      "ref": null
+    },
+    {
+      "mot": "שתה",
+      "note": "boire",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מים מינרליים",
+      "fr": "eau minérale"
+    },
+    {
+      "he": "מי ברז",
+      "fr": "eau du robinet"
+    },
+    {
+      "he": "מים חמים",
+      "fr": "eau chaude"
+    },
+    {
+      "he": "חשבון מים",
+      "fr": "facture d'eau"
+    },
+    {
+      "he": "כמו מים",
+      "fr": "couramment, sans effort",
+      "litteral": "comme de l'eau"
+    },
+    {
+      "he": "מים שקטים חודרים עמוק",
+      "fr": "il faut se méfier de l'eau qui dort",
+      "litteral": "les eaux calmes pénètrent profond"
+    }
+  ],
+  "humour": {
+    "he": "בישראל חוסכים במים, לא במילים.",
+    "fr": "En Israël, on économise l'eau, pas les mots."
+  },
+  "note": "Toujours au pluriel en hébreu : המים קרים (« l'eau est froide », mot à mot « les eaux sont froides »). L'adjectif et le verbe s'accordent donc au masculin pluriel.",
+  "image": {
+    "sujet": "a clear glass of water with a few drops on the side",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/מ/מי/מים.json",
+    "page": "mots/מ/מי/index.json",
+    "precedent": {
+      "mot": "מילה",
+      "id": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    "suivant": {
+      "mot": "מצא",
+      "id": "מצא",
+      "ref": "mots/מ/מצ/מצא.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

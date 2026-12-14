@@ -1,0 +1,263 @@
+{
+  "id": "לקח",
+  "lemme": "לקח",
+  "nikud": "לָקַח",
+  "prononciation": "la-KAKH",
+  "nature": "verbe",
+  "racine": "ל-ק-ח",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "את",
+      "מ"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לקחת",
+      "nikud": "לָקַחַת"
+    },
+    {
+      "type": "present",
+      "he": "לוקח",
+      "nikud": "לוֹקֵחַ"
+    },
+    {
+      "type": "present_feminin",
+      "he": "לוקחת",
+      "nikud": "לוֹקַחַת"
+    },
+    {
+      "type": "futur",
+      "he": "ייקח",
+      "nikud": "יִקַּח"
+    },
+    {
+      "type": "imperatif",
+      "he": "קח",
+      "nikud": "קַח"
+    },
+    {
+      "type": "nom_action",
+      "he": "לקיחה",
+      "nikud": "לְקִיחָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 168
+  },
+  "themes": [
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אחז בדבר והעביר אותו אליו.",
+        "fr": "Saisir quelque chose pour l'avoir avec soi."
+      },
+      "traductions": {
+        "fr": [
+          "prendre"
+        ],
+        "en": [
+          "to take"
+        ],
+        "es": [
+          "tomar",
+          "coger"
+        ],
+        "ru": [
+          "брать",
+          "взять"
+        ],
+        "ar": [
+          "أخذ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קח מטרייה, יורד גשם.",
+          "fr": "Prends un parapluie, il pleut."
+        },
+        {
+          "he": "מי לקח את המפתחות שלי?",
+          "fr": "Qui a pris mes clés ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הוביל אדם למקום, או נסע בכלי תחבורה.",
+        "fr": "Emmener quelqu'un quelque part ; emprunter un moyen de transport."
+      },
+      "traductions": {
+        "fr": [
+          "emmener",
+          "prendre (un transport)"
+        ],
+        "en": [
+          "to take (someone, a bus)"
+        ],
+        "es": [
+          "llevar",
+          "tomar"
+        ],
+        "ru": [
+          "отвозить",
+          "ехать (на транспорте)"
+        ],
+        "ar": [
+          "أخذ",
+          "أوصل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לוקח את הילדים לגן כל בוקר.",
+          "fr": "J'emmène les enfants à la maternelle chaque matin."
+        },
+        {
+          "he": "ניקח מונית.",
+          "fr": "Nous prendrons un taxi."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "נמשך זמן מסוים.",
+        "fr": "Demander un certain temps, durer."
+      },
+      "traductions": {
+        "fr": [
+          "prendre (du temps)",
+          "durer"
+        ],
+        "en": [
+          "to take (time)"
+        ],
+        "es": [
+          "tardar",
+          "llevar (tiempo)"
+        ],
+        "ru": [
+          "занимать (время)"
+        ],
+        "ar": [
+          "استغرق"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כמה זמן זה לוקח?",
+          "fr": "Combien de temps ça prend ?"
+        },
+        {
+          "he": "זה ייקח חמש דקות.",
+          "fr": "Ça prendra cinq minutes."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "נטל",
+      "note": "prendre, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "נתן",
+      "ref": "mots/נ/נת/נתן.json"
+    },
+    {
+      "mot": "החזיר",
+      "note": "rendre",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "קיבל",
+      "note": "recevoir",
+      "ref": null
+    },
+    {
+      "mot": "הביא",
+      "note": "apporter",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לקחת ללב",
+      "fr": "prendre à cœur"
+    },
+    {
+      "he": "לקחת בחשבון",
+      "fr": "prendre en compte"
+    },
+    {
+      "he": "לקחת אחריות",
+      "fr": "prendre ses responsabilités"
+    },
+    {
+      "he": "לקחת תרופה",
+      "fr": "prendre un médicament"
+    },
+    {
+      "he": "קח את הזמן",
+      "fr": "prends ton temps"
+    },
+    {
+      "he": "לקחת חלק",
+      "fr": "prendre part"
+    }
+  ],
+  "humour": {
+    "he": "'קח את הזמן', אמר הפקיד, ולקח הפסקת צוהריים.",
+    "fr": "« Prenez votre temps », dit l'employé, et il prit sa pause déjeuner."
+  },
+  "note": "Verbe irrégulier : le ל tombe au futur et à l'impératif (יִקַּח, קַח) et l'infinitif est לָקַחַת. Prendre rendez-vous ne se dit pas avec לקח mais avec קבע : לקבוע תור.",
+  "image": {
+    "sujet": "a hand taking a red apple from a bowl of fruit",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ל/לק/לקח.json",
+    "page": "mots/ל/לק/index.json",
+    "precedent": {
+      "mot": "למה",
+      "id": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    "suivant": {
+      "mot": "מ",
+      "id": "מ",
+      "ref": "mots/מ/מ/מ.json"
+    },
+    "racine": "racines/ל-ק-ח.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

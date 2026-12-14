@@ -1,0 +1,28 @@
+{
+  "lettre": "ט",
+  "nom": "tet",
+  "fiches": 3,
+  "pages": [
+    {
+      "page": "טו",
+      "fiches": 1,
+      "premier": "טוב",
+      "dernier": "טוב",
+      "ref": "mots/ט/טו/index.json"
+    },
+    {
+      "page": "טל",
+      "fiches": 1,
+      "premier": "טלפון",
+      "dernier": "טלפון",
+      "ref": "mots/ט/טל/index.json"
+    },
+    {
+      "page": "טע",
+      "fiches": 1,
+      "premier": "טעות",
+      "dernier": "טעות",
+      "ref": "mots/ט/טע/index.json"
+    }
+  ]
+}

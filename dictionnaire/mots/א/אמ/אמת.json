@@ -1,0 +1,197 @@
+{
+  "id": "אמת",
+  "lemme": "אמת",
+  "nikud": "אֱמֶת",
+  "prononciation": "e-MET",
+  "nature": "nom",
+  "racine": "א-מ-נ",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "אמיתות",
+      "nikud": "אֲמִתּוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 222
+  },
+  "themes": [
+    "pensee",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מה שנכון ומתאים למציאות; ההפך משקר.",
+        "fr": "Ce qui est exact et conforme à la réalité ; le contraire du mensonge."
+      },
+      "traductions": {
+        "fr": [
+          "vérité"
+        ],
+        "en": [
+          "truth"
+        ],
+        "es": [
+          "verdad"
+        ],
+        "ru": [
+          "правда",
+          "истина"
+        ],
+        "ar": [
+          "حقيقة",
+          "صدق"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תגיד לי את האמת.",
+          "fr": "Dis-moi la vérité."
+        },
+        {
+          "he": "האמת היא שאני עייף.",
+          "fr": "La vérité, c'est que je suis fatigué."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "אמיתי, לא מזויף (אחרי שם עצם).",
+        "fr": "Vrai, authentique (placé après un nom)."
+      },
+      "traductions": {
+        "fr": [
+          "vrai",
+          "véritable"
+        ],
+        "en": [
+          "true",
+          "real"
+        ],
+        "es": [
+          "verdadero"
+        ],
+        "ru": [
+          "настоящий",
+          "истинный"
+        ],
+        "ar": [
+          "حقيقي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה סיפור אמת.",
+          "fr": "C'est une histoire vraie."
+        },
+        {
+          "he": "הוא חבר אמת.",
+          "fr": "C'est un véritable ami."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כנות",
+      "note": "sincérité",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שקר",
+      "note": "mensonge",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    {
+      "mot": "אמיתי",
+      "note": "vrai",
+      "ref": null
+    },
+    {
+      "mot": "באמת",
+      "note": "vraiment",
+      "ref": null
+    },
+    {
+      "mot": "האמין",
+      "note": "croire, de la même racine",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "באמת",
+      "fr": "vraiment"
+    },
+    {
+      "he": "האמת?",
+      "fr": "pour être honnête… (familier, en début de phrase)",
+      "litteral": "la vérité ?"
+    },
+    {
+      "he": "למען האמת",
+      "fr": "à vrai dire"
+    },
+    {
+      "he": "רגע האמת",
+      "fr": "le moment de vérité"
+    },
+    {
+      "he": "מכונת אמת",
+      "fr": "détecteur de mensonges",
+      "litteral": "machine de vérité"
+    },
+    {
+      "he": "האמת כואבת",
+      "fr": "la vérité fait mal"
+    }
+  ],
+  "humour": {
+    "he": "האמת תמיד יוצאת לאור, בדרך כלל ברגע הכי פחות נוח.",
+    "fr": "La vérité finit toujours par éclater, en général au moment le moins commode."
+  },
+  "note": "Avec une terminaison, le ת se redouble : אֲמִתִּי, « vrai », qui s'écrit אמיתי sans nikud.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אמ/אמת.json",
+    "page": "mots/א/אמ/index.json",
+    "precedent": {
+      "mot": "אמר",
+      "id": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    "suivant": {
+      "mot": "אנחנו",
+      "id": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    "racine": "racines/א-מ-נ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

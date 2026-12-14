@@ -1,0 +1,15 @@
+{
+  "page": "על",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/על/page.md",
+  "fiches": [
+    {
+      "id": "על",
+      "lemme": "על",
+      "nikud": "עַל",
+      "nature": "preposition",
+      "glose": "sur",
+      "ref": "mots/ע/על/על.json"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "פה-2",
+  "lemme": "פה",
+  "nikud": "פֶּה",
+  "prononciation": "pe",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "פיות",
+      "nikud": "פִּיּוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "פי",
+      "nikud": "פִּי"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "פיו",
+      "nikud": "פִּיו",
+      "note": "sa bouche (à lui)"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": null,
+  "themes": [
+    "corps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "האיבר בפנים שאוכלים ומדברים בו.",
+        "fr": "Partie du visage qui sert à manger et à parler."
+      },
+      "traductions": {
+        "fr": [
+          "bouche"
+        ],
+        "en": [
+          "mouth"
+        ],
+        "es": [
+          "boca"
+        ],
+        "ru": [
+          "рот"
+        ],
+        "ar": [
+          "فم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תפתח את הפה, בבקשה.",
+          "fr": "Ouvre la bouche, s'il te plaît."
+        },
+        {
+          "he": "אל תדבר בפה מלא.",
+          "fr": "Ne parle pas la bouche pleine."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פתח של כלי, של מערה וכדומה.",
+        "fr": "Ouverture d'un récipient, d'une grotte, etc."
+      },
+      "traductions": {
+        "fr": [
+          "ouverture",
+          "orifice",
+          "embouchure"
+        ],
+        "en": [
+          "opening",
+          "mouth (of)"
+        ],
+        "es": [
+          "boca (de)",
+          "abertura"
+        ],
+        "ru": [
+          "отверстие",
+          "устье"
+        ],
+        "ar": [
+          "فتحة",
+          "فوهة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אבן גדולה סגרה את פי הבאר.",
+          "fr": "Une grosse pierre fermait l'ouverture du puits."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "פתח",
+      "note": "ouverture (sens 2)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "פה",
+      "note": "פֹּה, ici",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    {
+      "mot": "שן",
+      "note": "dent",
+      "ref": null
+    },
+    {
+      "mot": "לשון",
+      "note": "langue",
+      "ref": null
+    },
+    {
+      "mot": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "פה אחד",
+      "fr": "à l'unanimité",
+      "litteral": "d'une seule bouche"
+    },
+    {
+      "he": "בעל פה",
+      "fr": "par cœur ; oralement",
+      "litteral": "sur la bouche"
+    },
+    {
+      "he": "מפה לאוזן",
+      "fr": "de bouche à oreille"
+    },
+    {
+      "he": "פה גדול",
+      "fr": "grande gueule (familier)",
+      "litteral": "grande bouche"
+    },
+    {
+      "he": "לפתוח את הפה",
+      "fr": "ouvrir la bouche ; oser dire ce qu'on pense"
+    }
+  ],
+  "humour": {
+    "he": "יש לו פה גדול; חבל שהאוזניים שלו לא באותו גודל.",
+    "fr": "Il a une grande bouche ; dommage que ses oreilles ne soient pas de la même taille."
+  },
+  "note": "S'écrit comme פֹּה (po), « ici ». À l'état construit, פֶּה devient פִּי : פי הבאר. De là viennent לפי et על פי (selon, d'après).",
+  "image": {
+    "sujet": "a smiling open mouth with lips and teeth, simple cartoon style",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/פ/פה/פה-2.json",
+    "page": "mots/פ/פה/index.json",
+    "precedent": {
+      "mot": "פה",
+      "id": "פה",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    "suivant": {
+      "mot": "פעם",
+      "id": "פעם",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "פה",
+        "id": "פה",
+        "nature": "adverbe",
+        "ref": "mots/פ/פה/פה.json"
+      }
+    ],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

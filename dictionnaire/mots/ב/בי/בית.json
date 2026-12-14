@@ -148,6 +148,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "Déclaration d'indépendance, David Ben Gourion",
+      "he": "ב-14 במאי 1948 הכריז דוד בן-גוריון על הקמת המדינה בבית דיזנגוף בתל אביב.",
+      "fr": "Le 14 mai 1948, David Ben Gourion proclame la création de l'État dans la maison Dizengoff, à Tel-Aviv."
+    }
+  ],
   "synonymes": [
     {
       "mot": "דירה",
@@ -164,7 +172,7 @@
   "voir_aussi": [
     {
       "mot": "משפחה",
-      "ref": null
+      "ref": "mots/מ/מש/משפחה.json"
     },
     {
       "mot": "חדר",
@@ -226,18 +234,19 @@
     "chemin": "mots/ב/בי/בית.json",
     "page": "mots/ב/בי/index.json",
     "precedent": {
-      "mot": "ב",
-      "id": "ב",
-      "ref": "mots/ב/ב/ב.json"
+      "mot": "בוקר",
+      "id": "בוקר",
+      "ref": "mots/ב/בו/בוקר.json"
     },
     "suivant": {
-      "mot": "גדול",
-      "id": "גדול",
-      "ref": "mots/ג/גד/גדול.json"
+      "mot": "בן",
+      "id": "בן",
+      "ref": "mots/ב/בנ/בן.json"
     },
     "racine": "racines/ב-י-ת.json",
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

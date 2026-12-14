@@ -1,0 +1,15 @@
+{
+  "page": "אז",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אז/page.md",
+  "fiches": [
+    {
+      "id": "אז",
+      "lemme": "אז",
+      "nikud": "אָז",
+      "nature": "adverbe",
+      "glose": "alors, à cette époque",
+      "ref": "mots/א/אז/אז.json"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "קשה",
+  "lemme": "קשה",
+  "nikud": "קָשֶׁה",
+  "prononciation": "ka-SHE",
+  "nature": "adjectif",
+  "racine": "ק-ש-ה",
+  "grammaire": {
+    "regit": [
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "קשה",
+      "nikud": "קָשָׁה"
+    },
+    {
+      "type": "pluriel",
+      "he": "קשים",
+      "nikud": "קָשִׁים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "קשות",
+      "nikud": "קָשׁוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 180
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "לא קל; שדורש מאמץ רב.",
+        "fr": "Qui n'est pas facile ; qui demande beaucoup d'effort."
+      },
+      "traductions": {
+        "fr": [
+          "difficile",
+          "dur"
+        ],
+        "en": [
+          "difficult",
+          "hard"
+        ],
+        "es": [
+          "difícil",
+          "duro"
+        ],
+        "ru": [
+          "трудный",
+          "тяжёлый"
+        ],
+        "ar": [
+          "صعب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "העברית קשה בהתחלה, אבל אחר כך נהיה קל יותר.",
+          "fr": "L'hébreu est difficile au début, mais ensuite cela devient plus facile."
+        },
+        {
+          "he": "קשה לי להבין אותו.",
+          "fr": "J'ai du mal à le comprendre."
+        },
+        {
+          "he": "היה לנו יום קשה.",
+          "fr": "Nous avons eu une journée difficile."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לא רך; שאי אפשר לכופף או ללחוץ אותו בקלות.",
+        "fr": "Qui n'est pas mou ; qu'on ne peut ni plier ni presser facilement."
+      },
+      "traductions": {
+        "fr": [
+          "dur",
+          "ferme"
+        ],
+        "en": [
+          "hard",
+          "firm"
+        ],
+        "es": [
+          "duro"
+        ],
+        "ru": [
+          "твёрдый",
+          "жёсткий"
+        ],
+        "ar": [
+          "صلب",
+          "قاس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הלחם הזה קשה כמו אבן.",
+          "fr": "Ce pain est dur comme de la pierre."
+        },
+        {
+          "he": "אני ישן על מזרן קשה.",
+          "fr": "Je dors sur un matelas dur."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "חמור; שגורם סבל.",
+        "fr": "Grave, sévère, pénible."
+      },
+      "traductions": {
+        "fr": [
+          "grave",
+          "sévère",
+          "rude"
+        ],
+        "en": [
+          "severe",
+          "harsh",
+          "tough"
+        ],
+        "es": [
+          "grave",
+          "severo"
+        ],
+        "ru": [
+          "тяжёлый",
+          "суровый"
+        ],
+        "ar": [
+          "شديد",
+          "قاس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא נפצע קשה בתאונה.",
+          "fr": "Il a été grièvement blessé dans l'accident."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מסובך",
+      "note": "compliqué",
+      "ref": null
+    },
+    {
+      "mot": "קשוח",
+      "note": "dur, inflexible (caractère)",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "קל",
+      "note": "facile, léger",
+      "ref": "mots/ק/קל/קל.json"
+    },
+    {
+      "mot": "רך",
+      "note": "mou, tendre",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "פשוט",
+      "ref": "mots/פ/פש/פשוט.json"
+    },
+    {
+      "mot": "בעיה",
+      "ref": "mots/ב/בע/בעיה.json"
+    },
+    {
+      "mot": "קושי",
+      "note": "difficulté",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "קשה לי",
+      "fr": "j'ai du mal ; c'est dur pour moi"
+    },
+    {
+      "he": "קשה להאמין",
+      "fr": "difficile à croire"
+    },
+    {
+      "he": "ביצה קשה",
+      "fr": "œuf dur"
+    },
+    {
+      "he": "עבודה קשה",
+      "fr": "travail pénible"
+    },
+    {
+      "he": "קשה עורף",
+      "fr": "obstiné, entêté",
+      "litteral": "à la nuque raide"
+    }
+  ],
+  "humour": {
+    "he": "החיים קשים, אבל מה האלטרנטיבה?",
+    "fr": "La vie est dure, mais quelle est l'alternative ?"
+  },
+  "note": "קשה לי + infinitif traduit « j'ai du mal à » : קשה לי לקום בבוקר. Au féminin, seule la voyelle change : קָשֶׁה (ka-SHÉ, masculin), קָשָׁה (ka-SHA, féminin), tous deux écrits קשה.",
+  "image": {
+    "sujet": "a person straining to push a huge heavy rock up a steep hill",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ק/קש/קשה.json",
+    "page": "mots/ק/קש/index.json",
+    "precedent": {
+      "mot": "קרה",
+      "id": "קרה",
+      "ref": "mots/ק/קר/קרה.json"
+    },
+    "suivant": {
+      "mot": "ראה",
+      "id": "ראה",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    "racine": "racines/ק-ש-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "קש",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קש/page.md",
+  "fiches": [
+    {
+      "id": "קשה",
+      "lemme": "קשה",
+      "nikud": "קָשֶׁה",
+      "nature": "adjectif",
+      "glose": "difficile, dur",
+      "ref": "mots/ק/קש/קשה.json"
+    }
+  ]
+}

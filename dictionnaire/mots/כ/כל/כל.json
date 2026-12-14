@@ -1,0 +1,256 @@
+{
+  "id": "כל",
+  "lemme": "כל",
+  "nikud": "כָּל",
+  "prononciation": "kol",
+  "nature": "pronom",
+  "nature_detail": "indéfini (quantifieur) : tout, chaque",
+  "racine": "כ-ל-ל",
+  "formes": [
+    {
+      "type": "variante",
+      "he": "כול",
+      "nikud": "כֹּל",
+      "note": "forme employée seule, sans nom après elle : הכול (tout), קודם כול"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "כולם",
+      "nikud": "כֻּלָּם",
+      "note": "tous, tout le monde"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "כולנו",
+      "nikud": "כֻּלָּנוּ",
+      "note": "nous tous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "כולו",
+      "nikud": "כֻּלּוֹ",
+      "note": "tout entier ; féminin כֻּלָּהּ"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 14,
+    "lemme_source": "כול"
+  },
+  "themes": [
+    "grammaire",
+    "nombres"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "לפני שם ביחיד בלי ה: כל אחד ואחד.",
+        "fr": "Devant un nom singulier sans article : chaque, tout."
+      },
+      "traductions": {
+        "fr": [
+          "chaque",
+          "tout"
+        ],
+        "en": [
+          "every",
+          "each"
+        ],
+        "es": [
+          "cada",
+          "todo"
+        ],
+        "ru": [
+          "каждый",
+          "всякий"
+        ],
+        "ar": [
+          "كل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני קם כל בוקר בשש.",
+          "fr": "Je me lève chaque matin à six heures."
+        },
+        {
+          "he": "כל ילד יודע את זה.",
+          "fr": "N'importe quel enfant sait ça."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לפני שם מיודע: הדבר בשלמותו, או כל הפרטים יחד.",
+        "fr": "Devant un nom défini : la totalité, tout le, tous les."
+      },
+      "traductions": {
+        "fr": [
+          "tout le",
+          "toute la",
+          "tous les"
+        ],
+        "en": [
+          "all",
+          "the whole"
+        ],
+        "es": [
+          "todo el",
+          "todos los"
+        ],
+        "ru": [
+          "весь",
+          "все"
+        ],
+        "ar": [
+          "كل",
+          "جميع"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עבדתי כל היום.",
+          "fr": "J'ai travaillé toute la journée."
+        },
+        {
+          "he": "כל החברים באו למסיבה.",
+          "fr": "Tous les amis sont venus à la fête."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "במשפט שלילה: שום, אף.",
+        "fr": "Dans une phrase négative : aucun."
+      },
+      "traductions": {
+        "fr": [
+          "aucun"
+        ],
+        "en": [
+          "any",
+          "no"
+        ],
+        "es": [
+          "ningún"
+        ],
+        "ru": [
+          "никакой"
+        ],
+        "ar": [
+          "أي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין לי כל בעיה עם זה.",
+          "fr": "Je n'ai aucun problème avec ça."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כלל",
+      "note": "l'ensemble de ; soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שום",
+      "note": "aucun",
+      "ref": null
+    },
+    {
+      "mot": "כלום",
+      "note": "rien",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "תמיד",
+      "ref": "mots/ת/תמ/תמיד.json"
+    },
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    {
+      "mot": "אחד",
+      "ref": "mots/א/אח/אחד.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כל הכבוד",
+      "fr": "bravo, chapeau",
+      "litteral": "tout l'honneur"
+    },
+    {
+      "he": "כל כך",
+      "fr": "tellement, si"
+    },
+    {
+      "he": "כל אחד",
+      "fr": "chacun"
+    },
+    {
+      "he": "כל הזמן",
+      "fr": "tout le temps"
+    },
+    {
+      "he": "הכול בסדר",
+      "fr": "tout va bien"
+    },
+    {
+      "he": "בכל זאת",
+      "fr": "malgré tout, quand même"
+    },
+    {
+      "he": "בכל מקרה",
+      "fr": "en tout cas"
+    },
+    {
+      "he": "קודם כול",
+      "fr": "tout d'abord"
+    }
+  ],
+  "humour": {
+    "he": "כל הכבוד לי: עשיתי הכול, חוץ ממה שהייתי צריך.",
+    "fr": "Bravo à moi : j'ai tout fait, sauf ce que je devais faire."
+  },
+  "note": "Se lit « kol » malgré le kamatz (kamatz bref). כל יום = chaque jour ; כל היום = toute la journée : l'article change le sens. Employé seul, sans nom après lui, le mot s'écrit כול : הכול (tout), קודם כול.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/כ/כל/כל.json",
+    "page": "mots/כ/כל/index.json",
+    "precedent": {
+      "mot": "כי",
+      "id": "כי",
+      "ref": "mots/כ/כי/כי.json"
+    },
+    "suivant": {
+      "mot": "כמה",
+      "id": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    "racine": "racines/כ-ל-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

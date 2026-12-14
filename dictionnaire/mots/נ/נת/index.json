@@ -1,0 +1,15 @@
+{
+  "page": "נת",
+  "lettre": "mots/נ/index.json",
+  "lisible": "mots/נ/נת/page.md",
+  "fiches": [
+    {
+      "id": "נתן",
+      "lemme": "נתן",
+      "nikud": "נָתַן",
+      "nature": "verbe",
+      "glose": "donner",
+      "ref": "mots/נ/נת/נתן.json"
+    }
+  ]
+}

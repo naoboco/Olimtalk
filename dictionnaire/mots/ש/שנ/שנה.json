@@ -1,0 +1,181 @@
+{
+  "id": "שנה",
+  "lemme": "שנה",
+  "nikud": "שָׁנָה",
+  "prononciation": "sha-NA",
+  "nature": "nom",
+  "racine": "ש-נ-ה",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "שנים",
+      "nikud": "שָׁנִים"
+    },
+    {
+      "type": "duel",
+      "he": "שנתיים",
+      "nikud": "שְׁנָתַיִם",
+      "note": "deux ans"
+    },
+    {
+      "type": "etat_construit",
+      "he": "שנת",
+      "nikud": "שְׁנַת"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "שנות",
+      "nikud": "שְׁנוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 91
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "פרק זמן של שנים עשר חודשים.",
+        "fr": "Période de douze mois."
+      },
+      "traductions": {
+        "fr": [
+          "année",
+          "an"
+        ],
+        "en": [
+          "year"
+        ],
+        "es": [
+          "año"
+        ],
+        "ru": [
+          "год"
+        ],
+        "ar": [
+          "سنة",
+          "عام"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו גרים בישראל כבר שנה.",
+          "fr": "Nous vivons en Israël depuis un an déjà."
+        },
+        {
+          "he": "בשנה הבאה אתחיל ללמוד באוניברסיטה.",
+          "fr": "L'année prochaine, je commencerai mes études à l'université."
+        },
+        {
+          "he": "הבן שלי בן חמש שנים.",
+          "fr": "Mon fils a cinq ans."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "חודש",
+      "note": "mois",
+      "ref": null
+    },
+    {
+      "mot": "שבוע",
+      "note": "semaine",
+      "ref": null
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "זמן",
+      "ref": "mots/ז/זמ/זמן.json"
+    },
+    {
+      "mot": "שנתי",
+      "note": "annuel",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "שנה טובה",
+      "fr": "bonne année"
+    },
+    {
+      "he": "ראש השנה",
+      "fr": "Roch Hachana, le nouvel an juif"
+    },
+    {
+      "he": "השנה",
+      "fr": "cette année"
+    },
+    {
+      "he": "בשנה שעברה",
+      "fr": "l'année dernière"
+    },
+    {
+      "he": "שנת לימודים",
+      "fr": "année scolaire"
+    },
+    {
+      "he": "יום השנה",
+      "fr": "anniversaire d'un événement ou d'un décès"
+    },
+    {
+      "he": "לשנה הבאה בירושלים",
+      "fr": "l'an prochain à Jérusalem"
+    },
+    {
+      "he": "עד מאה ועשרים שנה",
+      "fr": "jusqu'à cent vingt ans ! (vœu de longue vie)"
+    }
+  ],
+  "humour": {
+    "he": "כל שנה אני מחליט להתחיל דיאטה בשנה הבאה.",
+    "fr": "Chaque année, je décide de commencer un régime l'année prochaine."
+  },
+  "note": "Féminin, mais pluriel en ־ים : שנים (sha-NIM), et l'adjectif reste au féminin : שנים טובות. « Deux ans » se dit שנתיים. Après un nombre à partir de onze, le nom reste souvent au singulier : עשרים שנה. Sans nikud, שנה peut aussi se lire שֵׁנָה (shé-NA, le sommeil).",
+  "image": {
+    "sujet": "a wall calendar with twelve small month grids, decorated with a sun, a leaf, a snowflake and a flower for the four seasons, no readable text",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שנ/שנה.json",
+    "page": "mots/ש/שנ/index.json",
+    "precedent": {
+      "mot": "שמע",
+      "id": "שמע",
+      "ref": "mots/ש/שמ/שמע.json"
+    },
+    "suivant": {
+      "mot": "שעה",
+      "id": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    "racine": "racines/ש-נ-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

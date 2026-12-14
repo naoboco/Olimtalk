@@ -1,0 +1,15 @@
+{
+  "page": "ש",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/ש/page.md",
+  "fiches": [
+    {
+      "id": "ש",
+      "lemme": "ש",
+      "nikud": "שֶׁ",
+      "nature": "conjonction",
+      "glose": "que",
+      "ref": "mots/ש/ש/ש.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "page": "סו",
+  "lettre": "mots/ס/index.json",
+  "lisible": "mots/ס/סו/page.md",
+  "fiches": [
+    {
+      "id": "סוף",
+      "lemme": "סוף",
+      "nikud": "סוֹף",
+      "nature": "nom",
+      "glose": "fin, bout",
+      "ref": "mots/ס/סו/סוף.json"
+    }
+  ]
+}

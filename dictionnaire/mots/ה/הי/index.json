@@ -1,0 +1,31 @@
+{
+  "page": "הי",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/הי/page.md",
+  "fiches": [
+    {
+      "id": "היא",
+      "lemme": "היא",
+      "nikud": "הִיא",
+      "nature": "pronom",
+      "glose": "elle",
+      "ref": "mots/ה/הי/היא.json"
+    },
+    {
+      "id": "היה",
+      "lemme": "היה",
+      "nikud": "הָיָה",
+      "nature": "verbe",
+      "glose": "être",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "id": "היום",
+      "lemme": "היום",
+      "nikud": "הַיּוֹם",
+      "nature": "adverbe",
+      "glose": "aujourd'hui",
+      "ref": "mots/ה/הי/היום.json"
+    }
+  ]
+}

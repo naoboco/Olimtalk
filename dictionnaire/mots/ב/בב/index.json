@@ -1,0 +1,15 @@
+{
+  "page": "בב",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בב/page.md",
+  "fiches": [
+    {
+      "id": "בבקשה",
+      "lemme": "בבקשה",
+      "nikud": "בְּבַקָּשָׁה",
+      "nature": "interjection",
+      "glose": "s'il vous plaît, s'il te plaît",
+      "ref": "mots/ב/בב/בבקשה.json"
+    }
+  ]
+}

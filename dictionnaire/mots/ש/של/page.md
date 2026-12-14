@@ -1,6 +1,45 @@
-# של — 1 fiche
+# של — 2 fiches
 
 [Sommaire](../../../SOMMAIRE.md) · lettre ש (shin) · page écrite par `outils/construire.mjs`, ne pas la modifier à la main
+
+---
+
+<a id="של"></a>
+
+## שֶׁל · של
+
+`shel` — **préposition** (préposition de possession) · palier 0 · fréquence 8
+
+1. **de, à (appartenance)** — Indique l'appartenance : à qui est la chose.
+   - מילת יחס המציינת שייכות: למי הדבר שייך.
+   - en : of, 's · es : de · ru : (родительный падеж) · ar : لـ, (الإضافة)
+   - *זה הספר של דנה.* — C'est le livre de Dana.
+   - *הדירה של ההורים שלי בחיפה.* — L'appartement de mes parents est à Haïfa.
+   - *של מי התיק הזה?* — À qui est ce sac ?
+2. **de** — Indique le genre, le contenu ou la matière.
+   - מציינת סוג, תוכן או חומר.
+   - en : of · es : de · ru : из, (родительный падеж) · ar : من
+   - *זו רק שאלה של זמן.* — Ce n'est qu'une question de temps.
+   - *קיבלתי זר של פרחים.* — J'ai reçu un bouquet de fleurs.
+
+**Formes** : avec suffixe שֶׁלִּי (à moi : mon, ma, mes) · avec suffixe שֶׁלְּךָ (à toi (à un homme) ; à une femme : שֶׁלָּךְ) · avec suffixe שֶׁלּוֹ (à lui : son, sa, ses) · avec suffixe שֶׁלָּהּ (à elle : son, sa, ses) · avec suffixe שֶׁלָּנוּ (à nous : notre, nos) · avec suffixe שֶׁלָּכֶם (à vous : votre, vos) · avec suffixe שֶׁלָּהֶם (à eux : leur, leurs)
+
+**Voir aussi** : [ש](../../ש/ש/page.md#ש) · [ל](../../ל/ל/page.md#ל) · [יש](../../י/יש/page.md#יש) (יש לי : j'ai) · שייך (appartenant à)
+
+**Expressions**
+
+- של מי? — à qui ?
+- משלי — à moi, bien à moi : חדר משלי, une chambre à moi
+- אחד משלנו — l'un des nôtres
+- בשל — à cause de, en raison de (soutenu)
+
+**Pour sourire** : מה ששלי שלי, ומה ששלך, על זה עוד נדבר. — Ce qui est à moi est à moi ; ce qui est à toi, nous en reparlerons.
+
+**À savoir** : L'hébreu courant n'a pas d'adjectif possessif : on place של avec son suffixe après le nom, qui garde l'article : הבית שלי (ma maison, mot à mot « la maison de moi »). L'ordre est celui du français pour le complément du nom : הספר של דנה.
+
+**Origine** : mishnaique · formé de ש et de ל ; déjà quelques emplois dans la Bible (כרמי שלי, Cantique des cantiques)
+
+Fiche : [של.json](של.json) · non relue
 
 ---
 
@@ -25,6 +64,8 @@
    - en : well-being · es : bienestar · ru : благополучие · ar : حال
    - *מה שלומך?* — Comment vas-tu ?
    - *דרישת שלום לאימא!* — Le bonjour à ta mère !
+
+**Histoire, 1979** (Traité de paix avec l'Égypte, Begin et Sadate) : בשנת 1979 חתמו מנחם בגין ואנואר סאדאת על הסכם השלום בין ישראל למצרים. — En 1979, Menahem Begin et Anouar el-Sadate signent le traité de paix entre Israël et l'Égypte.
 
 **Formes** : état construit שְׁלוֹם
 

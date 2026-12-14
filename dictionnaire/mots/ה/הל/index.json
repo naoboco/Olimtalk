@@ -1,0 +1,15 @@
+{
+  "page": "הל",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/הל/page.md",
+  "fiches": [
+    {
+      "id": "הלך",
+      "lemme": "הלך",
+      "nikud": "הָלַךְ",
+      "nature": "verbe",
+      "glose": "aller, marcher",
+      "ref": "mots/ה/הל/הלך.json"
+    }
+  ]
+}

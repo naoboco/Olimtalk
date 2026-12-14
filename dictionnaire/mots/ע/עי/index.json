@@ -1,0 +1,15 @@
+{
+  "page": "עי",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עי/page.md",
+  "fiches": [
+    {
+      "id": "עיר",
+      "lemme": "עיר",
+      "nikud": "עִיר",
+      "nature": "nom",
+      "glose": "ville",
+      "ref": "mots/ע/עי/עיר.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "page": "מק",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מק/page.md",
+  "fiches": [
+    {
+      "id": "מקום",
+      "lemme": "מקום",
+      "nikud": "מָקוֹם",
+      "nature": "nom",
+      "glose": "endroit, lieu",
+      "ref": "mots/מ/מק/מקום.json"
+    }
+  ]
+}

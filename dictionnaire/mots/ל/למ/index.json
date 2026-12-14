@@ -4,6 +4,14 @@
   "lisible": "mots/ל/למ/page.md",
   "fiches": [
     {
+      "id": "למד",
+      "lemme": "למד",
+      "nikud": "לָמַד",
+      "nature": "verbe",
+      "glose": "apprendre, étudier",
+      "ref": "mots/ל/למ/למד.json"
+    },
+    {
       "id": "למה",
       "lemme": "למה",
       "nikud": "לָמָּה",

@@ -1,10 +1,59 @@
 [
   {
     "rang": 1,
+    "id": "אנחנו",
+    "lemme": "אנחנו",
+    "glose": "nous",
+    "ref": "mots/א/אנ/אנחנו.json"
+  },
+  {
+    "rang": 1,
+    "id": "אני",
+    "lemme": "אני",
+    "glose": "je, moi",
+    "ref": "mots/א/אנ/אני.json"
+  },
+  {
+    "rang": 1,
     "id": "את-2",
     "lemme": "את",
     "glose": "tu (à une femme), toi (à une femme)",
     "ref": "mots/א/את/את-2.json"
+  },
+  {
+    "rang": 1,
+    "id": "אתה",
+    "lemme": "אתה",
+    "glose": "tu (à un homme), toi (à un homme)",
+    "ref": "mots/א/את/אתה.json"
+  },
+  {
+    "rang": 1,
+    "id": "הוא",
+    "lemme": "הוא",
+    "glose": "il, lui",
+    "ref": "mots/ה/הו/הוא.json"
+  },
+  {
+    "rang": 1,
+    "id": "היא",
+    "lemme": "היא",
+    "glose": "elle",
+    "ref": "mots/ה/הי/היא.json"
+  },
+  {
+    "rang": 1,
+    "id": "הם",
+    "lemme": "הם",
+    "glose": "ils, eux",
+    "ref": "mots/ה/המ/הם.json"
+  },
+  {
+    "rang": 2,
+    "id": "ה",
+    "lemme": "ה",
+    "glose": "le, la, les",
+    "ref": "mots/ה/ה/ה.json"
   },
   {
     "rang": 3,
@@ -14,11 +63,116 @@
     "ref": "mots/א/את/את.json"
   },
   {
+    "rang": 4,
+    "id": "ל",
+    "lemme": "ל",
+    "glose": "à, vers, en",
+    "ref": "mots/ל/ל/ל.json"
+  },
+  {
+    "rang": 5,
+    "id": "לא",
+    "lemme": "לא",
+    "glose": "non",
+    "ref": "mots/ל/לא/לא.json"
+  },
+  {
+    "rang": 6,
+    "id": "זה",
+    "lemme": "זה",
+    "glose": "ceci, ça, celui-ci",
+    "ref": "mots/ז/זה/זה.json"
+  },
+  {
     "rang": 7,
     "id": "ב",
     "lemme": "ב",
     "glose": "dans, à, en",
     "ref": "mots/ב/ב/ב.json"
+  },
+  {
+    "rang": 8,
+    "id": "של",
+    "lemme": "של",
+    "glose": "de, à (appartenance)",
+    "ref": "mots/ש/של/של.json"
+  },
+  {
+    "rang": 9,
+    "id": "ש",
+    "lemme": "ש",
+    "glose": "que",
+    "ref": "mots/ש/ש/ש.json"
+  },
+  {
+    "rang": 10,
+    "id": "היה",
+    "lemme": "היה",
+    "glose": "être",
+    "ref": "mots/ה/הי/היה.json"
+  },
+  {
+    "rang": 11,
+    "id": "מה",
+    "lemme": "מה",
+    "glose": "quoi, que, qu'est-ce que",
+    "ref": "mots/מ/מה/מה.json"
+  },
+  {
+    "rang": 12,
+    "id": "ו",
+    "lemme": "ו",
+    "glose": "et",
+    "ref": "mots/ו/ו/ו.json"
+  },
+  {
+    "rang": 13,
+    "id": "על",
+    "lemme": "על",
+    "glose": "sur",
+    "ref": "mots/ע/על/על.json"
+  },
+  {
+    "rang": 14,
+    "id": "כל",
+    "lemme": "כל",
+    "glose": "chaque, tout",
+    "ref": "mots/כ/כל/כל.json"
+  },
+  {
+    "rang": 15,
+    "id": "ידע",
+    "lemme": "ידע",
+    "glose": "savoir",
+    "ref": "mots/י/יד/ידע.json"
+  },
+  {
+    "rang": 16,
+    "id": "כן",
+    "lemme": "כן",
+    "glose": "oui",
+    "ref": "mots/כ/כנ/כן.json"
+  },
+  {
+    "rang": 17,
+    "id": "מ",
+    "lemme": "מ",
+    "glose": "de, depuis",
+    "ref": "mots/מ/מ/מ.json"
+  },
+  {
+    "rang": 18,
+    "id": "יש",
+    "lemme": "יש",
+    "glose": "il y a",
+    "ref": "mots/י/יש/יש.json"
+  },
+  {
+    "rang": 19,
+    "id": "עשה",
+    "lemme": "עשה",
+    "glose": "faire",
+    "ref": "mots/ע/עש/עשה.json"
   },
   {
     "rang": 20,
@@ -28,11 +182,207 @@
     "ref": "mots/א/אב/אבל.json"
   },
   {
+    "rang": 21,
+    "id": "טוב",
+    "lemme": "טוב",
+    "glose": "bon",
+    "ref": "mots/ט/טו/טוב.json"
+  },
+  {
+    "rang": 22,
+    "id": "רצה",
+    "lemme": "רצה",
+    "glose": "vouloir",
+    "ref": "mots/ר/רצ/רצה.json"
+  },
+  {
+    "rang": 23,
+    "id": "אם",
+    "lemme": "אם",
+    "glose": "si",
+    "ref": "mots/א/אמ/אם.json"
+  },
+  {
+    "rang": 24,
+    "id": "עם",
+    "lemme": "עם",
+    "glose": "avec",
+    "ref": "mots/ע/עמ/עם.json"
+  },
+  {
+    "rang": 25,
+    "id": "אמר",
+    "lemme": "אמר",
+    "glose": "dire",
+    "ref": "mots/א/אמ/אמר.json"
+  },
+  {
+    "rang": 26,
+    "id": "אז",
+    "lemme": "אז",
+    "glose": "alors, à cette époque",
+    "ref": "mots/א/אז/אז.json"
+  },
+  {
+    "rang": 27,
+    "id": "בסדר",
+    "lemme": "בסדר",
+    "glose": "d'accord, entendu",
+    "ref": "mots/ב/בס/בסדר.json"
+  },
+  {
+    "rang": 28,
+    "id": "צריך",
+    "lemme": "צריך",
+    "glose": "avoir besoin de",
+    "ref": "mots/צ/צר/צריך.json"
+  },
+  {
+    "rang": 29,
+    "id": "רק",
+    "lemme": "רק",
+    "glose": "seulement, ne… que, juste",
+    "ref": "mots/ר/רק/רק.json"
+  },
+  {
+    "rang": 30,
+    "id": "חשב",
+    "lemme": "חשב",
+    "glose": "penser, réfléchir",
+    "ref": "mots/ח/חש/חשב.json"
+  },
+  {
+    "rang": 32,
+    "id": "הלך",
+    "lemme": "הלך",
+    "glose": "aller, marcher",
+    "ref": "mots/ה/הל/הלך.json"
+  },
+  {
+    "rang": 33,
+    "id": "דבר",
+    "lemme": "דבר",
+    "glose": "chose",
+    "ref": "mots/ד/דב/דבר.json"
+  },
+  {
+    "rang": 34,
+    "id": "איש",
+    "lemme": "איש",
+    "glose": "homme",
+    "ref": "mots/א/אי/איש.json"
+  },
+  {
+    "rang": 38,
+    "id": "שם",
+    "lemme": "שם",
+    "glose": "là, là-bas, y",
+    "ref": "mots/ש/שמ/שם.json"
+  },
+  {
+    "rang": 39,
+    "id": "יכול",
+    "lemme": "יכול",
+    "glose": "pouvoir",
+    "ref": "mots/י/יכ/יכול.json"
+  },
+  {
+    "rang": 40,
+    "id": "ראה",
+    "lemme": "ראה",
+    "glose": "voir",
+    "ref": "mots/ר/רא/ראה.json"
+  },
+  {
+    "rang": 41,
+    "id": "עכשיו",
+    "lemme": "עכשיו",
+    "glose": "maintenant, à présent",
+    "ref": "mots/ע/עכ/עכשיו.json"
+  },
+  {
+    "rang": 42,
+    "id": "אחד",
+    "lemme": "אחד",
+    "glose": "un",
+    "ref": "mots/א/אח/אחד.json"
+  },
+  {
     "rang": 44,
     "id": "למה",
     "lemme": "למה",
     "glose": "pourquoi",
     "ref": "mots/ל/למ/למה.json"
+  },
+  {
+    "rang": 45,
+    "id": "בא",
+    "lemme": "בא",
+    "glose": "venir, arriver",
+    "ref": "mots/ב/בא/בא.json"
+  },
+  {
+    "rang": 47,
+    "id": "או",
+    "lemme": "או",
+    "glose": "ou, ou bien",
+    "ref": "mots/א/או/או.json"
+  },
+  {
+    "rang": 48,
+    "id": "זמן",
+    "lemme": "זמן",
+    "glose": "temps",
+    "ref": "mots/ז/זמ/זמן.json"
+  },
+  {
+    "rang": 49,
+    "id": "נכון",
+    "lemme": "נכון",
+    "glose": "juste, exact, correct",
+    "ref": "mots/נ/נכ/נכון.json"
+  },
+  {
+    "rang": 51,
+    "id": "אין",
+    "lemme": "אין",
+    "glose": "il n'y a pas",
+    "ref": "mots/א/אי/אין.json"
+  },
+  {
+    "rang": 52,
+    "id": "איך",
+    "lemme": "איך",
+    "glose": "comment",
+    "ref": "mots/א/אי/איך.json"
+  },
+  {
+    "rang": 53,
+    "id": "מי",
+    "lemme": "מי",
+    "glose": "qui",
+    "ref": "mots/מ/מי/מי.json"
+  },
+  {
+    "rang": 56,
+    "id": "כמה",
+    "lemme": "כמה",
+    "glose": "combien",
+    "ref": "mots/כ/כמ/כמה.json"
+  },
+  {
+    "rang": 57,
+    "id": "גם",
+    "lemme": "גם",
+    "glose": "aussi, également",
+    "ref": "mots/ג/גמ/גם.json"
+  },
+  {
+    "rang": 58,
+    "id": "אולי",
+    "lemme": "אולי",
+    "glose": "peut-être",
+    "ref": "mots/א/או/אולי.json"
   },
   {
     "rang": 60,
@@ -42,11 +392,81 @@
     "ref": "mots/ב/בי/בית.json"
   },
   {
+    "rang": 62,
+    "id": "קרה",
+    "lemme": "קרה",
+    "glose": "arriver, se passer, se produire",
+    "ref": "mots/ק/קר/קרה.json"
+  },
+  {
     "rang": 63,
     "id": "דיבר",
     "lemme": "דיבר",
     "glose": "parler",
     "ref": "mots/ד/די/דיבר.json"
+  },
+  {
+    "rang": 64,
+    "id": "פעם",
+    "lemme": "פעם",
+    "glose": "fois",
+    "ref": "mots/פ/פע/פעם.json"
+  },
+  {
+    "rang": 65,
+    "id": "דרך",
+    "lemme": "דרך",
+    "glose": "chemin, route, voie",
+    "ref": "mots/ד/דר/דרך.json"
+  },
+  {
+    "rang": 71,
+    "id": "אחר",
+    "lemme": "אחר",
+    "glose": "autre, différent",
+    "ref": "mots/א/אח/אחר.json"
+  },
+  {
+    "rang": 72,
+    "id": "עוד",
+    "lemme": "עוד",
+    "glose": "encore, plus, un autre",
+    "ref": "mots/ע/עו/עוד.json"
+  },
+  {
+    "rang": 73,
+    "id": "יום",
+    "lemme": "יום",
+    "glose": "jour, journée",
+    "ref": "mots/י/יו/יום.json"
+  },
+  {
+    "rang": 74,
+    "id": "פשוט",
+    "lemme": "פשוט",
+    "glose": "simple, facile",
+    "ref": "mots/פ/פש/פשוט.json"
+  },
+  {
+    "rang": 75,
+    "id": "תודה",
+    "lemme": "תודה",
+    "glose": "merci",
+    "ref": "mots/ת/תו/תודה.json"
+  },
+  {
+    "rang": 76,
+    "id": "כי",
+    "lemme": "כי",
+    "glose": "parce que, car",
+    "ref": "mots/כ/כי/כי.json"
+  },
+  {
+    "rang": 78,
+    "id": "ילד",
+    "lemme": "ילד",
+    "glose": "enfant, garçon",
+    "ref": "mots/י/יל/ילד.json"
   },
   {
     "rang": 79,
@@ -56,11 +476,151 @@
     "ref": "mots/א/אה/אהב.json"
   },
   {
+    "rang": 80,
+    "id": "חיים",
+    "lemme": "חיים",
+    "glose": "vie",
+    "ref": "mots/ח/חי/חיים.json"
+  },
+  {
+    "rang": 81,
+    "id": "בן",
+    "lemme": "בן",
+    "glose": "fils",
+    "ref": "mots/ב/בנ/בן.json"
+  },
+  {
+    "rang": 84,
+    "id": "מאוד",
+    "lemme": "מאוד",
+    "glose": "très, beaucoup",
+    "ref": "mots/מ/מא/מאוד.json"
+  },
+  {
+    "rang": 89,
+    "id": "הרבה",
+    "lemme": "הרבה",
+    "glose": "beaucoup, beaucoup de",
+    "ref": "mots/ה/הר/הרבה.json"
+  },
+  {
+    "rang": 91,
+    "id": "שנה",
+    "lemme": "שנה",
+    "glose": "année, an",
+    "ref": "mots/ש/שנ/שנה.json"
+  },
+  {
+    "rang": 97,
+    "id": "מצא",
+    "lemme": "מצא",
+    "glose": "trouver",
+    "ref": "mots/מ/מצ/מצא.json"
+  },
+  {
+    "rang": 98,
+    "id": "מקום",
+    "lemme": "מקום",
+    "glose": "endroit, lieu",
+    "ref": "mots/מ/מק/מקום.json"
+  },
+  {
+    "rang": 100,
+    "id": "איפה",
+    "lemme": "איפה",
+    "glose": "où",
+    "ref": "mots/א/אי/איפה.json"
+  },
+  {
+    "rang": 106,
+    "id": "הבין",
+    "lemme": "הבין",
+    "glose": "comprendre",
+    "ref": "mots/ה/הב/הבין.json"
+  },
+  {
+    "rang": 107,
+    "id": "חבר",
+    "lemme": "חבר",
+    "glose": "ami, copain",
+    "ref": "mots/ח/חב/חבר.json"
+  },
+  {
     "rang": 108,
     "id": "גדול",
     "lemme": "גדול",
     "glose": "grand, gros",
     "ref": "mots/ג/גד/גדול.json"
+  },
+  {
+    "rang": 112,
+    "id": "נתן",
+    "lemme": "נתן",
+    "glose": "donner",
+    "ref": "mots/נ/נת/נתן.json"
+  },
+  {
+    "rang": 113,
+    "id": "קצת",
+    "lemme": "קצת",
+    "glose": "un peu",
+    "ref": "mots/ק/קצ/קצת.json"
+  },
+  {
+    "rang": 114,
+    "id": "שמע",
+    "lemme": "שמע",
+    "glose": "entendre",
+    "ref": "mots/ש/שמ/שמע.json"
+  },
+  {
+    "rang": 115,
+    "id": "עבודה",
+    "lemme": "עבודה",
+    "glose": "travail",
+    "ref": "mots/ע/עב/עבודה.json"
+  },
+  {
+    "rang": 119,
+    "id": "עזר",
+    "lemme": "עזר",
+    "glose": "aider",
+    "ref": "mots/ע/עז/עזר.json"
+  },
+  {
+    "rang": 124,
+    "id": "לילה",
+    "lemme": "לילה",
+    "glose": "nuit",
+    "ref": "mots/ל/לי/לילה.json"
+  },
+  {
+    "rang": 125,
+    "id": "יד",
+    "lemme": "יד",
+    "glose": "main",
+    "ref": "mots/י/יד/יד.json"
+  },
+  {
+    "rang": 126,
+    "id": "היום",
+    "lemme": "היום",
+    "glose": "aujourd'hui",
+    "ref": "mots/ה/הי/היום.json"
+  },
+  {
+    "rang": 129,
+    "id": "פה",
+    "lemme": "פה",
+    "glose": "ici",
+    "ref": "mots/פ/פה/פה.json"
+  },
+  {
+    "rang": 130,
+    "id": "בבקשה",
+    "lemme": "בבקשה",
+    "glose": "s'il vous plaît, s'il te plaît",
+    "ref": "mots/ב/בב/בבקשה.json"
   },
   {
     "rang": 133,
@@ -70,6 +630,48 @@
     "ref": "mots/ק/קט/קטן.json"
   },
   {
+    "rang": 136,
+    "id": "אימא",
+    "lemme": "אימא",
+    "glose": "maman, mère",
+    "ref": "mots/א/אי/אימא.json"
+  },
+  {
+    "rang": 141,
+    "id": "חדש",
+    "lemme": "חדש",
+    "glose": "nouveau, neuf",
+    "ref": "mots/ח/חד/חדש.json"
+  },
+  {
+    "rang": 142,
+    "id": "תמיד",
+    "lemme": "תמיד",
+    "glose": "toujours, tout le temps",
+    "ref": "mots/ת/תמ/תמיד.json"
+  },
+  {
+    "rang": 143,
+    "id": "אחרי",
+    "lemme": "אחרי",
+    "glose": "après",
+    "ref": "mots/א/אח/אחרי.json"
+  },
+  {
+    "rang": 144,
+    "id": "אבא",
+    "lemme": "אבא",
+    "glose": "papa, père",
+    "ref": "mots/א/אב/אבא.json"
+  },
+  {
+    "rang": 147,
+    "id": "בעיה",
+    "lemme": "בעיה",
+    "glose": "problème, difficulté",
+    "ref": "mots/ב/בע/בעיה.json"
+  },
+  {
     "rang": 152,
     "id": "שלום",
     "lemme": "שלום",
@@ -77,10 +679,262 @@
     "ref": "mots/ש/של/שלום.json"
   },
   {
+    "rang": 156,
+    "id": "כסף",
+    "lemme": "כסף",
+    "glose": "argent",
+    "ref": "mots/כ/כס/כסף.json"
+  },
+  {
+    "rang": 157,
+    "id": "שעה",
+    "lemme": "שעה",
+    "glose": "heure",
+    "ref": "mots/ש/שע/שעה.json"
+  },
+  {
+    "rang": 165,
+    "id": "ספר",
+    "lemme": "ספר",
+    "glose": "livre",
+    "ref": "mots/ס/ספ/ספר.json"
+  },
+  {
+    "rang": 168,
+    "id": "לקח",
+    "lemme": "לקח",
+    "glose": "prendre",
+    "ref": "mots/ל/לק/לקח.json"
+  },
+  {
+    "rang": 172,
+    "id": "לב",
+    "lemme": "לב",
+    "glose": "cœur",
+    "ref": "mots/ל/לב/לב.json"
+  },
+  {
+    "rang": 173,
+    "id": "ראש",
+    "lemme": "ראש",
+    "glose": "tête",
+    "ref": "mots/ר/רא/ראש.json"
+  },
+  {
+    "rang": 174,
+    "id": "אפשר",
+    "lemme": "אפשר",
+    "glose": "il est possible (de), on peut",
+    "ref": "mots/א/אפ/אפשר.json"
+  },
+  {
+    "rang": 175,
+    "id": "שאל",
+    "lemme": "שאל",
+    "glose": "demander, poser une question, interroger",
+    "ref": "mots/ש/שא/שאל.json"
+  },
+  {
+    "rang": 178,
+    "id": "אכל",
+    "lemme": "אכל",
+    "glose": "manger",
+    "ref": "mots/א/אכ/אכל.json"
+  },
+  {
+    "rang": 180,
+    "id": "קשה",
+    "lemme": "קשה",
+    "glose": "difficile, dur",
+    "ref": "mots/ק/קש/קשה.json"
+  },
+  {
+    "rang": 190,
+    "id": "משפחה",
+    "lemme": "משפחה",
+    "glose": "famille",
+    "ref": "mots/מ/מש/משפחה.json"
+  },
+  {
+    "rang": 191,
+    "id": "בוקר",
+    "lemme": "בוקר",
+    "glose": "matin, matinée",
+    "ref": "mots/ב/בו/בוקר.json"
+  },
+  {
+    "rang": 204,
+    "id": "סוף",
+    "lemme": "סוף",
+    "glose": "fin, bout",
+    "ref": "mots/ס/סו/סוף.json"
+  },
+  {
+    "rang": 214,
+    "id": "יפה",
+    "lemme": "יפה",
+    "glose": "beau, joli",
+    "ref": "mots/י/יפ/יפה.json"
+  },
+  {
+    "rang": 220,
+    "id": "רע",
+    "lemme": "רע",
+    "glose": "mauvais",
+    "ref": "mots/ר/רע/רע.json"
+  },
+  {
+    "rang": 222,
+    "id": "אמת",
+    "lemme": "אמת",
+    "glose": "vérité",
+    "ref": "mots/א/אמ/אמת.json"
+  },
+  {
+    "rang": 226,
+    "id": "עיר",
+    "lemme": "עיר",
+    "glose": "ville",
+    "ref": "mots/ע/עי/עיר.json"
+  },
+  {
+    "rang": 228,
+    "id": "אוכל",
+    "lemme": "אוכל",
+    "glose": "nourriture, à manger",
+    "ref": "mots/א/או/אוכל.json"
+  },
+  {
+    "rang": 232,
+    "id": "זכר",
+    "lemme": "זכר",
+    "glose": "se souvenir, se rappeler",
+    "ref": "mots/ז/זכ/זכר.json"
+  },
+  {
+    "rang": 253,
+    "id": "סליחה",
+    "lemme": "סליחה",
+    "glose": "pardon, excusez-moi",
+    "ref": "mots/ס/סל/סליחה.json"
+  },
+  {
+    "rang": 272,
+    "id": "טלפון",
+    "lemme": "טלפון",
+    "glose": "téléphone",
+    "ref": "mots/ט/טל/טלפון.json"
+  },
+  {
+    "rang": 303,
+    "id": "למד",
+    "lemme": "למד",
+    "glose": "apprendre, étudier",
+    "ref": "mots/ל/למ/למד.json"
+  },
+  {
+    "rang": 327,
+    "id": "קנה",
+    "lemme": "קנה",
+    "glose": "acheter",
+    "ref": "mots/ק/קנ/קנה.json"
+  },
+  {
+    "rang": 351,
+    "id": "נסע",
+    "lemme": "נסע",
+    "glose": "aller (en véhicule), voyager, rouler",
+    "ref": "mots/נ/נס/נסע.json"
+  },
+  {
+    "rang": 367,
+    "id": "צעיר",
+    "lemme": "צעיר",
+    "glose": "jeune, cadet",
+    "ref": "mots/צ/צע/צעיר.json"
+  },
+  {
+    "rang": 375,
+    "id": "קל",
+    "lemme": "קל",
+    "glose": "facile, simple",
+    "ref": "mots/ק/קל/קל.json"
+  },
+  {
     "rang": 379,
     "id": "אהבה",
     "lemme": "אהבה",
     "glose": "amour",
     "ref": "mots/א/אה/אהבה.json"
+  },
+  {
+    "rang": 384,
+    "id": "מילה",
+    "lemme": "מילה",
+    "glose": "mot",
+    "ref": "mots/מ/מי/מילה.json"
+  },
+  {
+    "rang": 390,
+    "id": "מים",
+    "lemme": "מים",
+    "glose": "eau",
+    "ref": "mots/מ/מי/מים.json"
+  },
+  {
+    "rang": 405,
+    "id": "תינוק",
+    "lemme": "תינוק",
+    "glose": "bébé, nourrisson",
+    "ref": "mots/ת/תי/תינוק.json"
+  },
+  {
+    "rang": 416,
+    "id": "רופא",
+    "lemme": "רופא",
+    "glose": "médecin, docteur",
+    "ref": "mots/ר/רו/רופא.json"
+  },
+  {
+    "rang": 482,
+    "id": "טעות",
+    "lemme": "טעות",
+    "glose": "erreur, faute",
+    "ref": "mots/ט/טע/טעות.json"
+  },
+  {
+    "rang": 658,
+    "id": "תשובה",
+    "lemme": "תשובה",
+    "glose": "réponse",
+    "ref": "mots/ת/תש/תשובה.json"
+  },
+  {
+    "rang": 1821,
+    "id": "ותיק",
+    "lemme": "ותיק",
+    "glose": "ancien, chevronné, de longue date",
+    "ref": "mots/ו/ות/ותיק.json"
+  },
+  {
+    "rang": 1857,
+    "id": "אישה",
+    "lemme": "אישה",
+    "glose": "femme",
+    "ref": "mots/א/אי/אישה.json"
+  },
+  {
+    "rang": 2604,
+    "id": "עולה",
+    "lemme": "עולה",
+    "glose": "immigrant (en Israël), olé",
+    "ref": "mots/ע/עו/עולה.json"
+  },
+  {
+    "rang": 3106,
+    "id": "תור",
+    "lemme": "תור",
+    "glose": "file d'attente, queue",
+    "ref": "mots/ת/תו/תור.json"
   }
 ]

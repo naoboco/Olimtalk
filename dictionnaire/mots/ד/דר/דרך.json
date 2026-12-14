@@ -1,0 +1,265 @@
+{
+  "id": "דרך",
+  "lemme": "דרך",
+  "nikud": "דֶּרֶךְ",
+  "prononciation": "DE-rekh",
+  "nature": "nom",
+  "racine": "ד-ר-כ",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "דרכים",
+      "nikud": "דְּרָכִים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "דרכי",
+      "nikud": "דַּרְכֵי"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "דרכי",
+      "nikud": "דַּרְכִּי",
+      "note": "mon chemin ; par moi"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 65
+  },
+  "themes": [
+    "lieux",
+    "transports",
+    "mouvement"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שביל או כביש שהולכים או נוסעים בו ממקום למקום.",
+        "fr": "Sentier ou route que l'on suit pour aller d'un endroit à un autre."
+      },
+      "traductions": {
+        "fr": [
+          "chemin",
+          "route",
+          "voie"
+        ],
+        "en": [
+          "way",
+          "road",
+          "path"
+        ],
+        "es": [
+          "camino",
+          "vía"
+        ],
+        "ru": [
+          "дорога",
+          "путь"
+        ],
+        "ar": [
+          "طريق",
+          "درب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הדרך לירושלים עולה בהרים.",
+          "fr": "La route de Jérusalem monte dans les collines."
+        },
+        {
+          "he": "אני בדרך, אגיע בעוד עשר דקות.",
+          "fr": "Je suis en route, j'arrive dans dix minutes."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "אופן או שיטה לעשות דבר.",
+        "fr": "Manière ou méthode de faire quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "manière",
+          "façon",
+          "moyen"
+        ],
+        "en": [
+          "way",
+          "manner"
+        ],
+        "es": [
+          "manera",
+          "modo"
+        ],
+        "ru": [
+          "способ",
+          "образ"
+        ],
+        "ar": [
+          "طريقة",
+          "أسلوب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש דרך קלה יותר לעשות את זה.",
+          "fr": "Il y a une façon plus simple de le faire."
+        }
+      ]
+    },
+    {
+      "nature": "preposition",
+      "definition": {
+        "he": "מילת יחס: באמצעות דבר, או במעבר במקום.",
+        "fr": "Préposition : au moyen de, ou en passant par."
+      },
+      "traductions": {
+        "fr": [
+          "par",
+          "via",
+          "à travers"
+        ],
+        "en": [
+          "through",
+          "via"
+        ],
+        "es": [
+          "por",
+          "a través de"
+        ],
+        "ru": [
+          "через"
+        ],
+        "ar": [
+          "عبر",
+          "من خلال"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "נסענו דרך חיפה.",
+          "fr": "Nous sommes passés par Haïfa."
+        },
+        {
+          "he": "אפשר להירשם דרך האתר.",
+          "fr": "On peut s'inscrire via le site."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כביש",
+      "note": "route goudronnée",
+      "ref": null
+    },
+    {
+      "mot": "שביל",
+      "note": "sentier",
+      "ref": null
+    },
+    {
+      "mot": "אופן",
+      "note": "manière",
+      "ref": null
+    },
+    {
+      "mot": "שיטה",
+      "note": "méthode",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הלך",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "נסע",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    {
+      "mot": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    },
+    {
+      "mot": "רחוב",
+      "note": "rue",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בדרך כלל",
+      "fr": "en général"
+    },
+    {
+      "he": "דרך אגב",
+      "fr": "au fait, à propos"
+    },
+    {
+      "he": "בדרך",
+      "fr": "en route, en chemin"
+    },
+    {
+      "he": "דרך צלחה",
+      "fr": "bonne route"
+    },
+    {
+      "he": "דרך ארץ",
+      "fr": "savoir-vivre, courtoisie",
+      "litteral": "la voie du pays"
+    },
+    {
+      "he": "על הדרך",
+      "fr": "au passage, tant qu'on y est (familier)"
+    },
+    {
+      "he": "יצא לדרך",
+      "fr": "se mettre en route, démarrer"
+    }
+  ],
+  "humour": {
+    "he": "'אני בדרך': בעברית מדוברת, עוד לא יצאתי מהבית.",
+    "fr": "« Je suis en route » : en hébreu parlé, je ne suis pas encore sorti de chez moi."
+  },
+  "note": "Presque toujours féminin aujourd'hui : דרך ארוכה, « une longue route » ; la Bible l'emploie aussi au masculin. Accent sur la première syllabe : DE-rekh.",
+  "image": {
+    "sujet": "a winding road leading through green hills toward the horizon",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ד/דר/דרך.json",
+    "page": "mots/ד/דר/index.json",
+    "precedent": {
+      "mot": "דיבר",
+      "id": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    "suivant": {
+      "mot": "ה",
+      "id": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    },
+    "racine": "racines/ד-ר-כ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

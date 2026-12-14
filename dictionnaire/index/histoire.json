@@ -1,0 +1,110 @@
+[
+  {
+    "annee": 1948,
+    "repere": "Proclamation de l'État d'Israël",
+    "he": "ב-14 במאי 1948 הוכרזה מדינת ישראל בתל אביב.",
+    "fr": "Le 14 mai 1948, l'État d'Israël est proclamé à Tel-Aviv.",
+    "id": "ב",
+    "mot": "ב",
+    "ref": "mots/ב/ב/ב.json"
+  },
+  {
+    "annee": 1948,
+    "repere": "Déclaration d'indépendance, David Ben Gourion",
+    "he": "ב-14 במאי 1948 הכריז דוד בן-גוריון על הקמת המדינה בבית דיזנגוף בתל אביב.",
+    "fr": "Le 14 mai 1948, David Ben Gourion proclame la création de l'État dans la maison Dizengoff, à Tel-Aviv.",
+    "id": "בית",
+    "mot": "בית",
+    "ref": "mots/ב/בי/בית.json"
+  },
+  {
+    "annee": 1948,
+    "repere": "Yom Haatsmaout, le 5 iyar",
+    "he": "למה חוגגים את יום העצמאות בה' באייר? כי בתאריך הזה, ב-1948, הוכרזה המדינה.",
+    "fr": "Pourquoi fête-t-on Yom Haatsmaout le 5 iyar ? Parce que c'est à cette date, en 1948, que l'État a été proclamé.",
+    "id": "למה",
+    "mot": "למה",
+    "ref": "mots/ל/למ/למה.json"
+  },
+  {
+    "annee": 1948,
+    "repere": "Les débuts de l'État",
+    "he": "בסוף 1948 הייתה ישראל מדינה קטנה של כ-800 אלף תושבים.",
+    "fr": "Fin 1948, Israël est un petit pays d'environ 800 000 habitants.",
+    "id": "קטן",
+    "mot": "קטן",
+    "ref": "mots/ק/קט/קטן.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Haïm Weizmann, premier président",
+    "he": "ב-1949 בחרה הכנסת את חיים ויצמן לנשיא הראשון של ישראל.",
+    "fr": "En 1949, la Knesset élit Haïm Weizmann premier président d'Israël.",
+    "id": "את",
+    "mot": "את",
+    "ref": "mots/א/את/את.json"
+  },
+  {
+    "annee": 1964,
+    "repere": "Inauguration de l'Aqueduc national",
+    "he": "המוביל הארצי, שנחנך ב-1964, היה מפעל המים הגדול ביותר בישראל.",
+    "fr": "L'Aqueduc national, inauguré en 1964, fut le plus grand ouvrage hydraulique d'Israël.",
+    "id": "גדול",
+    "mot": "גדול",
+    "ref": "mots/ג/גד/גדול.json"
+  },
+  {
+    "annee": 1967,
+    "repere": "Naomi Shemer, « Jérusalem d'or »",
+    "he": "בשנת 1967 כתבה נעמי שמר את \"ירושלים של זהב\", שיר אהבה לעיר.",
+    "fr": "En 1967, Naomi Shemer écrit « Jérusalem d'or », une chanson d'amour à la ville.",
+    "id": "אהבה",
+    "mot": "אהבה",
+    "ref": "mots/א/אה/אהבה.json"
+  },
+  {
+    "annee": 1969,
+    "repere": "Golda Meir, Première ministre",
+    "he": "את יודעת שגולדה מאיר נבחרה ב-1969 לראש הממשלה, האישה הראשונה בתפקיד?",
+    "fr": "Sais-tu que Golda Meir est devenue Première ministre en 1969, première femme à ce poste ?",
+    "id": "את-2",
+    "mot": "את",
+    "ref": "mots/א/את/את-2.json"
+  },
+  {
+    "annee": 1977,
+    "repere": "Visite d'Anouar el-Sadate à Jérusalem",
+    "he": "בנובמבר 1977 דיבר נשיא מצרים אנואר סאדאת בכנסת בירושלים.",
+    "fr": "En novembre 1977, le président égyptien Anouar el-Sadate prend la parole à la Knesset, à Jérusalem.",
+    "id": "דיבר",
+    "mot": "דיבר",
+    "ref": "mots/ד/די/דיבר.json"
+  },
+  {
+    "annee": 1978,
+    "repere": "Victoire d'Izhar Cohen à l'Eurovision",
+    "he": "ב-1978 זכה יזהר כהן באירוויזיון עם \"אבניבי\", שיר שכל המדינה אהבה.",
+    "fr": "En 1978, Izhar Cohen remporte l'Eurovision avec « A-Ba-Ni-Bi », une chanson que tout le pays a aimée.",
+    "id": "אהב",
+    "mot": "אהב",
+    "ref": "mots/א/אה/אהב.json"
+  },
+  {
+    "annee": 1979,
+    "repere": "Traité de paix avec l'Égypte, Begin et Sadate",
+    "he": "בשנת 1979 חתמו מנחם בגין ואנואר סאדאת על הסכם השלום בין ישראל למצרים.",
+    "fr": "En 1979, Menahem Begin et Anouar el-Sadate signent le traité de paix entre Israël et l'Égypte.",
+    "id": "שלום",
+    "mot": "שלום",
+    "ref": "mots/ש/של/שלום.json"
+  },
+  {
+    "annee": 2003,
+    "repere": "Ilan Ramon, premier astronaute israélien",
+    "he": "אילן רמון היה הישראלי הראשון בחלל, אבל מעבורת החלל קולומביה לא חזרה מהמשימה ב-2003.",
+    "fr": "Ilan Ramon fut le premier Israélien dans l'espace, mais la navette Columbia n'est pas revenue de sa mission, en 2003.",
+    "id": "אבל",
+    "mot": "אבל",
+    "ref": "mots/א/אב/אבל.json"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "page": "נכ",
+  "lettre": "mots/נ/index.json",
+  "lisible": "mots/נ/נכ/page.md",
+  "fiches": [
+    {
+      "id": "נכון",
+      "lemme": "נכון",
+      "nikud": "נָכוֹן",
+      "nature": "adjectif",
+      "glose": "juste, exact, correct",
+      "ref": "mots/נ/נכ/נכון.json"
+    }
+  ]
+}

@@ -58,6 +58,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "Yom Haatsmaout, le 5 iyar",
+      "he": "למה חוגגים את יום העצמאות בה' באייר? כי בתאריך הזה, ב-1948, הוכרזה המדינה.",
+      "fr": "Pourquoi fête-t-on Yom Haatsmaout le 5 iyar ? Parce que c'est à cette date, en 1948, que l'État a été proclamé."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מדוע",
@@ -69,11 +77,11 @@
   "voir_aussi": [
     {
       "mot": "כי",
-      "ref": null
+      "ref": "mots/כ/כי/כי.json"
     },
     {
       "mot": "מה",
-      "ref": null
+      "ref": "mots/מ/מה/מה.json"
     }
   ],
   "expressions": [
@@ -100,18 +108,19 @@
     "chemin": "mots/ל/למ/למה.json",
     "page": "mots/ל/למ/index.json",
     "precedent": {
-      "mot": "דיבר",
-      "id": "דיבר",
-      "ref": "mots/ד/די/דיבר.json"
+      "mot": "למד",
+      "id": "למד",
+      "ref": "mots/ל/למ/למד.json"
     },
     "suivant": {
-      "mot": "קטן",
-      "id": "קטן",
-      "ref": "mots/ק/קט/קטן.json"
+      "mot": "לקח",
+      "id": "לקח",
+      "ref": "mots/ל/לק/לקח.json"
     },
     "racine": null,
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

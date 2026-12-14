@@ -1,0 +1,163 @@
+{
+  "id": "טעות",
+  "lemme": "טעות",
+  "nikud": "טָעוּת",
+  "prononciation": "ta-UT",
+  "nature": "nom",
+  "racine": "ט-ע-ה",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "טעויות",
+      "nikud": "טָעֻיּוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 482
+  },
+  "themes": [
+    "pensee",
+    "ecole"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "דבר לא נכון שנעשה או נאמר בלי כוונה.",
+        "fr": "Chose inexacte que l'on fait ou que l'on dit sans le vouloir."
+      },
+      "traductions": {
+        "fr": [
+          "erreur",
+          "faute"
+        ],
+        "en": [
+          "mistake",
+          "error"
+        ],
+        "es": [
+          "error",
+          "equivocación"
+        ],
+        "ru": [
+          "ошибка"
+        ],
+        "ar": [
+          "خطأ",
+          "غلط"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "סליחה, זו טעות במספר.",
+          "fr": "Excusez-moi, c'est une erreur de numéro."
+        },
+        {
+          "he": "עשיתי טעות בחשבון.",
+          "fr": "J'ai fait une erreur de calcul."
+        },
+        {
+          "he": "כולם עושים טעויות.",
+          "fr": "Tout le monde fait des erreurs."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שגיאה",
+      "note": "faute (d'orthographe, de calcul) ; plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "משגה",
+      "note": "méprise ; soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "טעה",
+      "note": "se tromper",
+      "ref": null
+    },
+    {
+      "mot": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    {
+      "mot": "תיקן",
+      "note": "corriger",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בטעות",
+      "fr": "par erreur"
+    },
+    {
+      "he": "טעות במספר",
+      "fr": "erreur de numéro (au téléphone)"
+    },
+    {
+      "he": "טעות גדולה",
+      "fr": "grosse erreur"
+    },
+    {
+      "he": "ללמוד מטעויות",
+      "fr": "apprendre de ses erreurs"
+    },
+    {
+      "he": "טעות דפוס",
+      "fr": "coquille, faute d'impression"
+    },
+    {
+      "he": "טעות לעולם חוזרת",
+      "fr": "sauf erreur ou omission (formule des factures et des offres, abrégée ט.ל.ח)",
+      "litteral": "une erreur se corrige toujours"
+    }
+  ],
+  "humour": {
+    "he": "לא עשיתי טעות. מצאתי דרך חדשה שלא עובדת.",
+    "fr": "Je n'ai pas fait d'erreur. J'ai trouvé une nouvelle méthode qui ne marche pas."
+  },
+  "note": "On « fait » une erreur comme en français : לעשות טעות. « Se tromper » se dit לטעות et « par erreur » בטעות. Nom féminin : טעות קטנה.",
+  "image": {
+    "sujet": "a sheet of paper marked with a big red cross, next to a pencil and an eraser",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ט/טע/טעות.json",
+    "page": "mots/ט/טע/index.json",
+    "precedent": {
+      "mot": "טלפון",
+      "id": "טלפון",
+      "ref": "mots/ט/טל/טלפון.json"
+    },
+    "suivant": {
+      "mot": "יד",
+      "id": "יד",
+      "ref": "mots/י/יד/יד.json"
+    },
+    "racine": "racines/ט-ע-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

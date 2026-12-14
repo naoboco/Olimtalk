@@ -1,0 +1,261 @@
+{
+  "id": "היה",
+  "lemme": "היה",
+  "nikud": "הָיָה",
+  "prononciation": "ha-YA",
+  "nature": "verbe",
+  "racine": "ה-י-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה"
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "להיות",
+      "nikud": "לִהְיוֹת"
+    },
+    {
+      "type": "present",
+      "he": "הווה",
+      "nikud": "הֹוֶה",
+      "note": "rare et littéraire : au présent, « être » ne s'exprime pas"
+    },
+    {
+      "type": "futur",
+      "he": "יהיה",
+      "nikud": "יִהְיֶה"
+    },
+    {
+      "type": "imperatif",
+      "he": "היה",
+      "nikud": "הֱיֵה"
+    },
+    {
+      "type": "autre",
+      "he": "הייתי",
+      "nikud": "הָיִיתִי",
+      "note": "j'étais, j'ai été"
+    },
+    {
+      "type": "autre",
+      "he": "הייתה",
+      "nikud": "הָיְתָה",
+      "note": "elle était, elle a été"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 10
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "התקיים, נמצא; משמש לציון זמן עבר וזמן עתיד במשפט בלי פועל אחר.",
+        "fr": "Être, exister, se trouver ; sert à mettre au passé et au futur les phrases qui n'ont pas d'autre verbe."
+      },
+      "traductions": {
+        "fr": [
+          "être"
+        ],
+        "en": [
+          "to be"
+        ],
+        "es": [
+          "ser",
+          "estar"
+        ],
+        "ru": [
+          "быть"
+        ],
+        "ar": [
+          "كان"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הייתי בעבודה כל היום.",
+          "fr": "J'étais au travail toute la journée."
+        },
+        {
+          "he": "מחר יהיה חם.",
+          "fr": "Demain il fera chaud."
+        },
+        {
+          "he": "זה היה סרט מצוין.",
+          "fr": "C'était un excellent film."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם ל: מציין בעלות בעבר או בעתיד.",
+        "fr": "Avec ל : exprime la possession au passé et au futur (« avoir »)."
+      },
+      "traductions": {
+        "fr": [
+          "avoir (au passé, au futur)"
+        ],
+        "en": [
+          "to have (past, future)"
+        ],
+        "es": [
+          "tener (pasado, futuro)"
+        ],
+        "ru": [
+          "иметь (в прошлом, в будущем)"
+        ],
+        "ar": [
+          "كان له",
+          "كان عنده"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היה לי כלב כשהייתי ילד.",
+          "fr": "J'avais un chien quand j'étais enfant."
+        },
+        {
+          "he": "יהיה לנו זמן מחר.",
+          "fr": "Nous aurons le temps demain."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם פועל בהווה: פעולה שחזרה בעבר, או משאלה ותנאי.",
+        "fr": "Suivi d'un verbe au présent : habitude dans le passé, ou conditionnel."
+      },
+      "traductions": {
+        "fr": [
+          "(imparfait d'habitude)",
+          "(conditionnel)"
+        ],
+        "en": [
+          "used to",
+          "would"
+        ],
+        "es": [
+          "solía",
+          "(condicional)"
+        ],
+        "ru": [
+          "бывало",
+          "бы"
+        ],
+        "ar": [
+          "كان (يفعل)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כל שבת היינו הולכים לים.",
+          "fr": "Chaque shabbat, nous allions à la mer."
+        },
+        {
+          "he": "הייתי רוצה כוס מים.",
+          "fr": "Je voudrais un verre d'eau."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "התקיים",
+      "note": "avoir lieu, exister",
+      "ref": null
+    },
+    {
+      "mot": "נמצא",
+      "note": "se trouver",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    {
+      "mot": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "היה היה",
+      "fr": "il était une fois"
+    },
+    {
+      "he": "יהיה בסדר",
+      "fr": "ça va aller, tout ira bien"
+    },
+    {
+      "he": "מה יהיה?",
+      "fr": "qu'est-ce qu'on va devenir ? que va-t-il se passer ?",
+      "litteral": "que sera-t-il ?"
+    },
+    {
+      "he": "מה שהיה היה",
+      "fr": "ce qui est fait est fait",
+      "litteral": "ce qui a été a été"
+    },
+    {
+      "he": "להיות או לא להיות",
+      "fr": "être ou ne pas être"
+    },
+    {
+      "he": "היה שלום",
+      "fr": "adieu, porte-toi bien (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "\"יהיה בסדר\": שתי המילים שמרגיעות ישראלים ומדאיגות את כל השאר.",
+    "fr": "« Yihyé beséder » (ça ira) : les deux mots qui rassurent les Israéliens et inquiètent tous les autres."
+  },
+  "note": "Au présent, « être » ne se dit pas : אני עייף = je suis fatigué. היה ne sert qu'au passé et au futur (הייתי עייף, אהיה עייף). « Avoir » se dit יש לי au présent, היה לי au passé, יהיה לי au futur, et le verbe s'accorde avec la chose possédée : הייתה לי מכונית (j'avais une voiture).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ה/הי/היה.json",
+    "page": "mots/ה/הי/index.json",
+    "precedent": {
+      "mot": "היא",
+      "id": "היא",
+      "ref": "mots/ה/הי/היא.json"
+    },
+    "suivant": {
+      "mot": "היום",
+      "id": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    "racine": "racines/ה-י-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

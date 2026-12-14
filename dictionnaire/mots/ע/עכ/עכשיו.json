@@ -1,0 +1,160 @@
+{
+  "id": "עכשיו",
+  "lemme": "עכשיו",
+  "nikud": "עַכְשָׁו",
+  "prononciation": "akh-SHAV",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 41
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "בזמן הזה, ברגע זה.",
+        "fr": "Au moment présent, en ce moment."
+      },
+      "traductions": {
+        "fr": [
+          "maintenant",
+          "à présent"
+        ],
+        "en": [
+          "now"
+        ],
+        "es": [
+          "ahora"
+        ],
+        "ru": [
+          "сейчас",
+          "теперь"
+        ],
+        "ar": [
+          "الآن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא יכול לדבר עכשיו.",
+          "fr": "Je ne peux pas parler maintenant."
+        },
+        {
+          "he": "עכשיו תורך.",
+          "fr": "Maintenant, c'est ton tour."
+        },
+        {
+          "he": "מה עושים עכשיו?",
+          "fr": "Que fait-on maintenant ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כעת",
+      "note": "à présent, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "כרגע",
+      "note": "en ce moment, pour l'instant",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אז",
+      "note": "alors, à cette époque",
+      "ref": "mots/א/אז/אז.json"
+    },
+    {
+      "mot": "אחר כך",
+      "note": "plus tard, ensuite",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "mot": "מייד",
+      "note": "tout de suite",
+      "ref": null
+    },
+    {
+      "mot": "כבר",
+      "note": "déjà",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עד עכשיו",
+      "fr": "jusqu'à maintenant"
+    },
+    {
+      "he": "מעכשיו",
+      "fr": "à partir de maintenant"
+    },
+    {
+      "he": "רק עכשיו",
+      "fr": "seulement maintenant, à l'instant"
+    },
+    {
+      "he": "ממש עכשיו",
+      "fr": "à l'instant même"
+    },
+    {
+      "he": "עכשיו או לעולם לא",
+      "fr": "maintenant ou jamais"
+    },
+    {
+      "he": "נכון לעכשיו",
+      "fr": "à l'heure actuelle"
+    }
+  ],
+  "humour": {
+    "he": "'אני בא עכשיו' בעברית פירושו: עוד לא יצאתי מהבית.",
+    "fr": "« J'arrive maintenant », en hébreu, signifie : je ne suis pas encore sorti de chez moi."
+  },
+  "note": "S'écrit עכשיו avec un י qui ne se prononce pas : akh-SHAV. Avec nikud, le י disparaît : עַכְשָׁו.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ע/עכ/עכשיו.json",
+    "page": "mots/ע/עכ/index.json",
+    "precedent": {
+      "mot": "עיר",
+      "id": "עיר",
+      "ref": "mots/ע/עי/עיר.json"
+    },
+    "suivant": {
+      "mot": "על",
+      "id": "על",
+      "ref": "mots/ע/על/על.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

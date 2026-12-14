@@ -1,0 +1,212 @@
+{
+  "id": "ספר",
+  "lemme": "ספר",
+  "nikud": "סֵפֶר",
+  "prononciation": "SE-fer",
+  "nature": "nom",
+  "racine": "ס-פ-ר",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "ספרים",
+      "nikud": "סְפָרִים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ספרי",
+      "nikud": "סִפְרֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 165
+  },
+  "themes": [
+    "ecole",
+    "loisirs"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "דפים כתובים או מודפסים, כרוכים יחד, שקוראים בהם.",
+        "fr": "Ensemble de pages écrites ou imprimées, reliées, que l'on lit."
+      },
+      "traductions": {
+        "fr": [
+          "livre"
+        ],
+        "en": [
+          "book"
+        ],
+        "es": [
+          "libro"
+        ],
+        "ru": [
+          "книга"
+        ],
+        "ar": [
+          "كتاب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני קורא ספר בעברית קלה.",
+          "fr": "Je lis un livre en hébreu facile."
+        },
+        {
+          "he": "שכחתי את הספר בבית.",
+          "fr": "J'ai oublié le livre à la maison."
+        },
+        {
+          "he": "הספרים האלה שייכים לספרייה.",
+          "fr": "Ces livres appartiennent à la bibliothèque."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "אחד מחלקי התנ״ך או של חיבור גדול.",
+        "fr": "Chacun des livres de la Bible ou d'un grand ouvrage."
+      },
+      "traductions": {
+        "fr": [
+          "livre (de la Bible)"
+        ],
+        "en": [
+          "book (of the Bible)"
+        ],
+        "es": [
+          "libro (de la Biblia)"
+        ],
+        "ru": [
+          "книга (Библии)"
+        ],
+        "ar": [
+          "سفر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ספר בראשית הוא הספר הראשון בתורה.",
+          "fr": "La Genèse est le premier livre de la Torah."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כרך",
+      "note": "volume, tome",
+      "ref": null
+    },
+    {
+      "mot": "חיבור",
+      "note": "ouvrage, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ספרייה",
+      "note": "bibliothèque",
+      "ref": null
+    },
+    {
+      "mot": "סופר",
+      "note": "écrivain",
+      "ref": null
+    },
+    {
+      "mot": "סיפור",
+      "note": "histoire, récit",
+      "ref": null
+    },
+    {
+      "mot": "קרא",
+      "note": "lire",
+      "ref": null
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בית ספר",
+      "fr": "école",
+      "litteral": "maison du livre"
+    },
+    {
+      "he": "ספר לימוד",
+      "fr": "manuel scolaire"
+    },
+    {
+      "he": "ספר תורה",
+      "fr": "rouleau de la Torah"
+    },
+    {
+      "he": "עם הספר",
+      "fr": "le peuple du Livre"
+    },
+    {
+      "he": "שבוע הספר",
+      "fr": "la Semaine du livre, foire annuelle en Israël"
+    },
+    {
+      "he": "ספר בישול",
+      "fr": "livre de cuisine"
+    },
+    {
+      "he": "ספר טלפונים",
+      "fr": "annuaire téléphonique"
+    },
+    {
+      "he": "תולעת ספרים",
+      "fr": "rat de bibliothèque",
+      "litteral": "ver de livres"
+    }
+  ],
+  "humour": {
+    "he": "קניתי ספר על דחיינות. אקרא אותו מחר.",
+    "fr": "J'ai acheté un livre sur la procrastination. Je le lirai demain."
+  },
+  "note": "Trois autres mots s'écrivent ספר sans nikud : סַפָּר (sa-PAR), le coiffeur ; סָפַר (sa-FAR), « il a compté » ; סְפָר (sfar), la zone frontalière. « Il a raconté » s'écrit סיפר en orthographe pleine, סִפֵּר avec nikud.",
+  "image": {
+    "sujet": "a closed hardcover book with a blank cover lying next to an open book",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ס/ספ/ספר.json",
+    "page": "mots/ס/ספ/index.json",
+    "precedent": {
+      "mot": "סליחה",
+      "id": "סליחה",
+      "ref": "mots/ס/סל/סליחה.json"
+    },
+    "suivant": {
+      "mot": "עבודה",
+      "id": "עבודה",
+      "ref": "mots/ע/עב/עבודה.json"
+    },
+    "racine": "racines/ס-פ-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

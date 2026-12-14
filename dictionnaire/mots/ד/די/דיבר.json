@@ -45,6 +45,138 @@
       "nikud": "דִּבּוּר"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לדבר",
+      "nikud": "לְדַבֵּר"
+    },
+    "present": {
+      "ms": {
+        "he": "מדבר",
+        "nikud": "מְדַבֵּר"
+      },
+      "fs": {
+        "he": "מדברת",
+        "nikud": "מְדַבֶּרֶת"
+      },
+      "mp": {
+        "he": "מדברים",
+        "nikud": "מְדַבְּרִים"
+      },
+      "fp": {
+        "he": "מדברות",
+        "nikud": "מְדַבְּרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "דיברתי",
+        "nikud": "דִּבַּרְתִּי"
+      },
+      "2ms": {
+        "he": "דיברת",
+        "nikud": "דִּבַּרְתָּ"
+      },
+      "2fs": {
+        "he": "דיברת",
+        "nikud": "דִּבַּרְתְּ"
+      },
+      "3ms": {
+        "he": "דיבר",
+        "nikud": "דִּבֵּר"
+      },
+      "3fs": {
+        "he": "דיברה",
+        "nikud": "דִּבְּרָה"
+      },
+      "1p": {
+        "he": "דיברנו",
+        "nikud": "דִּבַּרְנוּ"
+      },
+      "2mp": {
+        "he": "דיברתם",
+        "nikud": "דִּבַּרְתֶּם"
+      },
+      "2fp": {
+        "he": "דיברתן",
+        "nikud": "דִּבַּרְתֶּן"
+      },
+      "3p": {
+        "he": "דיברו",
+        "nikud": "דִּבְּרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אדבר",
+        "nikud": "אֲדַבֵּר"
+      },
+      "2ms": {
+        "he": "תדבר",
+        "nikud": "תְּדַבֵּר"
+      },
+      "2fs": {
+        "he": "תדברי",
+        "nikud": "תְּדַבְּרִי"
+      },
+      "3ms": {
+        "he": "ידבר",
+        "nikud": "יְדַבֵּר"
+      },
+      "3fs": {
+        "he": "תדבר",
+        "nikud": "תְּדַבֵּר"
+      },
+      "1p": {
+        "he": "נדבר",
+        "nikud": "נְדַבֵּר"
+      },
+      "2p": {
+        "he": "תדברו",
+        "nikud": "תְּדַבְּרוּ"
+      },
+      "3p": {
+        "he": "ידברו",
+        "nikud": "יְדַבְּרוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "דבר",
+        "nikud": "דַּבֵּר"
+      },
+      "fs": {
+        "he": "דברי",
+        "nikud": "דַּבְּרִי"
+      },
+      "p": {
+        "he": "דברו",
+        "nikud": "דַּבְּרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "דיברנו שעה בטלפון.",
+        "fr": "Nous avons parlé une heure au téléphone."
+      },
+      {
+        "temps": "present",
+        "he": "את מדברת מהר מדי בשבילי.",
+        "fr": "Tu parles trop vite pour moi."
+      },
+      {
+        "temps": "futur",
+        "he": "אדבר איתו מחר.",
+        "fr": "Je lui parlerai demain."
+      },
+      {
+        "temps": "imperatif",
+        "he": "דבר לאט, בבקשה.",
+        "fr": "Parle lentement, s'il te plaît."
+      }
+    ]
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -99,6 +231,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1977,
+      "repere": "Visite d'Anouar el-Sadate à Jérusalem",
+      "he": "בנובמבר 1977 דיבר נשיא מצרים אנואר סאדאת בכנסת בירושלים.",
+      "fr": "En novembre 1977, le président égyptien Anouar el-Sadate prend la parole à la Knesset, à Jérusalem."
+    }
+  ],
   "synonymes": [
     {
       "mot": "שוחח",
@@ -121,11 +261,11 @@
   "voir_aussi": [
     {
       "mot": "דבר",
-      "ref": null
+      "ref": "mots/ד/דב/דבר.json"
     },
     {
       "mot": "אמר",
-      "ref": null
+      "ref": "mots/א/אמ/אמר.json"
     },
     {
       "mot": "שפה",
@@ -165,18 +305,27 @@
     "chemin": "mots/ד/די/דיבר.json",
     "page": "mots/ד/די/index.json",
     "precedent": {
-      "mot": "גדול",
-      "id": "גדול",
-      "ref": "mots/ג/גד/גדול.json"
+      "mot": "דבר",
+      "id": "דבר",
+      "ref": "mots/ד/דב/דבר.json"
     },
     "suivant": {
-      "mot": "למה",
-      "id": "למה",
-      "ref": "mots/ל/למ/למה.json"
+      "mot": "דרך",
+      "id": "דרך",
+      "ref": "mots/ד/דר/דרך.json"
     },
     "racine": "racines/ד-ב-ר.json",
-    "famille": [],
-    "homographes": []
+    "famille": [
+      {
+        "mot": "דבר",
+        "nikud": "דָּבָר",
+        "nature": "nom",
+        "fr": "chose",
+        "ref": "mots/ד/דב/דבר.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

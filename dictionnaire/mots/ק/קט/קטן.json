@@ -135,6 +135,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "Les débuts de l'État",
+      "he": "בסוף 1948 הייתה ישראל מדינה קטנה של כ-800 אלף תושבים.",
+      "fr": "Fin 1948, Israël est un petit pays d'environ 800 000 habitants."
+    }
+  ],
   "synonymes": [
     {
       "mot": "זעיר",
@@ -156,11 +164,11 @@
   "voir_aussi": [
     {
       "mot": "קצת",
-      "ref": null
+      "ref": "mots/ק/קצ/קצת.json"
     },
     {
       "mot": "צעיר",
-      "ref": null
+      "ref": "mots/צ/צע/צעיר.json"
     }
   ],
   "expressions": [
@@ -191,18 +199,19 @@
     "chemin": "mots/ק/קט/קטן.json",
     "page": "mots/ק/קט/index.json",
     "precedent": {
-      "mot": "למה",
-      "id": "למה",
-      "ref": "mots/ל/למ/למה.json"
+      "mot": "צריך",
+      "id": "צריך",
+      "ref": "mots/צ/צר/צריך.json"
     },
     "suivant": {
-      "mot": "שלום",
-      "id": "שלום",
-      "ref": "mots/ש/של/שלום.json"
+      "mot": "קל",
+      "id": "קל",
+      "ref": "mots/ק/קל/קל.json"
     },
     "racine": "racines/ק-ט-נ.json",
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

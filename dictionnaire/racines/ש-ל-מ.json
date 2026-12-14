@@ -1,12 +1,12 @@
 {
   "racine": "ש-ל-מ",
+  "sens": null,
   "mots": [
     {
-      "id": "שלום",
-      "lemme": "שלום",
+      "mot": "שלום",
       "nikud": "שָׁלוֹם",
       "nature": "nom",
-      "glose": "paix",
+      "fr": "paix",
       "ref": "mots/ש/של/שלום.json"
     }
   ]

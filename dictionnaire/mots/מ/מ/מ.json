@@ -1,0 +1,263 @@
+{
+  "id": "מ",
+  "lemme": "מ",
+  "nikud": "מִ",
+  "prononciation": "mi",
+  "nature": "preposition",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true
+  },
+  "formes": [
+    {
+      "type": "variante",
+      "he": "מן",
+      "nikud": "מִן",
+      "note": "forme pleine, écrite détachée"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "ממני",
+      "nikud": "מִמֶּנִּי",
+      "note": "de moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "ממך",
+      "nikud": "מִמְּךָ",
+      "note": "de toi (à un homme) ; à une femme : מִמֵּךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "ממנו",
+      "nikud": "מִמֶּנּוּ",
+      "note": "de lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "ממנה",
+      "nikud": "מִמֶּנָּה",
+      "note": "d'elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "מאיתנו",
+      "nikud": "מֵאִתָּנוּ",
+      "note": "de nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "מהם",
+      "nikud": "מֵהֶם",
+      "note": "d'eux"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 17
+  },
+  "themes": [
+    "grammaire",
+    "lieux"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת מקום מוצא או נקודת התחלה.",
+        "fr": "Indique le lieu d'où l'on vient ou le point de départ."
+      },
+      "traductions": {
+        "fr": [
+          "de",
+          "depuis"
+        ],
+        "en": [
+          "from"
+        ],
+        "es": [
+          "de",
+          "desde"
+        ],
+        "ru": [
+          "из",
+          "от",
+          "с"
+        ],
+        "ar": [
+          "من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מצרפת.",
+          "fr": "Je viens de France."
+        },
+        {
+          "he": "המשרד פתוח משמונה עד ארבע.",
+          "fr": "Le bureau est ouvert de huit heures à seize heures."
+        },
+        {
+          "he": "קיבלתי מכתב מהבנק.",
+          "fr": "J'ai reçu une lettre de la banque."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת השוואה: יותר מ…, פחות מ…",
+        "fr": "Introduit le second terme d'une comparaison."
+      },
+      "traductions": {
+        "fr": [
+          "que (comparaison)"
+        ],
+        "en": [
+          "than"
+        ],
+        "es": [
+          "que (comparación)"
+        ],
+        "ru": [
+          "чем"
+        ],
+        "ar": [
+          "من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא גבוה ממני.",
+          "fr": "Il est plus grand que moi."
+        },
+        {
+          "he": "תל אביב יקרה יותר מחיפה.",
+          "fr": "Tel-Aviv est plus chère que Haïfa."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת חלק מתוך כלל, חומר או סיבה.",
+        "fr": "Indique une partie d'un ensemble, une matière ou une cause."
+      },
+      "traductions": {
+        "fr": [
+          "de",
+          "parmi",
+          "à cause de"
+        ],
+        "en": [
+          "of",
+          "out of",
+          "because of"
+        ],
+        "es": [
+          "de",
+          "por"
+        ],
+        "ru": [
+          "из",
+          "от"
+        ],
+        "ar": [
+          "من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אחד מהילדים חולה.",
+          "fr": "L'un des enfants est malade."
+        },
+        {
+          "he": "הוא רועד מקור.",
+          "fr": "Il tremble de froid."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [
+    {
+      "mot": "ל",
+      "note": "vers, à",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "עד",
+      "note": "jusqu'à",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מאיפה?",
+      "fr": "d'où ?"
+    },
+    {
+      "he": "מזמן",
+      "fr": "depuis longtemps, il y a longtemps"
+    },
+    {
+      "he": "חוץ מ…",
+      "fr": "sauf, à part"
+    },
+    {
+      "he": "יותר מדי",
+      "fr": "trop",
+      "litteral": "plus que suffisant"
+    },
+    {
+      "he": "מעכשיו",
+      "fr": "dès maintenant"
+    },
+    {
+      "he": "מצד אחד… מצד שני",
+      "fr": "d'un côté… de l'autre"
+    }
+  ],
+  "humour": {
+    "he": "'מאיפה אתה?' היא השאלה הראשונה בכל שיחה בישראל, עוד לפני 'מה שלומך'.",
+    "fr": "« D'où viens-tu ? » est la première question de toute conversation en Israël, avant même « comment vas-tu »."
+  },
+  "note": "S'écrit collé au mot, avec un dagesh dans la lettre qui suit (מִתֵּל אָבִיב) ; devant א ה ח ע ר, מִ devient מֵ (מֵאֵיפֹה, מֵהַבַּיִת). La forme pleine מִן s'écrit détachée, surtout devant l'article et dans la langue soignée : מן הבית. Le comparatif se construit avec מ : יותר טוב מ…",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/מ/מ/מ.json",
+    "page": "mots/מ/מ/index.json",
+    "precedent": {
+      "mot": "לקח",
+      "id": "לקח",
+      "ref": "mots/ל/לק/לקח.json"
+    },
+    "suivant": {
+      "mot": "מאוד",
+      "id": "מאוד",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "בוקר",
+  "lemme": "בוקר",
+  "nikud": "בֹּקֶר",
+  "prononciation": "BO-ker",
+  "nature": "nom",
+  "racine": "ב-ק-ר",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "בקרים",
+      "nikud": "בְּקָרִים"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 191
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "החלק הראשון של היום, מהזריחה עד הצוהריים.",
+        "fr": "La première partie de la journée, du lever du soleil à midi."
+      },
+      "traductions": {
+        "fr": [
+          "matin",
+          "matinée"
+        ],
+        "en": [
+          "morning"
+        ],
+        "es": [
+          "mañana"
+        ],
+        "ru": [
+          "утро"
+        ],
+        "ar": [
+          "صباح"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני קם כל בוקר בשש.",
+          "fr": "Je me lève tous les matins à six heures."
+        },
+        {
+          "he": "בבוקר אני שותה קפה.",
+          "fr": "Le matin, je bois un café."
+        },
+        {
+          "he": "הבוקר לא היה לי זמן לאכול.",
+          "fr": "Ce matin, je n'ai pas eu le temps de manger."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שחר",
+      "note": "aube, littéraire",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "ערב",
+      "note": "soir",
+      "ref": null
+    },
+    {
+      "mot": "לילה",
+      "ref": "mots/ל/לי/לילה.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "mot": "צוהריים",
+      "note": "midi",
+      "ref": null
+    },
+    {
+      "mot": "מחר",
+      "note": "demain",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בוקר טוב",
+      "fr": "bonjour (le matin)",
+      "litteral": "bon matin"
+    },
+    {
+      "he": "בוקר אור",
+      "fr": "bonjour (réponse à בוקר טוב)",
+      "litteral": "matin de lumière"
+    },
+    {
+      "he": "ארוחת בוקר",
+      "fr": "petit-déjeuner"
+    },
+    {
+      "he": "הבוקר",
+      "fr": "ce matin"
+    },
+    {
+      "he": "מהבוקר עד הערב",
+      "fr": "du matin au soir"
+    },
+    {
+      "he": "על הבוקר",
+      "fr": "de bon matin, dès le matin (familier)"
+    },
+    {
+      "he": "בוקר טוב אליהו",
+      "fr": "tu te réveilles enfin ! (ironique, à qui comprend en retard)",
+      "litteral": "bonjour, Eliyahou"
+    }
+  ],
+  "humour": {
+    "he": "'בוקר טוב' הוא סתירה פנימית, לפחות עד הקפה הראשון.",
+    "fr": "« Bon matin » est une contradiction dans les termes, au moins jusqu'au premier café."
+  },
+  "note": "Accent sur la première syllabe : BO-ker. On écrit בוקר sans nikud et בֹּקֶר avec. Homographe : בּוֹקֵר (bo-KER), « vacher, cow-boy ».",
+  "image": {
+    "sujet": "a sunrise over hills with a cup of coffee in the foreground",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בו/בוקר.json",
+    "page": "mots/ב/בו/index.json",
+    "precedent": {
+      "mot": "בבקשה",
+      "id": "בבקשה",
+      "ref": "mots/ב/בב/בבקשה.json"
+    },
+    "suivant": {
+      "mot": "בית",
+      "id": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    "racine": "racines/ב-ק-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

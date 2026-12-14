@@ -1,8 +1,62 @@
 {
+  "ici": [
+    {
+      "id": "פה",
+      "sens": 1
+    }
+  ],
+  "il": [
+    {
+      "id": "הוא",
+      "sens": 1
+    }
+  ],
+  "il est possible": [
+    {
+      "id": "אפשר",
+      "sens": 1
+    }
+  ],
+  "il faut": [
+    {
+      "id": "יש",
+      "sens": 3
+    }
+  ],
+  "il n'y a pas": [
+    {
+      "id": "אין",
+      "sens": 1
+    }
+  ],
+  "il y a": [
+    {
+      "id": "יש",
+      "sens": 1
+    }
+  ],
+  "ils": [
+    {
+      "id": "הם",
+      "sens": 1
+    }
+  ],
+  "immigrant": [
+    {
+      "id": "עולה",
+      "sens": 1
+    }
+  ],
   "important": [
     {
       "id": "גדול",
       "sens": 3
+    }
+  ],
+  "interroger": [
+    {
+      "id": "שאל",
+      "sens": 1
     }
   ]
 }

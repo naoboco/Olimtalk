@@ -1,4 +1,74 @@
 {
+  "ש": [
+    {
+      "id": "ש",
+      "type": "lemme"
+    }
+  ],
+  "שאל": [
+    {
+      "id": "שאל",
+      "type": "lemme"
+    },
+    {
+      "id": "שאל",
+      "type": "imperatif"
+    }
+  ],
+  "שאלה": [
+    {
+      "id": "שאל",
+      "type": "nom_action"
+    }
+  ],
+  "שואל": [
+    {
+      "id": "שאל",
+      "type": "present"
+    }
+  ],
+  "שואלת": [
+    {
+      "id": "שאל",
+      "type": "present_feminin"
+    }
+  ],
+  "שומע": [
+    {
+      "id": "שמע",
+      "type": "present"
+    }
+  ],
+  "שומעת": [
+    {
+      "id": "שמע",
+      "type": "present_feminin"
+    }
+  ],
+  "של": [
+    {
+      "id": "של",
+      "type": "lemme"
+    }
+  ],
+  "שלה": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שלהם": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שלו": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
   "שלום": [
     {
       "id": "שלום",
@@ -7,6 +77,148 @@
     {
       "id": "שלום",
       "type": "etat_construit"
+    }
+  ],
+  "שלי": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שלך": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שלכם": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שלנו": [
+    {
+      "id": "של",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שם": [
+    {
+      "id": "שם",
+      "type": "lemme"
+    },
+    {
+      "id": "שם-2",
+      "type": "lemme"
+    }
+  ],
+  "שמות": [
+    {
+      "id": "שם-2",
+      "type": "pluriel"
+    },
+    {
+      "id": "שם-2",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "שמי": [
+    {
+      "id": "שם-2",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שמיעה": [
+    {
+      "id": "שמע",
+      "type": "nom_action"
+    }
+  ],
+  "שמך": [
+    {
+      "id": "שם-2",
+      "type": "avec_suffixe"
+    }
+  ],
+  "שמע": [
+    {
+      "id": "שמע",
+      "type": "lemme"
+    },
+    {
+      "id": "שמע",
+      "type": "imperatif"
+    }
+  ],
+  "שנה": [
+    {
+      "id": "שנה",
+      "type": "lemme"
+    }
+  ],
+  "שנות": [
+    {
+      "id": "שנה",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "שנים": [
+    {
+      "id": "שנה",
+      "type": "pluriel"
+    }
+  ],
+  "שנת": [
+    {
+      "id": "שנה",
+      "type": "etat_construit"
+    }
+  ],
+  "שנתיים": [
+    {
+      "id": "שנה",
+      "type": "duel"
+    }
+  ],
+  "שנתים": [
+    {
+      "id": "שנה",
+      "type": "duel"
+    }
+  ],
+  "שעה": [
+    {
+      "id": "שעה",
+      "type": "lemme"
+    }
+  ],
+  "שעות": [
+    {
+      "id": "שעה",
+      "type": "pluriel"
+    },
+    {
+      "id": "שעה",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "שעת": [
+    {
+      "id": "שעה",
+      "type": "etat_construit"
+    }
+  ],
+  "שעתיים": [
+    {
+      "id": "שעה",
+      "type": "duel"
+    }
+  ],
+  "שעתים": [
+    {
+      "id": "שעה",
+      "type": "duel"
     }
   ]
 }

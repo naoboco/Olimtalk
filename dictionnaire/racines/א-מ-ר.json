@@ -1,0 +1,14 @@
+{
+  "racine": "א-מ-ר",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "אמר",
+      "nikud": "אָמַר",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "dire",
+      "ref": "mots/א/אמ/אמר.json"
+    }
+  ]
+}

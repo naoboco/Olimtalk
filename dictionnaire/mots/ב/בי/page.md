@@ -24,11 +24,13 @@
    - en : institution, house (of) · es : casa (de), institución · ru : учреждение, дом · ar : دار, بيت
    - *בית החולים נמצא ליד בית הספר.* — L'hôpital se trouve près de l'école.
 
+**Histoire, 1948** (Déclaration d'indépendance, David Ben Gourion) : ב-14 במאי 1948 הכריז דוד בן-גוריון על הקמת המדינה בבית דיזנגוף בתל אביב. — Le 14 mai 1948, David Ben Gourion proclame la création de l'État dans la maison Dizengoff, à Tel-Aviv.
+
 **Formes** : pluriel בָּתִּים · état construit בֵּית · état construit pluriel בָּתֵּי · autre הַבַּיְתָה (vers la maison, à la maison (avec mouvement))
 
 **Synonymes** : דירה (appartement) · מגורים (logement, plus soutenu)
 
-**Voir aussi** : משפחה · חדר · דלת
+**Voir aussi** : [משפחה](../../מ/מש/page.md#משפחה) · חדר · דלת
 
 **Expressions**
 

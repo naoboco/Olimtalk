@@ -1,0 +1,15 @@
+{
+  "page": "ל",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/ל/page.md",
+  "fiches": [
+    {
+      "id": "ל",
+      "lemme": "ל",
+      "nikud": "לְ",
+      "nature": "preposition",
+      "glose": "à, vers, en",
+      "ref": "mots/ל/ל/ל.json"
+    }
+  ]
+}

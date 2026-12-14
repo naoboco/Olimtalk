@@ -1,0 +1,15 @@
+{
+  "page": "דר",
+  "lettre": "mots/ד/index.json",
+  "lisible": "mots/ד/דר/page.md",
+  "fiches": [
+    {
+      "id": "דרך",
+      "lemme": "דרך",
+      "nikud": "דֶּרֶךְ",
+      "nature": "nom",
+      "glose": "chemin, route, voie",
+      "ref": "mots/ד/דר/דרך.json"
+    }
+  ]
+}

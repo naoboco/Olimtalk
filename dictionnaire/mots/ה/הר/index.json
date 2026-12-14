@@ -1,0 +1,15 @@
+{
+  "page": "הר",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/הר/page.md",
+  "fiches": [
+    {
+      "id": "הרבה",
+      "lemme": "הרבה",
+      "nikud": "הַרְבֵּה",
+      "nature": "adverbe",
+      "glose": "beaucoup, beaucoup de",
+      "ref": "mots/ה/הר/הרבה.json"
+    }
+  ]
+}

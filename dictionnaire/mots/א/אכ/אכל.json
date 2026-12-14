@@ -1,0 +1,236 @@
+{
+  "id": "אכל",
+  "lemme": "אכל",
+  "nikud": "אָכַל",
+  "prononciation": "a-KHAL",
+  "nature": "verbe",
+  "racine": "א-כ-ל",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״א",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לאכול",
+      "nikud": "לֶאֱכֹל"
+    },
+    {
+      "type": "present",
+      "he": "אוכל",
+      "nikud": "אוֹכֵל"
+    },
+    {
+      "type": "present_feminin",
+      "he": "אוכלת",
+      "nikud": "אוֹכֶלֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יאכל",
+      "nikud": "יֹאכַל"
+    },
+    {
+      "type": "imperatif",
+      "he": "אכול",
+      "nikud": "אֱכֹל"
+    },
+    {
+      "type": "nom_action",
+      "he": "אכילה",
+      "nikud": "אֲכִילָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 178
+  },
+  "themes": [
+    "nourriture",
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הכניס מזון לפה, לעס ובלע.",
+        "fr": "Mettre un aliment dans sa bouche, le mâcher et l'avaler."
+      },
+      "traductions": {
+        "fr": [
+          "manger"
+        ],
+        "en": [
+          "to eat"
+        ],
+        "es": [
+          "comer"
+        ],
+        "ru": [
+          "есть",
+          "кушать"
+        ],
+        "ar": [
+          "أكل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אכלתם בצוהריים?",
+          "fr": "Qu'avez-vous mangé à midi ?"
+        },
+        {
+          "he": "אני לא אוכל בשר.",
+          "fr": "Je ne mange pas de viande."
+        },
+        {
+          "he": "בואו לאכול!",
+          "fr": "Venez manger !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "כילה או הרס בהדרגה.",
+        "fr": "Ronger, détruire peu à peu."
+      },
+      "traductions": {
+        "fr": [
+          "ronger",
+          "consumer"
+        ],
+        "en": [
+          "to eat away",
+          "to consume"
+        ],
+        "es": [
+          "corroer",
+          "consumir"
+        ],
+        "ru": [
+          "разъедать",
+          "съедать"
+        ],
+        "ar": [
+          "أكل",
+          "نخر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "החלודה אכלה את השער.",
+          "fr": "La rouille a rongé le portail."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "סעד",
+      "note": "prendre un repas, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "זלל",
+      "note": "dévorer, s'empiffrer (familier)",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "צם",
+      "note": "jeûner",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אוכל",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    {
+      "mot": "שתה",
+      "note": "boire",
+      "ref": null
+    },
+    {
+      "mot": "ארוחה",
+      "note": "repas",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לאכול בחוץ",
+      "fr": "manger dehors, au restaurant"
+    },
+    {
+      "he": "אכל אותה",
+      "fr": "il s'est fait avoir (argot)",
+      "litteral": "il l'a mangée"
+    },
+    {
+      "he": "אכל סרטים",
+      "fr": "il s'est fait des films, il s'est monté la tête (argot)",
+      "litteral": "il a mangé des films"
+    },
+    {
+      "he": "אכול ושתו כי מחר נמות",
+      "fr": "Mangeons et buvons, car demain nous mourrons (Isaïe 22, 13)"
+    }
+  ],
+  "humour": {
+    "he": "הדיאטה שלי פשוטה: אני אוכל רק כשאני רעב, עצוב, שמח או ער.",
+    "fr": "Mon régime est simple : je ne mange que quand j'ai faim, que je suis triste, content ou éveillé."
+  },
+  "note": "Le présent אוכל (o-KHEL) s'écrit comme le nom אוכל (O-khel), « nourriture » : seul l'accent les distingue à l'oral.",
+  "image": {
+    "sujet": "a person sitting at a table eating with a fork",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אכ/אכל.json",
+    "page": "mots/א/אכ/index.json",
+    "precedent": {
+      "mot": "אישה",
+      "id": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    "suivant": {
+      "mot": "אם",
+      "id": "אם",
+      "ref": "mots/א/אמ/אם.json"
+    },
+    "racine": "racines/א-כ-ל.json",
+    "famille": [
+      {
+        "mot": "אוכל",
+        "nikud": "אֹכֶל",
+        "nature": "nom",
+        "fr": "nourriture, à manger",
+        "ref": "mots/א/או/אוכל.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

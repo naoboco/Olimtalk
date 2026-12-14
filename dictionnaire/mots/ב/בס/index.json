@@ -1,0 +1,15 @@
+{
+  "page": "בס",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בס/page.md",
+  "fiches": [
+    {
+      "id": "בסדר",
+      "lemme": "בסדר",
+      "nikud": "בְּסֵדֶר",
+      "nature": "adverbe",
+      "glose": "d'accord, entendu",
+      "ref": "mots/ב/בס/בסדר.json"
+    }
+  ]
+}

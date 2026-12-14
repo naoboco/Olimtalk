@@ -1,6 +1,40 @@
-# אב — 1 fiche
+# אב — 2 fiches
 
 [Sommaire](../../../SOMMAIRE.md) · lettre א (alef) · page écrite par `outils/construire.mjs`, ne pas la modifier à la main
+
+---
+
+<a id="אבא"></a>
+
+## אַבָּא · אבא
+
+`A-ba` — **nom** · masculin · palier 0 · fréquence 144
+
+1. **papa, père** — Le père ; nom que les enfants donnent à leur père.
+   - האב במשפחה; כך ילדים קוראים לאביהם.
+   - en : dad, father · es : papá, padre · ru : папа, отец · ar : بابا, أب
+   - *אבא שלי עובד בבית חולים.* — Mon père travaille à l'hôpital.
+   - *אבא, אתה יכול לעזור לי?* — Papa, tu peux m'aider ?
+
+**Formes** : pluriel אָבוֹת (pluriel de אב, qui sert aussi pour אבא)
+
+**Synonymes** : אב (père, plus soutenu)
+
+**Voir aussi** : [אימא](../../א/אי/page.md#אימא) · [בן](../../ב/בנ/page.md#בן) · [משפחה](../../מ/מש/page.md#משפחה) · הורה (parent)
+
+**Expressions**
+
+- אבא ואימא — papa et maman
+- אבא שבשמיים — notre Père qui est aux cieux (Dieu) (mot à mot : papa qui est au ciel)
+- יום האב — la fête des pères
+
+**Pour sourire** : אבא יודע הכול; מה שהוא לא יודע, הוא שואל את אימא. — Papa sait tout ; ce qu'il ne sait pas, il le demande à maman.
+
+**À savoir** : L'accent tombe sur la première syllabe : A-ba. « Mon père » se dit אבא שלי ; la forme אבי est soutenue.
+
+**Origine** : mishnaique · emprunt (araméen)
+
+Fiche : [אבא.json](אבא.json) · non relue
 
 ---
 
@@ -15,6 +49,8 @@
    - en : but · es : pero · ru : но · ar : لكن
    - *רציתי לבוא, אבל לא היה לי זמן.* — Je voulais venir, mais je n'ai pas eu le temps.
    - *הדירה קטנה אבל נעימה.* — L'appartement est petit mais agréable.
+
+**Histoire, 2003** (Ilan Ramon, premier astronaute israélien) : אילן רמון היה הישראלי הראשון בחלל, אבל מעבורת החלל קולומביה לא חזרה מהמשימה ב-2003. — Ilan Ramon fut le premier Israélien dans l'espace, mais la navette Columbia n'est pas revenue de sa mission, en 2003.
 
 **Synonymes** : אך (plus soutenu) · אולם (cependant, soutenu)
 

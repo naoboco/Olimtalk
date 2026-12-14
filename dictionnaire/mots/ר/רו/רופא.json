@@ -1,0 +1,183 @@
+{
+  "id": "רופא",
+  "lemme": "רופא",
+  "nikud": "רוֹפֵא",
+  "prononciation": "ro-FE",
+  "nature": "nom",
+  "racine": "ר-פ-א",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "רופאה",
+      "nikud": "רוֹפְאָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "רופאים",
+      "nikud": "רוֹפְאִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "רופאות",
+      "nikud": "רוֹפְאוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 416
+  },
+  "themes": [
+    "sante",
+    "travail"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מי שמקצועו לטפל בחולים ולרפא אותם.",
+        "fr": "Personne dont le métier est de soigner les malades."
+      },
+      "traductions": {
+        "fr": [
+          "médecin",
+          "docteur"
+        ],
+        "en": [
+          "doctor",
+          "physician"
+        ],
+        "es": [
+          "médico",
+          "doctor"
+        ],
+        "ru": [
+          "врач",
+          "доктор"
+        ],
+        "ar": [
+          "طبيب",
+          "دكتور"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קבעתי תור לרופא ליום שלישי.",
+          "fr": "J'ai pris rendez-vous chez le médecin pour mardi."
+        },
+        {
+          "he": "הרופאה אמרה לי לנוח שלושה ימים.",
+          "fr": "La médecin m'a dit de me reposer trois jours."
+        },
+        {
+          "he": "איפה אפשר למצוא רופא שמדבר צרפתית?",
+          "fr": "Où peut-on trouver un médecin qui parle français ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "דוקטור",
+      "note": "docteur : titre, et mot familier",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "חולה",
+      "note": "malade",
+      "ref": null
+    },
+    {
+      "mot": "תור",
+      "ref": "mots/ת/תו/תור.json"
+    },
+    {
+      "mot": "תרופה",
+      "note": "médicament",
+      "ref": null
+    },
+    {
+      "mot": "אחות",
+      "note": "infirmière ; sœur",
+      "ref": null
+    },
+    {
+      "mot": "בריאות",
+      "note": "santé",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "רופא משפחה",
+      "fr": "médecin de famille, généraliste"
+    },
+    {
+      "he": "רופא שיניים",
+      "fr": "dentiste",
+      "litteral": "médecin des dents"
+    },
+    {
+      "he": "רופא ילדים",
+      "fr": "pédiatre"
+    },
+    {
+      "he": "רופא עיניים",
+      "fr": "ophtalmologue"
+    },
+    {
+      "he": "רופא נשים",
+      "fr": "gynécologue"
+    },
+    {
+      "he": "רופא מומחה",
+      "fr": "médecin spécialiste"
+    },
+    {
+      "he": "רופא תורן",
+      "fr": "médecin de garde"
+    }
+  ],
+  "humour": {
+    "he": "הרופא אמר לי להימנע מלחץ, אז הפסקתי לפתוח את המכתבים שלו.",
+    "fr": "Le médecin m'a dit d'éviter le stress, alors j'ai cessé d'ouvrir ses lettres."
+  },
+  "note": "Une femme médecin est une רופאה (rof-A). On s'adresse au médecin en disant דוקטור. On va « au » médecin avec ל : הלכתי לרופא.",
+  "image": {
+    "sujet": "a friendly doctor in a white coat with a stethoscope around the neck",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ר/רו/רופא.json",
+    "page": "mots/ר/רו/index.json",
+    "precedent": {
+      "mot": "ראש",
+      "id": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    "suivant": {
+      "mot": "רע",
+      "id": "רע",
+      "ref": "mots/ר/רע/רע.json"
+    },
+    "racine": "racines/ר-פ-א.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

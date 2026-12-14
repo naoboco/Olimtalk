@@ -1,0 +1,31 @@
+{
+  "page": "או",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/או/page.md",
+  "fiches": [
+    {
+      "id": "או",
+      "lemme": "או",
+      "nikud": "אוֹ",
+      "nature": "conjonction",
+      "glose": "ou, ou bien",
+      "ref": "mots/א/או/או.json"
+    },
+    {
+      "id": "אוכל",
+      "lemme": "אוכל",
+      "nikud": "אֹכֶל",
+      "nature": "nom",
+      "glose": "nourriture, à manger",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    {
+      "id": "אולי",
+      "lemme": "אולי",
+      "nikud": "אוּלַי",
+      "nature": "adverbe",
+      "glose": "peut-être",
+      "ref": "mots/א/או/אולי.json"
+    }
+  ]
+}

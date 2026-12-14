@@ -1,0 +1,15 @@
+{
+  "page": "קל",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קל/page.md",
+  "fiches": [
+    {
+      "id": "קל",
+      "lemme": "קל",
+      "nikud": "קַל",
+      "nature": "adjectif",
+      "glose": "facile, simple",
+      "ref": "mots/ק/קל/קל.json"
+    }
+  ]
+}

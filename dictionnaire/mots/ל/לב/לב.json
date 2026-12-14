@@ -1,0 +1,235 @@
+{
+  "id": "לב",
+  "lemme": "לב",
+  "nikud": "לֵב",
+  "prononciation": "lev",
+  "nature": "nom",
+  "racine": "ל-ב-ב",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "לבבות",
+      "nikud": "לְבָבוֹת"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "ליבי",
+      "nikud": "לִבִּי",
+      "note": "mon cœur"
+    },
+    {
+      "type": "variante",
+      "he": "לבב",
+      "nikud": "לֵבָב",
+      "note": "forme littéraire"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 172
+  },
+  "themes": [
+    "corps",
+    "emotions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "האיבר שמזרים את הדם בגוף.",
+        "fr": "Organe qui fait circuler le sang dans le corps."
+      },
+      "traductions": {
+        "fr": [
+          "cœur"
+        ],
+        "en": [
+          "heart"
+        ],
+        "es": [
+          "corazón"
+        ],
+        "ru": [
+          "сердце"
+        ],
+        "ar": [
+          "قلب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הרופא בדק לי את הלב.",
+          "fr": "Le médecin m'a examiné le cœur."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מקום הרגשות והמחשבות של האדם.",
+        "fr": "Le siège des sentiments et des pensées intimes."
+      },
+      "traductions": {
+        "fr": [
+          "cœur (sentiments)"
+        ],
+        "en": [
+          "heart (feelings)"
+        ],
+        "es": [
+          "corazón (sentimientos)"
+        ],
+        "ru": [
+          "сердце (чувства)",
+          "душа"
+        ],
+        "ar": [
+          "قلب",
+          "فؤاد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לה לב טוב.",
+          "fr": "Elle a bon cœur."
+        },
+        {
+          "he": "תודה מכל הלב!",
+          "fr": "Merci de tout cœur !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "האמצע או החלק המרכזי של מקום או של עניין.",
+        "fr": "Le milieu, la partie centrale d'un lieu ou d'une question."
+      },
+      "traductions": {
+        "fr": [
+          "centre",
+          "cœur (milieu)"
+        ],
+        "en": [
+          "center",
+          "core"
+        ],
+        "es": [
+          "centro",
+          "corazón (centro)"
+        ],
+        "ru": [
+          "центр",
+          "середина"
+        ],
+        "ar": [
+          "وسط",
+          "قلب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המלון נמצא בלב העיר.",
+          "fr": "L'hôtel se trouve au cœur de la ville."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מרכז",
+      "note": "centre (sens 3)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אהבה",
+      "ref": "mots/א/אה/אהבה.json"
+    },
+    {
+      "mot": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    {
+      "mot": "נשמה",
+      "note": "âme",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לשים לב",
+      "fr": "faire attention",
+      "litteral": "mettre le cœur"
+    },
+    {
+      "he": "תשומת לב",
+      "fr": "attention"
+    },
+    {
+      "he": "מכל הלב",
+      "fr": "de tout cœur"
+    },
+    {
+      "he": "לב זהב",
+      "fr": "un cœur d'or"
+    },
+    {
+      "he": "בלב שלם",
+      "fr": "de tout cœur, sans réserve",
+      "litteral": "d'un cœur entier"
+    },
+    {
+      "he": "לקחת ללב",
+      "fr": "prendre à cœur"
+    },
+    {
+      "he": "מקרב לב",
+      "fr": "du fond du cœur"
+    },
+    {
+      "he": "אומץ לב",
+      "fr": "courage"
+    }
+  ],
+  "humour": {
+    "he": "שים לב: כשישראלי אומר 'שים לב', הוא כבר צועק.",
+    "fr": "Attention : quand un Israélien dit « fais attention », il crie déjà."
+  },
+  "note": "לשים לב (ל…) signifie « faire attention (à…) », mot à mot « mettre le cœur ». Avec un suffixe, la voyelle change et le ב redouble : לִבִּי (li-BI), « mon cœur ».",
+  "image": {
+    "sujet": "a simple bright red heart",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ל/לב/לב.json",
+    "page": "mots/ל/לב/index.json",
+    "precedent": {
+      "mot": "לא",
+      "id": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    "suivant": {
+      "mot": "לילה",
+      "id": "לילה",
+      "ref": "mots/ל/לי/לילה.json"
+    },
+    "racine": "racines/ל-ב-ב.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

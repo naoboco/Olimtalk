@@ -1,0 +1,274 @@
+{
+  "id": "ראה",
+  "lemme": "ראה",
+  "nikud": "רָאָה",
+  "prononciation": "ra-A",
+  "nature": "verbe",
+  "racine": "ר-א-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לראות",
+      "nikud": "לִרְאוֹת"
+    },
+    {
+      "type": "present",
+      "he": "רואה",
+      "nikud": "רוֹאֶה"
+    },
+    {
+      "type": "present_feminin",
+      "he": "רואה",
+      "nikud": "רוֹאָה"
+    },
+    {
+      "type": "futur",
+      "he": "יראה",
+      "nikud": "יִרְאֶה"
+    },
+    {
+      "type": "imperatif",
+      "he": "ראה",
+      "nikud": "רְאֵה"
+    },
+    {
+      "type": "nom_action",
+      "he": "ראייה",
+      "nikud": "רְאִיָּה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 40
+  },
+  "themes": [
+    "corps",
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "קלט בעיניו; הבחין במשהו בעזרת חוש הראייה.",
+        "fr": "Percevoir par les yeux."
+      },
+      "traductions": {
+        "fr": [
+          "voir"
+        ],
+        "en": [
+          "to see"
+        ],
+        "es": [
+          "ver"
+        ],
+        "ru": [
+          "видеть",
+          "увидеть"
+        ],
+        "ar": [
+          "رأى",
+          "شاهد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ראית את המפתחות שלי?",
+          "fr": "Tu as vu mes clés ?"
+        },
+        {
+          "he": "מהחלון רואים את הים.",
+          "fr": "De la fenêtre, on voit la mer."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "צפה בסרט, בתוכנית או במשחק.",
+        "fr": "Regarder un film, une émission, un match."
+      },
+      "traductions": {
+        "fr": [
+          "regarder",
+          "voir"
+        ],
+        "en": [
+          "to watch"
+        ],
+        "es": [
+          "ver",
+          "mirar"
+        ],
+        "ru": [
+          "смотреть"
+        ],
+        "ar": [
+          "شاهد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתמול ראינו סרט ישראלי.",
+          "fr": "Hier, nous avons vu un film israélien."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הבין; שם לב לדבר.",
+        "fr": "Comprendre, se rendre compte."
+      },
+      "traductions": {
+        "fr": [
+          "voir (comprendre)",
+          "constater"
+        ],
+        "en": [
+          "to see (understand)",
+          "to realize"
+        ],
+        "es": [
+          "ver",
+          "darse cuenta"
+        ],
+        "ru": [
+          "понимать",
+          "видеть"
+        ],
+        "ar": [
+          "أدرك",
+          "رأى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני רואה שאתה עייף.",
+          "fr": "Je vois que tu es fatigué."
+        },
+        {
+          "he": "נראה מה אפשר לעשות.",
+          "fr": "On va voir ce qu'on peut faire."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הסתכל",
+      "note": "regarder",
+      "ref": null
+    },
+    {
+      "mot": "הביט",
+      "note": "regarder, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "צפה",
+      "note": "regarder (un spectacle), observer",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "נראה",
+      "note": "sembler ; être vu",
+      "ref": null
+    },
+    {
+      "mot": "הראה",
+      "note": "montrer",
+      "ref": null
+    },
+    {
+      "mot": "עין",
+      "note": "œil",
+      "ref": null
+    },
+    {
+      "mot": "שמע",
+      "ref": "mots/ש/שמ/שמע.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "להתראות",
+      "fr": "au revoir",
+      "litteral": "se revoir"
+    },
+    {
+      "he": "נראה לי",
+      "fr": "il me semble"
+    },
+    {
+      "he": "תראה",
+      "fr": "écoute, tu vois… (pour amorcer une explication)",
+      "litteral": "regarde"
+    },
+    {
+      "he": "רואה חשבון",
+      "fr": "expert-comptable",
+      "litteral": "celui qui voit les comptes"
+    },
+    {
+      "he": "ראה אור",
+      "fr": "paraître, être publié",
+      "litteral": "voir la lumière"
+    },
+    {
+      "he": "כפי הנראה",
+      "fr": "apparemment"
+    }
+  ],
+  "humour": {
+    "he": "אני רואה אור בקצה המנהרה. אני רק מקווה שזו לא רכבת.",
+    "fr": "Je vois de la lumière au bout du tunnel. J'espère seulement que ce n'est pas un train."
+  },
+  "note": "Au présent, רואה se lit ro-É au masculin et ro-A au féminin, avec la même orthographe. Regarder avec attention se dit plutôt הסתכל על.",
+  "image": {
+    "sujet": "a person looking through binoculars at a distant mountain",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ר/רא/ראה.json",
+    "page": "mots/ר/רא/index.json",
+    "precedent": {
+      "mot": "קשה",
+      "id": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    "suivant": {
+      "mot": "ראש",
+      "id": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    "racine": "racines/ר-א-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

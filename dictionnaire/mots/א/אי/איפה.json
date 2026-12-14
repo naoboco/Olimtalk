@@ -1,0 +1,135 @@
+{
+  "id": "איפה",
+  "lemme": "איפה",
+  "nikud": "אֵיפֹה",
+  "prononciation": "E-fo",
+  "nature": "adverbe",
+  "nature_detail": "adverbe interrogatif",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 100
+  },
+  "themes": [
+    "grammaire",
+    "lieux"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה: באיזה מקום?",
+        "fr": "Mot interrogatif : à quel endroit ?"
+      },
+      "traductions": {
+        "fr": [
+          "où"
+        ],
+        "en": [
+          "where"
+        ],
+        "es": [
+          "dónde"
+        ],
+        "ru": [
+          "где"
+        ],
+        "ar": [
+          "أين"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איפה השירותים?",
+          "fr": "Où sont les toilettes ?"
+        },
+        {
+          "he": "איפה אתה גר?",
+          "fr": "Où habites-tu ?"
+        },
+        {
+          "he": "סליחה, איפה תחנת האוטובוס?",
+          "fr": "Excusez-moi, où est l'arrêt de bus ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "היכן",
+      "note": "plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "לאן",
+      "note": "où, quand on y va",
+      "ref": null
+    },
+    {
+      "mot": "פה",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    {
+      "mot": "שם",
+      "ref": "mots/ש/שמ/שם.json"
+    },
+    {
+      "mot": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מאיפה אתה?",
+      "fr": "d'où viens-tu ? (à un homme)"
+    },
+    {
+      "he": "איפשהו",
+      "fr": "quelque part"
+    },
+    {
+      "he": "איפה היינו?",
+      "fr": "où en étions-nous ?"
+    }
+  ],
+  "humour": {
+    "he": "איפה המפתחות? במקום האחרון שמחפשים, כמובן.",
+    "fr": "Où sont les clés ? Au dernier endroit où l'on cherche, évidemment."
+  },
+  "note": "Accent sur la première syllabe : E-fo. איפה demande où l'on est ; pour demander où l'on va, on dit לאן : לאן אתה הולך?",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אי/איפה.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "אין",
+      "id": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    "suivant": {
+      "mot": "איש",
+      "id": "איש",
+      "ref": "mots/א/אי/איש.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

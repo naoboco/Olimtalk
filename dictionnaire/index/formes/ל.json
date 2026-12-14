@@ -1,4 +1,16 @@
 {
+  "ל": [
+    {
+      "id": "ל",
+      "type": "lemme"
+    }
+  ],
+  "לא": [
+    {
+      "id": "לא",
+      "type": "lemme"
+    }
+  ],
   "לאהב": [
     {
       "id": "אהב",
@@ -11,16 +23,354 @@
       "type": "infinitif"
     }
   ],
+  "לאכול": [
+    {
+      "id": "אכל",
+      "type": "infinitif"
+    }
+  ],
+  "לאכל": [
+    {
+      "id": "אכל",
+      "type": "infinitif"
+    }
+  ],
+  "לב": [
+    {
+      "id": "לב",
+      "type": "lemme"
+    }
+  ],
+  "לבב": [
+    {
+      "id": "לב",
+      "type": "variante"
+    }
+  ],
+  "לבבות": [
+    {
+      "id": "לב",
+      "type": "pluriel"
+    }
+  ],
+  "לבוא": [
+    {
+      "id": "בא",
+      "type": "infinitif"
+    }
+  ],
+  "לבי": [
+    {
+      "id": "לב",
+      "type": "avec_suffixe"
+    }
+  ],
   "לדבר": [
     {
       "id": "דיבר",
       "type": "infinitif"
     }
   ],
+  "לדעת": [
+    {
+      "id": "ידע",
+      "type": "infinitif"
+    }
+  ],
+  "לה": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "להבין": [
+    {
+      "id": "הבין",
+      "type": "infinitif"
+    }
+  ],
+  "להיות": [
+    {
+      "id": "היה",
+      "type": "infinitif"
+    }
+  ],
+  "להיות יכול": [
+    {
+      "id": "יכול",
+      "type": "infinitif"
+    }
+  ],
+  "להם": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "לו": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "לומד": [
+    {
+      "id": "למד",
+      "type": "present"
+    }
+  ],
+  "לומדת": [
+    {
+      "id": "למד",
+      "type": "present_feminin"
+    }
+  ],
+  "לומר": [
+    {
+      "id": "אמר",
+      "type": "infinitif"
+    }
+  ],
+  "לוקח": [
+    {
+      "id": "לקח",
+      "type": "present"
+    }
+  ],
+  "לוקחת": [
+    {
+      "id": "לקח",
+      "type": "present_feminin"
+    }
+  ],
+  "לזכור": [
+    {
+      "id": "זכר",
+      "type": "infinitif"
+    }
+  ],
+  "לזכר": [
+    {
+      "id": "זכר",
+      "type": "infinitif"
+    }
+  ],
+  "לחשב": [
+    {
+      "id": "חשב",
+      "type": "infinitif"
+    }
+  ],
+  "לחשוב": [
+    {
+      "id": "חשב",
+      "type": "infinitif"
+    }
+  ],
+  "לי": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ליבי": [
+    {
+      "id": "לב",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ליל": [
+    {
+      "id": "לילה",
+      "type": "etat_construit"
+    }
+  ],
+  "לילה": [
+    {
+      "id": "לילה",
+      "type": "lemme"
+    }
+  ],
+  "לילות": [
+    {
+      "id": "לילה",
+      "type": "pluriel"
+    }
+  ],
+  "לך": [
+    {
+      "id": "הלך",
+      "type": "imperatif"
+    },
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "לכם": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ללכת": [
+    {
+      "id": "הלך",
+      "type": "infinitif"
+    }
+  ],
+  "ללמד": [
+    {
+      "id": "למד",
+      "type": "infinitif"
+    }
+  ],
+  "ללמוד": [
+    {
+      "id": "למד",
+      "type": "infinitif"
+    }
+  ],
+  "למד": [
+    {
+      "id": "למד",
+      "type": "lemme"
+    },
+    {
+      "id": "למד",
+      "type": "imperatif"
+    }
+  ],
   "למה": [
     {
       "id": "למה",
       "type": "lemme"
+    }
+  ],
+  "למידה": [
+    {
+      "id": "למד",
+      "type": "nom_action"
+    }
+  ],
+  "למצא": [
+    {
+      "id": "מצא",
+      "type": "infinitif"
+    }
+  ],
+  "למצוא": [
+    {
+      "id": "מצא",
+      "type": "infinitif"
+    }
+  ],
+  "לנו": [
+    {
+      "id": "ל",
+      "type": "avec_suffixe"
+    }
+  ],
+  "לנסוע": [
+    {
+      "id": "נסע",
+      "type": "infinitif"
+    }
+  ],
+  "לנסע": [
+    {
+      "id": "נסע",
+      "type": "infinitif"
+    }
+  ],
+  "לעזור": [
+    {
+      "id": "עזר",
+      "type": "infinitif"
+    }
+  ],
+  "לעזר": [
+    {
+      "id": "עזר",
+      "type": "infinitif"
+    }
+  ],
+  "לעשות": [
+    {
+      "id": "עשה",
+      "type": "infinitif"
+    }
+  ],
+  "לקח": [
+    {
+      "id": "לקח",
+      "type": "lemme"
+    }
+  ],
+  "לקחת": [
+    {
+      "id": "לקח",
+      "type": "infinitif"
+    }
+  ],
+  "לקיחה": [
+    {
+      "id": "לקח",
+      "type": "nom_action"
+    }
+  ],
+  "לקנות": [
+    {
+      "id": "קנה",
+      "type": "infinitif"
+    }
+  ],
+  "לקרות": [
+    {
+      "id": "קרה",
+      "type": "infinitif"
+    }
+  ],
+  "לראות": [
+    {
+      "id": "ראה",
+      "type": "infinitif"
+    }
+  ],
+  "לרצות": [
+    {
+      "id": "רצה",
+      "type": "infinitif"
+    }
+  ],
+  "לשאול": [
+    {
+      "id": "שאל",
+      "type": "infinitif"
+    }
+  ],
+  "לשאל": [
+    {
+      "id": "שאל",
+      "type": "infinitif"
+    }
+  ],
+  "לשמוע": [
+    {
+      "id": "שמע",
+      "type": "infinitif"
+    }
+  ],
+  "לשמע": [
+    {
+      "id": "שמע",
+      "type": "infinitif"
+    }
+  ],
+  "לתת": [
+    {
+      "id": "נתן",
+      "type": "infinitif"
     }
   ]
 }

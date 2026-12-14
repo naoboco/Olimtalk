@@ -1,0 +1,205 @@
+{
+  "id": "טלפון",
+  "lemme": "טלפון",
+  "nikud": "טֵלֵפוֹן",
+  "prononciation": "TE-le-fon",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "טלפונים",
+      "nikud": "טֵלֵפוֹנִים"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 272
+  },
+  "themes": [
+    "technologie",
+    "communication"
+  ],
+  "origine": {
+    "periode": "moderne",
+    "emprunt": "mot international, formé sur le grec"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מכשיר שמדברים בו עם אדם שנמצא רחוק.",
+        "fr": "Appareil qui permet de parler avec quelqu'un qui est loin."
+      },
+      "traductions": {
+        "fr": [
+          "téléphone"
+        ],
+        "en": [
+          "telephone",
+          "phone"
+        ],
+        "es": [
+          "teléfono"
+        ],
+        "ru": [
+          "телефон"
+        ],
+        "ar": [
+          "هاتف",
+          "تلفون"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שכחתי את הטלפון בבית.",
+          "fr": "J'ai oublié mon téléphone à la maison."
+        },
+        {
+          "he": "מה מספר הטלפון שלך?",
+          "fr": "Quel est ton numéro de téléphone ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שיחה במכשיר הזה.",
+        "fr": "Appel, coup de téléphone."
+      },
+      "traductions": {
+        "fr": [
+          "appel",
+          "coup de fil"
+        ],
+        "en": [
+          "phone call"
+        ],
+        "es": [
+          "llamada"
+        ],
+        "ru": [
+          "звонок"
+        ],
+        "ar": [
+          "مكالمة",
+          "اتصال"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קיבלתי טלפון מהבנק.",
+          "fr": "J'ai reçu un appel de la banque."
+        },
+        {
+          "he": "אני מחכה לטלפון חשוב.",
+          "fr": "J'attends un appel important."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "נייד",
+      "note": "portable",
+      "ref": null
+    },
+    {
+      "mot": "פלאפון",
+      "note": "portable ; nom de marque devenu nom commun",
+      "ref": null
+    },
+    {
+      "mot": "סמארטפון",
+      "note": "smartphone",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "התקשר",
+      "note": "appeler, téléphoner",
+      "ref": null
+    },
+    {
+      "mot": "צלצל",
+      "note": "sonner ; téléphoner",
+      "ref": null
+    },
+    {
+      "mot": "שיחה",
+      "note": "conversation, appel",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מספר טלפון",
+      "fr": "numéro de téléphone"
+    },
+    {
+      "he": "טלפון נייד",
+      "fr": "téléphone portable"
+    },
+    {
+      "he": "שיחת טלפון",
+      "fr": "appel téléphonique"
+    },
+    {
+      "he": "בטלפון",
+      "fr": "au téléphone"
+    },
+    {
+      "he": "להרים טלפון",
+      "fr": "passer un coup de fil",
+      "litteral": "lever un téléphone"
+    },
+    {
+      "he": "טלפון שבור",
+      "fr": "le téléphone arabe (le jeu, et l'information déformée)",
+      "litteral": "téléphone cassé"
+    },
+    {
+      "he": "טלפון חכם",
+      "fr": "smartphone",
+      "litteral": "téléphone intelligent"
+    }
+  ],
+  "humour": {
+    "he": "הטלפון שלי חכם. חבל שזה לא מידבק.",
+    "fr": "Mon téléphone est intelligent. Dommage que ce ne soit pas contagieux."
+  },
+  "note": "Accent sur la première syllabe : TE-le-fon. « Téléphoner » se dit להתקשר, לצלצל ou לטלפן.",
+  "image": {
+    "sujet": "a smartphone with a blank screen next to an old rotary telephone",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ט/טל/טלפון.json",
+    "page": "mots/ט/טל/index.json",
+    "precedent": {
+      "mot": "טוב",
+      "id": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    "suivant": {
+      "mot": "טעות",
+      "id": "טעות",
+      "ref": "mots/ט/טע/טעות.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

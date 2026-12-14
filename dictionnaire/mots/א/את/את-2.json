@@ -59,16 +59,24 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1969,
+      "repere": "Golda Meir, Première ministre",
+      "he": "את יודעת שגולדה מאיר נבחרה ב-1969 לראש הממשלה, האישה הראשונה בתפקיד?",
+      "fr": "Sais-tu que Golda Meir est devenue Première ministre en 1969, première femme à ce poste ?"
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
     {
       "mot": "אתה",
-      "ref": null
+      "ref": "mots/א/את/אתה.json"
     },
     {
       "mot": "אני",
-      "ref": null
+      "ref": "mots/א/אנ/אני.json"
     }
   ],
   "expressions": [
@@ -93,9 +101,9 @@
       "ref": "mots/א/את/את.json"
     },
     "suivant": {
-      "mot": "ב",
-      "id": "ב",
-      "ref": "mots/ב/ב/ב.json"
+      "mot": "אתה",
+      "id": "אתה",
+      "ref": "mots/א/את/אתה.json"
     },
     "racine": null,
     "famille": [],
@@ -106,7 +114,8 @@
         "nature": "particule",
         "ref": "mots/א/את/את.json"
       }
-    ]
+    ],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

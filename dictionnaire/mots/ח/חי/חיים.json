@@ -1,0 +1,211 @@
+{
+  "id": "חיים",
+  "lemme": "חיים",
+  "nikud": "חַיִּים",
+  "prononciation": "kha-YIM",
+  "nature": "nom",
+  "racine": "ח-י-ה",
+  "grammaire": {
+    "genre": "masculin",
+    "nombre": "pluriel"
+  },
+  "formes": [
+    {
+      "type": "etat_construit",
+      "he": "חיי",
+      "nikud": "חַיֵּי"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "חיי",
+      "nikud": "חַיַּי",
+      "note": "ma vie (soutenu) ; couramment : החיים שלי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 80
+  },
+  "themes": [
+    "sante",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "המצב של מי שחי; ההפך ממוות.",
+        "fr": "Le fait d'être vivant ; le contraire de la mort."
+      },
+      "traductions": {
+        "fr": [
+          "vie"
+        ],
+        "en": [
+          "life"
+        ],
+        "es": [
+          "vida"
+        ],
+        "ru": [
+          "жизнь"
+        ],
+        "ar": [
+          "حياة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הרופאים הצילו את חייו.",
+          "fr": "Les médecins lui ont sauvé la vie."
+        },
+        {
+          "he": "החיים יפים.",
+          "fr": "La vie est belle."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הזמן שאדם חי, והדרך שבה הוא חי.",
+        "fr": "Le temps que l'on vit et la manière dont on le vit."
+      },
+      "traductions": {
+        "fr": [
+          "vie",
+          "existence"
+        ],
+        "en": [
+          "life",
+          "lifetime"
+        ],
+        "es": [
+          "vida"
+        ],
+        "ru": [
+          "жизнь",
+          "быт"
+        ],
+        "ar": [
+          "حياة",
+          "عيش"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "החיים בישראל לא תמיד קלים.",
+          "fr": "La vie en Israël n'est pas toujours facile."
+        },
+        {
+          "he": "כל החיים שלי גרתי בפריז.",
+          "fr": "Toute ma vie, j'ai habité à Paris."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "קיום",
+      "note": "existence",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מוות",
+      "note": "mort",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "חי",
+      "note": "vivant ; il a vécu",
+      "ref": null
+    },
+    {
+      "mot": "חיה",
+      "note": "animal",
+      "ref": null
+    },
+    {
+      "mot": "בריאות",
+      "note": "santé",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לחיים!",
+      "fr": "à la vôtre ! santé !",
+      "litteral": "à la vie !"
+    },
+    {
+      "he": "קורות חיים",
+      "fr": "curriculum vitae"
+    },
+    {
+      "he": "בחיים לא",
+      "fr": "jamais de la vie"
+    },
+    {
+      "he": "עושה חיים",
+      "fr": "il prend du bon temps, il se la coule douce (familier)",
+      "litteral": "il fait une vie"
+    },
+    {
+      "he": "איזה חיים!",
+      "fr": "la belle vie ! (familier)"
+    },
+    {
+      "he": "חיים שלי",
+      "fr": "ma vie, mon chéri, ma chérie (mot tendre)"
+    },
+    {
+      "he": "בעלי חיים",
+      "fr": "animaux",
+      "litteral": "possesseurs de vie"
+    },
+    {
+      "he": "רמת חיים",
+      "fr": "niveau de vie"
+    }
+  ],
+  "humour": {
+    "he": "החיים הם מה שקורה לך בזמן שאתה מחכה בתור בביטוח הלאומי.",
+    "fr": "La vie, c'est ce qui t'arrive pendant que tu fais la queue à la Sécurité sociale."
+  },
+  "note": "Toujours au pluriel en hébreu : l'adjectif et le verbe s'accordent au masculin pluriel, החיים קשים (la vie est dure), חיים טובים (une bonne vie). C'est aussi un prénom masculin.",
+  "image": {
+    "sujet": "a green sprout growing from the soil under a bright sun",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ח/חי/חיים.json",
+    "page": "mots/ח/חי/index.json",
+    "precedent": {
+      "mot": "חדש",
+      "id": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    },
+    "suivant": {
+      "mot": "חשב",
+      "id": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    "racine": "racines/ח-י-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

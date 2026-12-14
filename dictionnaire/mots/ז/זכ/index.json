@@ -1,0 +1,15 @@
+{
+  "page": "זכ",
+  "lettre": "mots/ז/index.json",
+  "lisible": "mots/ז/זכ/page.md",
+  "fiches": [
+    {
+      "id": "זכר",
+      "lemme": "זכר",
+      "nikud": "זָכַר",
+      "nature": "verbe",
+      "glose": "se souvenir, se rappeler",
+      "ref": "mots/ז/זכ/זכר.json"
+    }
+  ]
+}

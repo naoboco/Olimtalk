@@ -1,14 +1,49 @@
 {
   "lettre": "ל",
   "nom": "lamed",
-  "fiches": 1,
+  "fiches": 7,
   "pages": [
     {
-      "page": "למ",
+      "page": "ל",
       "fiches": 1,
-      "premier": "למה",
+      "premier": "ל",
+      "dernier": "ל",
+      "ref": "mots/ל/ל/index.json"
+    },
+    {
+      "page": "לא",
+      "fiches": 1,
+      "premier": "לא",
+      "dernier": "לא",
+      "ref": "mots/ל/לא/index.json"
+    },
+    {
+      "page": "לב",
+      "fiches": 1,
+      "premier": "לב",
+      "dernier": "לב",
+      "ref": "mots/ל/לב/index.json"
+    },
+    {
+      "page": "לי",
+      "fiches": 1,
+      "premier": "לילה",
+      "dernier": "לילה",
+      "ref": "mots/ל/לי/index.json"
+    },
+    {
+      "page": "למ",
+      "fiches": 2,
+      "premier": "למד",
       "dernier": "למה",
       "ref": "mots/ל/למ/index.json"
+    },
+    {
+      "page": "לק",
+      "fiches": 1,
+      "premier": "לקח",
+      "dernier": "לקח",
+      "ref": "mots/ל/לק/index.json"
     }
   ]
 }

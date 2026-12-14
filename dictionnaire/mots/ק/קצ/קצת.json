@@ -1,0 +1,151 @@
+{
+  "id": "קצת",
+  "lemme": "קצת",
+  "nikud": "קְצָת",
+  "prononciation": "ktsat",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de quantité",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 113
+  },
+  "themes": [
+    "nombres",
+    "grammaire"
+  ],
+  "sens": [
+    {
+      "definition": {
+        "he": "כמות קטנה; מעט.",
+        "fr": "Une petite quantité ; pas beaucoup."
+      },
+      "traductions": {
+        "fr": [
+          "un peu"
+        ],
+        "en": [
+          "a little",
+          "a bit"
+        ],
+        "es": [
+          "un poco"
+        ],
+        "ru": [
+          "немного",
+          "чуть-чуть"
+        ],
+        "ar": [
+          "قليلا",
+          "قليل من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מדבר קצת עברית.",
+          "fr": "Je parle un peu hébreu."
+        },
+        {
+          "he": "אפשר קצת מים, בבקשה?",
+          "fr": "Je peux avoir un peu d'eau, s'il vous plaît ?"
+        },
+        {
+          "he": "חכה קצת.",
+          "fr": "Attends un peu."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מעט",
+      "note": "peu, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "טיפה",
+      "note": "un tout petit peu, familier (mot à mot : une goutte)",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    {
+      "mot": "מאוד",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עוד קצת",
+      "fr": "encore un peu"
+    },
+    {
+      "he": "קצת יותר",
+      "fr": "un peu plus"
+    },
+    {
+      "he": "קצת פחות",
+      "fr": "un peu moins"
+    },
+    {
+      "he": "רק קצת",
+      "fr": "juste un peu"
+    },
+    {
+      "he": "במקצת",
+      "fr": "quelque peu (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "\"קצת סבלנות\", אמר הפקיד, ויצא להפסקת צוהריים.",
+    "fr": "« Un peu de patience », dit l'employé, et il partit en pause déjeuner."
+  },
+  "note": "Se place devant le nom, sans préposition : קצת מים (un peu d'eau), קצת זמן (un peu de temps).",
+  "image": {
+    "sujet": "a drinking glass with only a small amount of water at the bottom",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ק/קצ/קצת.json",
+    "page": "mots/ק/קצ/index.json",
+    "precedent": {
+      "mot": "קנה",
+      "id": "קנה",
+      "ref": "mots/ק/קנ/קנה.json"
+    },
+    "suivant": {
+      "mot": "קרה",
+      "id": "קרה",
+      "ref": "mots/ק/קר/קרה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

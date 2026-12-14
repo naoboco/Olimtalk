@@ -1,0 +1,182 @@
+{
+  "id": "אם",
+  "lemme": "אם",
+  "nikud": "אִם",
+  "prononciation": "im",
+  "nature": "conjonction",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 23
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת תנאי: במקרה שיקרה דבר.",
+        "fr": "Introduit une condition : au cas où."
+      },
+      "traductions": {
+        "fr": [
+          "si"
+        ],
+        "en": [
+          "if"
+        ],
+        "es": [
+          "si"
+        ],
+        "ru": [
+          "если"
+        ],
+        "ar": [
+          "إذا",
+          "إن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אם יהיה לי זמן, אבוא.",
+          "fr": "Si j'ai le temps, je viendrai."
+        },
+        {
+          "he": "אם אתה רעב, יש אוכל במקרר.",
+          "fr": "Si tu as faim, il y a à manger dans le frigo."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פותחת שאלה עקיפה.",
+        "fr": "Introduit une question indirecte."
+      },
+      "traductions": {
+        "fr": [
+          "si (question indirecte)"
+        ],
+        "en": [
+          "whether",
+          "if"
+        ],
+        "es": [
+          "si (pregunta indirecta)"
+        ],
+        "ru": [
+          "ли"
+        ],
+        "ar": [
+          "ما إذا",
+          "إن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא יודע אם הוא בבית.",
+          "fr": "Je ne sais pas s'il est à la maison."
+        },
+        {
+          "he": "תשאל אם יש מקום.",
+          "fr": "Demande s'il y a de la place."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אילו",
+      "note": "si, pour une hypothèse irréelle",
+      "ref": null
+    },
+    {
+      "mot": "לו",
+      "note": "si seulement, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "או",
+      "ref": "mots/א/או/או.json"
+    },
+    {
+      "mot": "כי",
+      "ref": "mots/כ/כי/כי.json"
+    },
+    {
+      "mot": "האם",
+      "note": "est-ce que",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אם כן",
+      "fr": "si oui ; dans ce cas"
+    },
+    {
+      "he": "אם לא",
+      "fr": "sinon"
+    },
+    {
+      "he": "גם אם",
+      "fr": "même si"
+    },
+    {
+      "he": "אלא אם כן",
+      "fr": "à moins que"
+    },
+    {
+      "he": "אם כבר",
+      "fr": "tant qu'à faire"
+    },
+    {
+      "he": "אם ירצה השם",
+      "fr": "si Dieu veut"
+    },
+    {
+      "he": "אם תרצו, אין זו אגדה",
+      "fr": "Si vous le voulez, ce ne sera pas une légende (Theodor Herzl)"
+    }
+  ],
+  "humour": {
+    "he": "אם אין לחם, תאכלו עוגות. ואם אין עוגות, תזמינו משלוח.",
+    "fr": "S'il n'y a pas de pain, mangez de la brioche. Et s'il n'y a pas de brioche, commandez une livraison."
+  },
+  "note": "Après אם, une condition réelle se met au futur : אם תבוא, נאכל יחד. Homographe : אֵם (EM), « mère », mot soutenu, s'écrit aussi אם sans nikud.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אמ/אם.json",
+    "page": "mots/א/אמ/index.json",
+    "precedent": {
+      "mot": "אכל",
+      "id": "אכל",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    "suivant": {
+      "mot": "אמר",
+      "id": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

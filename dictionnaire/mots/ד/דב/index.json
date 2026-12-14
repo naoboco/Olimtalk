@@ -1,0 +1,15 @@
+{
+  "page": "דב",
+  "lettre": "mots/ד/index.json",
+  "lisible": "mots/ד/דב/page.md",
+  "fiches": [
+    {
+      "id": "דבר",
+      "lemme": "דבר",
+      "nikud": "דָּבָר",
+      "nature": "nom",
+      "glose": "chose",
+      "ref": "mots/ד/דב/דבר.json"
+    }
+  ]
+}

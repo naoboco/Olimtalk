@@ -1,0 +1,28 @@
+{
+  "lettre": "נ",
+  "nom": "noun",
+  "fiches": 3,
+  "pages": [
+    {
+      "page": "נכ",
+      "fiches": 1,
+      "premier": "נכון",
+      "dernier": "נכון",
+      "ref": "mots/נ/נכ/index.json"
+    },
+    {
+      "page": "נס",
+      "fiches": 1,
+      "premier": "נסע",
+      "dernier": "נסע",
+      "ref": "mots/נ/נס/index.json"
+    },
+    {
+      "page": "נת",
+      "fiches": 1,
+      "premier": "נתן",
+      "dernier": "נתן",
+      "ref": "mots/נ/נת/index.json"
+    }
+  ]
+}

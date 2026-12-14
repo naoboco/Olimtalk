@@ -1,0 +1,15 @@
+{
+  "page": "יש",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יש/page.md",
+  "fiches": [
+    {
+      "id": "יש",
+      "lemme": "יש",
+      "nikud": "יֵשׁ",
+      "nature": "particule",
+      "glose": "il y a",
+      "ref": "mots/י/יש/יש.json"
+    }
+  ]
+}

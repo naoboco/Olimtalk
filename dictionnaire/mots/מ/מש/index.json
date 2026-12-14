@@ -1,0 +1,15 @@
+{
+  "page": "מש",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מש/page.md",
+  "fiches": [
+    {
+      "id": "משפחה",
+      "lemme": "משפחה",
+      "nikud": "מִשְׁפָּחָה",
+      "nature": "nom",
+      "glose": "famille",
+      "ref": "mots/מ/מש/משפחה.json"
+    }
+  ]
+}

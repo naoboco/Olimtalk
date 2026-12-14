@@ -177,6 +177,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "Proclamation de l'État d'Israël",
+      "he": "ב-14 במאי 1948 הוכרזה מדינת ישראל בתל אביב.",
+      "fr": "Le 14 mai 1948, l'État d'Israël est proclamé à Tel-Aviv."
+    }
+  ],
   "synonymes": [
     {
       "mot": "בתוך",
@@ -188,25 +196,27 @@
   "voir_aussi": [
     {
       "mot": "ל",
-      "ref": null
+      "ref": "mots/ל/ל/ל.json"
     },
     {
       "mot": "מ",
-      "ref": null
+      "ref": "mots/מ/מ/מ.json"
     },
     {
       "mot": "על",
-      "ref": null
+      "ref": "mots/ע/על/על.json"
     }
   ],
   "expressions": [
     {
       "he": "בבקשה",
-      "fr": "s'il vous plaît ; je vous en prie"
+      "fr": "s'il vous plaît ; je vous en prie",
+      "ref": "mots/ב/בב/בבקשה.json"
     },
     {
       "he": "בסדר",
-      "fr": "d'accord, ça va"
+      "fr": "d'accord, ça va",
+      "ref": "mots/ב/בס/בסדר.json"
     },
     {
       "he": "בבית",
@@ -227,18 +237,19 @@
     "chemin": "mots/ב/ב/ב.json",
     "page": "mots/ב/ב/index.json",
     "precedent": {
-      "mot": "את",
-      "id": "את-2",
-      "ref": "mots/א/את/את-2.json"
+      "mot": "אתה",
+      "id": "אתה",
+      "ref": "mots/א/את/אתה.json"
     },
     "suivant": {
-      "mot": "בית",
-      "id": "בית",
-      "ref": "mots/ב/בי/בית.json"
+      "mot": "בא",
+      "id": "בא",
+      "ref": "mots/ב/בא/בא.json"
     },
     "racine": null,
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

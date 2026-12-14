@@ -1,14 +1,49 @@
 {
   "lettre": "ש",
   "nom": "shin",
-  "fiches": 1,
+  "fiches": 9,
   "pages": [
     {
-      "page": "של",
+      "page": "ש",
       "fiches": 1,
-      "premier": "שלום",
+      "premier": "ש",
+      "dernier": "ש",
+      "ref": "mots/ש/ש/index.json"
+    },
+    {
+      "page": "שא",
+      "fiches": 1,
+      "premier": "שאל",
+      "dernier": "שאל",
+      "ref": "mots/ש/שא/index.json"
+    },
+    {
+      "page": "של",
+      "fiches": 2,
+      "premier": "של",
       "dernier": "שלום",
       "ref": "mots/ש/של/index.json"
+    },
+    {
+      "page": "שמ",
+      "fiches": 3,
+      "premier": "שם",
+      "dernier": "שמע",
+      "ref": "mots/ש/שמ/index.json"
+    },
+    {
+      "page": "שנ",
+      "fiches": 1,
+      "premier": "שנה",
+      "dernier": "שנה",
+      "ref": "mots/ש/שנ/index.json"
+    },
+    {
+      "page": "שע",
+      "fiches": 1,
+      "premier": "שעה",
+      "dernier": "שעה",
+      "ref": "mots/ש/שע/index.json"
     }
   ]
 }

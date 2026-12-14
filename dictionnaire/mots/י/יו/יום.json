@@ -1,0 +1,226 @@
+{
+  "id": "יום",
+  "lemme": "יום",
+  "nikud": "יוֹם",
+  "prononciation": "yom",
+  "nature": "nom",
+  "racine": "י-ו-מ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "ימים",
+      "nikud": "יָמִים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ימי",
+      "nikud": "יְמֵי"
+    },
+    {
+      "type": "duel",
+      "he": "יומיים",
+      "nikud": "יוֹמַיִם",
+      "note": "deux jours"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 73
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "פרק זמן של עשרים וארבע שעות.",
+        "fr": "Durée de vingt-quatre heures."
+      },
+      "traductions": {
+        "fr": [
+          "jour",
+          "journée"
+        ],
+        "en": [
+          "day"
+        ],
+        "es": [
+          "día"
+        ],
+        "ru": [
+          "день",
+          "сутки"
+        ],
+        "ar": [
+          "يوم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני עובד חמישה ימים בשבוע.",
+          "fr": "Je travaille cinq jours par semaine."
+        },
+        {
+          "he": "איזה יום היום?",
+          "fr": "Quel jour sommes-nous ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "השעות שיש בהן אור; ההפך מלילה.",
+        "fr": "Les heures où il fait clair ; le contraire de la nuit."
+      },
+      "traductions": {
+        "fr": [
+          "jour",
+          "journée"
+        ],
+        "en": [
+          "daytime",
+          "day"
+        ],
+        "es": [
+          "día"
+        ],
+        "ru": [
+          "день"
+        ],
+        "ar": [
+          "نهار"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ביום חם ובלילה קר.",
+          "fr": "Le jour il fait chaud, la nuit il fait froid."
+        },
+        {
+          "he": "היה לי יום ארוך.",
+          "fr": "J'ai eu une longue journée."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "יממה",
+      "note": "vingt-quatre heures ; le terme précis",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "לילה",
+      "ref": "mots/ל/לי/לילה.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "mot": "בוקר",
+      "ref": "mots/ב/בו/בוקר.json"
+    },
+    {
+      "mot": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    {
+      "mot": "שבוע",
+      "note": "semaine",
+      "ref": null
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יום הולדת",
+      "fr": "anniversaire",
+      "litteral": "jour de naissance"
+    },
+    {
+      "he": "יום ראשון",
+      "fr": "dimanche",
+      "litteral": "premier jour"
+    },
+    {
+      "he": "כל יום",
+      "fr": "chaque jour"
+    },
+    {
+      "he": "יום יום",
+      "fr": "tous les jours, jour après jour"
+    },
+    {
+      "he": "יום חופש",
+      "fr": "jour de congé"
+    },
+    {
+      "he": "יום אחד",
+      "fr": "un jour, un beau jour"
+    },
+    {
+      "he": "יום העצמאות",
+      "fr": "le jour de l'Indépendance"
+    },
+    {
+      "he": "יום כיפור",
+      "fr": "Yom Kippour, le jour du Grand Pardon"
+    }
+  ],
+  "humour": {
+    "he": "יום אחד אעשה סדר בבית. יום אחד, לא היום.",
+    "fr": "Un jour, je rangerai la maison. Un jour, pas aujourd'hui."
+  },
+  "note": "Les jours de la semaine sont numérotés : יום ראשון (dimanche, « premier jour »), יום שני (lundi)… jusqu'à יום שישי (vendredi), puis שבת. La semaine commence le dimanche. Pluriel irrégulier : יָמִים (ya-MIM).",
+  "image": {
+    "sujet": "a bright sun rising over green hills in a blue sky",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/י/יו/יום.json",
+    "page": "mots/י/יו/index.json",
+    "precedent": {
+      "mot": "ידע",
+      "id": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    "suivant": {
+      "mot": "יכול",
+      "id": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    "racine": "racines/י-ו-מ.json",
+    "famille": [
+      {
+        "mot": "היום",
+        "nikud": "הַיּוֹם",
+        "nature": "adverbe",
+        "fr": "aujourd'hui",
+        "ref": "mots/ה/הי/היום.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "id": "ל",
+  "lemme": "ל",
+  "nikud": "לְ",
+  "prononciation": "le",
+  "nature": "preposition",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true
+  },
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "לי",
+      "nikud": "לִי",
+      "note": "à moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "לך",
+      "nikud": "לְךָ",
+      "note": "à toi (à un homme) ; à une femme : לָךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "לו",
+      "nikud": "לוֹ",
+      "note": "à lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "לה",
+      "nikud": "לָהּ",
+      "note": "à elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "לנו",
+      "nikud": "לָנוּ",
+      "note": "à nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "לכם",
+      "nikud": "לָכֶם",
+      "note": "à vous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "להם",
+      "nikud": "לָהֶם",
+      "note": "à eux"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 4
+  },
+  "themes": [
+    "grammaire",
+    "mouvement"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת כיוון או יעד.",
+        "fr": "Indique la direction ou la destination."
+      },
+      "traductions": {
+        "fr": [
+          "à",
+          "vers",
+          "en"
+        ],
+        "en": [
+          "to"
+        ],
+        "es": [
+          "a",
+          "hacia"
+        ],
+        "ru": [
+          "в",
+          "к"
+        ],
+        "ar": [
+          "إلى",
+          "لـ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני נוסע לירושלים.",
+          "fr": "Je vais à Jérusalem."
+        },
+        {
+          "he": "הילדים הולכים לבית הספר.",
+          "fr": "Les enfants vont à l'école."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת יחס המציינת למי נותנים, למי פונים או למי שייך דבר.",
+        "fr": "Indique à qui l'on donne, à qui l'on s'adresse ou à qui une chose appartient."
+      },
+      "traductions": {
+        "fr": [
+          "à",
+          "pour"
+        ],
+        "en": [
+          "to",
+          "for"
+        ],
+        "es": [
+          "a",
+          "para"
+        ],
+        "ru": [
+          "для",
+          "(дательный падеж)"
+        ],
+        "ar": [
+          "لـ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "נתתי לו את הספר.",
+          "fr": "Je lui ai donné le livre."
+        },
+        {
+          "he": "יש לי שאלה.",
+          "fr": "J'ai une question."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "באה לפני שם הפועל.",
+        "fr": "Précède l'infinitif du verbe."
+      },
+      "traductions": {
+        "fr": [
+          "(marque de l'infinitif)"
+        ],
+        "en": [
+          "to (infinitive)"
+        ],
+        "es": [
+          "(marca del infinitivo)"
+        ],
+        "ru": [
+          "(показатель инфинитива)"
+        ],
+        "ar": [
+          "(علامة المصدر)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני רוצה ללמוד עברית.",
+          "fr": "Je veux apprendre l'hébreu."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אל",
+      "note": "vers, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מ",
+      "note": "de, depuis",
+      "ref": "mots/מ/מ/מ.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    },
+    {
+      "mot": "בשביל",
+      "note": "pour",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יש לי",
+      "fr": "j'ai",
+      "litteral": "il y a à moi"
+    },
+    {
+      "he": "אין לי",
+      "fr": "je n'ai pas",
+      "litteral": "il n'y a pas à moi"
+    },
+    {
+      "he": "לחיים!",
+      "fr": "santé ! (en trinquant)",
+      "litteral": "à la vie !"
+    },
+    {
+      "he": "להתראות",
+      "fr": "au revoir",
+      "litteral": "à se revoir"
+    }
+  ],
+  "humour": {
+    "he": "יש לי רעיון: נדחה את זה למחר.",
+    "fr": "J'ai une idée : remettons ça à demain."
+  },
+  "note": "S'écrit collé au mot qui suit. Avec l'article ה, les deux fusionnent : לַבַּיִת (à la maison). « Avoir » se dit יש ל… : יש לי, « j'ai ». Devant l'infinitif, la voyelle dépend du verbe : לִכְתֹּב, לַעֲבֹד, לָלֶכֶת.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ל/ל/ל.json",
+    "page": "mots/ל/ל/index.json",
+    "precedent": {
+      "mot": "כסף",
+      "id": "כסף",
+      "ref": "mots/כ/כס/כסף.json"
+    },
+    "suivant": {
+      "mot": "לא",
+      "id": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

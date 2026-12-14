@@ -1,0 +1,224 @@
+{
+  "id": "סליחה",
+  "lemme": "סליחה",
+  "nikud": "סְלִיחָה",
+  "prononciation": "sli-KHA",
+  "nature": "nom",
+  "racine": "ס-ל-ח",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "סליחות",
+      "nikud": "סְלִיחוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "סליחת",
+      "nikud": "סְלִיחַת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 253
+  },
+  "themes": [
+    "politesse",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "nature": "interjection",
+      "definition": {
+        "he": "מילת נימוס לבקשת מחילה או לפנייה לאדם.",
+        "fr": "Mot de politesse pour s'excuser ou pour aborder quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "pardon",
+          "excusez-moi"
+        ],
+        "en": [
+          "sorry",
+          "excuse me"
+        ],
+        "es": [
+          "perdón",
+          "disculpe"
+        ],
+        "ru": [
+          "извините",
+          "простите"
+        ],
+        "ar": [
+          "عفوا",
+          "آسف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "סליחה, איפה תחנת האוטובוס?",
+          "fr": "Excusez-moi, où est l'arrêt de bus ?"
+        },
+        {
+          "he": "סליחה על האיחור.",
+          "fr": "Pardon pour le retard."
+        },
+        {
+          "he": "סליחה, לא ראיתי אותך.",
+          "fr": "Pardon, je ne t'avais pas vu."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "ויתור על כעס או על עונש כלפי מי שפגע.",
+        "fr": "Fait de renoncer à sa colère ou à une punition envers celui qui a offensé."
+      },
+      "traductions": {
+        "fr": [
+          "pardon"
+        ],
+        "en": [
+          "forgiveness",
+          "pardon"
+        ],
+        "es": [
+          "perdón"
+        ],
+        "ru": [
+          "прощение"
+        ],
+        "ar": [
+          "مغفرة",
+          "عفو"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא ביקש ממנה סליחה.",
+          "fr": "Il lui a demandé pardon."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "ברבים: תפילות לבקשת מחילה שנאמרות לפני הימים הנוראים.",
+        "fr": "Au pluriel : prières de pénitence récitées avant les fêtes de Tichri."
+      },
+      "traductions": {
+        "fr": [
+          "Selihot (prières de pénitence)"
+        ],
+        "en": [
+          "Selichot (penitential prayers)"
+        ],
+        "es": [
+          "Selijot (oraciones penitenciales)"
+        ],
+        "ru": [
+          "слихот (покаянные молитвы)"
+        ],
+        "ar": [
+          "صلوات الغفران"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "בחודש אלול הולכים לסליחות בכותל.",
+          "fr": "Au mois d'Éloul, on va aux Selihot au Kotel."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מחילה",
+      "note": "pardon, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "סלח",
+      "note": "pardonner",
+      "ref": null
+    },
+    {
+      "mot": "הצטער",
+      "note": "être désolé : אני מצטער",
+      "ref": null
+    },
+    {
+      "mot": "בבקשה",
+      "ref": "mots/ב/בב/בבקשה.json"
+    },
+    {
+      "mot": "תודה",
+      "ref": "mots/ת/תו/תודה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "סליחה על ההפרעה",
+      "fr": "pardon de vous déranger"
+    },
+    {
+      "he": "סליחה?",
+      "fr": "pardon ? comment ?"
+    },
+    {
+      "he": "לבקש סליחה",
+      "fr": "demander pardon"
+    },
+    {
+      "he": "סליחה שאני שואל",
+      "fr": "pardon de demander"
+    },
+    {
+      "he": "אלף סליחות",
+      "fr": "mille excuses"
+    }
+  ],
+  "humour": {
+    "he": "'סליחה' בישראל פירושה לפעמים: זוז, אני עובר.",
+    "fr": "En Israël, « sliha » veut parfois dire : pousse-toi, je passe."
+  },
+  "note": "סליחה sert à la fois à s'excuser et à interpeller (« excusez-moi, monsieur »). Pour dire « je suis désolé », on emploie plutôt אני מצטער (un homme) ou אני מצטערת (une femme).",
+  "image": {
+    "sujet": "a person with a hand on the chest bowing slightly in apology",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ס/סל/סליחה.json",
+    "page": "mots/ס/סל/index.json",
+    "precedent": {
+      "mot": "סוף",
+      "id": "סוף",
+      "ref": "mots/ס/סו/סוף.json"
+    },
+    "suivant": {
+      "mot": "ספר",
+      "id": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    "racine": "racines/ס-ל-ח.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

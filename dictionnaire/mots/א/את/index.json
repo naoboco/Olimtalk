@@ -18,6 +18,14 @@
       "nature": "pronom",
       "glose": "tu (à une femme), toi (à une femme)",
       "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "id": "אתה",
+      "lemme": "אתה",
+      "nikud": "אַתָּה",
+      "nature": "pronom",
+      "glose": "tu (à un homme), toi (à un homme)",
+      "ref": "mots/א/את/אתה.json"
     }
   ]
 }

@@ -1,0 +1,184 @@
+{
+  "id": "גם",
+  "lemme": "גם",
+  "nikud": "גַּם",
+  "prononciation": "GAM",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 57
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילה המוסיפה דבר על מה שכבר נאמר: אף, כמו כן.",
+        "fr": "Ajoute un élément à ce qui vient d'être dit : de même, en plus."
+      },
+      "traductions": {
+        "fr": [
+          "aussi",
+          "également"
+        ],
+        "en": [
+          "also",
+          "too"
+        ],
+        "es": [
+          "también"
+        ],
+        "ru": [
+          "тоже",
+          "также"
+        ],
+        "ar": [
+          "أيضا",
+          "كذلك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "גם אני רוצה לבוא.",
+          "fr": "Moi aussi, je veux venir."
+        },
+        {
+          "he": "היא מדברת עברית וגם ערבית.",
+          "fr": "Elle parle hébreu et aussi arabe."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "במשפט שלילה: אף לא.",
+        "fr": "Dans une phrase négative : non plus."
+      },
+      "traductions": {
+        "fr": [
+          "non plus"
+        ],
+        "en": [
+          "either",
+          "neither"
+        ],
+        "es": [
+          "tampoco"
+        ],
+        "ru": [
+          "тоже не",
+          "также не"
+        ],
+        "ar": [
+          "ولا",
+          "أيضا لا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "גם אני לא יודע.",
+          "fr": "Moi non plus, je ne sais pas."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אף",
+      "note": "aussi, même ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "כמו כן",
+      "note": "de même, également ; soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "רק",
+      "note": "seulement",
+      "ref": "mots/ר/רק/רק.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ו",
+      "ref": "mots/ו/ו/ו.json"
+    },
+    {
+      "mot": "עוד",
+      "ref": "mots/ע/עו/עוד.json"
+    },
+    {
+      "mot": "אפילו",
+      "note": "même",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "גם… וגם…",
+      "fr": "à la fois… et… ; et… et…"
+    },
+    {
+      "he": "גם וגם",
+      "fr": "les deux, l'un et l'autre"
+    },
+    {
+      "he": "גם אם",
+      "fr": "même si"
+    },
+    {
+      "he": "גם כן",
+      "fr": "aussi, pareillement ; ironique : « tu parles d'un… »"
+    },
+    {
+      "he": "גם ככה",
+      "fr": "de toute façon, déjà comme ça (familier)"
+    },
+    {
+      "he": "גם זו לטובה",
+      "fr": "cela aussi est pour le bien (mot attribué à Nahoum Ish Gamzou, dans le Talmud)"
+    }
+  ],
+  "humour": {
+    "he": "'גם וגם': התשובה הישראלית לשאלה 'עוגה או גלידה?'",
+    "fr": "« Les deux » : la réponse israélienne à la question « gâteau ou glace ? »"
+  },
+  "note": "גם se place juste devant le mot qu'il concerne : גם אני באתי (moi aussi, je suis venu), באתי גם אתמול (je suis venu hier aussi).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ג/גמ/גם.json",
+    "page": "mots/ג/גמ/index.json",
+    "precedent": {
+      "mot": "גדול",
+      "id": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    "suivant": {
+      "mot": "דבר",
+      "id": "דבר",
+      "ref": "mots/ד/דב/דבר.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

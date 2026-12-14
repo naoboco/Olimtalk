@@ -1,0 +1,23 @@
+{
+  "page": "תו",
+  "lettre": "mots/ת/index.json",
+  "lisible": "mots/ת/תו/page.md",
+  "fiches": [
+    {
+      "id": "תודה",
+      "lemme": "תודה",
+      "nikud": "תּוֹדָה",
+      "nature": "nom",
+      "glose": "merci",
+      "ref": "mots/ת/תו/תודה.json"
+    },
+    {
+      "id": "תור",
+      "lemme": "תור",
+      "nikud": "תּוֹר",
+      "nature": "nom",
+      "glose": "file d'attente, queue",
+      "ref": "mots/ת/תו/תור.json"
+    }
+  ]
+}

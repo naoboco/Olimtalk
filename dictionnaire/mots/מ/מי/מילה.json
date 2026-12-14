@@ -1,0 +1,212 @@
+{
+  "id": "מילה",
+  "lemme": "מילה",
+  "nikud": "מִלָּה",
+  "prononciation": "mi-LA",
+  "nature": "nom",
+  "racine": "מ-ל-ל",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "מילים",
+      "nikud": "מִלִּים"
+    },
+    {
+      "type": "etat_construit",
+      "he": "מילת",
+      "nikud": "מִלַּת"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "מילות",
+      "nikud": "מִלּוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 384
+  },
+  "themes": [
+    "communication",
+    "ecole"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "יחידה של שפה שיש לה משמעות, בדיבור או בכתב.",
+        "fr": "Unité de la langue qui a un sens, à l'oral ou à l'écrit."
+      },
+      "traductions": {
+        "fr": [
+          "mot"
+        ],
+        "en": [
+          "word"
+        ],
+        "es": [
+          "palabra"
+        ],
+        "ru": [
+          "слово"
+        ],
+        "ar": [
+          "كلمة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לומד עשר מילים חדשות כל יום.",
+          "fr": "J'apprends dix mots nouveaux chaque jour."
+        },
+        {
+          "he": "מה פירוש המילה הזאת?",
+          "fr": "Que signifie ce mot ?"
+        },
+        {
+          "he": "לא הבנתי אף מילה.",
+          "fr": "Je n'ai pas compris un seul mot."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הבטחה או דיבור של אדם.",
+        "fr": "Parole donnée, promesse."
+      },
+      "traductions": {
+        "fr": [
+          "parole",
+          "promesse"
+        ],
+        "en": [
+          "word (promise)"
+        ],
+        "es": [
+          "palabra (promesa)"
+        ],
+        "ru": [
+          "слово (обещание)"
+        ],
+        "ar": [
+          "كلمة",
+          "وعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא עומד במילה שלו.",
+          "fr": "Il tient parole."
+        },
+        {
+          "he": "נתתי לך את המילה שלי.",
+          "fr": "Je t'ai donné ma parole."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "תיבה",
+      "note": "mot, dans la langue savante",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "משפט",
+      "note": "phrase",
+      "ref": null
+    },
+    {
+      "mot": "שפה",
+      "note": "langue",
+      "ref": null
+    },
+    {
+      "mot": "מילון",
+      "note": "dictionnaire",
+      "ref": null
+    },
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מילה במילה",
+      "fr": "mot à mot"
+    },
+    {
+      "he": "במילים אחרות",
+      "fr": "en d'autres termes"
+    },
+    {
+      "he": "מילת יחס",
+      "fr": "préposition",
+      "litteral": "mot de relation"
+    },
+    {
+      "he": "מילת מפתח",
+      "fr": "mot-clé"
+    },
+    {
+      "he": "מילים נרדפות",
+      "fr": "synonymes"
+    },
+    {
+      "he": "אין מילים",
+      "fr": "les mots manquent"
+    },
+    {
+      "he": "מילה טובה",
+      "fr": "un mot gentil"
+    },
+    {
+      "he": "המילה האחרונה",
+      "fr": "le dernier mot"
+    }
+  ],
+  "humour": {
+    "he": "'מילה שלי', אמר הקבלן, והשיפוץ נמשך עוד שנה.",
+    "fr": "« Vous avez ma parole », dit l'entrepreneur, et les travaux durèrent encore un an."
+  },
+  "note": "Ne pas confondre avec מִילָה, la circoncision (ברית מילה) : sans nikud, les deux s'écrivent מילה. Le pluriel est en ־ים bien que le mot soit féminin : מילים יפות.",
+  "image": {
+    "sujet": "a speech bubble containing a few abstract wavy lines instead of letters",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/מ/מי/מילה.json",
+    "page": "mots/מ/מי/index.json",
+    "precedent": {
+      "mot": "מי",
+      "id": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    "suivant": {
+      "mot": "מים",
+      "id": "מים",
+      "ref": "mots/מ/מי/מים.json"
+    },
+    "racine": "racines/מ-ל-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

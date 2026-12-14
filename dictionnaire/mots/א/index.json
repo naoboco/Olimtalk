@@ -1,12 +1,12 @@
 {
   "lettre": "א",
   "nom": "alef",
-  "fiches": 5,
+  "fiches": 27,
   "pages": [
     {
       "page": "אב",
-      "fiches": 1,
-      "premier": "אבל",
+      "fiches": 2,
+      "premier": "אבא",
       "dernier": "אבל",
       "ref": "mots/א/אב/index.json"
     },
@@ -18,10 +18,66 @@
       "ref": "mots/א/אה/index.json"
     },
     {
-      "page": "את",
+      "page": "או",
+      "fiches": 3,
+      "premier": "או",
+      "dernier": "אולי",
+      "ref": "mots/א/או/index.json"
+    },
+    {
+      "page": "אז",
+      "fiches": 1,
+      "premier": "אז",
+      "dernier": "אז",
+      "ref": "mots/א/אז/index.json"
+    },
+    {
+      "page": "אח",
+      "fiches": 3,
+      "premier": "אחד",
+      "dernier": "אחרי",
+      "ref": "mots/א/אח/index.json"
+    },
+    {
+      "page": "אי",
+      "fiches": 6,
+      "premier": "איך",
+      "dernier": "אישה",
+      "ref": "mots/א/אי/index.json"
+    },
+    {
+      "page": "אכ",
+      "fiches": 1,
+      "premier": "אכל",
+      "dernier": "אכל",
+      "ref": "mots/א/אכ/index.json"
+    },
+    {
+      "page": "אמ",
+      "fiches": 3,
+      "premier": "אם",
+      "dernier": "אמת",
+      "ref": "mots/א/אמ/index.json"
+    },
+    {
+      "page": "אנ",
       "fiches": 2,
+      "premier": "אנחנו",
+      "dernier": "אני",
+      "ref": "mots/א/אנ/index.json"
+    },
+    {
+      "page": "אפ",
+      "fiches": 1,
+      "premier": "אפשר",
+      "dernier": "אפשר",
+      "ref": "mots/א/אפ/index.json"
+    },
+    {
+      "page": "את",
+      "fiches": 3,
       "premier": "את",
-      "dernier": "את",
+      "dernier": "אתה",
       "ref": "mots/א/את/index.json"
     }
   ]

@@ -1,0 +1,15 @@
+{
+  "page": "לק",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/לק/page.md",
+  "fiches": [
+    {
+      "id": "לקח",
+      "lemme": "לקח",
+      "nikud": "לָקַח",
+      "nature": "verbe",
+      "glose": "prendre",
+      "ref": "mots/ל/לק/לקח.json"
+    }
+  ]
+}

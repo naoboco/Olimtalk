@@ -1,0 +1,15 @@
+{
+  "page": "אפ",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אפ/page.md",
+  "fiches": [
+    {
+      "id": "אפשר",
+      "lemme": "אפשר",
+      "nikud": "אֶפְשָׁר",
+      "nature": "adverbe",
+      "glose": "il est possible (de), on peut",
+      "ref": "mots/א/אפ/אפשר.json"
+    }
+  ]
+}

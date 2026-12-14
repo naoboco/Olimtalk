@@ -1,0 +1,243 @@
+{
+  "id": "ידע",
+  "lemme": "ידע",
+  "nikud": "יָדַע",
+  "prononciation": "ya-DA",
+  "nature": "verbe",
+  "racine": "י-ד-ע",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״י",
+    "regit": [
+      "את",
+      "ש",
+      "על"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לדעת",
+      "nikud": "לָדַעַת"
+    },
+    {
+      "type": "present",
+      "he": "יודע",
+      "nikud": "יוֹדֵעַ"
+    },
+    {
+      "type": "present_feminin",
+      "he": "יודעת",
+      "nikud": "יוֹדַעַת"
+    },
+    {
+      "type": "futur",
+      "he": "יידע",
+      "nikud": "יֵדַע"
+    },
+    {
+      "type": "imperatif",
+      "he": "דע",
+      "nikud": "דַּע"
+    },
+    {
+      "type": "participe_passif",
+      "he": "ידוע",
+      "nikud": "יָדוּעַ",
+      "note": "connu, notoire"
+    },
+    {
+      "type": "nom_action",
+      "he": "ידיעה",
+      "nikud": "יְדִיעָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 15
+  },
+  "themes": [
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "היה לו מידע על דבר; הכיר עובדה.",
+        "fr": "Avoir une information en tête, connaître un fait."
+      },
+      "traductions": {
+        "fr": [
+          "savoir"
+        ],
+        "en": [
+          "to know"
+        ],
+        "es": [
+          "saber"
+        ],
+        "ru": [
+          "знать"
+        ],
+        "ar": [
+          "عرف",
+          "علم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא יודע איפה התחנה.",
+          "fr": "Je ne sais pas où est l'arrêt."
+        },
+        {
+          "he": "ידעת שהיא עולה חדשה?",
+          "fr": "Tu savais qu'elle est nouvelle immigrante ?"
+        },
+        {
+          "he": "מי יודע?",
+          "fr": "Qui sait ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם שם פועל: למד איך לעשות דבר ומסוגל לעשותו.",
+        "fr": "Suivi d'un infinitif : avoir appris à faire quelque chose, en être capable."
+      },
+      "traductions": {
+        "fr": [
+          "savoir (faire)"
+        ],
+        "en": [
+          "to know how to"
+        ],
+        "es": [
+          "saber (hacer)"
+        ],
+        "ru": [
+          "уметь"
+        ],
+        "ar": [
+          "عرف (كيف)",
+          "أجاد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה יודע לשחות?",
+          "fr": "Tu sais nager ?"
+        },
+        {
+          "he": "היא יודעת לבשל מצוין.",
+          "fr": "Elle sait très bien cuisiner."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הכיר",
+      "note": "connaître (une personne, un lieu)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הבין",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "מידע",
+      "note": "information",
+      "ref": null
+    },
+    {
+      "mot": "הודיע",
+      "note": "annoncer, informer ; même racine",
+      "ref": null
+    },
+    {
+      "mot": "מדע",
+      "note": "science ; même racine",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לא יודע",
+      "fr": "je ne sais pas (tel quel, sans sujet, à l'oral)"
+    },
+    {
+      "he": "מי יודע",
+      "fr": "qui sait"
+    },
+    {
+      "he": "אתה יודע מה?",
+      "fr": "tu sais quoi ?"
+    },
+    {
+      "he": "אני יודע?",
+      "fr": "est-ce que je sais, moi ? (familier)"
+    },
+    {
+      "he": "לך תדע",
+      "fr": "va savoir"
+    },
+    {
+      "he": "כידוע",
+      "fr": "comme on le sait"
+    },
+    {
+      "he": "אחד מי יודע",
+      "fr": "« Un, qui le sait ? » : chant de la Haggada de Pessah"
+    }
+  ],
+  "humour": {
+    "he": "אני יודע שאני לא יודע כלום, וגם בזה אני לא בטוח.",
+    "fr": "Je sais que je ne sais rien, et même de cela je ne suis pas sûr."
+  },
+  "note": "ידע, c'est savoir un fait ou savoir faire ; connaître une personne ou un endroit se dit הכיר : אני מכיר את דני, mais אני יודע איפה הוא גר. Au présent féminin : יוֹדַעַת (yo-DA-at).",
+  "image": {
+    "sujet": "a person pointing at their own head with a small glowing light inside it",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/י/יד/ידע.json",
+    "page": "mots/י/יד/index.json",
+    "precedent": {
+      "mot": "יד",
+      "id": "יד",
+      "ref": "mots/י/יד/יד.json"
+    },
+    "suivant": {
+      "mot": "יום",
+      "id": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    "racine": "racines/י-ד-ע.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

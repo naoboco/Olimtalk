@@ -1,0 +1,42 @@
+{
+  "lettre": "כ",
+  "nom": "kaf",
+  "fiches": 5,
+  "pages": [
+    {
+      "page": "כי",
+      "fiches": 1,
+      "premier": "כי",
+      "dernier": "כי",
+      "ref": "mots/כ/כי/index.json"
+    },
+    {
+      "page": "כל",
+      "fiches": 1,
+      "premier": "כל",
+      "dernier": "כל",
+      "ref": "mots/כ/כל/index.json"
+    },
+    {
+      "page": "כמ",
+      "fiches": 1,
+      "premier": "כמה",
+      "dernier": "כמה",
+      "ref": "mots/כ/כמ/index.json"
+    },
+    {
+      "page": "כנ",
+      "fiches": 1,
+      "premier": "כן",
+      "dernier": "כן",
+      "ref": "mots/כ/כנ/index.json"
+    },
+    {
+      "page": "כס",
+      "fiches": 1,
+      "premier": "כסף",
+      "dernier": "כסף",
+      "ref": "mots/כ/כס/index.json"
+    }
+  ]
+}

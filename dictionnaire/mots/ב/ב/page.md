@@ -26,11 +26,13 @@
    - *נסענו באוטובוס.* — Nous y sommes allés en bus.
    - *הוא כותב בעט.* — Il écrit au stylo.
 
+**Histoire, 1948** (Proclamation de l'État d'Israël) : ב-14 במאי 1948 הוכרזה מדינת ישראל בתל אביב. — Le 14 mai 1948, l'État d'Israël est proclamé à Tel-Aviv.
+
 **Formes** : avec suffixe בִּי (en moi) · avec suffixe בְּךָ (en toi (à un homme) ; à une femme : בָּךְ) · avec suffixe בּוֹ (en lui) · avec suffixe בָּהּ (en elle) · avec suffixe בָּנוּ (en nous) · avec suffixe בָּהֶם (en eux)
 
 **Synonymes** : בתוך (à l'intérieur de)
 
-**Voir aussi** : ל · מ · על
+**Voir aussi** : [ל](../../ל/ל/page.md#ל) · [מ](../../מ/מ/page.md#מ) · [על](../../ע/על/page.md#על)
 
 **Expressions**
 

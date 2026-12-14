@@ -1,0 +1,268 @@
+{
+  "id": "יש",
+  "lemme": "יש",
+  "nikud": "יֵשׁ",
+  "prononciation": "yesh",
+  "nature": "particule",
+  "nature_detail": "mot d'existence et de possession",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "ישנו",
+      "nikud": "יֶשְׁנוֹ",
+      "note": "il y a, il est là (soutenu) ; féminin יֶשְׁנָהּ, pluriel יֶשְׁנָם"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 18
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילה המציינת שדבר קיים או נמצא.",
+        "fr": "Indique qu'une chose existe ou se trouve quelque part."
+      },
+      "traductions": {
+        "fr": [
+          "il y a"
+        ],
+        "en": [
+          "there is",
+          "there are"
+        ],
+        "es": [
+          "hay"
+        ],
+        "ru": [
+          "есть",
+          "имеется"
+        ],
+        "ar": [
+          "يوجد",
+          "هناك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש סופרמרקט ליד הבית.",
+          "fr": "Il y a un supermarché près de la maison."
+        },
+        {
+          "he": "יש מקום?",
+          "fr": "Il y a de la place ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם ל: מציינת שדבר שייך למישהו.",
+        "fr": "Avec ל : exprime la possession (« avoir »)."
+      },
+      "traductions": {
+        "fr": [
+          "avoir"
+        ],
+        "en": [
+          "to have"
+        ],
+        "es": [
+          "tener"
+        ],
+        "ru": [
+          "иметь",
+          "у (меня) есть"
+        ],
+        "ar": [
+          "عند",
+          "لدى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי שני ילדים.",
+          "fr": "J'ai deux enfants."
+        },
+        {
+          "he": "יש לך זמן מחר?",
+          "fr": "Tu as du temps demain ?"
+        }
+      ]
+    },
+    {
+      "registre": "administratif",
+      "definition": {
+        "he": "עם שם פועל, בלשון רשמית: צריך, חובה.",
+        "fr": "Suivi d'un infinitif, dans la langue officielle : il faut, on doit."
+      },
+      "traductions": {
+        "fr": [
+          "il faut"
+        ],
+        "en": [
+          "one must"
+        ],
+        "es": [
+          "hay que"
+        ],
+        "ru": [
+          "следует",
+          "необходимо"
+        ],
+        "ar": [
+          "يجب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש למלא את הטופס ולחתום עליו.",
+          "fr": "Il faut remplir le formulaire et le signer."
+        }
+      ]
+    },
+    {
+      "nature": "interjection",
+      "registre": "familier",
+      "definition": {
+        "he": "קריאת שמחה על הצלחה.",
+        "fr": "Cri de joie devant une réussite."
+      },
+      "traductions": {
+        "fr": [
+          "super !",
+          "ouais !"
+        ],
+        "en": [
+          "yes!",
+          "yay!"
+        ],
+        "es": [
+          "¡bien!",
+          "¡sí!"
+        ],
+        "ru": [
+          "ура!",
+          "есть!"
+        ],
+        "ar": [
+          "رائع!",
+          "مرحى!"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש! עברתי את המבחן!",
+          "fr": "Ouais ! J'ai réussi l'examen !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "קיים",
+      "note": "il existe, existant",
+      "ref": null
+    },
+    {
+      "mot": "נמצא",
+      "note": "se trouve",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אין",
+      "ref": "mots/א/אי/אין.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "צריך",
+      "ref": "mots/צ/צר/צריך.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יש לי",
+      "fr": "j'ai",
+      "litteral": "il y a à moi"
+    },
+    {
+      "he": "מה יש?",
+      "fr": "qu'est-ce qu'il y a ? qu'est-ce qui ne va pas ?"
+    },
+    {
+      "he": "יש מצב",
+      "fr": "c'est possible, ça se pourrait (argot)",
+      "litteral": "il y a une situation"
+    },
+    {
+      "he": "יש ויש",
+      "fr": "il y a de tout, ça dépend"
+    },
+    {
+      "he": "מה שיש",
+      "fr": "on fait avec ce qu'on a",
+      "litteral": "ce qu'il y a"
+    },
+    {
+      "he": "יש מאין",
+      "fr": "à partir de rien, ex nihilo"
+    },
+    {
+      "he": "יש אלוהים",
+      "fr": "il y a une justice !",
+      "litteral": "il y a un Dieu"
+    }
+  ],
+  "humour": {
+    "he": "יש לי כסף, יש לי זמן, יש לי כוח. אף פעם לא באותו יום.",
+    "fr": "J'ai de l'argent, j'ai du temps, j'ai de l'énergie. Jamais le même jour."
+  },
+  "note": "L'hébreu n'a pas de verbe « avoir » : « j'ai » se dit יש לי, mot à mot « il y a à moi ». Négation : אין לי. Passé : היה לי ; futur : יהיה לי. Sur les formulaires et les panneaux, יש suivi d'un infinitif veut dire « il faut ».",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/י/יש/יש.json",
+    "page": "mots/י/יש/index.json",
+    "precedent": {
+      "mot": "יפה",
+      "id": "יפה",
+      "ref": "mots/י/יפ/יפה.json"
+    },
+    "suivant": {
+      "mot": "כי",
+      "id": "כי",
+      "ref": "mots/כ/כי/כי.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

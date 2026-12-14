@@ -1,0 +1,15 @@
+{
+  "page": "יל",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יל/page.md",
+  "fiches": [
+    {
+      "id": "ילד",
+      "lemme": "ילד",
+      "nikud": "יֶלֶד",
+      "nature": "nom",
+      "glose": "enfant, garçon",
+      "ref": "mots/י/יל/ילד.json"
+    }
+  ]
+}

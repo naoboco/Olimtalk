@@ -1,0 +1,230 @@
+{
+  "id": "כמה",
+  "lemme": "כמה",
+  "nikud": "כַּמָּה",
+  "prononciation": "KA-ma",
+  "nature": "adverbe",
+  "nature_detail": "adverbe interrogatif et de quantité",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 56
+  },
+  "themes": [
+    "nombres",
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה על כמות, מספר או מחיר.",
+        "fr": "Mot interrogatif sur la quantité, le nombre ou le prix."
+      },
+      "traductions": {
+        "fr": [
+          "combien"
+        ],
+        "en": [
+          "how much",
+          "how many"
+        ],
+        "es": [
+          "cuánto",
+          "cuántos"
+        ],
+        "ru": [
+          "сколько"
+        ],
+        "ar": [
+          "كم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כמה זה עולה?",
+          "fr": "Combien ça coûte ?"
+        },
+        {
+          "he": "כמה ילדים יש לכם?",
+          "fr": "Combien d'enfants avez-vous ?"
+        },
+        {
+          "he": "בן כמה אתה?",
+          "fr": "Quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מספר לא גדול ולא מדויק של דברים.",
+        "fr": "Un petit nombre imprécis : quelques, plusieurs."
+      },
+      "traductions": {
+        "fr": [
+          "quelques",
+          "plusieurs"
+        ],
+        "en": [
+          "a few",
+          "some",
+          "several"
+        ],
+        "es": [
+          "algunos",
+          "unos cuantos"
+        ],
+        "ru": [
+          "несколько"
+        ],
+        "ar": [
+          "بضعة",
+          "عدة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "חיכיתי כמה דקות.",
+          "fr": "J'ai attendu quelques minutes."
+        },
+        {
+          "he": "יש לי כמה שאלות.",
+          "fr": "J'ai quelques questions."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת קריאה: עד מאוד, באיזו מידה.",
+        "fr": "Dans une exclamation : comme, que, à quel point."
+      },
+      "traductions": {
+        "fr": [
+          "comme",
+          "que",
+          "à quel point"
+        ],
+        "en": [
+          "how",
+          "so"
+        ],
+        "es": [
+          "qué",
+          "cuán"
+        ],
+        "ru": [
+          "как",
+          "насколько"
+        ],
+        "ar": [
+          "كم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "כמה יפה פה!",
+          "fr": "Comme c'est beau ici !"
+        },
+        {
+          "he": "אתה לא יודע כמה התגעגעתי.",
+          "fr": "Tu ne sais pas à quel point tu m'as manqué."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אחדים",
+      "note": "quelques-uns ; plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    {
+      "mot": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "מספר",
+      "note": "nombre, numéro",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כמה זה עולה?",
+      "fr": "combien ça coûte ?"
+    },
+    {
+      "he": "בן כמה אתה?",
+      "fr": "quel âge as-tu ? (à une femme : בת כמה את?)",
+      "litteral": "fils de combien es-tu ?"
+    },
+    {
+      "he": "כמה זמן?",
+      "fr": "combien de temps ?"
+    },
+    {
+      "he": "כמה פעמים",
+      "fr": "combien de fois ; plusieurs fois"
+    },
+    {
+      "he": "כמה שיותר",
+      "fr": "le plus possible"
+    },
+    {
+      "he": "כמה וכמה",
+      "fr": "bon nombre de, plus d'un"
+    },
+    {
+      "he": "על אחת כמה וכמה",
+      "fr": "à plus forte raison"
+    }
+  ],
+  "humour": {
+    "he": "\"כמה זה עולה?\" \"בשבילך? מחיר מיוחד.\" זה אף פעם לא סימן טוב.",
+    "fr": "« Combien ça coûte ? — Pour toi ? Prix spécial. » Ce n'est jamais bon signe."
+  },
+  "note": "Accent sur la première syllabe : KA-ma. Après כמה, le nom est au pluriel et sans article : כמה ימים. L'âge se demande avec בן ou בת : בן כמה אתה?",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/כ/כמ/כמה.json",
+    "page": "mots/כ/כמ/index.json",
+    "precedent": {
+      "mot": "כל",
+      "id": "כל",
+      "ref": "mots/כ/כל/כל.json"
+    },
+    "suivant": {
+      "mot": "כן",
+      "id": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

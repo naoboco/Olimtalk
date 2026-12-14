@@ -1,0 +1,278 @@
+{
+  "id": "תור",
+  "lemme": "תור",
+  "nikud": "תּוֹר",
+  "prononciation": "tor",
+  "nature": "nom",
+  "racine": "ת-ו-ר",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "תורים",
+      "nikud": "תּוֹרִים"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 3106
+  },
+  "themes": [
+    "administration",
+    "sante",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שורה של אנשים שמחכים זה אחרי זה.",
+        "fr": "Rangée de personnes qui attendent les unes derrière les autres."
+      },
+      "traductions": {
+        "fr": [
+          "file d'attente",
+          "queue"
+        ],
+        "en": [
+          "line",
+          "queue"
+        ],
+        "es": [
+          "cola",
+          "fila"
+        ],
+        "ru": [
+          "очередь"
+        ],
+        "ar": [
+          "طابور"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עמדנו בתור שעה בדואר.",
+          "fr": "Nous avons fait la queue une heure à la poste."
+        },
+        {
+          "he": "סליחה, מי אחרון בתור?",
+          "fr": "Excusez-moi, qui est le dernier de la file ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הזמן שבו מגיע לכל אחד לעשות משהו, לפי הסדר.",
+        "fr": "Moment où vient pour chacun, dans l'ordre, de faire quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "tour"
+        ],
+        "en": [
+          "turn"
+        ],
+        "es": [
+          "turno"
+        ],
+        "ru": [
+          "очередь",
+          "черёд"
+        ],
+        "ar": [
+          "دور"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עכשיו התור שלך.",
+          "fr": "Maintenant, c'est ton tour."
+        },
+        {
+          "he": "חכה בסבלנות, עוד מעט יגיע התור שלך.",
+          "fr": "Attends patiemment, ton tour va bientôt venir."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "זמן שנקבע מראש לפגישה אצל רופא או במשרד.",
+        "fr": "Heure fixée à l'avance pour être reçu chez un médecin ou dans une administration."
+      },
+      "traductions": {
+        "fr": [
+          "rendez-vous"
+        ],
+        "en": [
+          "appointment"
+        ],
+        "es": [
+          "cita",
+          "turno"
+        ],
+        "ru": [
+          "запись (на приём)",
+          "приём"
+        ],
+        "ar": [
+          "موعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קבעתי תור לרופאת השיניים.",
+          "fr": "J'ai pris rendez-vous chez la dentiste."
+        },
+        {
+          "he": "יש לי תור במשרד הפנים בעשר.",
+          "fr": "J'ai rendez-vous au ministère de l'Intérieur à dix heures."
+        },
+        {
+          "he": "אפשר לבטל את התור באפליקציה.",
+          "fr": "On peut annuler le rendez-vous dans l'application."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "תקופה (בעיקר בצירוף תור הזהב).",
+        "fr": "Époque, période (surtout dans תור הזהב, l'âge d'or)."
+      },
+      "traductions": {
+        "fr": [
+          "époque",
+          "âge"
+        ],
+        "en": [
+          "era",
+          "age"
+        ],
+        "es": [
+          "época",
+          "edad"
+        ],
+        "ru": [
+          "эпоха",
+          "век"
+        ],
+        "ar": [
+          "عصر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תור הזהב של יהודי ספרד נמשך מאות שנים.",
+          "fr": "L'âge d'or des Juifs d'Espagne a duré des siècles."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "פגישה",
+      "note": "rendez-vous, réunion (sens 3)",
+      "ref": null
+    },
+    {
+      "mot": "שורה",
+      "note": "rangée (sens 1)",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "רופא",
+      "ref": "mots/ר/רו/רופא.json"
+    },
+    {
+      "mot": "חיכה",
+      "note": "attendre",
+      "ref": null
+    },
+    {
+      "mot": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    {
+      "mot": "סדר",
+      "note": "ordre",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לקבוע תור",
+      "fr": "prendre rendez-vous"
+    },
+    {
+      "he": "לעמוד בתור",
+      "fr": "faire la queue",
+      "litteral": "se tenir dans la file"
+    },
+    {
+      "he": "זימון תורים",
+      "fr": "prise de rendez-vous (sur les sites des administrations et des caisses de santé)"
+    },
+    {
+      "he": "מי אחרון בתור?",
+      "fr": "qui est le dernier ?"
+    },
+    {
+      "he": "לפי התור",
+      "fr": "chacun son tour, dans l'ordre"
+    },
+    {
+      "he": "לעקוף את התור",
+      "fr": "doubler tout le monde, resquiller"
+    },
+    {
+      "he": "בתור",
+      "fr": "en tant que : בתור מורה, en tant qu'enseignant"
+    },
+    {
+      "he": "תור הזהב",
+      "fr": "l'âge d'or"
+    }
+  ],
+  "humour": {
+    "he": "בישראל תור הוא לא שורה, הוא המלצה.",
+    "fr": "En Israël, la file d'attente n'est pas une rangée : c'est une recommandation."
+  },
+  "note": "Faux ami du français : un « rendez-vous » chez le médecin, à la banque ou dans une administration se dit תור, pas פגישה (réunion, rencontre). Attention aussi à בתור, qui veut dire « dans la file » mais aussi « en tant que ».",
+  "image": {
+    "sujet": "five people waiting in line one behind another in front of a counter",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ת/תו/תור.json",
+    "page": "mots/ת/תו/index.json",
+    "precedent": {
+      "mot": "תודה",
+      "id": "תודה",
+      "ref": "mots/ת/תו/תודה.json"
+    },
+    "suivant": {
+      "mot": "תינוק",
+      "id": "תינוק",
+      "ref": "mots/ת/תי/תינוק.json"
+    },
+    "racine": "racines/ת-ו-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

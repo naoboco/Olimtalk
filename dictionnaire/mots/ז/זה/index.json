@@ -1,0 +1,15 @@
+{
+  "page": "זה",
+  "lettre": "mots/ז/index.json",
+  "lisible": "mots/ז/זה/page.md",
+  "fiches": [
+    {
+      "id": "זה",
+      "lemme": "זה",
+      "nikud": "זֶה",
+      "nature": "pronom",
+      "glose": "ceci, ça, celui-ci",
+      "ref": "mots/ז/זה/זה.json"
+    }
+  ]
+}

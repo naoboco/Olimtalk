@@ -1,0 +1,15 @@
+{
+  "page": "פש",
+  "lettre": "mots/פ/index.json",
+  "lisible": "mots/פ/פש/page.md",
+  "fiches": [
+    {
+      "id": "פשוט",
+      "lemme": "פשוט",
+      "nikud": "פָּשׁוּט",
+      "nature": "adjectif",
+      "glose": "simple, facile",
+      "ref": "mots/פ/פש/פשוט.json"
+    }
+  ]
+}

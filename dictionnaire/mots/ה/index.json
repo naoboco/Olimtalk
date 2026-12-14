@@ -1,0 +1,56 @@
+{
+  "lettre": "ה",
+  "nom": "hé",
+  "fiches": 9,
+  "pages": [
+    {
+      "page": "ה",
+      "fiches": 1,
+      "premier": "ה",
+      "dernier": "ה",
+      "ref": "mots/ה/ה/index.json"
+    },
+    {
+      "page": "הב",
+      "fiches": 1,
+      "premier": "הבין",
+      "dernier": "הבין",
+      "ref": "mots/ה/הב/index.json"
+    },
+    {
+      "page": "הו",
+      "fiches": 1,
+      "premier": "הוא",
+      "dernier": "הוא",
+      "ref": "mots/ה/הו/index.json"
+    },
+    {
+      "page": "הי",
+      "fiches": 3,
+      "premier": "היא",
+      "dernier": "היום",
+      "ref": "mots/ה/הי/index.json"
+    },
+    {
+      "page": "הל",
+      "fiches": 1,
+      "premier": "הלך",
+      "dernier": "הלך",
+      "ref": "mots/ה/הל/index.json"
+    },
+    {
+      "page": "המ",
+      "fiches": 1,
+      "premier": "הם",
+      "dernier": "הם",
+      "ref": "mots/ה/המ/index.json"
+    },
+    {
+      "page": "הר",
+      "fiches": 1,
+      "premier": "הרבה",
+      "dernier": "הרבה",
+      "ref": "mots/ה/הר/index.json"
+    }
+  ]
+}

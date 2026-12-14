@@ -1,12 +1,12 @@
 {
   "racine": "ק-ט-נ",
+  "sens": null,
   "mots": [
     {
-      "id": "קטן",
-      "lemme": "קטן",
+      "mot": "קטן",
       "nikud": "קָטָן",
       "nature": "adjectif",
-      "glose": "petit",
+      "fr": "petit",
       "ref": "mots/ק/קט/קטן.json"
     }
   ]

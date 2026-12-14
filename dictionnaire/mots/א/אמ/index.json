@@ -1,0 +1,31 @@
+{
+  "page": "אמ",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אמ/page.md",
+  "fiches": [
+    {
+      "id": "אם",
+      "lemme": "אם",
+      "nikud": "אִם",
+      "nature": "conjonction",
+      "glose": "si",
+      "ref": "mots/א/אמ/אם.json"
+    },
+    {
+      "id": "אמר",
+      "lemme": "אמר",
+      "nikud": "אָמַר",
+      "nature": "verbe",
+      "glose": "dire",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "id": "אמת",
+      "lemme": "אמת",
+      "nikud": "אֱמֶת",
+      "nature": "nom",
+      "glose": "vérité",
+      "ref": "mots/א/אמ/אמת.json"
+    }
+  ]
+}

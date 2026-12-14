@@ -1,0 +1,256 @@
+{
+  "id": "חבר",
+  "lemme": "חבר",
+  "nikud": "חָבֵר",
+  "prononciation": "kha-VER",
+  "nature": "nom",
+  "racine": "ח-ב-ר",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "חברה",
+      "nikud": "חֲבֵרָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "חברים",
+      "nikud": "חֲבֵרִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "חברות",
+      "nikud": "חֲבֵרוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "חבר",
+      "nikud": "חֲבֵר"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "חברי",
+      "nikud": "חַבְרֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 107
+  },
+  "themes": [
+    "personnes",
+    "societe"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אדם שיש איתו קשר קרוב של חיבה ואמון.",
+        "fr": "Personne avec qui l'on a un lien d'affection et de confiance."
+      },
+      "traductions": {
+        "fr": [
+          "ami",
+          "copain"
+        ],
+        "en": [
+          "friend"
+        ],
+        "es": [
+          "amigo"
+        ],
+        "ru": [
+          "друг",
+          "приятель"
+        ],
+        "ar": [
+          "صديق",
+          "صاحب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "דני הוא חבר טוב שלי.",
+          "fr": "Dani est un bon ami à moi."
+        },
+        {
+          "he": "נפגשתי עם חברים מהאולפן.",
+          "fr": "J'ai retrouvé des amis de l'oulpan."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בן זוג; מי שנמצאים איתו בקשר רומנטי.",
+        "fr": "Petit ami, compagnon."
+      },
+      "traductions": {
+        "fr": [
+          "petit ami",
+          "copain"
+        ],
+        "en": [
+          "boyfriend"
+        ],
+        "es": [
+          "novio"
+        ],
+        "ru": [
+          "парень",
+          "бойфренд"
+        ],
+        "ar": [
+          "حبيب",
+          "صديق حميم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לה חבר כבר שנתיים.",
+          "fr": "Elle a un copain depuis deux ans."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מי ששייך לקבוצה, לארגון או למוסד.",
+        "fr": "Personne qui appartient à un groupe, une organisation, une institution."
+      },
+      "traductions": {
+        "fr": [
+          "membre"
+        ],
+        "en": [
+          "member"
+        ],
+        "es": [
+          "miembro",
+          "socio"
+        ],
+        "ru": [
+          "член"
+        ],
+        "ar": [
+          "عضو"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא חבר קיבוץ.",
+          "fr": "Il est membre d'un kibboutz."
+        },
+        {
+          "he": "חברי הכנסת הצביעו על החוק.",
+          "fr": "Les députés ont voté la loi."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ידיד",
+      "note": "ami, sans nuance amoureuse ; plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "עמית",
+      "note": "collègue, confrère",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אויב",
+      "note": "ennemi",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "חברה",
+      "note": "société, entreprise ; s'écrit comme חֲבֵרָה, amie",
+      "ref": null
+    },
+    {
+      "mot": "חברות",
+      "note": "amitié",
+      "ref": null
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "חבר טוב",
+      "fr": "bon ami"
+    },
+    {
+      "he": "חבר ילדות",
+      "fr": "ami d'enfance"
+    },
+    {
+      "he": "חבר לעבודה",
+      "fr": "collègue",
+      "litteral": "ami de travail"
+    },
+    {
+      "he": "חבר כנסת",
+      "fr": "député (abrégé ח״כ)",
+      "litteral": "membre de la Knesset"
+    },
+    {
+      "he": "חבר קיבוץ",
+      "fr": "membre d'un kibboutz"
+    },
+    {
+      "he": "החבר׳ה",
+      "fr": "la bande, les copains (familier)"
+    },
+    {
+      "he": "חבר מביא חבר",
+      "fr": "parrainage, cooptation",
+      "litteral": "un ami amène un ami"
+    }
+  ],
+  "humour": {
+    "he": "חבר אמיתי הוא מי שעוזר לך לעבור דירה. בקומה רביעית. בלי מעלית.",
+    "fr": "Un véritable ami, c'est celui qui t'aide à déménager. Au quatrième étage. Sans ascenseur."
+  },
+  "note": "חבר שלי peut vouloir dire « un ami à moi » ou « mon petit ami » : pour lever le doute, on dit ידיד pour un simple ami. Au féminin, חֲבֵרָה (amie) s'écrit comme חֶבְרָה (société, entreprise).",
+  "image": {
+    "sujet": "two friends standing side by side with arms around each other's shoulders, smiling",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ח/חב/חבר.json",
+    "page": "mots/ח/חב/index.json",
+    "precedent": {
+      "mot": "זמן",
+      "id": "זמן",
+      "ref": "mots/ז/זמ/זמן.json"
+    },
+    "suivant": {
+      "mot": "חדש",
+      "id": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    },
+    "racine": "racines/ח-ב-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

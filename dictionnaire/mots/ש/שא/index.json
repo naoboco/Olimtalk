@@ -1,0 +1,15 @@
+{
+  "page": "שא",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/שא/page.md",
+  "fiches": [
+    {
+      "id": "שאל",
+      "lemme": "שאל",
+      "nikud": "שָׁאַל",
+      "nature": "verbe",
+      "glose": "demander, poser une question, interroger",
+      "ref": "mots/ש/שא/שאל.json"
+    }
+  ]
+}

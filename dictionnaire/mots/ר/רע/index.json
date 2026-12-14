@@ -1,0 +1,15 @@
+{
+  "page": "רע",
+  "lettre": "mots/ר/index.json",
+  "lisible": "mots/ר/רע/page.md",
+  "fiches": [
+    {
+      "id": "רע",
+      "lemme": "רע",
+      "nikud": "רַע",
+      "nature": "adjectif",
+      "glose": "mauvais",
+      "ref": "mots/ר/רע/רע.json"
+    }
+  ]
+}

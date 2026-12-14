@@ -1,0 +1,276 @@
+{
+  "id": "שמע",
+  "lemme": "שמע",
+  "nikud": "שָׁמַע",
+  "prononciation": "sha-MA",
+  "nature": "verbe",
+  "racine": "ש-מ-ע",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "את",
+      "על",
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לשמוע",
+      "nikud": "לִשְׁמֹעַ"
+    },
+    {
+      "type": "present",
+      "he": "שומע",
+      "nikud": "שׁוֹמֵעַ"
+    },
+    {
+      "type": "present_feminin",
+      "he": "שומעת",
+      "nikud": "שׁוֹמַעַת"
+    },
+    {
+      "type": "futur",
+      "he": "ישמע",
+      "nikud": "יִשְׁמַע"
+    },
+    {
+      "type": "imperatif",
+      "he": "שמע",
+      "nikud": "שְׁמַע"
+    },
+    {
+      "type": "nom_action",
+      "he": "שמיעה",
+      "nikud": "שְׁמִיעָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 114
+  },
+  "themes": [
+    "corps",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "קלט קולות באוזניו.",
+        "fr": "Percevoir des sons par l'oreille."
+      },
+      "traductions": {
+        "fr": [
+          "entendre"
+        ],
+        "en": [
+          "to hear"
+        ],
+        "es": [
+          "oír"
+        ],
+        "ru": [
+          "слышать",
+          "услышать"
+        ],
+        "ar": [
+          "سمع"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה שומע אותי?",
+          "fr": "Tu m'entends ?"
+        },
+        {
+          "he": "שמעתי רעש מוזר בלילה.",
+          "fr": "J'ai entendu un bruit étrange pendant la nuit."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הקשיב למוזיקה, לרדיו או לדברי מישהו.",
+        "fr": "Écouter de la musique, la radio ou ce que dit quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "écouter"
+        ],
+        "en": [
+          "to listen to"
+        ],
+        "es": [
+          "escuchar"
+        ],
+        "ru": [
+          "слушать"
+        ],
+        "ar": [
+          "استمع",
+          "سمع"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני אוהבת לשמוע מוזיקה בדרך לעבודה.",
+          "fr": "J'aime écouter de la musique en allant au travail."
+        },
+        {
+          "he": "תשמע, יש לי רעיון.",
+          "fr": "Écoute, j'ai une idée."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "קיבל ידיעה; נודע לו דבר.",
+        "fr": "Apprendre une nouvelle, entendre dire."
+      },
+      "traductions": {
+        "fr": [
+          "apprendre (une nouvelle)",
+          "entendre dire"
+        ],
+        "en": [
+          "to hear (about)",
+          "to learn"
+        ],
+        "es": [
+          "enterarse",
+          "oír decir"
+        ],
+        "ru": [
+          "узнать",
+          "слышать (о)"
+        ],
+        "ar": [
+          "سمع (عن)",
+          "علم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שמעת מה קרה אתמול?",
+          "fr": "Tu as appris ce qui s'est passé hier ?"
+        },
+        {
+          "he": "שמעתי שעברתם דירה.",
+          "fr": "J'ai entendu dire que vous aviez déménagé."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הקשיב",
+      "note": "écouter attentivement",
+      "ref": null
+    },
+    {
+      "mot": "האזין",
+      "note": "écouter (radio, concert), soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אוזן",
+      "note": "oreille",
+      "ref": null
+    },
+    {
+      "mot": "קול",
+      "note": "voix, son",
+      "ref": null
+    },
+    {
+      "mot": "נשמע",
+      "note": "sembler ; être entendu",
+      "ref": null
+    },
+    {
+      "mot": "ראה",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה נשמע?",
+      "fr": "quoi de neuf ? ça va ?",
+      "litteral": "qu'entend-on ?"
+    },
+    {
+      "he": "שמע ישראל",
+      "nikud": "שְׁמַע יִשְׂרָאֵל",
+      "fr": "Écoute, Israël (la profession de foi juive)"
+    },
+    {
+      "he": "תשמע",
+      "fr": "écoute… (pour amorcer une phrase)"
+    },
+    {
+      "he": "נשמע טוב",
+      "fr": "ça me va, ça a l'air bien",
+      "litteral": "ça s'entend bien"
+    },
+    {
+      "he": "שמע בקולו",
+      "fr": "obéir à quelqu'un",
+      "litteral": "écouter sa voix"
+    },
+    {
+      "he": "לא שומעים!",
+      "fr": "on n'entend pas !"
+    }
+  ],
+  "humour": {
+    "he": "אני שומע אותך מצוין; אני פשוט לא מסכים.",
+    "fr": "Je t'entends très bien ; simplement, je ne suis pas d'accord."
+  },
+  "note": "Un seul verbe pour « entendre » et « écouter ». La salutation מה נשמע ? vient de ce verbe. Au présent, le ע final appelle un a furtif : sho-MÉ-a (שׁוֹמֵעַ), au féminin sho-MA-at (שׁוֹמַעַת).",
+  "image": {
+    "sujet": "a person cupping a hand behind one ear, sound waves reaching the ear",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שמ/שמע.json",
+    "page": "mots/ש/שמ/index.json",
+    "precedent": {
+      "mot": "שם",
+      "id": "שם-2",
+      "ref": "mots/ש/שמ/שם-2.json"
+    },
+    "suivant": {
+      "mot": "שנה",
+      "id": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    "racine": "racines/ש-מ-ע.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

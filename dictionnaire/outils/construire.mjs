@@ -1,21 +1,22 @@
 #!/usr/bin/env node
-// Relit toutes les fiches, les relie entre elles et réécrit tout ce qui se déduit d'elles :
-// le bloc « navigation » de chaque fiche, les index, les fichiers de racines et les pages lisibles.
+// Relit les fiches, les familles de racines et les règles de grammaire, les relie entre elles et réécrit tout ce
+// qui s'en déduit : renvois et navigation, index, pages lisibles, frise historique.
 //
 //   node dictionnaire/outils/construire.mjs              construit
 //   node dictionnaire/outils/construire.mjs --verifier   ne touche à rien, échoue si quelque chose est faux ou périmé
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  DICO, ALPHABET, NOMS_LETTRES, LANGUES, lireFiches, verifierFiche, ordonner, comparer, cleTri, cheminDe, pageDe, idDe,
-  enJson, glose, sansNikud, lettres,
+  DICO, ALPHABET, NOMS_LETTRES, LANGUES, TEMPS, lireFiches, lireDossier, verifierFiche, verifierRacine, verifierRegle, ordonner,
+  comparer, cleTri, cheminDe, pageDe, idDe, enJson, glose, sansNikud, lettres,
 } from './lib.mjs';
 
 const VERIFIER = process.argv.includes('--verifier');
 const erreurs = [];
 const avertissements = [];
-const parId = new Map();
 
+// ── Lecture et contrôle ──
+const parId = new Map();
 for (const { chemin, entree } of lireFiches()) {
   const r = verifierFiche(entree);
   r.erreurs.forEach((m) => erreurs.push(`${chemin} — ${m}`));
@@ -24,6 +25,22 @@ for (const { chemin, entree } of lireFiches()) {
   if (cheminDe(entree.id) !== chemin) erreurs.push(`${chemin} — cette fiche devrait être dans ${cheminDe(entree.id)}`);
   parId.set(entree.id, entree);
 }
+const racinesEcrites = new Map();
+for (const { chemin, entree } of lireDossier('racines')) {
+  const e = verifierRacine(entree);
+  e.forEach((m) => erreurs.push(`${chemin} — ${m}`));
+  if (!e.length && chemin !== `racines/${entree.racine}.json`) erreurs.push(`${chemin} — devrait s'appeler racines/${entree.racine}.json`);
+  if (!e.length) racinesEcrites.set(entree.racine, entree);
+}
+const regles = new Map();
+for (const { chemin, entree } of lireDossier('grammaire/regles')) {
+  const e = verifierRegle(entree);
+  e.forEach((m) => erreurs.push(`${chemin} — ${m}`));
+  if (!e.length && chemin !== `grammaire/regles/${entree.id}.json`) erreurs.push(`${chemin} — devrait s'appeler grammaire/regles/${entree.id}.json`);
+  if (!e.length) regles.set(entree.id, entree);
+}
+for (const f of parId.values()) for (const id of f.regles ?? []) if (!regles.has(id)) erreurs.push(`${cheminDe(f.id)} — regles : « ${id} » n'existe pas`);
+for (const r of regles.values()) for (const id of r.voir_aussi ?? []) if (!regles.has(id)) erreurs.push(`grammaire/regles/${r.id}.json — voir_aussi : « ${id} » n'existe pas`);
 
 if (erreurs.length) {
   console.error(erreurs.join('\n'));
@@ -32,47 +49,10 @@ if (erreurs.length) {
 }
 
 const fiches = [...parId.values()].sort(comparer);
-const versFiche = (f) => ({ mot: f.lemme, id: f.id, nature: f.nature, ref: cheminDe(f.id) });
+const sorties = new Map(); // chemin relatif → contenu
+const cible = (x) => x.id ?? idDe(x.mot);
+const refDe = (id) => (parId.has(id) ? cheminDe(id) : null);
 const cheminPage = (id) => path.posix.dirname(cheminDe(id));
-
-// ── Liens : chaque renvoi reçoit le chemin de la fiche visée, ou null tant qu'elle n'existe pas ──
-const manquants = new Map();
-const parRacine = new Map();
-const parLemme = new Map();
-for (const f of fiches) {
-  if (f.racine) parRacine.set(f.racine, [...(parRacine.get(f.racine) ?? []), f]);
-  parLemme.set(f.lemme, [...(parLemme.get(f.lemme) ?? []), f]);
-}
-fiches.forEach((f, i) => {
-  for (const champ of ['synonymes', 'antonymes', 'voir_aussi']) {
-    if (!f[champ]) continue;
-    f[champ] = f[champ].map(({ mot, id, note }) => {
-      const cible = id ?? idDe(mot);
-      if (!parId.has(cible)) manquants.set(mot, [...(manquants.get(mot) ?? []), f.id]);
-      return { mot, ...(id && { id }), ...(note && { note }), ref: parId.has(cible) ? cheminDe(cible) : null };
-    });
-  }
-  f.expressions = f.expressions.map(({ ref, ...x }) => {
-    const cible = x.id ?? idDe(x.he);
-    return parId.has(cible) && cible !== f.id ? { ...x, ref: cheminDe(cible) } : x;
-  });
-  const lien = (x) => (x ? { mot: x.lemme, id: x.id, ref: cheminDe(x.id) } : null);
-  f.navigation = {
-    chemin: cheminDe(f.id),
-    page: `${cheminPage(f.id)}/index.json`,
-    precedent: lien(fiches[i - 1]),
-    suivant: lien(fiches[i + 1]),
-    racine: f.racine ? `racines/${f.racine}.json` : null,
-    famille: f.racine ? parRacine.get(f.racine).filter((x) => x !== f).map(versFiche) : [],
-    homographes: parLemme.get(f.lemme).filter((x) => x !== f).map(versFiche),
-  };
-});
-
-// ── Tout ce qui sera écrit : chemin relatif → contenu ──
-const sorties = new Map();
-for (const f of fiches) sorties.set(cheminDe(f.id), enJson(ordonner(f)));
-
-const resume = (f) => ({ id: f.id, lemme: f.lemme, nikud: f.nikud, nature: f.nature, glose: glose(f), ref: cheminDe(f.id) });
 const grouper = (liste, cle) => {
   const m = new Map();
   for (const x of liste) for (const k of [].concat(cle(x))) m.set(k, [...(m.get(k) ?? []), x]);
@@ -81,18 +61,101 @@ const grouper = (liste, cle) => {
 const trierCles = (m, cmp) => Object.fromEntries([...m.entries()].sort(([a], [b]) => cmp(a, b)));
 const ordreHe = (a, b) => (cleTri(a) < cleTri(b) ? -1 : cleTri(a) > cleTri(b) ? 1 : a < b ? -1 : a > b ? 1 : 0);
 const ordreSimple = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+const manquants = new Map();
+const noterManquant = (mot, par) => manquants.set(mot, [...(manquants.get(mot) ?? []), par]);
 
-// Lettres et pages
+// ── Familles de racines : ce qui est écrit dans racines/, complété par les fiches qui n'y figurent pas encore ──
+const parRacine = grouper(fiches.filter((f) => f.racine), (f) => f.racine);
+const familles = new Map();
+for (const racine of [...new Set([...racinesEcrites.keys(), ...parRacine.keys()])].sort(ordreHe)) {
+  const ecrite = racinesEcrites.get(racine);
+  const mots = (ecrite?.mots ?? []).map(({ mot, id, nikud, nature, binyan, fr }) => ({ mot, id, nikud: nikud ?? null, nature, binyan, fr }));
+  for (const f of parRacine.get(racine) ?? []) {
+    if (mots.some((m) => cible(m) === f.id)) continue;
+    mots.push({ mot: f.lemme, id: f.id === idDe(f.lemme) ? undefined : f.id, nikud: f.nikud, nature: f.nature, binyan: f.grammaire?.binyan, fr: glose(f) });
+  }
+  for (const m of mots) {
+    const f = parId.get(cible(m));
+    if (f && f.racine !== racine) avertissements.push(`racines/${racine}.json — « ${m.mot} » a une fiche dont la racine est ${f.racine ?? 'absente'}`);
+    m.ref = refDe(cible(m));
+    if (!m.ref) for (const f2 of parRacine.get(racine) ?? []) noterManquant(m.mot, f2.id);
+  }
+  familles.set(racine, mots);
+  sorties.set(`racines/${racine}.json`, enJson({ racine, sens: ecrite?.sens ?? null, ...(ecrite?.note && { note: ecrite.note }), mots }));
+}
+sorties.set('racines/index.json', enJson({
+  total: familles.size,
+  racines: [...familles].map(([racine, mots]) => ({
+    racine, sens: racinesEcrites.get(racine)?.sens ?? null, mots: mots.length, fiches: mots.filter((m) => m.ref).length, ref: `racines/${racine}.json`,
+  })),
+}));
+
+// ── Règles de grammaire : celles que la fiche nomme, plus celles qui découlent de sa nature ──
+const reglesDe = (f) => {
+  const g = f.grammaire ?? {};
+  const types = new Set((f.formes ?? []).map((x) => x.type));
+  const ids = [
+    ...(f.regles ?? []),
+    f.nature === 'verbe' && g.binyan && `binyan-${g.binyan}`,
+    f.nature === 'verbe' && g.gizra && 'racines-faibles',
+    f.nature === 'nom' && 'genre-et-pluriel-des-noms',
+    types.has('etat_construit') && 'etat-construit',
+    f.nature === 'adjectif' && 'accord-de-l-adjectif',
+    g.prefixe && 'lettres-prefixes',
+    types.has('avec_suffixe') && 'prepositions-avec-suffixes',
+    f.nature === 'pronom' && /personnel/.test(f.nature_detail ?? '') && 'pronoms-personnels',
+    f.nature === 'numeral' && 'nombres',
+    f.racine && 'racine-et-scheme',
+    f.nikud && sansNikud(f.nikud).replace(/־/g, '') !== f.lemme && 'orthographe-pleine-et-nikud',
+  ].filter(Boolean);
+  // Une règle qui cite le mot parmi ses exemples lui est liée d'office.
+  for (const r of regles.values()) if (r.mots?.some((m) => cible(m) === f.id)) ids.push(r.id);
+  return [...new Set(ids)].filter((id) => regles.has(id));
+};
+const fichesParRegle = new Map();
+
+// ── Liens et navigation de chaque fiche ──
+const parLemme = grouper(fiches, (f) => f.lemme);
+const versFiche = (f) => ({ mot: f.lemme, id: f.id, nature: f.nature, ref: cheminDe(f.id) });
+fiches.forEach((f, i) => {
+  for (const champ of ['synonymes', 'antonymes', 'voir_aussi']) {
+    if (!f[champ]) continue;
+    f[champ] = f[champ].map(({ mot, id, note }) => {
+      if (!parId.has(id ?? idDe(mot))) noterManquant(mot, f.id);
+      return { mot, ...(id && { id }), ...(note && { note }), ref: refDe(id ?? idDe(mot)) };
+    });
+  }
+  f.expressions = f.expressions.map(({ ref, ...x }) => {
+    const c = x.id ?? idDe(x.he);
+    return parId.has(c) && c !== f.id ? { ...x, ref: cheminDe(c) } : x;
+  });
+  const lien = (x) => (x ? { mot: x.lemme, id: x.id, ref: cheminDe(x.id) } : null);
+  const siennes = reglesDe(f);
+  for (const id of siennes) fichesParRegle.set(id, [...(fichesParRegle.get(id) ?? []), f]);
+  f.navigation = {
+    chemin: cheminDe(f.id),
+    page: `${cheminPage(f.id)}/index.json`,
+    precedent: lien(fiches[i - 1]),
+    suivant: lien(fiches[i + 1]),
+    racine: f.racine ? `racines/${f.racine}.json` : null,
+    famille: f.racine ? familles.get(f.racine).filter((m) => cible(m) !== f.id) : [],
+    homographes: parLemme.get(f.lemme).filter((x) => x !== f).map(versFiche),
+    grammaire: siennes.map((id) => ({ regle: id, titre: regles.get(id).titre, ref: `grammaire/regles/${id}.json` })),
+  };
+});
+for (const f of fiches) sorties.set(cheminDe(f.id), enJson(ordonner(f)));
+
+// ── Lettres et pages ──
+const resume = (f) => ({ id: f.id, lemme: f.lemme, nikud: f.nikud, nature: f.nature, glose: glose(f), ref: cheminDe(f.id) });
 const parPage = grouper(fiches, (f) => pageDe(f.id));
 const pages = [...parPage.keys()].sort(ordreHe);
 const lettresPresentes = ALPHABET.filter((l) => pages.some((p) => p[0] === l));
 for (const page of pages) {
-  const liste = parPage.get(page);
   const dossier = `mots/${page[0]}/${page}`;
   sorties.set(`${dossier}/index.json`, enJson({
-    page, lettre: `mots/${page[0]}/index.json`, lisible: `${dossier}/page.md`, fiches: liste.map(resume),
+    page, lettre: `mots/${page[0]}/index.json`, lisible: `${dossier}/page.md`, fiches: parPage.get(page).map(resume),
   }));
-  sorties.set(`${dossier}/page.md`, pageLisible(page, liste));
+  sorties.set(`${dossier}/page.md`, pageLisible(page, parPage.get(page)));
 }
 for (const l of lettresPresentes) {
   const siennes = pages.filter((p) => p[0] === l);
@@ -107,19 +170,37 @@ for (const l of lettresPresentes) {
   }));
 }
 
-// Racines
-for (const [racine, liste] of parRacine) {
-  sorties.set(`racines/${racine}.json`, enJson({
-    racine,
-    mots: liste.map((f) => ({ ...resume(f), ...(f.grammaire?.binyan && { binyan: f.grammaire.binyan }) })),
-  }));
+// ── Grammaire ──
+const CATEGORIES = {
+  ecriture: 'Écriture et lecture', mot: 'Formation des mots', nom: 'Le nom', adjectif: "L'adjectif", pronom: 'Les pronoms',
+  preposition: 'Les prépositions', phrase: 'La phrase', verbe: 'Le verbe', binyan: 'Les binyanim', nombre: 'Les nombres',
+};
+const reglesTriees = [...regles.values()].sort((a, b) =>
+  Object.keys(CATEGORIES).indexOf(a.categorie) - Object.keys(CATEGORIES).indexOf(b.categorie) || a.niveau - b.niveau || ordreSimple(a.id, b.id));
+for (const r of reglesTriees) {
+  const { navigation, ...reste } = r;
+  if (reste.modele) reste.modele = { ...reste.modele, ref: refDe(cible(reste.modele)) };
+  if (reste.mots) reste.mots = reste.mots.map(({ ref, ...m }) => ({ ...m, ref: refDe(cible(m)) }));
+  const concernees = (fichesParRegle.get(r.id) ?? []).map((f) => ({ mot: f.lemme, id: f.id, ref: cheminDe(f.id) }));
+  const complete = { ...reste, navigation: { chemin: `grammaire/regles/${r.id}.json`, lisible: `grammaire/${r.id}.md`, fiches: concernees } };
+  sorties.set(`grammaire/regles/${r.id}.json`, enJson(complete));
+  sorties.set(`grammaire/${r.id}.md`, regleLisible(complete));
 }
-sorties.set('racines/index.json', enJson({
-  total: parRacine.size,
-  racines: [...parRacine.keys()].sort(ordreHe).map((r) => ({ racine: r, mots: parRacine.get(r).length, ref: `racines/${r}.json` })),
+sorties.set('grammaire/index.json', enJson({
+  regles: reglesTriees.map((r) => ({
+    id: r.id, titre: r.titre, categorie: r.categorie, niveau: r.niveau, resume: r.resume,
+    fiches: (fichesParRegle.get(r.id) ?? []).length, ref: `grammaire/regles/${r.id}.json`, lisible: `grammaire/${r.id}.md`,
+  })),
 }));
+sorties.set('GRAMMAIRE.md', [
+  '# Grammaire — sommaire', '', `${regles.size} règles · écrit par \`outils/construire.mjs\``, '',
+  ...Object.entries(CATEGORIES).flatMap(([c, titre]) => {
+    const siennes = reglesTriees.filter((r) => r.categorie === c);
+    return siennes.length ? [`## ${titre}`, '', ...siennes.map((r) => `- [${r.titre}](grammaire/${r.id}.md) — ${r.resume}`), ''] : [];
+  }),
+].join('\n'));
 
-// Formes : de n'importe quelle forme rencontrée vers la fiche
+// ── Formes : de n'importe quelle forme rencontrée vers la fiche ──
 const formes = new Map();
 const noter = (forme, id, type) => {
   const l = lettres(forme)[0];
@@ -129,17 +210,22 @@ const noter = (forme, id, type) => {
   if (!liste.some((x) => x.id === id && x.type === type)) liste.push({ id, type });
   formes.get(l).set(forme, liste);
 };
+const noterForme = (x, id, type) => {
+  noter(x.he, id, type);
+  if (x.nikud && sansNikud(x.nikud) !== x.he) noter(sansNikud(x.nikud), id, type);
+};
 for (const f of fiches) {
   noter(f.lemme, f.id, 'lemme');
   if (f.nikud && sansNikud(f.nikud) !== f.lemme) noter(sansNikud(f.nikud).replace(/־/g, ''), f.id, 'orthographe_grammaticale');
-  for (const x of f.formes ?? []) {
-    noter(x.he, f.id, x.type);
-    if (x.nikud && sansNikud(x.nikud) !== x.he) noter(sansNikud(x.nikud), f.id, x.type);
-  }
+  for (const x of f.formes ?? []) noterForme(x, f.id, x.type);
+  const c = f.conjugaison;
+  if (!c) continue;
+  if (c.infinitif) noterForme(c.infinitif, f.id, 'infinitif');
+  for (const temps of TEMPS) for (const [p, x] of Object.entries(c[temps] ?? {})) noterForme(x, f.id, `${temps} ${p}`);
 }
 for (const [l, m] of formes) sorties.set(`index/formes/${l}.json`, enJson(trierCles(m, ordreHe)));
 
-// Traductions : d'un mot français, anglais, espagnol, russe ou arabe vers les fiches
+// ── Traductions : d'un mot français, anglais, espagnol, russe ou arabe vers les fiches ──
 const cleTrad = (m, langue) => {
   const k = m.toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').trim();
   return langue === 'en' ? k.replace(/^to /, '') : k;
@@ -157,20 +243,19 @@ for (const langue of LANGUES) {
         if (!k) continue; // « (ne se traduit pas) » : rien à indexer
         const c = casier(k);
         if (!casiers.has(c)) casiers.set(c, new Map());
-        const liste = casiers.get(c).get(k) ?? [];
-        liste.push({ id: f.id, sens: i + 1 });
-        casiers.get(c).set(k, liste);
+        casiers.get(c).set(k, [...(casiers.get(c).get(k) ?? []), { id: f.id, sens: i + 1 }]);
       }
     });
   }
   for (const [c, m] of casiers) sorties.set(`index/traductions/${langue}/${c}.json`, enJson(trierCles(m, (a, b) => a.localeCompare(b, langue) || ordreSimple(a, b))));
 }
 
-// Index transversaux
-const ids = (m, cmp = ordreSimple) => trierCles(new Map([...m].map(([k, v]) => [k, v.map((f) => f.id)])), cmp);
+// ── Index transversaux ──
+const ids = (m) => trierCles(new Map([...m].map(([k, v]) => [k, v.map((f) => f.id)])), ordreSimple);
 sorties.set('index/natures.json', enJson(ids(grouper(fiches, (f) => f.nature))));
 sorties.set('index/themes.json', enJson(ids(grouper(fiches, (f) => f.themes))));
 sorties.set('index/niveaux.json', enJson(ids(grouper(fiches, (f) => String(f.niveau)))));
+sorties.set('index/binyanim.json', enJson(ids(grouper(fiches.filter((f) => f.grammaire?.binyan), (f) => f.grammaire.binyan))));
 sorties.set('index/frequence.json', enJson(
   fiches.filter((f) => f.frequence).sort((a, b) => a.frequence.rang - b.frequence.rang || comparer(a, b))
     .map((f) => ({ rang: f.frequence.rang, id: f.id, lemme: f.lemme, glose: glose(f), ref: cheminDe(f.id) })),
@@ -183,14 +268,28 @@ sorties.set('index/images-a-produire.json', enJson(
   fiches.filter((f) => f.image && !f.image.fichier).map((f) => ({ id: f.id, sujet: f.image.sujet, cible: `images/${pageDe(f.id)[0]}/${f.id}.webp` })),
 ));
 
+// ── Histoire : les phrases d'exemple datées, mises bout à bout, font une frise ──
+const frise = fiches.flatMap((f) => (f.histoire ?? []).map((h) => ({ ...h, id: f.id, mot: f.lemme, ref: cheminDe(f.id) })))
+  .sort((a, b) => a.annee - b.annee || ordreHe(a.mot, b.mot));
+sorties.set('index/histoire.json', enJson(frise));
+sorties.set('HISTOIRE.md', [
+  "# L'histoire d'Israël par les exemples", '',
+  `${frise.length} phrases datées, tirées des fiches · écrit par \`outils/construire.mjs\``, '',
+  ...[...grouper(frise, (h) => h.annee)].flatMap(([annee, liste]) => [
+    `## ${annee}`, '',
+    ...liste.map((h) => `- **${h.repere}** — ${h.he} — ${h.fr} · [${h.mot}](${cheminPage(h.id)}/page.md#${h.id})`), '',
+  ]),
+].join('\n'));
+
 sorties.set('index.json', enJson({
   titre: "Dictionnaire hébreu d'OlimTalk",
   mode_d_emploi: 'LISEZMOI.md',
   guide_de_redaction: 'GUIDE-REDACTION.md',
-  schema: 'schema/mot.schema.json',
+  schemas: { fiche: 'schema/mot.schema.json', racine: 'schema/racine.schema.json', regle: 'schema/regle.schema.json' },
   langues: ['he', ...LANGUES],
   fiches: fiches.length,
-  racines: parRacine.size,
+  racines: familles.size,
+  regles_de_grammaire: regles.size,
   lettres: lettresPresentes.map((l) => ({
     lettre: l, nom: NOMS_LETTRES[l], fiches: fiches.filter((f) => pageDe(f.id)[0] === l).length,
     pages: pages.filter((p) => p[0] === l).length, ref: `mots/${l}/index.json`,
@@ -199,6 +298,9 @@ sorties.set('index.json', enJson({
     formes: 'index/formes/<première lettre>.json',
     traductions: 'index/traductions/<fr|en|es|ru|ar>/<initiale>.json',
     racines: 'racines/index.json',
+    grammaire: 'grammaire/index.json',
+    histoire: 'index/histoire.json',
+    binyanim: 'index/binyanim.json',
     natures: 'index/natures.json',
     themes: 'index/themes.json',
     niveaux: 'index/niveaux.json',
@@ -207,36 +309,70 @@ sorties.set('index.json', enJson({
     images_a_produire: 'index/images-a-produire.json',
   },
 }));
-sorties.set('SOMMAIRE.md', sommaire());
+sorties.set('SOMMAIRE.md', [
+  '# Dictionnaire hébreu — sommaire', '',
+  `${fiches.length} fiches · ${familles.size} racines · ${regles.size} règles de grammaire · écrit par \`outils/construire.mjs\``, '',
+  "[Grammaire](GRAMMAIRE.md) · [L'histoire d'Israël par les exemples](HISTOIRE.md)", '',
+  ...lettresPresentes.flatMap((l) => [
+    `## ${l} · ${NOMS_LETTRES[l]}`, '',
+    pages.filter((p) => p[0] === l).map((p) => `[${p}](mots/${l}/${p}/page.md) (${parPage.get(p).length})`).join(' · '), '',
+  ]),
+].join('\n'));
 
 // ── Pages lisibles ──
-function pageLisible(page, liste) {
-  const NATURES = { nom_propre: 'nom propre', preposition: 'préposition', numeral: 'numéral', abreviation: 'abréviation' };
-  const BINYANIM = { paal: "pa'al", nifal: "nif'al", piel: "pi'el", pual: "pou'al", hifil: "hif'il", hufal: "houf'al", hitpael: "hitpa'el" };
-  const FORMES = {
-    feminin: 'féminin', pluriel_feminin: 'féminin pluriel', etat_construit: 'état construit', etat_construit_pluriel: 'état construit pluriel',
-    present: 'présent', present_feminin: 'présent féminin', imperatif: 'impératif', nom_action: "nom d'action",
-    participe_passif: 'participe passif', avec_suffixe: 'avec suffixe', abreviation: 'abréviation',
+function libelles() {
+  return {
+    NATURES: { nom_propre: 'nom propre', preposition: 'préposition', numeral: 'numéral', abreviation: 'abréviation' },
+    BINYANIM: { paal: "pa'al", nifal: "nif'al", piel: "pi'el", pual: "pou'al", hifil: "hif'il", hufal: "houf'al", hitpael: "hitpa'el" },
+    GENRES: { masculin: 'masculin', feminin: 'féminin', masculin_et_feminin: 'masculin et féminin' },
+    FORMES: {
+      feminin: 'féminin', pluriel_feminin: 'féminin pluriel', etat_construit: 'état construit', etat_construit_pluriel: 'état construit pluriel',
+      present: 'présent', present_feminin: 'présent féminin', imperatif: 'impératif', nom_action: "nom d'action",
+      participe_passif: 'participe passif', avec_suffixe: 'avec suffixe', abreviation: 'abréviation',
+    },
+    TEMPS: { infinitif: 'infinitif', present: 'présent', passe: 'passé', futur: 'futur', imperatif: 'impératif' },
   };
-  const GENRES = { masculin: 'masculin', feminin: 'féminin', masculin_et_feminin: 'masculin et féminin' };
-  const versPage = (l) => (l.ref ? `[${l.mot}](../../${pageDe(l.id ?? idDe(l.mot))[0]}/${pageDe(l.id ?? idDe(l.mot))}/page.md#${l.id ?? idDe(l.mot)})` : l.mot);
-  const liens = (titre, l) => (l?.length ? [`**${titre}** : ${l.map((x) => versPage(x) + (x.note ? ` (${x.note})` : '')).join(' · ')}`, ''] : []);
+}
+
+/** Le tableau de conjugaison, le même pour un verbe et pour le modèle d'un binyan. */
+function tableauLisible(c) {
+  const L = libelles();
+  const v = (x) => (x ? x.nikud ?? x.he : '—');
+  const lignes = [
+    ['אני', '1s', '1s'], ['אתה', '2ms', '2ms'], ['את', '2fs', '2fs'], ['הוא', '3ms', '3ms'], ['היא', '3fs', '3fs'],
+    ['אנחנו', '1p', '1p'], ['אתם', '2mp', '2p'], ['אתן', '2fp', '2p'], ['הם, הן', '3p', '3p'],
+  ];
+  const out = [];
+  if (c.infinitif) out.push(`Infinitif : ${v(c.infinitif)}`, '');
+  out.push('| | passé | futur |', '|---|---|---|', ...lignes.map(([qui, p, f]) => `| ${qui} | ${v(c.passe[p])} | ${v(c.futur[f])} |`), '');
+  if (c.present) out.push(`Présent : ${v(c.present.ms)} (m.) · ${v(c.present.fs)} (f.) · ${v(c.present.mp)} (m. pl.) · ${v(c.present.fp)} (f. pl.)`, '');
+  if (c.imperatif) out.push(`Impératif : ${v(c.imperatif.ms)} (à un homme) · ${v(c.imperatif.fs)} (à une femme) · ${v(c.imperatif.p)} (à plusieurs)`, '');
+  out.push(...c.exemples.map((x) => `- *${L.TEMPS[x.temps]}* — ${x.he} — ${x.fr}`), '');
+  if (c.note) out.push(`À noter : ${c.note}`, '');
+  return out;
+}
+
+function pageLisible(page, liste) {
+  const { NATURES, BINYANIM, GENRES, FORMES } = libelles();
+  const ancre = (x) => `../../${pageDe(cible(x))[0]}/${pageDe(cible(x))}/page.md#${cible(x)}`;
+  const versPage = (l) => (l.ref ? `[${l.mot}](${ancre(l)})` : l.mot);
+  const liens = (titre, l, detail = (x) => x.note) => (l?.length
+    ? [`**${titre}** : ${l.map((x) => versPage(x) + (detail(x) ? ` (${detail(x)})` : '')).join(' · ')}`, ''] : []);
   const out = [
-    `# ${page} — ${liste.length} fiche${liste.length > 1 ? 's' : ''}`,
-    '',
-    `[Sommaire](../../../SOMMAIRE.md) · lettre ${page[0]} (${NOMS_LETTRES[page[0]]}) · page écrite par \`outils/construire.mjs\`, ne pas la modifier à la main`,
-    '',
+    `# ${page} — ${liste.length} fiche${liste.length > 1 ? 's' : ''}`, '',
+    `[Sommaire](../../../SOMMAIRE.md) · lettre ${page[0]} (${NOMS_LETTRES[page[0]]}) · page écrite par \`outils/construire.mjs\`, ne pas la modifier à la main`, '',
   ];
   for (const f of liste) {
     const g = f.grammaire ?? {};
     const etiquette = [
       `**${NATURES[f.nature] ?? f.nature}**${f.nature_detail ? ` (${f.nature_detail})` : ''}`,
-      g.genre && GENRES[g.genre], g.binyan && BINYANIM[g.binyan], g.regit?.length && `+ ${g.regit.join(', ')}`,
+      g.genre && GENRES[g.genre], g.binyan && BINYANIM[g.binyan], g.gizra, g.regit?.length && `+ ${g.regit.join(', ')}`,
       f.racine && `racine ${f.racine}`, f.registre !== 'courant' && f.registre, `palier ${f.niveau}`,
       f.frequence && `fréquence ${f.frequence.rang}`,
     ].filter(Boolean).join(' · ');
     out.push('---', '', `<a id="${f.id}"></a>`, '', `## ${f.nikud ?? f.lemme}${f.nikud ? ` · ${f.lemme}` : ''}`, '');
     out.push(`${f.prononciation ? `\`${f.prononciation}\` — ` : ''}${etiquette}`, '');
+    if (f.image?.fichier) out.push(`![${glose(f)}](../../../${f.image.fichier})`, '');
     f.sens.forEach((s, i) => {
       out.push(`${i + 1}. **${s.traductions.fr.join(', ')}** — ${s.definition.fr}`);
       out.push(`   - ${s.definition.he}`);
@@ -244,9 +380,12 @@ function pageLisible(page, liste) {
       for (const x of s.exemples) out.push(`   - *${x.he}* — ${x.fr}`);
     });
     out.push('');
+    for (const h of f.histoire ?? []) out.push(`**Histoire, ${h.annee}** (${h.repere}) : ${h.he} — ${h.fr}`, '');
     if (f.formes?.length) out.push(`**Formes** : ${f.formes.map((x) => `${FORMES[x.type] ?? x.type} ${x.nikud ?? x.he}${x.note ? ` (${x.note})` : ''}`).join(' · ')}`, '');
+    if (f.conjugaison) out.push('**Conjugaison**', '', ...tableauLisible(f.conjugaison));
     out.push(...liens('Synonymes', f.synonymes), ...liens('Contraires', f.antonymes), ...liens('Voir aussi', f.voir_aussi));
-    out.push(...liens('Même racine', f.navigation.famille), ...liens('Homographes', f.navigation.homographes));
+    out.push(...liens(`Même racine${f.racine ? ` ${f.racine}` : ''}`, f.navigation.famille, (x) => [x.binyan && BINYANIM[x.binyan], x.fr].filter(Boolean).join(', ')));
+    out.push(...liens('Homographes', f.navigation.homographes, () => null));
     if (f.expressions.length) {
       out.push('**Expressions**', '');
       for (const x of f.expressions) out.push(`- ${x.nikud ?? x.he} — ${x.fr}${x.litteral ? ` (mot à mot : ${x.litteral})` : ''}`);
@@ -254,25 +393,28 @@ function pageLisible(page, liste) {
     }
     if (f.humour) out.push(`**Pour sourire** : ${f.humour.he} — ${f.humour.fr}`, '');
     if (f.note) out.push(`**À savoir** : ${f.note}`, '');
+    if (f.navigation.grammaire.length) out.push(`**Grammaire** : ${f.navigation.grammaire.map((r) => `[${r.titre}](../../../grammaire/${r.regle}.md)`).join(' · ')}`, '');
     if (f.origine) out.push(`**Origine** : ${[f.origine.periode, f.origine.emprunt && `emprunt (${f.origine.emprunt})`, f.origine.note].filter(Boolean).join(' · ')}`, '');
-    if (f.image?.fichier) out.push(`![${glose(f)}](../../../${f.image.fichier})`, '');
     out.push(`Fiche : [${f.id}.json](${f.id}.json)${f.meta.relu ? '' : ' · non relue'}`, '');
   }
   return out.join('\n');
 }
 
-function sommaire() {
+function regleLisible(r) {
+  const versPage = (m) => (m.ref ? `[${m.mot}](../${cheminPage(cible(m))}/page.md#${cible(m)})` : m.mot);
   const out = [
-    '# Dictionnaire hébreu — sommaire',
-    '',
-    `${fiches.length} fiches · ${parRacine.size} racines · écrit par \`outils/construire.mjs\``,
-    '',
+    `# ${r.titre}${r.titre_he ? ` · ${r.titre_he}` : ''}`, '',
+    `[Grammaire](../GRAMMAIRE.md) · ${CATEGORIES[r.categorie]} · palier ${r.niveau} · page écrite par \`outils/construire.mjs\``, '',
+    `> ${r.resume}`, '', ...r.explication.flatMap((p) => [p, '']),
   ];
-  for (const l of lettresPresentes) {
-    const siennes = pages.filter((p) => p[0] === l);
-    out.push(`## ${l} · ${NOMS_LETTRES[l]}`, '');
-    out.push(siennes.map((p) => `[${p}](mots/${l}/${p}/page.md) (${parPage.get(p).length})`).join(' · '), '');
+  for (const pt of r.points) {
+    out.push(`## ${pt.titre}`, '', pt.texte, '', ...(pt.exemples ?? []).map((x) => `- ${x.nikud ?? x.he} — ${x.fr}`), '');
   }
+  if (r.conjugaison) out.push(`## Tableau : ${r.modele.nikud} (${r.modele.fr})`, '', ...tableauLisible(r.conjugaison));
+  if (r.pieges?.length) out.push('## Pièges', '', ...r.pieges.map((p) => `- ${p}`), '');
+  if (r.voir_aussi?.length) out.push(`**Voir aussi** : ${r.voir_aussi.map((id) => `[${regles.get(id).titre}](${id}.md)`).join(' · ')}`, '');
+  if (r.mots?.length) out.push(`**Exemples dans le dictionnaire** : ${r.mots.map((m) => versPage(m) + (m.note ? ` (${m.note})` : '')).join(' · ')}`, '');
+  if (r.navigation.fiches.length) out.push(`**Fiches concernées** (${r.navigation.fiches.length}) : ${r.navigation.fiches.map(versPage).join(' · ')}`, '');
   return out.join('\n');
 }
 
@@ -283,9 +425,10 @@ function fichiersEcrits(dossier, garder) {
   return fs.readdirSync(abs, { recursive: true, withFileTypes: true }).filter((d) => d.isFile())
     .map((d) => path.relative(DICO, path.join(d.parentPath, d.name)).split(path.sep).join('/')).filter(garder);
 }
+// Ce que l'outil écrit seul et peut donc retirer ; fiches, racines et règles sont des sources, jamais supprimées ici.
 const perimes = [
   ...fichiersEcrits('index', () => true),
-  ...fichiersEcrits('racines', () => true),
+  ...fichiersEcrits('grammaire', (f) => f.endsWith('.md') || f === 'grammaire/index.json'),
   ...fichiersEcrits('mots', (f) => f.endsWith('/index.json') || f.endsWith('/page.md')),
 ].filter((f) => !sorties.has(f));
 const modifies = [...sorties].filter(([f, contenu]) => {
@@ -307,5 +450,5 @@ if (VERIFIER) {
   }
   for (const f of perimes) fs.rmSync(path.join(DICO, f));
 }
-console.log(`${fiches.length} fiches, ${pages.length} pages, ${lettresPresentes.length} lettres, ${parRacine.size} racines, ${manquants.size} renvois sans fiche.`);
+console.log(`${fiches.length} fiches, ${pages.length} pages, ${lettresPresentes.length} lettres, ${familles.size} racines, ${regles.size} règles, ${frise.length} phrases d'histoire, ${manquants.size} mots cités sans fiche.`);
 console.log(VERIFIER ? 'Tout est à jour.' : `${modifies.length} fichier(s) écrit(s), ${perimes.length} supprimé(s).`);

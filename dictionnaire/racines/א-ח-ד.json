@@ -1,0 +1,13 @@
+{
+  "racine": "א-ח-ד",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "אחד",
+      "nikud": "אֶחָד",
+      "nature": "numeral",
+      "fr": "un",
+      "ref": "mots/א/אח/אחד.json"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "חבר": [
+    {
+      "id": "חבר",
+      "type": "lemme"
+    },
+    {
+      "id": "חבר",
+      "type": "etat_construit"
+    }
+  ],
+  "חברה": [
+    {
+      "id": "חבר",
+      "type": "feminin"
+    }
+  ],
+  "חברות": [
+    {
+      "id": "חבר",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "חברי": [
+    {
+      "id": "חבר",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "חברים": [
+    {
+      "id": "חבר",
+      "type": "pluriel"
+    }
+  ],
+  "חדש": [
+    {
+      "id": "חדש",
+      "type": "lemme"
+    }
+  ],
+  "חדשה": [
+    {
+      "id": "חדש",
+      "type": "feminin"
+    }
+  ],
+  "חדשות": [
+    {
+      "id": "חדש",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "חדשים": [
+    {
+      "id": "חדש",
+      "type": "pluriel"
+    }
+  ],
+  "חושב": [
+    {
+      "id": "חשב",
+      "type": "present"
+    }
+  ],
+  "חושבת": [
+    {
+      "id": "חשב",
+      "type": "present_feminin"
+    }
+  ],
+  "חיי": [
+    {
+      "id": "חיים",
+      "type": "etat_construit"
+    },
+    {
+      "id": "חיים",
+      "type": "avec_suffixe"
+    }
+  ],
+  "חיים": [
+    {
+      "id": "חיים",
+      "type": "lemme"
+    }
+  ],
+  "חשב": [
+    {
+      "id": "חשב",
+      "type": "lemme"
+    },
+    {
+      "id": "חשב",
+      "type": "imperatif"
+    }
+  ],
+  "חשוב": [
+    {
+      "id": "חשב",
+      "type": "imperatif"
+    }
+  ],
+  "חשיבה": [
+    {
+      "id": "חשב",
+      "type": "nom_action"
+    }
+  ]
+}

@@ -1,22 +1,65 @@
 {
   "racine": "א-ה-ב",
+  "sens": "aimer",
   "mots": [
     {
-      "id": "אהב",
-      "lemme": "אהב",
+      "mot": "אהב",
       "nikud": "אָהַב",
       "nature": "verbe",
-      "glose": "aimer",
-      "ref": "mots/א/אה/אהב.json",
-      "binyan": "paal"
+      "binyan": "paal",
+      "fr": "aimer",
+      "ref": "mots/א/אה/אהב.json"
     },
     {
-      "id": "אהבה",
-      "lemme": "אהבה",
+      "mot": "נאהב",
+      "nikud": "נֶאֱהַב",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être aimé",
+      "ref": null
+    },
+    {
+      "mot": "התאהב",
+      "nikud": "הִתְאַהֵב",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "tomber amoureux",
+      "ref": null
+    },
+    {
+      "mot": "אהבה",
       "nikud": "אַהֲבָה",
       "nature": "nom",
-      "glose": "amour",
+      "fr": "amour",
       "ref": "mots/א/אה/אהבה.json"
+    },
+    {
+      "mot": "אהוב",
+      "nikud": "אָהוּב",
+      "nature": "adjectif",
+      "fr": "aimé, bien-aimé",
+      "ref": null
+    },
+    {
+      "mot": "מאוהב",
+      "nikud": "מְאֹהָב",
+      "nature": "adjectif",
+      "fr": "amoureux",
+      "ref": null
+    },
+    {
+      "mot": "מאהב",
+      "nikud": "מְאַהֵב",
+      "nature": "nom",
+      "fr": "amant",
+      "ref": null
+    },
+    {
+      "mot": "אוהב",
+      "nikud": "אוֹהֵב",
+      "nature": "nom",
+      "fr": "ami, celui qui aime ; amateur (de)",
+      "ref": null
     }
   ]
 }

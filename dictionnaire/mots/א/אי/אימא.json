@@ -1,0 +1,156 @@
+{
+  "id": "אימא",
+  "lemme": "אימא",
+  "nikud": "אִמָּא",
+  "prononciation": "I-ma",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "variante",
+      "he": "אמא",
+      "nikud": "אִמָּא",
+      "note": "graphie sans י, la plus courante dans l'usage"
+    },
+    {
+      "type": "pluriel",
+      "he": "אימהות",
+      "nikud": "אִמָּהוֹת",
+      "note": "pluriel de אם, qui sert aussi pour אימא"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 136,
+    "lemme_source": "אמא"
+  },
+  "themes": [
+    "famille",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "mishnaique",
+    "emprunt": "araméen"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "האם במשפחה; כך ילדים קוראים לאימם.",
+        "fr": "La mère ; nom que les enfants donnent à leur mère."
+      },
+      "traductions": {
+        "fr": [
+          "maman",
+          "mère"
+        ],
+        "en": [
+          "mom",
+          "mother"
+        ],
+        "es": [
+          "mamá",
+          "madre"
+        ],
+        "ru": [
+          "мама",
+          "мать"
+        ],
+        "ar": [
+          "ماما",
+          "أم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אימא מכינה ארוחת ערב.",
+          "fr": "Maman prépare le dîner."
+        },
+        {
+          "he": "אני מתקשר לאימא שלי כל יום.",
+          "fr": "J'appelle ma mère tous les jours."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אם",
+      "note": "mère, plus soutenu",
+      "ref": "mots/א/אמ/אם.json"
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אבא",
+      "ref": "mots/א/אב/אבא.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "הורה",
+      "note": "parent",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אימא'לה!",
+      "fr": "au secours ! (cri de peur, familier)",
+      "litteral": "petite maman !"
+    },
+    {
+      "he": "אימא פולנייה",
+      "fr": "mère juive qui culpabilise ses enfants (stéréotype, sur le ton de la plaisanterie)",
+      "litteral": "mère polonaise"
+    },
+    {
+      "he": "אימא אדמה",
+      "fr": "la Terre mère"
+    }
+  ],
+  "humour": {
+    "he": "אימא לא כועסת, היא רק מאוכזבת. זה הרבה יותר גרוע.",
+    "fr": "Maman n'est pas en colère, elle est seulement déçue. C'est bien pire."
+  },
+  "note": "L'Académie écrit אימא ; la graphie אמא reste très répandue. Accent sur la première syllabe : I-ma.",
+  "image": {
+    "sujet": "a mother hugging her young child",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אי/אימא.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "איך",
+      "id": "איך",
+      "ref": "mots/א/אי/איך.json"
+    },
+    "suivant": {
+      "mot": "אין",
+      "id": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

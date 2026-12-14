@@ -1,0 +1,292 @@
+{
+  "id": "עשה",
+  "lemme": "עשה",
+  "nikud": "עָשָׂה",
+  "prononciation": "a-SA",
+  "nature": "verbe",
+  "racine": "ע-ש-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לעשות",
+      "nikud": "לַעֲשׂוֹת"
+    },
+    {
+      "type": "present",
+      "he": "עושה",
+      "nikud": "עוֹשֶׂה"
+    },
+    {
+      "type": "present_feminin",
+      "he": "עושה",
+      "nikud": "עוֹשָׂה"
+    },
+    {
+      "type": "futur",
+      "he": "יעשה",
+      "nikud": "יַעֲשֶׂה"
+    },
+    {
+      "type": "imperatif",
+      "he": "עשה",
+      "nikud": "עֲשֵׂה"
+    },
+    {
+      "type": "participe_passif",
+      "he": "עשוי",
+      "nikud": "עָשׂוּי"
+    },
+    {
+      "type": "nom_action",
+      "he": "עשייה",
+      "nikud": "עֲשִׂיָּה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 19
+  },
+  "themes": [
+    "actions",
+    "travail"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "ביצע פעולה או מעשה.",
+        "fr": "Accomplir une action."
+      },
+      "traductions": {
+        "fr": [
+          "faire"
+        ],
+        "en": [
+          "to do"
+        ],
+        "es": [
+          "hacer"
+        ],
+        "ru": [
+          "делать",
+          "сделать"
+        ],
+        "ar": [
+          "فعل",
+          "عمل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אתה עושה הערב?",
+          "fr": "Que fais-tu ce soir ?"
+        },
+        {
+          "he": "עשיתי את שיעורי הבית.",
+          "fr": "J'ai fait mes devoirs."
+        },
+        {
+          "he": "אין מה לעשות.",
+          "fr": "Il n'y a rien à faire."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "יצר או הכין דבר.",
+        "fr": "Fabriquer, préparer quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "faire",
+          "fabriquer",
+          "préparer"
+        ],
+        "en": [
+          "to make"
+        ],
+        "es": [
+          "hacer",
+          "preparar"
+        ],
+        "ru": [
+          "делать",
+          "изготовлять"
+        ],
+        "ar": [
+          "صنع",
+          "أعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "סבתא עשתה עוגה לשבת.",
+          "fr": "Grand-mère a fait un gâteau pour shabbat."
+        },
+        {
+          "he": "השולחן עשוי מעץ.",
+          "fr": "La table est en bois."
+        }
+      ]
+    },
+    {
+      "registre": "familier",
+      "definition": {
+        "he": "בילה זמן או עסק בפעילות.",
+        "fr": "Passer du temps, pratiquer une activité."
+      },
+      "traductions": {
+        "fr": [
+          "faire (une activité)",
+          "passer (du temps)"
+        ],
+        "en": [
+          "to do (an activity)",
+          "to spend (time)"
+        ],
+        "es": [
+          "hacer (una actividad)",
+          "pasar (tiempo)"
+        ],
+        "ru": [
+          "заниматься",
+          "проводить (время)"
+        ],
+        "ar": [
+          "مارس",
+          "قضى (وقتا)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עשינו שבוע בצפון.",
+          "fr": "Nous avons passé une semaine dans le Nord."
+        },
+        {
+          "he": "היא עושה ספורט כל בוקר.",
+          "fr": "Elle fait du sport tous les matins."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ביצע",
+      "note": "exécuter, accomplir",
+      "ref": null
+    },
+    {
+      "mot": "יצר",
+      "note": "créer, fabriquer",
+      "ref": null
+    },
+    {
+      "mot": "הכין",
+      "note": "préparer",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "מעשה",
+      "note": "acte, action",
+      "ref": null
+    },
+    {
+      "mot": "עבודה",
+      "ref": "mots/ע/עב/עבודה.json"
+    },
+    {
+      "mot": "נעשה",
+      "note": "se faire, devenir",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה לעשות?",
+      "fr": "que voulez-vous, c'est comme ça",
+      "litteral": "que faire ?"
+    },
+    {
+      "he": "לעשות קניות",
+      "fr": "faire les courses"
+    },
+    {
+      "he": "לעשות כביסה",
+      "fr": "faire la lessive"
+    },
+    {
+      "he": "לעשות סדר",
+      "fr": "mettre de l'ordre"
+    },
+    {
+      "he": "לעשות טובה",
+      "fr": "rendre service"
+    },
+    {
+      "he": "לעשות עלייה",
+      "fr": "faire son alyah, immigrer en Israël"
+    },
+    {
+      "he": "לעשות חיים",
+      "fr": "profiter de la vie, s'éclater (familier)",
+      "litteral": "faire la vie"
+    },
+    {
+      "he": "לעשות רושם",
+      "fr": "faire impression"
+    }
+  ],
+  "humour": {
+    "he": "מה עושים כשאין מה לעשות? ישיבה.",
+    "fr": "Que fait-on quand il n'y a rien à faire ? Une réunion."
+  },
+  "note": "עשה couvre à la fois « to do » et « to make ». Le ש porte ici son point à gauche (שׂ) et se lit s : a-SA. Au présent, le féminin s'écrit comme le masculin, עושה, mais se lit o-SA (masculin : o-SÉ).",
+  "image": {
+    "sujet": "a person building a small wooden birdhouse with a hammer",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ע/עש/עשה.json",
+    "page": "mots/ע/עש/index.json",
+    "precedent": {
+      "mot": "עם",
+      "id": "עם",
+      "ref": "mots/ע/עמ/עם.json"
+    },
+    "suivant": {
+      "mot": "פה",
+      "id": "פה",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    "racine": "racines/ע-ש-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

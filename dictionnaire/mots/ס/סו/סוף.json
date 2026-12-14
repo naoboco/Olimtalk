@@ -1,0 +1,178 @@
+{
+  "id": "סוף",
+  "lemme": "סוף",
+  "nikud": "סוֹף",
+  "prononciation": "sof",
+  "nature": "nom",
+  "racine": "ס-ו-פ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "סופו",
+      "nikud": "סוֹפוֹ",
+      "note": "sa fin"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 204
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "החלק האחרון של דבר, בזמן או במקום; ההפך מהתחלה.",
+        "fr": "Dernière partie d'une chose, dans le temps ou dans l'espace ; le contraire du début."
+      },
+      "traductions": {
+        "fr": [
+          "fin",
+          "bout"
+        ],
+        "en": [
+          "end"
+        ],
+        "es": [
+          "fin",
+          "final"
+        ],
+        "ru": [
+          "конец"
+        ],
+        "ar": [
+          "نهاية",
+          "آخر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "נתראה בסוף השבוע.",
+          "fr": "On se voit à la fin de la semaine."
+        },
+        {
+          "he": "קראתי את הספר עד הסוף.",
+          "fr": "J'ai lu le livre jusqu'à la fin."
+        },
+        {
+          "he": "השירותים בסוף המסדרון.",
+          "fr": "Les toilettes sont au bout du couloir."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "סיום",
+      "note": "achèvement, clôture",
+      "ref": null
+    },
+    {
+      "mot": "קץ",
+      "note": "fin, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "התחלה",
+      "note": "début",
+      "ref": null
+    },
+    {
+      "mot": "ראשית",
+      "note": "commencement, soutenu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אחרון",
+      "note": "dernier",
+      "ref": null
+    },
+    {
+      "mot": "סופי",
+      "note": "final, définitif",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "סוף סוף",
+      "fr": "enfin !"
+    },
+    {
+      "he": "בסוף",
+      "fr": "à la fin, finalement"
+    },
+    {
+      "he": "סוף שבוע",
+      "fr": "week-end (abrégé סופ״ש)"
+    },
+    {
+      "he": "סוף טוב, הכול טוב",
+      "fr": "tout est bien qui finit bien",
+      "litteral": "bonne fin, tout est bon"
+    },
+    {
+      "he": "בסופו של דבר",
+      "fr": "en fin de compte"
+    },
+    {
+      "he": "אין סוף",
+      "fr": "l'infini ; sans fin"
+    },
+    {
+      "he": "סוף העולם",
+      "fr": "le bout du monde ; la fin du monde"
+    },
+    {
+      "he": "סוף הדרך",
+      "fr": "génial ! (argot)",
+      "litteral": "le bout du chemin"
+    }
+  ],
+  "humour": {
+    "he": "סוף סוף הגיע סוף השבוע; מחר שוב יום ראשון.",
+    "fr": "Enfin le week-end est arrivé ; demain, c'est de nouveau dimanche."
+  },
+  "note": "סוף שבוע désigne le vendredi et le samedi : en Israël, la semaine de travail reprend le dimanche (יום ראשון). סוף סוף (« enfin ») exprime le soulagement ; « finalement » se dit בסוף.",
+  "image": {
+    "sujet": "a road ending at a finish line with a checkered flag",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ס/סו/סוף.json",
+    "page": "mots/ס/סו/index.json",
+    "precedent": {
+      "mot": "נתן",
+      "id": "נתן",
+      "ref": "mots/נ/נת/נתן.json"
+    },
+    "suivant": {
+      "mot": "סליחה",
+      "id": "סליחה",
+      "ref": "mots/ס/סל/סליחה.json"
+    },
+    "racine": "racines/ס-ו-פ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

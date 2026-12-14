@@ -1,0 +1,196 @@
+{
+  "id": "פעם",
+  "lemme": "פעם",
+  "nikud": "פַּעַם",
+  "prononciation": "PA-am",
+  "nature": "nom",
+  "racine": "פ-ע-מ",
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "פעמים",
+      "nikud": "פְּעָמִים"
+    },
+    {
+      "type": "duel",
+      "he": "פעמיים",
+      "nikud": "פַּעֲמַיִם",
+      "note": "deux fois"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 64
+  },
+  "themes": [
+    "temps",
+    "nombres"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אחד המקרים שבהם דבר קורה או חוזר.",
+        "fr": "Chacun des cas où une chose se produit ou se répète."
+      },
+      "traductions": {
+        "fr": [
+          "fois"
+        ],
+        "en": [
+          "time (occasion)"
+        ],
+        "es": [
+          "vez"
+        ],
+        "ru": [
+          "раз"
+        ],
+        "ar": [
+          "مرة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זאת הפעם הראשונה שלי בישראל.",
+          "fr": "C'est la première fois que je viens en Israël."
+        },
+        {
+          "he": "אני הולך לחדר כושר שלוש פעמים בשבוע.",
+          "fr": "Je vais à la salle de sport trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "nature": "adverbe",
+      "definition": {
+        "he": "בזמן כלשהו בעבר או בעתיד.",
+        "fr": "À un moment du passé ou de l'avenir : autrefois, un jour."
+      },
+      "traductions": {
+        "fr": [
+          "autrefois",
+          "un jour",
+          "jadis"
+        ],
+        "en": [
+          "once",
+          "sometime"
+        ],
+        "es": [
+          "antes",
+          "una vez",
+          "algún día"
+        ],
+        "ru": [
+          "когда-то",
+          "однажды"
+        ],
+        "ar": [
+          "ذات مرة",
+          "يوما ما"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "פעם גרנו בפריז.",
+          "fr": "Autrefois, nous habitions à Paris."
+        },
+        {
+          "he": "פעם הכול היה זול יותר.",
+          "fr": "Avant, tout était moins cher."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "שוב",
+      "note": "de nouveau",
+      "ref": null
+    },
+    {
+      "mot": "לפעמים",
+      "note": "parfois",
+      "ref": null
+    },
+    {
+      "mot": "תמיד",
+      "ref": "mots/ת/תמ/תמיד.json"
+    },
+    {
+      "mot": "עוד",
+      "ref": "mots/ע/עו/עוד.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עוד פעם",
+      "fr": "encore une fois"
+    },
+    {
+      "he": "אף פעם",
+      "fr": "jamais (avec לא)",
+      "litteral": "pas même une fois"
+    },
+    {
+      "he": "כל פעם",
+      "fr": "à chaque fois"
+    },
+    {
+      "he": "הפעם",
+      "fr": "cette fois-ci"
+    },
+    {
+      "he": "לפעמים",
+      "fr": "parfois"
+    },
+    {
+      "he": "היה היה פעם",
+      "fr": "il était une fois"
+    },
+    {
+      "he": "פעם בחיים",
+      "fr": "une fois dans la vie"
+    }
+  ],
+  "humour": {
+    "he": "זאת הפעם האחרונה שאני אומר לך את זה בפעם האחרונה.",
+    "fr": "C'est la dernière fois que je te le dis pour la dernière fois."
+  },
+  "note": "Féminin, bien que rien dans sa forme ne l'annonce : פעם אחת, הפעם הראשונה. « Deux fois » se dit d'ordinaire פעמיים (duel).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/פ/פע/פעם.json",
+    "page": "mots/פ/פע/index.json",
+    "precedent": {
+      "mot": "פה",
+      "id": "פה-2",
+      "ref": "mots/פ/פה/פה-2.json"
+    },
+    "suivant": {
+      "mot": "פשוט",
+      "id": "פשוט",
+      "ref": "mots/פ/פש/פשוט.json"
+    },
+    "racine": "racines/פ-ע-מ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,14 +1,44 @@
 {
+  "אבא": [
+    {
+      "id": "אבא",
+      "type": "lemme"
+    }
+  ],
+  "אבות": [
+    {
+      "id": "אבא",
+      "type": "pluriel"
+    }
+  ],
   "אבל": [
     {
       "id": "אבל",
       "type": "lemme"
     }
   ],
+  "אדבר": [
+    {
+      "id": "דיבר",
+      "type": "futur 1s"
+    }
+  ],
   "אהב": [
     {
       "id": "אהב",
       "type": "lemme"
+    },
+    {
+      "id": "אהב",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "אהב",
+      "type": "futur 1s"
+    },
+    {
+      "id": "אהב",
+      "type": "imperatif ms"
     }
   ],
   "אהבה": [
@@ -17,8 +47,22 @@
       "type": "nom_action"
     },
     {
+      "id": "אהב",
+      "type": "passe 3fs"
+    },
+    {
       "id": "אהבה",
       "type": "lemme"
+    }
+  ],
+  "אהבו": [
+    {
+      "id": "אהב",
+      "type": "passe 3p"
+    },
+    {
+      "id": "אהב",
+      "type": "imperatif p"
     }
   ],
   "אהבות": [
@@ -27,27 +71,133 @@
       "type": "pluriel"
     }
   ],
+  "אהבי": [
+    {
+      "id": "אהב",
+      "type": "imperatif fs"
+    }
+  ],
+  "אהבנו": [
+    {
+      "id": "אהב",
+      "type": "passe 1p"
+    }
+  ],
   "אהבת": [
+    {
+      "id": "אהב",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "אהב",
+      "type": "passe 2fs"
+    },
     {
       "id": "אהבה",
       "type": "etat_construit"
+    }
+  ],
+  "אהבתי": [
+    {
+      "id": "אהב",
+      "type": "passe 1s"
+    }
+  ],
+  "אהבתם": [
+    {
+      "id": "אהב",
+      "type": "passe 2mp"
+    }
+  ],
+  "אהבתן": [
+    {
+      "id": "אהב",
+      "type": "passe 2fp"
     }
   ],
   "אהוב": [
     {
       "id": "אהב",
       "type": "participe_passif"
+    },
+    {
+      "id": "אהב",
+      "type": "imperatif ms"
+    }
+  ],
+  "או": [
+    {
+      "id": "או",
+      "type": "lemme"
     }
   ],
   "אוהב": [
     {
       "id": "אהב",
       "type": "present"
+    },
+    {
+      "id": "אהב",
+      "type": "present ms"
+    },
+    {
+      "id": "אהב",
+      "type": "futur 1s"
+    }
+  ],
+  "אוהבות": [
+    {
+      "id": "אהב",
+      "type": "present fp"
+    }
+  ],
+  "אוהבים": [
+    {
+      "id": "אהב",
+      "type": "present mp"
     }
   ],
   "אוהבת": [
     {
       "id": "אהב",
+      "type": "present_feminin"
+    },
+    {
+      "id": "אהב",
+      "type": "present fs"
+    }
+  ],
+  "אוכל": [
+    {
+      "id": "אוכל",
+      "type": "lemme"
+    },
+    {
+      "id": "אכל",
+      "type": "present"
+    }
+  ],
+  "אוכלת": [
+    {
+      "id": "אכל",
+      "type": "present_feminin"
+    }
+  ],
+  "אולי": [
+    {
+      "id": "אולי",
+      "type": "lemme"
+    }
+  ],
+  "אומר": [
+    {
+      "id": "אמר",
+      "type": "present"
+    }
+  ],
+  "אומרת": [
+    {
+      "id": "אמר",
       "type": "present_feminin"
     }
   ],
@@ -87,6 +237,358 @@
       "type": "avec_suffixe"
     }
   ],
+  "אז": [
+    {
+      "id": "אז",
+      "type": "lemme"
+    }
+  ],
+  "אחד": [
+    {
+      "id": "אחד",
+      "type": "lemme"
+    },
+    {
+      "id": "אחד",
+      "type": "etat_construit"
+    }
+  ],
+  "אחדים": [
+    {
+      "id": "אחד",
+      "type": "pluriel"
+    }
+  ],
+  "אחר": [
+    {
+      "id": "אחר",
+      "type": "lemme"
+    }
+  ],
+  "אחרות": [
+    {
+      "id": "אחר",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "אחרי": [
+    {
+      "id": "אחרי",
+      "type": "lemme"
+    },
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחריה": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחריהם": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחריו": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחריי": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחריך": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחרים": [
+    {
+      "id": "אחר",
+      "type": "pluriel"
+    }
+  ],
+  "אחרינו": [
+    {
+      "id": "אחרי",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אחרת": [
+    {
+      "id": "אחר",
+      "type": "feminin"
+    }
+  ],
+  "אחת": [
+    {
+      "id": "אחד",
+      "type": "feminin"
+    }
+  ],
+  "איך": [
+    {
+      "id": "איך",
+      "type": "lemme"
+    }
+  ],
+  "אימא": [
+    {
+      "id": "אימא",
+      "type": "lemme"
+    }
+  ],
+  "אימהות": [
+    {
+      "id": "אימא",
+      "type": "pluriel"
+    }
+  ],
+  "אין": [
+    {
+      "id": "אין",
+      "type": "lemme"
+    }
+  ],
+  "אינה": [
+    {
+      "id": "אין",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אינו": [
+    {
+      "id": "אין",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אינם": [
+    {
+      "id": "אין",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אינני": [
+    {
+      "id": "אין",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איפה": [
+    {
+      "id": "איפה",
+      "type": "lemme"
+    }
+  ],
+  "איש": [
+    {
+      "id": "איש",
+      "type": "lemme"
+    }
+  ],
+  "אישה": [
+    {
+      "id": "אישה",
+      "type": "lemme"
+    }
+  ],
+  "איתה": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איתו": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איתי": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איתך": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איתם": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "איתנו": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אכול": [
+    {
+      "id": "אכל",
+      "type": "imperatif"
+    }
+  ],
+  "אכילה": [
+    {
+      "id": "אכל",
+      "type": "nom_action"
+    }
+  ],
+  "אכל": [
+    {
+      "id": "אוכל",
+      "type": "orthographe_grammaticale"
+    },
+    {
+      "id": "אכל",
+      "type": "lemme"
+    },
+    {
+      "id": "אכל",
+      "type": "imperatif"
+    }
+  ],
+  "אלה": [
+    {
+      "id": "זה",
+      "type": "pluriel"
+    }
+  ],
+  "אם": [
+    {
+      "id": "אם",
+      "type": "lemme"
+    }
+  ],
+  "אמא": [
+    {
+      "id": "אימא",
+      "type": "orthographe_grammaticale"
+    },
+    {
+      "id": "אימא",
+      "type": "variante"
+    }
+  ],
+  "אמהות": [
+    {
+      "id": "אימא",
+      "type": "pluriel"
+    }
+  ],
+  "אמור": [
+    {
+      "id": "אמר",
+      "type": "imperatif"
+    }
+  ],
+  "אמירה": [
+    {
+      "id": "אמר",
+      "type": "nom_action"
+    }
+  ],
+  "אמיתות": [
+    {
+      "id": "אמת",
+      "type": "pluriel"
+    }
+  ],
+  "אמר": [
+    {
+      "id": "אמר",
+      "type": "lemme"
+    },
+    {
+      "id": "אמר",
+      "type": "imperatif"
+    }
+  ],
+  "אמת": [
+    {
+      "id": "אמת",
+      "type": "lemme"
+    }
+  ],
+  "אמתות": [
+    {
+      "id": "אמת",
+      "type": "pluriel"
+    }
+  ],
+  "אנחנו": [
+    {
+      "id": "אנחנו",
+      "type": "lemme"
+    }
+  ],
+  "אני": [
+    {
+      "id": "אני",
+      "type": "lemme"
+    }
+  ],
+  "אנשי": [
+    {
+      "id": "איש",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "אנשים": [
+    {
+      "id": "איש",
+      "type": "pluriel"
+    }
+  ],
+  "אפשר": [
+    {
+      "id": "אפשר",
+      "type": "lemme"
+    }
+  ],
+  "אשה": [
+    {
+      "id": "אישה",
+      "type": "orthographe_grammaticale"
+    },
+    {
+      "id": "אישה",
+      "type": "variante"
+    }
+  ],
+  "אשת": [
+    {
+      "id": "אישה",
+      "type": "etat_construit"
+    }
+  ],
+  "אשתו": [
+    {
+      "id": "אישה",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אשתי": [
+    {
+      "id": "אישה",
+      "type": "avec_suffixe"
+    }
+  ],
   "את": [
     {
       "id": "את",
@@ -95,6 +597,46 @@
     {
       "id": "את-2",
       "type": "lemme"
+    }
+  ],
+  "אתה": [
+    {
+      "id": "אתה",
+      "type": "lemme"
+    },
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אתו": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אתי": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אתך": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אתם": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "אתנו": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
     }
   ]
 }

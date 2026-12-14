@@ -1,0 +1,217 @@
+{
+  "id": "חדש",
+  "lemme": "חדש",
+  "nikud": "חָדָשׁ",
+  "prononciation": "kha-DASH",
+  "nature": "adjectif",
+  "racine": "ח-ד-ש",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "חדשה",
+      "nikud": "חֲדָשָׁה"
+    },
+    {
+      "type": "pluriel",
+      "he": "חדשים",
+      "nikud": "חֲדָשִׁים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "חדשות",
+      "nikud": "חֲדָשׁוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 141
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שנוצר, נקנה או הופיע לא מזמן; ההפך מישן.",
+        "fr": "Qui vient d'être fait, acheté ou d'apparaître ; le contraire de vieux."
+      },
+      "traductions": {
+        "fr": [
+          "nouveau",
+          "neuf"
+        ],
+        "en": [
+          "new"
+        ],
+        "es": [
+          "nuevo"
+        ],
+        "ru": [
+          "новый"
+        ],
+        "ar": [
+          "جديد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קנינו מכונית חדשה.",
+          "fr": "Nous avons acheté une voiture neuve."
+        },
+        {
+          "he": "יש לי שכן חדש.",
+          "fr": "J'ai un nouveau voisin."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שהגיע למקום או התחיל בדבר לא מזמן.",
+        "fr": "Arrivé depuis peu dans un lieu ou dans un travail."
+      },
+      "traductions": {
+        "fr": [
+          "nouveau (venu)"
+        ],
+        "en": [
+          "new (newcomer)"
+        ],
+        "es": [
+          "nuevo (recién llegado)"
+        ],
+        "ru": [
+          "новенький",
+          "новый"
+        ],
+        "ar": [
+          "جديد",
+          "مستجد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני עולה חדש, אני בארץ רק חצי שנה.",
+          "fr": "Je suis nouvel immigrant, je ne suis dans le pays que depuis six mois."
+        },
+        {
+          "he": "היא חדשה בעבודה.",
+          "fr": "Elle est nouvelle au travail."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "טרי",
+      "note": "frais, tout récent",
+      "ref": null
+    },
+    {
+      "mot": "עדכני",
+      "note": "à jour, actuel",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "ישן",
+      "note": "vieux, ancien (chose)",
+      "ref": null
+    },
+    {
+      "mot": "ותיק",
+      "note": "ancien, de longue date (personne)",
+      "ref": "mots/ו/ות/ותיק.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "חדשות",
+      "note": "les nouvelles, les informations",
+      "ref": null
+    },
+    {
+      "mot": "חודש",
+      "note": "mois ; même racine",
+      "ref": null
+    },
+    {
+      "mot": "חידש",
+      "note": "renouveler",
+      "ref": null
+    },
+    {
+      "mot": "עולה",
+      "ref": "mots/ע/עו/עולה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עולה חדש",
+      "fr": "nouvel immigrant"
+    },
+    {
+      "he": "מה חדש?",
+      "fr": "quoi de neuf ?"
+    },
+    {
+      "he": "מחדש",
+      "fr": "de nouveau, à nouveau : להתחיל מחדש, recommencer"
+    },
+    {
+      "he": "חדש לגמרי",
+      "fr": "tout neuf"
+    },
+    {
+      "he": "חדש דנדש",
+      "fr": "flambant neuf (familier)"
+    },
+    {
+      "he": "דף חדש",
+      "fr": "nouveau départ",
+      "litteral": "nouvelle page"
+    },
+    {
+      "he": "אין חדש תחת השמש",
+      "fr": "rien de nouveau sous le soleil (Ecclésiaste 1, 9)"
+    }
+  ],
+  "humour": {
+    "he": "עולה חדש נשאר \"חדש\" עד שמגיע עולה חדש ממנו.",
+    "fr": "Un nouvel immigrant reste « nouveau » jusqu'à l'arrivée d'un plus nouveau que lui."
+  },
+  "note": "Homographes sans nikud : חָדָשׁ (nouveau), חֹדֶשׁ (mois, écrit חודש en orthographe pleine) et חִדֵּשׁ (il a renouvelé, écrit חידש). Au féminin pluriel, חדשות désigne aussi « les nouvelles », le journal télévisé.",
+  "image": {
+    "sujet": "a shiny new gift box being opened, with sparkles around it",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ח/חד/חדש.json",
+    "page": "mots/ח/חד/index.json",
+    "precedent": {
+      "mot": "חבר",
+      "id": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    },
+    "suivant": {
+      "mot": "חיים",
+      "id": "חיים",
+      "ref": "mots/ח/חי/חיים.json"
+    },
+    "racine": "racines/ח-ד-ש.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "ה",
+  "lettre": "mots/ה/index.json",
+  "lisible": "mots/ה/ה/page.md",
+  "fiches": [
+    {
+      "id": "ה",
+      "lemme": "ה",
+      "nikud": "הַ",
+      "nature": "article",
+      "glose": "le, la, les",
+      "ref": "mots/ה/ה/ה.json"
+    }
+  ]
+}

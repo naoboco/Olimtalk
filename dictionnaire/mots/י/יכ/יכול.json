@@ -1,0 +1,224 @@
+{
+  "id": "יכול",
+  "lemme": "יכול",
+  "nikud": "יָכֹל",
+  "prononciation": "ya-KHOL",
+  "nature": "verbe",
+  "nature_detail": "verbe de modalité, suivi d'un infinitif",
+  "racine": "י-כ-ל",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״י"
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "להיות יכול",
+      "nikud": "לִהְיוֹת יָכוֹל",
+      "note": "le verbe n'a pas d'infinitif propre : on dit « être capable »"
+    },
+    {
+      "type": "present",
+      "he": "יכול",
+      "nikud": "יָכוֹל"
+    },
+    {
+      "type": "present_feminin",
+      "he": "יכולה",
+      "nikud": "יְכוֹלָה"
+    },
+    {
+      "type": "futur",
+      "he": "יוכל",
+      "nikud": "יוּכַל"
+    },
+    {
+      "type": "autre",
+      "he": "יכולתי",
+      "nikud": "יָכֹלְתִּי",
+      "note": "j'ai pu, je pouvais"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 39
+  },
+  "themes": [
+    "grammaire",
+    "actions"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "היה מסוגל לעשות דבר; היה לו הכוח או האפשרות.",
+        "fr": "Être capable de faire quelque chose, en avoir la force ou la possibilité."
+      },
+      "traductions": {
+        "fr": [
+          "pouvoir"
+        ],
+        "en": [
+          "can",
+          "to be able to"
+        ],
+        "es": [
+          "poder"
+        ],
+        "ru": [
+          "мочь"
+        ],
+        "ar": [
+          "استطاع",
+          "قدر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא יכול לבוא מחר.",
+          "fr": "Je ne peux pas venir demain."
+        },
+        {
+          "he": "את יכולה לעזור לי?",
+          "fr": "Tu peux m'aider ?"
+        },
+        {
+          "he": "לא יכולתי לישון בלילה.",
+          "fr": "Je n'ai pas pu dormir de la nuit."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מותר לו; וגם: ייתכן שכך יקרה.",
+        "fr": "Avoir la permission ; aussi : il se peut que."
+      },
+      "traductions": {
+        "fr": [
+          "pouvoir (permission)",
+          "se pouvoir"
+        ],
+        "en": [
+          "may",
+          "might"
+        ],
+        "es": [
+          "poder",
+          "ser posible"
+        ],
+        "ru": [
+          "можно",
+          "может быть"
+        ],
+        "ar": [
+          "يمكن",
+          "قد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתם יכולים לשבת.",
+          "fr": "Vous pouvez vous asseoir."
+        },
+        {
+          "he": "יכול להיות שהוא שכח.",
+          "fr": "Il se peut qu'il ait oublié."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מסוגל",
+      "note": "capable de",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אפשר",
+      "note": "il est possible, on peut",
+      "ref": "mots/א/אפ/אפשר.json"
+    },
+    {
+      "mot": "צריך",
+      "ref": "mots/צ/צר/צריך.json"
+    },
+    {
+      "mot": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "יכולת",
+      "note": "capacité",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יכול להיות",
+      "fr": "peut-être, c'est possible"
+    },
+    {
+      "he": "לא יכול להיות!",
+      "fr": "ce n'est pas possible !"
+    },
+    {
+      "he": "לא יכול יותר",
+      "fr": "je n'en peux plus"
+    },
+    {
+      "he": "מה אני יכול לעשות?",
+      "fr": "qu'est-ce que j'y peux ?"
+    },
+    {
+      "he": "כל יכול",
+      "fr": "tout-puissant ; touche-à-tout"
+    },
+    {
+      "he": "ככל שאני יכול",
+      "fr": "autant que je peux"
+    }
+  ],
+  "humour": {
+    "he": "אני יכול לעמוד בכל דבר, חוץ מפיתוי.",
+    "fr": "Je peux résister à tout, sauf à la tentation."
+  },
+  "note": "Suivi directement de l'infinitif, sans préposition : אני יכול לבוא. Pour une possibilité générale, sans sujet, on emploie אפשר : אפשר לשלם בכרטיס? (on peut payer par carte ?). Au passé, on écrit יכולתי et on vocalise יָכֹלְתִּי.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/י/יכ/יכול.json",
+    "page": "mots/י/יכ/index.json",
+    "precedent": {
+      "mot": "יום",
+      "id": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    "suivant": {
+      "mot": "ילד",
+      "id": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    "racine": "racines/י-כ-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

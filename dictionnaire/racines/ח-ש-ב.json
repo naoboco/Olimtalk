@@ -1,0 +1,14 @@
+{
+  "racine": "ח-ש-ב",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "חשב",
+      "nikud": "חָשַׁב",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "penser, réfléchir",
+      "ref": "mots/ח/חש/חשב.json"
+    }
+  ]
+}

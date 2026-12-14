@@ -1,0 +1,229 @@
+{
+  "id": "ש",
+  "lemme": "ש",
+  "nikud": "שֶׁ",
+  "prononciation": "she",
+  "nature": "conjonction",
+  "nature_detail": "conjonction et pronom relatif",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true,
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 9
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique",
+    "note": "rare dans la Bible, où domine אשר ; générale depuis l'hébreu de la Michna"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת חיבור הפותחת משפט שמשלים פועל: אמר ש…, חושב ש…",
+        "fr": "Conjonction qui introduit une proposition après un verbe : dire que, penser que."
+      },
+      "traductions": {
+        "fr": [
+          "que"
+        ],
+        "en": [
+          "that"
+        ],
+        "es": [
+          "que"
+        ],
+        "ru": [
+          "что"
+        ],
+        "ar": [
+          "أن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני חושב שהוא צודק.",
+          "fr": "Je pense qu'il a raison."
+        },
+        {
+          "he": "היא אמרה שהיא תאחר.",
+          "fr": "Elle a dit qu'elle serait en retard."
+        }
+      ]
+    },
+    {
+      "nature": "pronom",
+      "definition": {
+        "he": "מילת זיקה: מחברת שם עצם למשפט שמתאר אותו.",
+        "fr": "Pronom relatif : relie un nom à la proposition qui le décrit."
+      },
+      "traductions": {
+        "fr": [
+          "qui",
+          "que",
+          "dont"
+        ],
+        "en": [
+          "who",
+          "which",
+          "that"
+        ],
+        "es": [
+          "que",
+          "quien"
+        ],
+        "ru": [
+          "который"
+        ],
+        "ar": [
+          "الذي",
+          "التي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה הספר שקניתי אתמול.",
+          "fr": "C'est le livre que j'ai acheté hier."
+        },
+        {
+          "he": "האיש שגר מעלינו הוא רופא.",
+          "fr": "L'homme qui habite au-dessus de chez nous est médecin."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לפני פועל בעתיד: מביעה משאלה או בקשה.",
+        "fr": "Devant un verbe au futur : exprime un souhait ou une demande."
+      },
+      "traductions": {
+        "fr": [
+          "que (+ subjonctif)"
+        ],
+        "en": [
+          "may",
+          "let"
+        ],
+        "es": [
+          "que (+ subjuntivo)"
+        ],
+        "ru": [
+          "пусть",
+          "чтобы"
+        ],
+        "ar": [
+          "لـ",
+          "عسى أن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שיהיה לך יום טוב!",
+          "fr": "Bonne journée ! (mot à mot : que tu aies une bonne journée)"
+        },
+        {
+          "he": "שיבוא מחר.",
+          "fr": "Qu'il vienne demain."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אשר",
+      "note": "qui, que : plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "כי",
+      "note": "que, après un verbe : soutenu",
+      "ref": "mots/כ/כי/כי.json"
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כש…",
+      "fr": "quand, lorsque"
+    },
+    {
+      "he": "מה ש…",
+      "fr": "ce que, ce qui"
+    },
+    {
+      "he": "מי ש…",
+      "fr": "celui qui"
+    },
+    {
+      "he": "כמו ש…",
+      "fr": "comme, ainsi que"
+    },
+    {
+      "he": "בגלל ש…",
+      "fr": "parce que"
+    },
+    {
+      "he": "כדי ש…",
+      "fr": "pour que"
+    },
+    {
+      "he": "למרות ש…",
+      "fr": "bien que"
+    },
+    {
+      "he": "שיהיה",
+      "fr": "soit, admettons (familier)",
+      "litteral": "que cela soit"
+    }
+  ],
+  "humour": {
+    "he": "הוא אמר שהיא אמרה שהם אמרו שזה לא נכון. בעברית זה נשמע הגיוני.",
+    "fr": "Il a dit qu'elle avait dit qu'ils avaient dit que ce n'était pas vrai. En hébreu, cela paraît logique."
+  },
+  "note": "S'écrit toujours collé au mot suivant, dont la première lettre prend un dagesh : שֶׁכָּתַב. L'hébreu ne le sous-entend jamais et l'emploie pour « que » comme pour « qui » : הילד שבא, « l'enfant qui est venu ».",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ש/ש/ש.json",
+    "page": "mots/ש/ש/index.json",
+    "precedent": {
+      "mot": "רק",
+      "id": "רק",
+      "ref": "mots/ר/רק/רק.json"
+    },
+    "suivant": {
+      "mot": "שאל",
+      "id": "שאל",
+      "ref": "mots/ש/שא/שאל.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

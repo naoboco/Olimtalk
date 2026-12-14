@@ -1,0 +1,257 @@
+{
+  "id": "דבר",
+  "lemme": "דבר",
+  "nikud": "דָּבָר",
+  "prononciation": "da-VAR",
+  "nature": "nom",
+  "racine": "ד-ב-ר",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "דברים",
+      "nikud": "דְּבָרִים"
+    },
+    {
+      "type": "etat_construit",
+      "he": "דבר",
+      "nikud": "דְּבַר"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "דברי",
+      "nikud": "דִּבְרֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 33
+  },
+  "themes": [
+    "pensee",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "עצם, עניין או מעשה כלשהו.",
+        "fr": "Un objet, une affaire ou un fait quelconque."
+      },
+      "traductions": {
+        "fr": [
+          "chose"
+        ],
+        "en": [
+          "thing"
+        ],
+        "es": [
+          "cosa"
+        ],
+        "ru": [
+          "вещь",
+          "дело"
+        ],
+        "ar": [
+          "شيء"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שכחתי דבר חשוב בבית.",
+          "fr": "J'ai oublié une chose importante à la maison."
+        },
+        {
+          "he": "יש לי הרבה דברים לעשות.",
+          "fr": "J'ai beaucoup de choses à faire."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "במשפט שלילה: כלום.",
+        "fr": "Dans une phrase négative : rien."
+      },
+      "traductions": {
+        "fr": [
+          "rien (avec une négation)"
+        ],
+        "en": [
+          "nothing",
+          "anything"
+        ],
+        "es": [
+          "nada"
+        ],
+        "ru": [
+          "ничего"
+        ],
+        "ar": [
+          "لا شيء"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "לא קרה דבר.",
+          "fr": "Il ne s'est rien passé."
+        },
+        {
+          "he": "לא אמרתי שום דבר.",
+          "fr": "Je n'ai rien dit."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "מילה, אמירה; דיבור.",
+        "fr": "Parole, propos."
+      },
+      "traductions": {
+        "fr": [
+          "parole",
+          "propos"
+        ],
+        "en": [
+          "word",
+          "speech"
+        ],
+        "es": [
+          "palabra",
+          "dicho"
+        ],
+        "ru": [
+          "слово",
+          "речь"
+        ],
+        "ar": [
+          "كلمة",
+          "كلام"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ראש העיר נשא דברים בטקס.",
+          "fr": "Le maire a pris la parole à la cérémonie."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "עניין",
+      "note": "affaire, sujet",
+      "ref": null
+    },
+    {
+      "mot": "חפץ",
+      "note": "objet",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    {
+      "mot": "משהו",
+      "note": "quelque chose",
+      "ref": null
+    },
+    {
+      "mot": "כלום",
+      "note": "rien",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "שום דבר",
+      "fr": "rien"
+    },
+    {
+      "he": "אין דבר",
+      "fr": "ce n'est rien, ça ne fait rien"
+    },
+    {
+      "he": "אותו דבר",
+      "fr": "la même chose, pareil"
+    },
+    {
+      "he": "דבר ראשון",
+      "fr": "premièrement, avant tout",
+      "litteral": "première chose"
+    },
+    {
+      "he": "בסופו של דבר",
+      "fr": "en fin de compte"
+    },
+    {
+      "he": "על לא דבר",
+      "fr": "de rien, il n'y a pas de quoi"
+    },
+    {
+      "he": "כל דבר",
+      "fr": "toute chose, n'importe quoi"
+    },
+    {
+      "he": "דבר תורה",
+      "fr": "bref commentaire de la Torah",
+      "litteral": "parole de Torah"
+    }
+  ],
+  "humour": {
+    "he": "דבר ראשון, קפה. דבר שני, נראה אחרי הקפה.",
+    "fr": "Première chose : le café. Deuxième chose : on verra après le café."
+  },
+  "note": "S'écrit comme דַּבֵּר (« parle ! »), impératif du verbe דיבר. À l'état construit : דְּבַר (dvar) au singulier, דִּבְרֵי (divrei) au pluriel.",
+  "image": {
+    "sujet": "an assortment of everyday objects: a key, a book, a cup and a ball",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ד/דב/דבר.json",
+    "page": "mots/ד/דב/index.json",
+    "precedent": {
+      "mot": "גם",
+      "id": "גם",
+      "ref": "mots/ג/גמ/גם.json"
+    },
+    "suivant": {
+      "mot": "דיבר",
+      "id": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    "racine": "racines/ד-ב-ר.json",
+    "famille": [
+      {
+        "mot": "דיבר",
+        "nikud": "דִּבֵּר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "parler",
+        "ref": "mots/ד/די/דיבר.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

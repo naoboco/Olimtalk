@@ -1,0 +1,15 @@
+{
+  "page": "בע",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בע/page.md",
+  "fiches": [
+    {
+      "id": "בעיה",
+      "lemme": "בעיה",
+      "nikud": "בְּעָיָה",
+      "nature": "nom",
+      "glose": "problème, difficulté",
+      "ref": "mots/ב/בע/בעיה.json"
+    }
+  ]
+}

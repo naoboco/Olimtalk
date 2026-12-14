@@ -1,0 +1,31 @@
+{
+  "page": "מי",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מי/page.md",
+  "fiches": [
+    {
+      "id": "מי",
+      "lemme": "מי",
+      "nikud": "מִי",
+      "nature": "pronom",
+      "glose": "qui",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    {
+      "id": "מילה",
+      "lemme": "מילה",
+      "nikud": "מִלָּה",
+      "nature": "nom",
+      "glose": "mot",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    {
+      "id": "מים",
+      "lemme": "מים",
+      "nikud": "מַיִם",
+      "nature": "nom",
+      "glose": "eau",
+      "ref": "mots/מ/מי/מים.json"
+    }
+  ]
+}

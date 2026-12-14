@@ -1,0 +1,15 @@
+{
+  "page": "פע",
+  "lettre": "mots/פ/index.json",
+  "lisible": "mots/פ/פע/page.md",
+  "fiches": [
+    {
+      "id": "פעם",
+      "lemme": "פעם",
+      "nikud": "פַּעַם",
+      "nature": "nom",
+      "glose": "fois",
+      "ref": "mots/פ/פע/פעם.json"
+    }
+  ]
+}

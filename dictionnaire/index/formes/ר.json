@@ -1,0 +1,122 @@
+{
+  "ראה": [
+    {
+      "id": "ראה",
+      "type": "lemme"
+    },
+    {
+      "id": "ראה",
+      "type": "imperatif"
+    }
+  ],
+  "ראיה": [
+    {
+      "id": "ראה",
+      "type": "nom_action"
+    }
+  ],
+  "ראייה": [
+    {
+      "id": "ראה",
+      "type": "nom_action"
+    }
+  ],
+  "ראש": [
+    {
+      "id": "ראש",
+      "type": "lemme"
+    }
+  ],
+  "ראשי": [
+    {
+      "id": "ראש",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "ראשים": [
+    {
+      "id": "ראש",
+      "type": "pluriel"
+    }
+  ],
+  "רואה": [
+    {
+      "id": "ראה",
+      "type": "present"
+    },
+    {
+      "id": "ראה",
+      "type": "present_feminin"
+    }
+  ],
+  "רופא": [
+    {
+      "id": "רופא",
+      "type": "lemme"
+    }
+  ],
+  "רופאה": [
+    {
+      "id": "רופא",
+      "type": "feminin"
+    }
+  ],
+  "רופאות": [
+    {
+      "id": "רופא",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "רופאים": [
+    {
+      "id": "רופא",
+      "type": "pluriel"
+    }
+  ],
+  "רוצה": [
+    {
+      "id": "רצה",
+      "type": "present"
+    },
+    {
+      "id": "רצה",
+      "type": "present_feminin"
+    }
+  ],
+  "רע": [
+    {
+      "id": "רע",
+      "type": "lemme"
+    }
+  ],
+  "רעה": [
+    {
+      "id": "רע",
+      "type": "feminin"
+    }
+  ],
+  "רעות": [
+    {
+      "id": "רע",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "רעים": [
+    {
+      "id": "רע",
+      "type": "pluriel"
+    }
+  ],
+  "רצה": [
+    {
+      "id": "רצה",
+      "type": "lemme"
+    }
+  ],
+  "רק": [
+    {
+      "id": "רק",
+      "type": "lemme"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "page": "בא",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בא/page.md",
+  "fiches": [
+    {
+      "id": "בא",
+      "lemme": "בא",
+      "nikud": "בָּא",
+      "nature": "verbe",
+      "glose": "venir, arriver",
+      "ref": "mots/ב/בא/בא.json"
+    }
+  ]
+}

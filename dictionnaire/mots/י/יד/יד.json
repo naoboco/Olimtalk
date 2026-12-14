@@ -1,0 +1,246 @@
+{
+  "id": "יד",
+  "lemme": "יד",
+  "nikud": "יָד",
+  "prononciation": "yad",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "duel",
+      "he": "ידיים",
+      "nikud": "יָדַיִם",
+      "note": "sert de pluriel : les mains"
+    },
+    {
+      "type": "pluriel",
+      "he": "ידות",
+      "nikud": "יָדוֹת",
+      "note": "poignées, manches d'outil"
+    },
+    {
+      "type": "etat_construit",
+      "he": "יד",
+      "nikud": "יַד"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ידי",
+      "nikud": "יְדֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 125
+  },
+  "themes": [
+    "corps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "החלק בקצה הזרוע, עם חמש אצבעות.",
+        "fr": "Partie du corps au bout du bras, avec cinq doigts."
+      },
+      "traductions": {
+        "fr": [
+          "main"
+        ],
+        "en": [
+          "hand"
+        ],
+        "es": [
+          "mano"
+        ],
+        "ru": [
+          "рука",
+          "кисть"
+        ],
+        "ar": [
+          "يد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "תרים יד אם יש לך שאלה.",
+          "fr": "Lève la main si tu as une question."
+        },
+        {
+          "he": "צריך לשטוף ידיים לפני האוכל.",
+          "fr": "Il faut se laver les mains avant le repas."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בלשון הדיבור: כל הזרוע, מהכתף עד האצבעות.",
+        "fr": "Dans la langue courante : tout le bras, de l'épaule aux doigts."
+      },
+      "traductions": {
+        "fr": [
+          "bras"
+        ],
+        "en": [
+          "arm"
+        ],
+        "es": [
+          "brazo"
+        ],
+        "ru": [
+          "рука"
+        ],
+        "ar": [
+          "ذراع",
+          "يد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא שבר את היד בכדורגל.",
+          "fr": "Il s'est cassé le bras au football."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "מצבת זיכרון, אנדרטה.",
+        "fr": "Monument à la mémoire de quelqu'un, mémorial."
+      },
+      "traductions": {
+        "fr": [
+          "mémorial",
+          "monument"
+        ],
+        "en": [
+          "memorial",
+          "monument"
+        ],
+        "es": [
+          "monumento conmemorativo"
+        ],
+        "ru": [
+          "мемориал",
+          "памятник"
+        ],
+        "ar": [
+          "نصب تذكاري"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ביקרנו ביד ושם בירושלים.",
+          "fr": "Nous avons visité Yad Vashem à Jérusalem."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "זרוע",
+      "note": "bras ; le terme précis",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "רגל",
+      "note": "jambe, pied",
+      "ref": null
+    },
+    {
+      "mot": "אצבע",
+      "note": "doigt",
+      "ref": null
+    },
+    {
+      "mot": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    {
+      "mot": "לב",
+      "ref": "mots/ל/לב/לב.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "ליד",
+      "fr": "à côté de",
+      "litteral": "à la main de"
+    },
+    {
+      "he": "על ידי",
+      "fr": "par, au moyen de (abrégé ע״י)",
+      "litteral": "sur les mains de"
+    },
+    {
+      "he": "מיד",
+      "fr": "tout de suite",
+      "litteral": "de la main"
+    },
+    {
+      "he": "יד שנייה",
+      "fr": "d'occasion",
+      "litteral": "seconde main"
+    },
+    {
+      "he": "כתב יד",
+      "fr": "écriture manuscrite ; manuscrit"
+    },
+    {
+      "he": "יד ביד",
+      "fr": "main dans la main"
+    },
+    {
+      "he": "לתת יד",
+      "fr": "donner la main ; donner un coup de main"
+    },
+    {
+      "he": "יד ושם",
+      "fr": "Yad Vashem, le mémorial de la Shoah à Jérusalem (Isaïe 56, 5)",
+      "litteral": "un monument et un nom"
+    }
+  ],
+  "humour": {
+    "he": "יד רוחצת יד, ושתיהן יחד מחזיקות את הטלפון.",
+    "fr": "Une main lave l'autre, et toutes les deux tiennent le téléphone."
+  },
+  "note": "Nom féminin, comme la plupart des parties du corps qui vont par deux : יד גדולה, ידיים נקיות. Dans la langue courante, יד désigne aussi tout le bras.",
+  "image": {
+    "sujet": "an open human hand, palm facing forward, five fingers spread",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/י/יד/יד.json",
+    "page": "mots/י/יד/index.json",
+    "precedent": {
+      "mot": "טעות",
+      "id": "טעות",
+      "ref": "mots/ט/טע/טעות.json"
+    },
+    "suivant": {
+      "mot": "ידע",
+      "id": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

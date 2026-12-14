@@ -1,7 +1,187 @@
 {
+  "s'en aller": [
+    {
+      "id": "הלך",
+      "sens": 2
+    }
+  ],
+  "s'il te plaît": [
+    {
+      "id": "בבקשה",
+      "sens": 1
+    }
+  ],
+  "s'il vous plaît": [
+    {
+      "id": "בבקשה",
+      "sens": 1
+    }
+  ],
+  "s'y connaître": [
+    {
+      "id": "הבין",
+      "sens": 2
+    }
+  ],
   "salut": [
     {
       "id": "שלום",
+      "sens": 2
+    }
+  ],
+  "savoir": [
+    {
+      "id": "ידע",
+      "sens": 1
+    },
+    {
+      "id": "ידע",
+      "sens": 2
+    }
+  ],
+  "se passer": [
+    {
+      "id": "קרה",
+      "sens": 1
+    }
+  ],
+  "se pouvoir": [
+    {
+      "id": "יכול",
+      "sens": 2
+    }
+  ],
+  "se produire": [
+    {
+      "id": "קרה",
+      "sens": 1
+    }
+  ],
+  "se rappeler": [
+    {
+      "id": "זכר",
+      "sens": 1
+    }
+  ],
+  "se souvenir": [
+    {
+      "id": "זכר",
+      "sens": 1
+    }
+  ],
+  "selihot": [
+    {
+      "id": "סליחה",
+      "sens": 3
+    }
+  ],
+  "senior": [
+    {
+      "id": "ותיק",
+      "sens": 2
+    }
+  ],
+  "servir": [
+    {
+      "id": "עזר",
+      "sens": 2
+    }
+  ],
+  "seulement": [
+    {
+      "id": "רק",
+      "sens": 1
+    }
+  ],
+  "sévère": [
+    {
+      "id": "קשה",
+      "sens": 3
+    }
+  ],
+  "si": [
+    {
+      "id": "אם",
+      "sens": 1
+    },
+    {
+      "id": "אם",
+      "sens": 2
+    },
+    {
+      "id": "כן",
+      "sens": 2
+    }
+  ],
+  "signifier": [
+    {
+      "id": "אמר",
+      "sens": 2
+    }
+  ],
+  "simple": [
+    {
+      "id": "פשוט",
+      "sens": 1
+    },
+    {
+      "id": "פשוט",
+      "sens": 2
+    },
+    {
+      "id": "קל",
+      "sens": 1
+    }
+  ],
+  "simplement": [
+    {
+      "id": "פשוט",
+      "sens": 3
+    }
+  ],
+  "sommet": [
+    {
+      "id": "ראש",
+      "sens": 3
+    }
+  ],
+  "sont": [
+    {
+      "id": "הם",
+      "sens": 2
+    }
+  ],
+  "souhaiter": [
+    {
+      "id": "רצה",
+      "sens": 2
+    }
+  ],
+  "substantif": [
+    {
+      "id": "שם-2",
+      "sens": 3
+    }
+  ],
+  "suivant": [
+    {
+      "id": "בא",
+      "sens": 3
+    }
+  ],
+  "super !": [
+    {
+      "id": "יש",
+      "sens": 4
+    }
+  ],
+  "sur": [
+    {
+      "id": "על",
+      "sens": 1
+    },
+    {
+      "id": "על",
       "sens": 2
     }
   ]

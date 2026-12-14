@@ -91,6 +91,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Haïm Weizmann, premier président",
+      "he": "ב-1949 בחרה הכנסת את חיים ויצמן לנשיא הראשון של ישראל.",
+      "fr": "En 1949, la Knesset élit Haïm Weizmann premier président d'Israël."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "expressions": [
@@ -109,9 +117,9 @@
     "chemin": "mots/א/את/את.json",
     "page": "mots/א/את/index.json",
     "precedent": {
-      "mot": "אהבה",
-      "id": "אהבה",
-      "ref": "mots/א/אה/אהבה.json"
+      "mot": "אפשר",
+      "id": "אפשר",
+      "ref": "mots/א/אפ/אפשר.json"
     },
     "suivant": {
       "mot": "את",
@@ -127,7 +135,8 @@
         "nature": "pronom",
         "ref": "mots/א/את/את-2.json"
       }
-    ]
+    ],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

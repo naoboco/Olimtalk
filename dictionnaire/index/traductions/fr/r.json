@@ -1,0 +1,86 @@
+{
+  "réfléchir": [
+    {
+      "id": "חשב",
+      "sens": 1
+    }
+  ],
+  "regarder": [
+    {
+      "id": "ראה",
+      "sens": 2
+    }
+  ],
+  "remerciement": [
+    {
+      "id": "תודה",
+      "sens": 2
+    }
+  ],
+  "rendez-vous": [
+    {
+      "id": "תור",
+      "sens": 3
+    }
+  ],
+  "renom": [
+    {
+      "id": "שם-2",
+      "sens": 2
+    }
+  ],
+  "repentir": [
+    {
+      "id": "תשובה",
+      "sens": 2
+    }
+  ],
+  "réponse": [
+    {
+      "id": "תשובה",
+      "sens": 1
+    }
+  ],
+  "réputation": [
+    {
+      "id": "שם-2",
+      "sens": 2
+    }
+  ],
+  "retour": [
+    {
+      "id": "תשובה",
+      "sens": 2
+    }
+  ],
+  "rien": [
+    {
+      "id": "דבר",
+      "sens": 2
+    }
+  ],
+  "ronger": [
+    {
+      "id": "אכל",
+      "sens": 2
+    }
+  ],
+  "rouler": [
+    {
+      "id": "נסע",
+      "sens": 1
+    }
+  ],
+  "route": [
+    {
+      "id": "דרך",
+      "sens": 1
+    }
+  ],
+  "rude": [
+    {
+      "id": "קשה",
+      "sens": 3
+    }
+  ]
+}

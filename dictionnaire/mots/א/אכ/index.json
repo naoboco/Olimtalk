@@ -1,0 +1,15 @@
+{
+  "page": "אכ",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אכ/page.md",
+  "fiches": [
+    {
+      "id": "אכל",
+      "lemme": "אכל",
+      "nikud": "אָכַל",
+      "nature": "verbe",
+      "glose": "manger",
+      "ref": "mots/א/אכ/אכל.json"
+    }
+  ]
+}

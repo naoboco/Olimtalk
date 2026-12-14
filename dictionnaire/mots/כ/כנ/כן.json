@@ -1,0 +1,241 @@
+{
+  "id": "כן",
+  "lemme": "כן",
+  "nikud": "כֵּן",
+  "prononciation": "ken",
+  "nature": "adverbe",
+  "nature_detail": "adverbe d'affirmation",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 16
+  },
+  "themes": [
+    "grammaire",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת הסכמה ואישור; ההפך מלא.",
+        "fr": "Mot qui exprime l'accord ou la confirmation ; le contraire de non."
+      },
+      "traductions": {
+        "fr": [
+          "oui"
+        ],
+        "en": [
+          "yes"
+        ],
+        "es": [
+          "sí"
+        ],
+        "ru": [
+          "да"
+        ],
+        "ar": [
+          "نعم",
+          "أجل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה בא? כן, עוד חמש דקות.",
+          "fr": "Tu viens ? Oui, dans cinq minutes."
+        },
+        {
+          "he": "כן, בבקשה.",
+          "fr": "Oui, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מדגישה שהדבר נכון, בניגוד למה שנאמר או למה שחשבו.",
+        "fr": "Renforce une affirmation contre une négation : « si », « bel et bien »."
+      },
+      "traductions": {
+        "fr": [
+          "si",
+          "bel et bien"
+        ],
+        "en": [
+          "do (emphatic)",
+          "indeed"
+        ],
+        "es": [
+          "sí (enfático)"
+        ],
+        "ru": [
+          "всё-таки",
+          "да"
+        ],
+        "ar": [
+          "بلى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני כן רוצה לבוא!",
+          "fr": "Si, je veux venir !"
+        },
+        {
+          "he": "הוא לא אוהב דגים, אבל עוף הוא כן אוכל.",
+          "fr": "Il n'aime pas le poisson, mais le poulet, il en mange."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "כך, באופן הזה.",
+        "fr": "Ainsi, de cette façon (langue soutenue et expressions figées)."
+      },
+      "traductions": {
+        "fr": [
+          "ainsi",
+          "de même"
+        ],
+        "en": [
+          "so",
+          "thus"
+        ],
+        "es": [
+          "así"
+        ],
+        "ru": [
+          "так"
+        ],
+        "ar": [
+          "كذلك",
+          "هكذا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אם כן, מה עושים עכשיו?",
+          "fr": "S'il en est ainsi, que fait-on maintenant ?"
+        },
+        {
+          "he": "כמו כן, יש להביא תעודת זהות.",
+          "fr": "De même, il faut apporter sa carte d'identité."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "בטח",
+      "note": "bien sûr ; familier",
+      "ref": null
+    },
+    {
+      "mot": "נכון",
+      "note": "exact",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    {
+      "mot": "בסדר",
+      "note": "d'accord",
+      "ref": "mots/ב/בס/בסדר.json"
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אולי",
+      "ref": "mots/א/או/אולי.json"
+    },
+    {
+      "mot": "לכן",
+      "note": "c'est pourquoi",
+      "ref": null
+    },
+    {
+      "mot": "כך",
+      "note": "ainsi",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כן או לא?",
+      "fr": "oui ou non ?"
+    },
+    {
+      "he": "כן, בטח",
+      "fr": "oui, bien sûr (souvent ironique)"
+    },
+    {
+      "he": "אם כן",
+      "fr": "dans ce cas, s'il en est ainsi"
+    },
+    {
+      "he": "כמו כן",
+      "fr": "de même, en outre"
+    },
+    {
+      "he": "לפני כן",
+      "fr": "auparavant"
+    },
+    {
+      "he": "אף על פי כן",
+      "fr": "malgré cela, néanmoins"
+    },
+    {
+      "he": "על כן",
+      "fr": "c'est pourquoi (soutenu)"
+    },
+    {
+      "he": "כן ירבו",
+      "fr": "qu'il y en ait beaucoup d'autres comme eux",
+      "litteral": "qu'ils se multiplient ainsi"
+    }
+  ],
+  "humour": {
+    "he": "\"כן, כן\": בעברית שני כן הם לפעמים לא אחד.",
+    "fr": "« Ken, ken » : en hébreu, deux oui font parfois un non."
+  },
+  "note": "Pour contredire une phrase négative, le français dit « si » ; l'hébreu dit simplement כן, ou insiste avec דווקא כן. Homographes : כֵּן est aussi un adjectif (« honnête, sincère ») et un nom (« socle, support »).",
+  "image": {
+    "sujet": "a large green check mark inside a circle",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/כ/כנ/כן.json",
+    "page": "mots/כ/כנ/index.json",
+    "precedent": {
+      "mot": "כמה",
+      "id": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    "suivant": {
+      "mot": "כסף",
+      "id": "כסף",
+      "ref": "mots/כ/כס/כסף.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

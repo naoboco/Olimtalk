@@ -1,0 +1,21 @@
+{
+  "racine": "א-כ-ל",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "אוכל",
+      "nikud": "אֹכֶל",
+      "nature": "nom",
+      "fr": "nourriture, à manger",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    {
+      "mot": "אכל",
+      "nikud": "אָכַל",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "manger",
+      "ref": "mots/א/אכ/אכל.json"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "רצה",
+  "lemme": "רצה",
+  "nikud": "רָצָה",
+  "prononciation": "ra-TSA",
+  "nature": "verbe",
+  "racine": "ר-צ-ה",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "ל״ה",
+    "regit": [
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לרצות",
+      "nikud": "לִרְצוֹת"
+    },
+    {
+      "type": "present",
+      "he": "רוצה",
+      "nikud": "רוֹצֶה"
+    },
+    {
+      "type": "present_feminin",
+      "he": "רוצה",
+      "nikud": "רוֹצָה"
+    },
+    {
+      "type": "futur",
+      "he": "ירצה",
+      "nikud": "יִרְצֶה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 22
+  },
+  "themes": [
+    "emotions",
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "היה לו חשק או כוונה לעשות דבר או לקבל דבר.",
+        "fr": "Avoir le désir ou l'intention de faire ou d'obtenir quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "vouloir"
+        ],
+        "en": [
+          "to want"
+        ],
+        "es": [
+          "querer"
+        ],
+        "ru": [
+          "хотеть"
+        ],
+        "ar": [
+          "أراد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני רוצה קפה, בבקשה.",
+          "fr": "Je voudrais un café, s'il vous plaît."
+        },
+        {
+          "he": "מה אתם רוצים לעשות הערב?",
+          "fr": "Que voulez-vous faire ce soir ?"
+        },
+        {
+          "he": "רציתי לשאול אותך משהו.",
+          "fr": "Je voulais te demander quelque chose."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "ביקש שדבר יקרה (רצה ש…).",
+        "fr": "Souhaiter qu'une chose se fasse (suivi de ש et du futur)."
+      },
+      "traductions": {
+        "fr": [
+          "vouloir que",
+          "souhaiter"
+        ],
+        "en": [
+          "to want (someone to)",
+          "to wish"
+        ],
+        "es": [
+          "querer que",
+          "desear"
+        ],
+        "ru": [
+          "хотеть, чтобы",
+          "желать"
+        ],
+        "ar": [
+          "أراد أن",
+          "تمنى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני רוצה שתבוא איתי.",
+          "fr": "Je veux que tu viennes avec moi."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "חפץ",
+      "note": "désirer, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "ביקש",
+      "note": "demander, chercher à",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "סירב",
+      "note": "refuser",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "רצון",
+      "note": "volonté",
+      "ref": null
+    },
+    {
+      "mot": "צריך",
+      "ref": "mots/צ/צר/צריך.json"
+    },
+    {
+      "mot": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    {
+      "mot": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מה אתה רוצה ממני?",
+      "fr": "qu'est-ce que tu me veux ?"
+    },
+    {
+      "he": "איך שאתה רוצה",
+      "fr": "comme tu veux"
+    },
+    {
+      "he": "אם ירצה השם",
+      "fr": "si Dieu le veut (abrégé אי״ה)"
+    },
+    {
+      "he": "אם תרצו, אין זו אגדה",
+      "fr": "Si vous le voulez, ce ne sera pas une légende (Theodor Herzl)"
+    },
+    {
+      "he": "רוצה לומר",
+      "fr": "c'est-à-dire",
+      "litteral": "cela veut dire"
+    }
+  ],
+  "humour": {
+    "he": "אני יודע בדיוק מה אני רוצה: משהו אחר.",
+    "fr": "Je sais exactement ce que je veux : autre chose."
+  },
+  "note": "Pour demander poliment, l'hébreu emploie le présent sans détour : אני רוצה קפה n'a rien d'impoli, surtout avec בבקשה. Au présent, רוצה se lit ro-TSÉ au masculin et ro-TSA au féminin.",
+  "image": {
+    "sujet": "a child pointing eagerly at an ice cream cone behind a shop window",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ר/רצ/רצה.json",
+    "page": "mots/ר/רצ/index.json",
+    "precedent": {
+      "mot": "רע",
+      "id": "רע",
+      "ref": "mots/ר/רע/רע.json"
+    },
+    "suivant": {
+      "mot": "רק",
+      "id": "רק",
+      "ref": "mots/ר/רק/רק.json"
+    },
+    "racine": "racines/ר-צ-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

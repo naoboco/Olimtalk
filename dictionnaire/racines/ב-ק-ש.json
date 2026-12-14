@@ -1,0 +1,13 @@
+{
+  "racine": "ב-ק-ש",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "בבקשה",
+      "nikud": "בְּבַקָּשָׁה",
+      "nature": "interjection",
+      "fr": "s'il vous plaît, s'il te plaît",
+      "ref": "mots/ב/בב/בבקשה.json"
+    }
+  ]
+}

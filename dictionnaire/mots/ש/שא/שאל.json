@@ -1,0 +1,239 @@
+{
+  "id": "שאל",
+  "lemme": "שאל",
+  "nikud": "שָׁאַל",
+  "prononciation": "sha-AL",
+  "nature": "verbe",
+  "racine": "ש-א-ל",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "את",
+      "על",
+      "מ"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לשאול",
+      "nikud": "לִשְׁאֹל"
+    },
+    {
+      "type": "present",
+      "he": "שואל",
+      "nikud": "שׁוֹאֵל"
+    },
+    {
+      "type": "present_feminin",
+      "he": "שואלת",
+      "nikud": "שׁוֹאֶלֶת"
+    },
+    {
+      "type": "futur",
+      "he": "ישאל",
+      "nikud": "יִשְׁאַל"
+    },
+    {
+      "type": "imperatif",
+      "he": "שאל",
+      "nikud": "שְׁאַל"
+    },
+    {
+      "type": "nom_action",
+      "he": "שאלה",
+      "nikud": "שְׁאֵלָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 175
+  },
+  "themes": [
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "פנה למישהו כדי לקבל תשובה או מידע.",
+        "fr": "S'adresser à quelqu'un pour obtenir une réponse ou un renseignement."
+      },
+      "traductions": {
+        "fr": [
+          "demander",
+          "poser une question",
+          "interroger"
+        ],
+        "en": [
+          "to ask"
+        ],
+        "es": [
+          "preguntar"
+        ],
+        "ru": [
+          "спрашивать",
+          "спросить"
+        ],
+        "ar": [
+          "سأل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אפשר לשאול אותך משהו?",
+          "fr": "Je peux te demander quelque chose ?"
+        },
+        {
+          "he": "שאלתי את הנהג איפה לרדת.",
+          "fr": "J'ai demandé au chauffeur où descendre."
+        },
+        {
+          "he": "הילדים שואלים הרבה שאלות.",
+          "fr": "Les enfants posent beaucoup de questions."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לקח דבר לזמן מה כדי להחזיר אותו אחר כך.",
+        "fr": "Prendre une chose pour un temps, en s'engageant à la rendre."
+      },
+      "traductions": {
+        "fr": [
+          "emprunter"
+        ],
+        "en": [
+          "to borrow"
+        ],
+        "es": [
+          "tomar prestado"
+        ],
+        "ru": [
+          "брать взаймы",
+          "заимствовать"
+        ],
+        "ar": [
+          "استعار"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "שאלתי ספר מהספרייה.",
+          "fr": "J'ai emprunté un livre à la bibliothèque."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ביקש",
+      "note": "demander (pour obtenir), prier",
+      "ref": null
+    },
+    {
+      "mot": "חקר",
+      "note": "interroger, enquêter",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "ענה",
+      "note": "répondre",
+      "ref": null
+    },
+    {
+      "mot": "השיב",
+      "note": "répondre, soutenu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "שאלה",
+      "note": "question",
+      "ref": null
+    },
+    {
+      "mot": "תשובה",
+      "ref": "mots/ת/תש/תשובה.json"
+    },
+    {
+      "mot": "השאיל",
+      "note": "prêter",
+      "ref": null
+    },
+    {
+      "mot": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לשאול שאלה",
+      "fr": "poser une question"
+    },
+    {
+      "he": "שאל בשלומו",
+      "fr": "prendre des nouvelles de quelqu'un",
+      "litteral": "demander sa paix"
+    },
+    {
+      "he": "שאל את עצמו",
+      "fr": "se demander"
+    },
+    {
+      "he": "אל תשאל!",
+      "fr": "ne m'en parle pas ! (familier)",
+      "litteral": "ne demande pas"
+    },
+    {
+      "he": "מי שאל אותך?",
+      "fr": "qui t'a demandé ton avis ? (familier)"
+    }
+  ],
+  "humour": {
+    "he": "מי ששואל הוא טיפש לחמש דקות; מי שלא שואל נשאר טיפש כל החיים.",
+    "fr": "Celui qui pose une question est un sot pendant cinq minutes ; celui qui n'en pose pas le reste toute sa vie."
+  },
+  "note": "Piège du francophone : שאל, c'est poser une question ; demander un service ou un objet se dit ביקש. La personne interrogée est complément direct, avec את : שאלתי את המורה (j'ai demandé au professeur), jamais ל.",
+  "image": {
+    "sujet": "a student raising a hand in a classroom while the teacher turns toward them",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שא/שאל.json",
+    "page": "mots/ש/שא/index.json",
+    "precedent": {
+      "mot": "ש",
+      "id": "ש",
+      "ref": "mots/ש/ש/ש.json"
+    },
+    "suivant": {
+      "mot": "של",
+      "id": "של",
+      "ref": "mots/ש/של/של.json"
+    },
+    "racine": "racines/ש-א-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "שנ",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/שנ/page.md",
+  "fiches": [
+    {
+      "id": "שנה",
+      "lemme": "שנה",
+      "nikud": "שָׁנָה",
+      "nature": "nom",
+      "glose": "année, an",
+      "ref": "mots/ש/שנ/שנה.json"
+    }
+  ]
+}

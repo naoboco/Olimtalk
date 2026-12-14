@@ -1,0 +1,205 @@
+{
+  "id": "אישה",
+  "lemme": "אישה",
+  "nikud": "אִשָּׁה",
+  "prononciation": "i-SHA",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "variante",
+      "he": "אשה",
+      "nikud": "אִשָּׁה",
+      "note": "graphie sans י, encore très courante"
+    },
+    {
+      "type": "pluriel",
+      "he": "נשים",
+      "nikud": "נָשִׁים"
+    },
+    {
+      "type": "etat_construit",
+      "he": "אשת",
+      "nikud": "אֵשֶׁת"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אשתי",
+      "nikud": "אִשְׁתִּי",
+      "note": "ma femme"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אשתו",
+      "nikud": "אִשְׁתּוֹ",
+      "note": "sa femme"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1857,
+    "lemme_source": "אשה"
+  },
+  "themes": [
+    "personnes",
+    "famille"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "אדם בוגר ממין נקבה.",
+        "fr": "Être humain adulte de sexe féminin."
+      },
+      "traductions": {
+        "fr": [
+          "femme"
+        ],
+        "en": [
+          "woman"
+        ],
+        "es": [
+          "mujer"
+        ],
+        "ru": [
+          "женщина"
+        ],
+        "ar": [
+          "امرأة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האישה הזאת היא המנהלת של הסניף.",
+          "fr": "Cette femme est la directrice de l'agence."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בת הזוג הנשואה של גבר.",
+        "fr": "Épouse."
+      },
+      "traductions": {
+        "fr": [
+          "épouse",
+          "femme"
+        ],
+        "en": [
+          "wife"
+        ],
+        "es": [
+          "esposa",
+          "mujer"
+        ],
+        "ru": [
+          "жена"
+        ],
+        "ar": [
+          "زوجة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זאת אשתי, מרים.",
+          "fr": "Voici ma femme, Myriam."
+        },
+        {
+          "he": "אשתו עובדת בקופת חולים.",
+          "fr": "Sa femme travaille à la caisse maladie."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "רעיה",
+      "note": "épouse, soutenu",
+      "ref": null
+    },
+    {
+      "mot": "גברת",
+      "note": "dame, madame",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "איש",
+      "ref": "mots/א/אי/איש.json"
+    },
+    {
+      "mot": "גבר",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "בעל",
+      "note": "mari",
+      "ref": null
+    },
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אשת חיל",
+      "fr": "femme vaillante, femme de valeur (Proverbes 31)"
+    },
+    {
+      "he": "אשת עסקים",
+      "fr": "femme d'affaires"
+    },
+    {
+      "he": "עזרת נשים",
+      "fr": "la section des femmes à la synagogue"
+    },
+    {
+      "he": "יום האישה הבינלאומי",
+      "fr": "la Journée internationale des femmes"
+    }
+  ],
+  "humour": {
+    "he": "מאחורי כל גבר מצליח עומדת אישה מופתעת.",
+    "fr": "Derrière chaque homme qui réussit se tient une femme étonnée."
+  },
+  "note": "Pluriel irrégulier : נָשִׁים (na-SHIM), à terminaison masculine pour un nom féminin. État construit : אֵשֶׁת. « Ma femme » se dit אשתי (ish-TI).",
+  "image": {
+    "sujet": "an adult woman standing, simple friendly figure",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אי/אישה.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "איש",
+      "id": "איש",
+      "ref": "mots/א/אי/איש.json"
+    },
+    "suivant": {
+      "mot": "אכל",
+      "id": "אכל",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

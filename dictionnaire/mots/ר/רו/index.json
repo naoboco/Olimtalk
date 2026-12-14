@@ -1,0 +1,15 @@
+{
+  "page": "רו",
+  "lettre": "mots/ר/index.json",
+  "lisible": "mots/ר/רו/page.md",
+  "fiches": [
+    {
+      "id": "רופא",
+      "lemme": "רופא",
+      "nikud": "רוֹפֵא",
+      "nature": "nom",
+      "glose": "médecin, docteur",
+      "ref": "mots/ר/רו/רופא.json"
+    }
+  ]
+}

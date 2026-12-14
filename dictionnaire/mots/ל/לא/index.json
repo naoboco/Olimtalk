@@ -1,0 +1,15 @@
+{
+  "page": "לא",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/לא/page.md",
+  "fiches": [
+    {
+      "id": "לא",
+      "lemme": "לא",
+      "nikud": "לֹא",
+      "nature": "adverbe",
+      "glose": "non",
+      "ref": "mots/ל/לא/לא.json"
+    }
+  ]
+}

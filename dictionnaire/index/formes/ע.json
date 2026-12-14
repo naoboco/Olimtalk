@@ -1,0 +1,216 @@
+{
+  "עבודה": [
+    {
+      "id": "עבודה",
+      "type": "lemme"
+    }
+  ],
+  "עבודות": [
+    {
+      "id": "עבודה",
+      "type": "pluriel"
+    }
+  ],
+  "עבודת": [
+    {
+      "id": "עבודה",
+      "type": "etat_construit"
+    }
+  ],
+  "עוד": [
+    {
+      "id": "עוד",
+      "type": "lemme"
+    }
+  ],
+  "עוזר": [
+    {
+      "id": "עזר",
+      "type": "present"
+    }
+  ],
+  "עוזרת": [
+    {
+      "id": "עזר",
+      "type": "present_feminin"
+    }
+  ],
+  "עולה": [
+    {
+      "id": "עולה",
+      "type": "lemme"
+    },
+    {
+      "id": "עולה",
+      "type": "feminin"
+    }
+  ],
+  "עולות": [
+    {
+      "id": "עולה",
+      "type": "pluriel_feminin"
+    }
+  ],
+  "עולים": [
+    {
+      "id": "עולה",
+      "type": "pluriel"
+    }
+  ],
+  "עושה": [
+    {
+      "id": "עשה",
+      "type": "present"
+    },
+    {
+      "id": "עשה",
+      "type": "present_feminin"
+    }
+  ],
+  "עזור": [
+    {
+      "id": "עזר",
+      "type": "imperatif"
+    }
+  ],
+  "עזר": [
+    {
+      "id": "עזר",
+      "type": "lemme"
+    },
+    {
+      "id": "עזר",
+      "type": "imperatif"
+    }
+  ],
+  "עזרה": [
+    {
+      "id": "עזר",
+      "type": "nom_action"
+    }
+  ],
+  "עימי": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עיר": [
+    {
+      "id": "עיר",
+      "type": "lemme"
+    }
+  ],
+  "עכשו": [
+    {
+      "id": "עכשיו",
+      "type": "orthographe_grammaticale"
+    }
+  ],
+  "עכשיו": [
+    {
+      "id": "עכשיו",
+      "type": "lemme"
+    }
+  ],
+  "על": [
+    {
+      "id": "על",
+      "type": "lemme"
+    }
+  ],
+  "עלי": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עליה": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עליהם": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עליו": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עליי": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עליך": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עלינו": [
+    {
+      "id": "על",
+      "type": "avec_suffixe"
+    }
+  ],
+  "עם": [
+    {
+      "id": "עם",
+      "type": "lemme"
+    }
+  ],
+  "עמי": [
+    {
+      "id": "עם",
+      "type": "avec_suffixe"
+    }
+  ],
+  "ערי": [
+    {
+      "id": "עיר",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "ערים": [
+    {
+      "id": "עיר",
+      "type": "pluriel"
+    }
+  ],
+  "עשה": [
+    {
+      "id": "עשה",
+      "type": "lemme"
+    },
+    {
+      "id": "עשה",
+      "type": "imperatif"
+    }
+  ],
+  "עשוי": [
+    {
+      "id": "עשה",
+      "type": "participe_passif"
+    }
+  ],
+  "עשיה": [
+    {
+      "id": "עשה",
+      "type": "nom_action"
+    }
+  ],
+  "עשייה": [
+    {
+      "id": "עשה",
+      "type": "nom_action"
+    }
+  ]
+}

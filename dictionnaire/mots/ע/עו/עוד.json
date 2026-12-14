@@ -1,0 +1,239 @@
+{
+  "id": "עוד",
+  "lemme": "עוד",
+  "nikud": "עוֹד",
+  "prononciation": "od",
+  "nature": "adverbe",
+  "racine": "ע-ו-ד",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 72
+  },
+  "themes": [
+    "grammaire",
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "בנוסף למה שכבר יש; יותר.",
+        "fr": "En plus de ce qu'il y a déjà ; davantage."
+      },
+      "traductions": {
+        "fr": [
+          "encore",
+          "plus",
+          "un autre"
+        ],
+        "en": [
+          "more",
+          "another"
+        ],
+        "es": [
+          "más",
+          "otro"
+        ],
+        "ru": [
+          "ещё"
+        ],
+        "ar": [
+          "المزيد",
+          "آخر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אפשר עוד קפה, בבקשה?",
+          "fr": "Puis-je avoir un autre café, s'il vous plaît ?"
+        },
+        {
+          "he": "יש לי עוד שאלה.",
+          "fr": "J'ai encore une question."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עד עכשיו; ממשיך להיות.",
+        "fr": "Jusqu'à maintenant, toujours (continuité)."
+      },
+      "traductions": {
+        "fr": [
+          "encore",
+          "toujours"
+        ],
+        "en": [
+          "still"
+        ],
+        "es": [
+          "todavía",
+          "aún"
+        ],
+        "ru": [
+          "ещё",
+          "всё ещё"
+        ],
+        "ar": [
+          "ما زال",
+          "بعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא עוד ישן.",
+          "fr": "Il dort encore."
+        },
+        {
+          "he": "עוד לא קיבלתי תשובה.",
+          "fr": "Je n'ai pas encore reçu de réponse."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לפני מילת זמן: אחרי שיעבור הזמן הזה.",
+        "fr": "Devant une durée : dans, d'ici."
+      },
+      "traductions": {
+        "fr": [
+          "dans (délai)"
+        ],
+        "en": [
+          "in (time from now)"
+        ],
+        "es": [
+          "dentro de"
+        ],
+        "ru": [
+          "через"
+        ],
+        "ar": [
+          "بعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האוטובוס יגיע עוד חמש דקות.",
+          "fr": "Le bus arrivera dans cinq minutes."
+        },
+        {
+          "he": "נתראה עוד שבוע.",
+          "fr": "On se voit dans une semaine."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "עדיין",
+      "note": "encore, toujours (sens 2)",
+      "ref": null
+    },
+    {
+      "mot": "נוסף",
+      "note": "supplémentaire (sens 1)",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "כבר",
+      "note": "déjà",
+      "ref": null
+    },
+    {
+      "mot": "די",
+      "note": "assez, ça suffit",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "גם",
+      "ref": "mots/ג/גמ/גם.json"
+    },
+    {
+      "mot": "שוב",
+      "note": "de nouveau",
+      "ref": null
+    },
+    {
+      "mot": "יותר",
+      "note": "plus",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "עוד פעם",
+      "fr": "encore une fois"
+    },
+    {
+      "he": "עוד לא",
+      "fr": "pas encore"
+    },
+    {
+      "he": "עוד מעט",
+      "fr": "bientôt, dans un instant",
+      "litteral": "encore un peu"
+    },
+    {
+      "he": "עוד משהו?",
+      "fr": "autre chose ?"
+    },
+    {
+      "he": "מה עוד?",
+      "fr": "quoi d'autre ?"
+    },
+    {
+      "he": "ועוד איך!",
+      "fr": "et comment !"
+    },
+    {
+      "he": "כל עוד",
+      "fr": "tant que"
+    },
+    {
+      "he": "עוד ועוד",
+      "fr": "encore et encore"
+    }
+  ],
+  "humour": {
+    "he": "'עוד חמש דקות' היא יחידת הזמן הגמישה ביותר בישראל.",
+    "fr": "« Encore cinq minutes » est l'unité de temps la plus élastique d'Israël."
+  },
+  "note": "Le français « encore » se partage en hébreu : עוד (davantage, toujours), שוב (de nouveau) et עדיין (toujours, pas fini). « Pas encore » se dit עוד לא ou עדיין לא.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ע/עו/עוד.json",
+    "page": "mots/ע/עו/index.json",
+    "precedent": {
+      "mot": "עבודה",
+      "id": "עבודה",
+      "ref": "mots/ע/עב/עבודה.json"
+    },
+    "suivant": {
+      "mot": "עולה",
+      "id": "עולה",
+      "ref": "mots/ע/עו/עולה.json"
+    },
+    "racine": "racines/ע-ו-ד.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

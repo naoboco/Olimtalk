@@ -1,0 +1,15 @@
+{
+  "page": "לי",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/לי/page.md",
+  "fiches": [
+    {
+      "id": "לילה",
+      "lemme": "לילה",
+      "nikud": "לַיְלָה",
+      "nature": "nom",
+      "glose": "nuit",
+      "ref": "mots/ל/לי/לילה.json"
+    }
+  ]
+}

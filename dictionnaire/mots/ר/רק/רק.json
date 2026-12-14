@@ -1,0 +1,148 @@
+{
+  "id": "רק",
+  "lemme": "רק",
+  "nikud": "רַק",
+  "prononciation": "rak",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 29
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "לא יותר מזה; בלבד.",
+        "fr": "Pas plus que cela ; uniquement."
+      },
+      "traductions": {
+        "fr": [
+          "seulement",
+          "ne… que",
+          "juste"
+        ],
+        "en": [
+          "only",
+          "just"
+        ],
+        "es": [
+          "solo",
+          "solamente"
+        ],
+        "ru": [
+          "только",
+          "лишь"
+        ],
+        "ar": [
+          "فقط"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי רק עשרה שקלים.",
+          "fr": "Je n'ai que dix shekels."
+        },
+        {
+          "he": "אני רק שואל.",
+          "fr": "Je pose juste la question."
+        },
+        {
+          "he": "רק רגע, בבקשה.",
+          "fr": "Juste un instant, s'il vous plaît."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "בלבד",
+      "note": "uniquement ; se place après le mot, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "גם",
+      "note": "aussi",
+      "ref": "mots/ג/גמ/גם.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    {
+      "mot": "אבל",
+      "ref": "mots/א/אב/אבל.json"
+    },
+    {
+      "mot": "סתם",
+      "note": "comme ça, sans raison",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "רק רגע",
+      "fr": "un instant"
+    },
+    {
+      "he": "לא רק… אלא גם…",
+      "fr": "non seulement… mais aussi…"
+    },
+    {
+      "he": "אך ורק",
+      "fr": "uniquement, rien que"
+    },
+    {
+      "he": "רק בישראל",
+      "fr": "il n'y a qu'en Israël"
+    },
+    {
+      "he": "אם רק",
+      "fr": "si seulement"
+    }
+  ],
+  "humour": {
+    "he": "בישראל, \"רק רגע\" נמשך בין חמש דקות לשלושה ימי עסקים.",
+    "fr": "En Israël, « juste un instant » dure entre cinq minutes et trois jours ouvrés."
+  },
+  "note": "רק se place juste devant ce qu'il limite : רק אני באתי (moi seul suis venu), באתי רק היום (je ne suis venu qu'aujourd'hui).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ר/רק/רק.json",
+    "page": "mots/ר/רק/index.json",
+    "precedent": {
+      "mot": "רצה",
+      "id": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    "suivant": {
+      "mot": "ש",
+      "id": "ש",
+      "ref": "mots/ש/ש/ש.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

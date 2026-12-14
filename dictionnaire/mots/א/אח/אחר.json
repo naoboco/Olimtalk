@@ -1,0 +1,177 @@
+{
+  "id": "אחר",
+  "lemme": "אחר",
+  "nikud": "אַחֵר",
+  "prononciation": "a-KHER",
+  "nature": "adjectif",
+  "racine": "א-ח-ר",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "אחרת",
+      "nikud": "אַחֶרֶת"
+    },
+    {
+      "type": "pluriel",
+      "he": "אחרים",
+      "nikud": "אֲחֵרִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "אחרות",
+      "nikud": "אֲחֵרוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 71
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שונה; לא זה שדיברו עליו.",
+        "fr": "Qui n'est pas celui dont on parle ; différent."
+      },
+      "traductions": {
+        "fr": [
+          "autre",
+          "différent"
+        ],
+        "en": [
+          "other",
+          "another",
+          "different"
+        ],
+        "es": [
+          "otro",
+          "diferente"
+        ],
+        "ru": [
+          "другой",
+          "иной"
+        ],
+        "ar": [
+          "آخر",
+          "مختلف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לך חולצה בצבע אחר?",
+          "fr": "Vous avez cette chemise dans une autre couleur ?"
+        },
+        {
+          "he": "נדבר על זה בפעם אחרת.",
+          "fr": "Nous en parlerons une autre fois."
+        },
+        {
+          "he": "אנשים אחרים חושבים אחרת.",
+          "fr": "D'autres gens pensent autrement."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "שונה",
+      "note": "différent",
+      "ref": null
+    },
+    {
+      "mot": "נוסף",
+      "note": "supplémentaire, un de plus",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "זהה",
+      "note": "identique",
+      "ref": null
+    },
+    {
+      "mot": "דומה",
+      "note": "semblable",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אחרי",
+      "ref": "mots/א/אח/אחרי.json"
+    },
+    {
+      "mot": "אחרון",
+      "note": "dernier",
+      "ref": null
+    },
+    {
+      "mot": "עוד",
+      "ref": "mots/ע/עו/עוד.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "משהו אחר",
+      "fr": "autre chose"
+    },
+    {
+      "he": "מישהו אחר",
+      "fr": "quelqu'un d'autre"
+    },
+    {
+      "he": "בפעם אחרת",
+      "fr": "une autre fois"
+    },
+    {
+      "he": "אחרת",
+      "fr": "autrement ; sinon"
+    }
+  ],
+  "humour": {
+    "he": "תמיד יש פתרון אחר: לתת למישהו אחר לטפל בזה.",
+    "fr": "Il y a toujours une autre solution : laisser quelqu'un d'autre s'en occuper."
+  },
+  "note": "אחר se place après le nom et s'accorde : ספר אחר, שאלה אחרת. Pour « encore un », on dit plutôt עוד : עוד קפה, « un autre café ». Ne pas confondre avec אַחַר (après, soutenu), qui s'écrit pareil.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אח/אחר.json",
+    "page": "mots/א/אח/index.json",
+    "precedent": {
+      "mot": "אחד",
+      "id": "אחד",
+      "ref": "mots/א/אח/אחד.json"
+    },
+    "suivant": {
+      "mot": "אחרי",
+      "id": "אחרי",
+      "ref": "mots/א/אח/אחרי.json"
+    },
+    "racine": "racines/א-ח-ר.json",
+    "famille": [
+      {
+        "mot": "אחרי",
+        "nikud": "אַחֲרֵי",
+        "nature": "preposition",
+        "fr": "après",
+        "ref": "mots/א/אח/אחרי.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

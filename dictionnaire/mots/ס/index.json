@@ -1,0 +1,28 @@
+{
+  "lettre": "ס",
+  "nom": "samekh",
+  "fiches": 3,
+  "pages": [
+    {
+      "page": "סו",
+      "fiches": 1,
+      "premier": "סוף",
+      "dernier": "סוף",
+      "ref": "mots/ס/סו/index.json"
+    },
+    {
+      "page": "סל",
+      "fiches": 1,
+      "premier": "סליחה",
+      "dernier": "סליחה",
+      "ref": "mots/ס/סל/index.json"
+    },
+    {
+      "page": "ספ",
+      "fiches": 1,
+      "premier": "ספר",
+      "dernier": "ספר",
+      "ref": "mots/ס/ספ/index.json"
+    }
+  ]
+}

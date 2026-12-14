@@ -1,0 +1,31 @@
+{
+  "page": "שמ",
+  "lettre": "mots/ש/index.json",
+  "lisible": "mots/ש/שמ/page.md",
+  "fiches": [
+    {
+      "id": "שם",
+      "lemme": "שם",
+      "nikud": "שָׁם",
+      "nature": "adverbe",
+      "glose": "là, là-bas, y",
+      "ref": "mots/ש/שמ/שם.json"
+    },
+    {
+      "id": "שם-2",
+      "lemme": "שם",
+      "nikud": "שֵׁם",
+      "nature": "nom",
+      "glose": "nom, prénom",
+      "ref": "mots/ש/שמ/שם-2.json"
+    },
+    {
+      "id": "שמע",
+      "lemme": "שמע",
+      "nikud": "שָׁמַע",
+      "nature": "verbe",
+      "glose": "entendre",
+      "ref": "mots/ש/שמ/שמע.json"
+    }
+  ]
+}

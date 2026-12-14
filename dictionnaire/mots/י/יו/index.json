@@ -1,0 +1,15 @@
+{
+  "page": "יו",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יו/page.md",
+  "fiches": [
+    {
+      "id": "יום",
+      "lemme": "יום",
+      "nikud": "יוֹם",
+      "nature": "nom",
+      "glose": "jour, journée",
+      "ref": "mots/י/יו/יום.json"
+    }
+  ]
+}

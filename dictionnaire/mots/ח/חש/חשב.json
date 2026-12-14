@@ -1,0 +1,281 @@
+{
+  "id": "חשב",
+  "lemme": "חשב",
+  "nikud": "חָשַׁב",
+  "prononciation": "kha-SHAV",
+  "nature": "verbe",
+  "racine": "ח-ש-ב",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "על",
+      "ש"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לחשוב",
+      "nikud": "לַחְשֹׁב"
+    },
+    {
+      "type": "present",
+      "he": "חושב",
+      "nikud": "חוֹשֵׁב"
+    },
+    {
+      "type": "present_feminin",
+      "he": "חושבת",
+      "nikud": "חוֹשֶׁבֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יחשוב",
+      "nikud": "יַחְשֹׁב"
+    },
+    {
+      "type": "imperatif",
+      "he": "חשוב",
+      "nikud": "חֲשֹׁב"
+    },
+    {
+      "type": "nom_action",
+      "he": "חשיבה",
+      "nikud": "חֲשִׁיבָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 30
+  },
+  "themes": [
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הפעיל את שכלו; העלה רעיונות בראשו.",
+        "fr": "Faire travailler son esprit, réfléchir."
+      },
+      "traductions": {
+        "fr": [
+          "penser",
+          "réfléchir"
+        ],
+        "en": [
+          "to think"
+        ],
+        "es": [
+          "pensar"
+        ],
+        "ru": [
+          "думать"
+        ],
+        "ar": [
+          "فكر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני צריך לחשוב על זה.",
+          "fr": "Il faut que j'y réfléchisse."
+        },
+        {
+          "he": "על מה אתה חושב?",
+          "fr": "À quoi penses-tu ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "הייתה לו דעה; האמין שכך הדבר.",
+        "fr": "Avoir une opinion, croire que."
+      },
+      "traductions": {
+        "fr": [
+          "croire",
+          "penser (que)",
+          "trouver"
+        ],
+        "en": [
+          "to think (that)",
+          "to believe"
+        ],
+        "es": [
+          "creer",
+          "opinar"
+        ],
+        "ru": [
+          "считать",
+          "полагать"
+        ],
+        "ar": [
+          "ظن",
+          "اعتقد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני חושב שהוא צודק.",
+          "fr": "Je pense qu'il a raison."
+        },
+        {
+          "he": "מה את חושבת על הדירה?",
+          "fr": "Que penses-tu de l'appartement ?"
+        },
+        {
+          "he": "חשבתי שאתה בחופשה.",
+          "fr": "Je croyais que tu étais en vacances."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "התכוון לעשות דבר.",
+        "fr": "Avoir l'intention de, envisager de."
+      },
+      "traductions": {
+        "fr": [
+          "compter (faire)",
+          "envisager"
+        ],
+        "en": [
+          "to plan",
+          "to intend"
+        ],
+        "es": [
+          "pensar (hacer)"
+        ],
+        "ru": [
+          "собираться",
+          "намереваться"
+        ],
+        "ar": [
+          "نوى",
+          "اعتزم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אנחנו חושבים לעבור לחיפה.",
+          "fr": "Nous pensons déménager à Haïfa."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הרהר",
+      "note": "méditer, songer ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "סבר",
+      "note": "être d'avis ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "האמין",
+      "note": "croire",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "מחשבה",
+      "note": "pensée",
+      "ref": null
+    },
+    {
+      "mot": "חישב",
+      "note": "calculer ; même racine",
+      "ref": null
+    },
+    {
+      "mot": "חשבון",
+      "note": "compte, addition ; même racine",
+      "ref": null
+    },
+    {
+      "mot": "הבין",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אני חושב ש…",
+      "fr": "je pense que…"
+    },
+    {
+      "he": "מה אתה חושב?",
+      "fr": "qu'en penses-tu ?"
+    },
+    {
+      "he": "לחשוב בגדול",
+      "fr": "voir grand",
+      "litteral": "penser en grand"
+    },
+    {
+      "he": "בלי לחשוב פעמיים",
+      "fr": "sans y réfléchir à deux fois"
+    },
+    {
+      "he": "לחשוב מחוץ לקופסה",
+      "fr": "sortir des sentiers battus",
+      "litteral": "penser hors de la boîte"
+    },
+    {
+      "he": "מי היה חושב?",
+      "fr": "qui l'eût cru ?"
+    }
+  ],
+  "humour": {
+    "he": "אני חושב, משמע אני עייף.",
+    "fr": "Je pense, donc je suis fatigué."
+  },
+  "note": "Penser à quelqu'un ou à quelque chose se dit לחשוב על (« sur »), jamais avec ל : אני חושב עליך = je pense à toi. « Calculer » se dit חישב, de la même racine.",
+  "image": {
+    "sujet": "a person resting chin on hand with an empty thought bubble above the head",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ח/חש/חשב.json",
+    "page": "mots/ח/חש/index.json",
+    "precedent": {
+      "mot": "חיים",
+      "id": "חיים",
+      "ref": "mots/ח/חי/חיים.json"
+    },
+    "suivant": {
+      "mot": "טוב",
+      "id": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    "racine": "racines/ח-ש-ב.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "olimtalk/dictionnaire/regle.schema.json",
+  "title": "Règle de grammaire",
+  "description": "Une règle, expliquée en français avec des exemples hébreux. Le bloc « navigation » et les « ref » sont écrits par construire.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "titre",
+    "categorie",
+    "niveau",
+    "resume",
+    "explication",
+    "points"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "titre": {
+      "type": "string",
+      "minLength": 3
+    },
+    "titre_he": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categorie": {
+      "enum": [
+        "ecriture",
+        "mot",
+        "nom",
+        "adjectif",
+        "pronom",
+        "preposition",
+        "verbe",
+        "binyan",
+        "phrase",
+        "nombre"
+      ]
+    },
+    "niveau": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "resume": {
+      "type": "string",
+      "minLength": 10,
+      "description": "La règle en une ou deux phrases."
+    },
+    "explication": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "titre",
+          "texte"
+        ],
+        "properties": {
+          "titre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "texte": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exemples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "he",
+                "fr"
+              ],
+              "properties": {
+                "he": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "nikud": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "fr": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "modele": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mot",
+        "nikud",
+        "fr"
+      ],
+      "description": "Le verbe modèle du tableau de conjugaison.",
+      "properties": {
+        "mot": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "nikud": {
+          "type": "string"
+        },
+        "fr": {
+          "type": "string"
+        },
+        "ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "conjugaison": {
+      "$ref": "mot.schema.json#/$defs/conjugaison"
+    },
+    "pieges": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "voir_aussi": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "mots": {
+      "type": "array",
+      "description": "Mots du dictionnaire qui illustrent la règle.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mot"
+        ],
+        "properties": {
+          "mot": {
+            "type": "string",
+            "minLength": 1
+          },
+          "id": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "צעיר",
+  "lemme": "צעיר",
+  "nikud": "צָעִיר",
+  "prononciation": "tsa-IR",
+  "nature": "adjectif",
+  "racine": "צ-ע-ר",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "צעירה",
+      "nikud": "צְעִירָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "צעירים",
+      "nikud": "צְעִירִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "צעירות",
+      "nikud": "צְעִירוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 367
+  },
+  "themes": [
+    "qualites",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שגילו קטן; שעדיין לא מבוגר.",
+        "fr": "Qui est peu avancé en âge ; le plus jeune de deux."
+      },
+      "traductions": {
+        "fr": [
+          "jeune",
+          "cadet"
+        ],
+        "en": [
+          "young",
+          "younger"
+        ],
+        "es": [
+          "joven",
+          "menor"
+        ],
+        "ru": [
+          "молодой",
+          "младший"
+        ],
+        "ar": [
+          "شاب",
+          "صغير السن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היא נראית צעירה יותר מהגיל שלה.",
+          "fr": "Elle fait plus jeune que son âge."
+        },
+        {
+          "he": "אחי הצעיר משרת בצבא.",
+          "fr": "Mon frère cadet fait son service militaire."
+        }
+      ]
+    },
+    {
+      "nature": "nom",
+      "definition": {
+        "he": "אדם בגיל הנעורים או בתחילת חייו הבוגרים.",
+        "fr": "Personne jeune, adolescent ou jeune adulte."
+      },
+      "traductions": {
+        "fr": [
+          "jeune (personne)",
+          "jeune homme"
+        ],
+        "en": [
+          "young person",
+          "youth"
+        ],
+        "es": [
+          "joven"
+        ],
+        "ru": [
+          "молодой человек",
+          "юноша"
+        ],
+        "ar": [
+          "شاب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הרבה צעירים מטיילים בעולם אחרי הצבא.",
+          "fr": "Beaucoup de jeunes voyagent à travers le monde après l'armée."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "קטן",
+      "note": "petit, cadet",
+      "ref": "mots/ק/קט/קטן.json"
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "זקן",
+      "note": "vieux",
+      "ref": null
+    },
+    {
+      "mot": "מבוגר",
+      "note": "âgé, adulte",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "נוער",
+      "note": "la jeunesse, les adolescents",
+      "ref": null
+    },
+    {
+      "mot": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "זוג צעיר",
+      "fr": "jeune couple"
+    },
+    {
+      "he": "הדור הצעיר",
+      "fr": "la jeune génération"
+    },
+    {
+      "he": "צעיר ברוחו",
+      "fr": "jeune d'esprit"
+    },
+    {
+      "he": "צעיר לנצח",
+      "fr": "éternellement jeune"
+    }
+  ],
+  "humour": {
+    "he": "כולם רוצים לחיות הרבה שנים, אבל להישאר צעירים.",
+    "fr": "Tout le monde veut vivre longtemps, mais rester jeune."
+  },
+  "image": {
+    "sujet": "a young person with a backpack walking next to an old person with a cane, the young person in bright color and the old person faded",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/צ/צע/צעיר.json",
+    "page": "mots/צ/צע/index.json",
+    "precedent": {
+      "mot": "פשוט",
+      "id": "פשוט",
+      "ref": "mots/פ/פש/פשוט.json"
+    },
+    "suivant": {
+      "mot": "צריך",
+      "id": "צריך",
+      "ref": "mots/צ/צר/צריך.json"
+    },
+    "racine": "racines/צ-ע-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "lettre": "ג",
   "nom": "guimel",
-  "fiches": 1,
+  "fiches": 2,
   "pages": [
     {
       "page": "גד",
@@ -9,6 +9,13 @@
       "premier": "גדול",
       "dernier": "גדול",
       "ref": "mots/ג/גד/index.json"
+    },
+    {
+      "page": "גמ",
+      "fiches": 1,
+      "premier": "גם",
+      "dernier": "גם",
+      "ref": "mots/ג/גמ/index.json"
     }
   ]
 }

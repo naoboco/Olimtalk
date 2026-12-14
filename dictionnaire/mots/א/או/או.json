@@ -1,0 +1,128 @@
+{
+  "id": "או",
+  "lemme": "או",
+  "nikud": "אוֹ",
+  "prononciation": "o",
+  "nature": "conjonction",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 47
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת חיבור המציינת בחירה בין אפשרויות.",
+        "fr": "Mot de liaison qui marque un choix entre plusieurs possibilités."
+      },
+      "traductions": {
+        "fr": [
+          "ou",
+          "ou bien"
+        ],
+        "en": [
+          "or"
+        ],
+        "es": [
+          "o"
+        ],
+        "ru": [
+          "или"
+        ],
+        "ar": [
+          "أو",
+          "أم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קפה או תה?",
+          "fr": "Café ou thé ?"
+        },
+        {
+          "he": "אפשר לשלם במזומן או בכרטיס.",
+          "fr": "On peut payer en espèces ou par carte."
+        },
+        {
+          "he": "נבוא היום או מחר.",
+          "fr": "Nous viendrons aujourd'hui ou demain."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ו",
+      "ref": "mots/ו/ו/ו.json"
+    },
+    {
+      "mot": "אם",
+      "ref": "mots/א/אמ/אם.json"
+    },
+    {
+      "mot": "גם",
+      "ref": "mots/ג/גמ/גם.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "או… או…",
+      "fr": "soit… soit…"
+    },
+    {
+      "he": "פחות או יותר",
+      "fr": "plus ou moins",
+      "litteral": "moins ou plus"
+    },
+    {
+      "he": "במוקדם או במאוחר",
+      "fr": "tôt ou tard"
+    },
+    {
+      "he": "עכשיו או לעולם לא",
+      "fr": "maintenant ou jamais"
+    }
+  ],
+  "humour": {
+    "he": "קפה או תה? בישראל התשובה היא: כן.",
+    "fr": "Café ou thé ? En Israël, la réponse est : oui."
+  },
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/או/או.json",
+    "page": "mots/א/או/index.json",
+    "precedent": {
+      "mot": "אהבה",
+      "id": "אהבה",
+      "ref": "mots/א/אה/אהבה.json"
+    },
+    "suivant": {
+      "mot": "אוכל",
+      "id": "אוכל",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

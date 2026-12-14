@@ -1,0 +1,15 @@
+{
+  "page": "קר",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קר/page.md",
+  "fiches": [
+    {
+      "id": "קרה",
+      "lemme": "קרה",
+      "nikud": "קָרָה",
+      "nature": "verbe",
+      "glose": "arriver, se passer, se produire",
+      "ref": "mots/ק/קר/קרה.json"
+    }
+  ]
+}

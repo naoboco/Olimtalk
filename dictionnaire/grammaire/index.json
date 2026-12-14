@@ -1,0 +1,14 @@
+{
+  "regles": [
+    {
+      "id": "binyan-paal",
+      "titre": "Le binyan pa'al",
+      "categorie": "binyan",
+      "niveau": 1,
+      "resume": "Le pa'al est le binyan de base, le plus fréquent : il porte le sens simple de la racine, sans préfixe ni lettre redoublée.",
+      "fiches": 23,
+      "ref": "grammaire/regles/binyan-paal.json",
+      "lisible": "grammaire/binyan-paal.md"
+    }
+  ]
+}

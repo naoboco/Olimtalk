@@ -1,0 +1,20 @@
+{
+  "recordar": [
+    {
+      "id": "זכר",
+      "sens": 1
+    }
+  ],
+  "reputación": [
+    {
+      "id": "שם-2",
+      "sens": 2
+    }
+  ],
+  "respuesta": [
+    {
+      "id": "תשובה",
+      "sens": 1
+    }
+  ]
+}

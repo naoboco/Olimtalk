@@ -1,0 +1,15 @@
+{
+  "page": "תי",
+  "lettre": "mots/ת/index.json",
+  "lisible": "mots/ת/תי/page.md",
+  "fiches": [
+    {
+      "id": "תינוק",
+      "lemme": "תינוק",
+      "nikud": "תִּינוֹק",
+      "nature": "nom",
+      "glose": "bébé, nourrisson",
+      "ref": "mots/ת/תי/תינוק.json"
+    }
+  ]
+}

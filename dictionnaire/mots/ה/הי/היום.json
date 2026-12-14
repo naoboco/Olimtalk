@@ -1,0 +1,182 @@
+{
+  "id": "היום",
+  "lemme": "היום",
+  "nikud": "הַיּוֹם",
+  "prononciation": "ha-YOM",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de temps",
+  "racine": "י-ו-מ",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 126
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "ביום הזה, היום שבו אנחנו נמצאים.",
+        "fr": "Le jour où l'on est."
+      },
+      "traductions": {
+        "fr": [
+          "aujourd'hui"
+        ],
+        "en": [
+          "today"
+        ],
+        "es": [
+          "hoy"
+        ],
+        "ru": [
+          "сегодня"
+        ],
+        "ar": [
+          "اليوم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אתה עושה היום?",
+          "fr": "Qu'est-ce que tu fais aujourd'hui ?"
+        },
+        {
+          "he": "היום יום שלישי.",
+          "fr": "Aujourd'hui, c'est mardi."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בזמן הזה, בתקופה שלנו.",
+        "fr": "À notre époque, de nos jours."
+      },
+      "traductions": {
+        "fr": [
+          "de nos jours",
+          "aujourd'hui"
+        ],
+        "en": [
+          "nowadays"
+        ],
+        "es": [
+          "hoy en día"
+        ],
+        "ru": [
+          "в наши дни",
+          "сейчас"
+        ],
+        "ar": [
+          "في أيامنا",
+          "اليوم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היום כולם מזמינים הכול באינטרנט.",
+          "fr": "De nos jours, tout le monde commande tout sur Internet."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כיום",
+      "note": "de nos jours, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "אתמול",
+      "note": "hier",
+      "ref": null
+    },
+    {
+      "mot": "מחר",
+      "note": "demain",
+      "ref": null
+    },
+    {
+      "mot": "עכשיו",
+      "ref": "mots/ע/עכ/עכשיו.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "היום בערב",
+      "fr": "ce soir"
+    },
+    {
+      "he": "היום בבוקר",
+      "fr": "ce matin"
+    },
+    {
+      "he": "עד היום",
+      "fr": "jusqu'à aujourd'hui, à ce jour"
+    },
+    {
+      "he": "מהיום",
+      "fr": "à partir d'aujourd'hui"
+    },
+    {
+      "he": "של היום",
+      "fr": "d'aujourd'hui, de notre époque : הילדים של היום, les enfants d'aujourd'hui"
+    }
+  ],
+  "humour": {
+    "he": "מהיום אני בדיאטה. היום זה מחר, נכון?",
+    "fr": "À partir d'aujourd'hui, je suis au régime. Aujourd'hui, c'est bien demain, non ?"
+  },
+  "note": "C'est le nom יום précédé de l'article : « le jour » veut dire aujourd'hui. De même הערב (ce soir), הלילה (cette nuit), השבוע (cette semaine), השנה (cette année).",
+  "image": {
+    "sujet": "a desk calendar page highlighted by a bright sun, no numbers or letters",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ה/הי/היום.json",
+    "page": "mots/ה/הי/index.json",
+    "precedent": {
+      "mot": "היה",
+      "id": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    "suivant": {
+      "mot": "הלך",
+      "id": "הלך",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    "racine": "racines/י-ו-מ.json",
+    "famille": [
+      {
+        "mot": "יום",
+        "nikud": "יוֹם",
+        "nature": "nom",
+        "fr": "jour, journée",
+        "ref": "mots/י/יו/יום.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

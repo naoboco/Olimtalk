@@ -1,0 +1,238 @@
+{
+  "id": "קל",
+  "lemme": "קל",
+  "nikud": "קַל",
+  "prononciation": "kal",
+  "nature": "adjectif",
+  "racine": "ק-ל-ל",
+  "grammaire": {
+    "regit": [
+      "ל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "קלה",
+      "nikud": "קַלָּה"
+    },
+    {
+      "type": "pluriel",
+      "he": "קלים",
+      "nikud": "קַלִּים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "קלות",
+      "nikud": "קַלּוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 375
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "לא קשה; שאינו דורש מאמץ.",
+        "fr": "Qui n'est pas difficile ; qui ne demande pas d'effort."
+      },
+      "traductions": {
+        "fr": [
+          "facile",
+          "simple"
+        ],
+        "en": [
+          "easy"
+        ],
+        "es": [
+          "fácil"
+        ],
+        "ru": [
+          "лёгкий",
+          "простой"
+        ],
+        "ar": [
+          "سهل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המבחן היה קל.",
+          "fr": "L'examen était facile."
+        },
+        {
+          "he": "קל לי יותר לקרוא מאשר לדבר.",
+          "fr": "Il m'est plus facile de lire que de parler."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שמשקלו קטן; לא כבד.",
+        "fr": "Qui pèse peu ; pas lourd."
+      },
+      "traductions": {
+        "fr": [
+          "léger"
+        ],
+        "en": [
+          "light"
+        ],
+        "es": [
+          "ligero",
+          "liviano"
+        ],
+        "ru": [
+          "лёгкий"
+        ],
+        "ar": [
+          "خفيف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המזוודה שלי קלה מאוד.",
+          "fr": "Ma valise est très légère."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לא חזק, לא חמור.",
+        "fr": "Peu intense, sans gravité."
+      },
+      "traductions": {
+        "fr": [
+          "léger",
+          "bénin"
+        ],
+        "en": [
+          "light",
+          "mild",
+          "slight"
+        ],
+        "es": [
+          "leve",
+          "ligero"
+        ],
+        "ru": [
+          "лёгкий",
+          "слабый"
+        ],
+        "ar": [
+          "خفيف",
+          "بسيط"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יורד גשם קל.",
+          "fr": "Il tombe une pluie légère."
+        },
+        {
+          "he": "אכלנו ארוחה קלה.",
+          "fr": "Nous avons pris un repas léger."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "פשוט",
+      "note": "simple",
+      "ref": "mots/פ/פש/פשוט.json"
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "קשה",
+      "note": "difficile",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    {
+      "mot": "כבד",
+      "note": "lourd",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "בקלות",
+      "note": "facilement",
+      "ref": null
+    },
+    {
+      "mot": "קלות",
+      "note": "légèreté, facilité",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "רכבת קלה",
+      "fr": "tramway",
+      "litteral": "train léger"
+    },
+    {
+      "he": "משקה קל",
+      "fr": "boisson sans alcool",
+      "litteral": "boisson légère"
+    },
+    {
+      "he": "קלי קלות",
+      "fr": "un jeu d'enfant, archi-facile (familier)"
+    },
+    {
+      "he": "קל וחומר",
+      "fr": "à plus forte raison (raisonnement du Talmud)",
+      "litteral": "léger et grave"
+    },
+    {
+      "he": "קל דעת",
+      "fr": "frivole, étourdi",
+      "litteral": "léger d'esprit"
+    }
+  ],
+  "humour": {
+    "he": "הכול קל כשמישהו אחר עושה את זה.",
+    "fr": "Tout est facile quand c'est quelqu'un d'autre qui le fait."
+  },
+  "note": "Un seul mot pour « facile » et « léger ». Le dagesh du ל reparaît dès qu'on ajoute une terminaison : קַל, mais קַלָּה, קַלִּים.",
+  "image": {
+    "sujet": "a feather floating in the air next to a heavy iron weight on the ground, the feather in bright color and the weight faded",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ק/קל/קל.json",
+    "page": "mots/ק/קל/index.json",
+    "precedent": {
+      "mot": "קטן",
+      "id": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    "suivant": {
+      "mot": "קנה",
+      "id": "קנה",
+      "ref": "mots/ק/קנ/קנה.json"
+    },
+    "racine": "racines/ק-ל-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

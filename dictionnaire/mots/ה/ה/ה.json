@@ -1,0 +1,185 @@
+{
+  "id": "ה",
+  "lemme": "ה",
+  "nikud": "הַ",
+  "prononciation": "ha",
+  "nature": "article",
+  "nature_detail": "article défini, préfixe",
+  "racine": null,
+  "grammaire": {
+    "prefixe": true,
+    "invariable": true
+  },
+  "formes": [
+    {
+      "type": "variante",
+      "he": "ה",
+      "nikud": "הָ",
+      "note": "devant א, ע, ר : הָאִישׁ, הָעִיר, הָרֹאשׁ"
+    },
+    {
+      "type": "variante",
+      "he": "ה",
+      "nikud": "הֶ",
+      "note": "devant חָ et quelques autres cas : הֶחָבֵר, הֶהָרִים"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 2
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "תחילית הנכתבת בראש המילה ומיידעת אותה: הופכת שם לא מסוים לשם מסוים.",
+        "fr": "Article défini, collé au début du mot : le même pour le masculin, le féminin, le singulier et le pluriel."
+      },
+      "traductions": {
+        "fr": [
+          "le",
+          "la",
+          "les"
+        ],
+        "en": [
+          "the"
+        ],
+        "es": [
+          "el",
+          "la",
+          "los"
+        ],
+        "ru": [
+          "(артикля нет)"
+        ],
+        "ar": [
+          "الـ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הילד אוכל את התפוח.",
+          "fr": "L'enfant mange la pomme."
+        },
+        {
+          "he": "הבית הגדול שייך לשכנים.",
+          "fr": "La grande maison appartient aux voisins."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "לפני מילות זמן: הזה, הנוכחי.",
+        "fr": "Devant un mot de temps : ce, cette (le jour, le soir, l'année où l'on est)."
+      },
+      "traductions": {
+        "fr": [
+          "ce",
+          "cette"
+        ],
+        "en": [
+          "this"
+        ],
+        "es": [
+          "este",
+          "esta"
+        ],
+        "ru": [
+          "этот",
+          "эта"
+        ],
+        "ar": [
+          "هذا",
+          "هذه"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הערב אנחנו אוכלים בחוץ.",
+          "fr": "Ce soir, nous mangeons dehors."
+        },
+        {
+          "he": "השנה אני לומד עברית.",
+          "fr": "Cette année, j'apprends l'hébreu."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "את",
+      "note": "se place devant un complément d'objet défini",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "mot": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    {
+      "mot": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "היום",
+      "fr": "aujourd'hui",
+      "litteral": "le jour",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "he": "הערב",
+      "fr": "ce soir",
+      "litteral": "le soir"
+    },
+    {
+      "he": "הפעם",
+      "fr": "cette fois",
+      "litteral": "la fois"
+    },
+    {
+      "he": "הכול",
+      "fr": "tout",
+      "litteral": "le tout"
+    }
+  ],
+  "humour": {
+    "he": "ה״א הידיעה אחת לכולם: לזכר, לנקבה, ליחיד ולרבים. חיסכון ישראלי.",
+    "fr": "Un seul article défini pour tout le monde : masculin, féminin, singulier, pluriel. L'économie à l'israélienne."
+  },
+  "note": "S'écrit collé au mot. L'adjectif qui suit un nom défini prend lui aussi l'article : הבית הגדול (la grande maison). Après ב, ל, כ, l'article ne s'écrit plus et ne laisse que sa voyelle : בַּבַּיִת (à la maison), לַיֶּלֶד (à l'enfant).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ה/ה/ה.json",
+    "page": "mots/ה/ה/index.json",
+    "precedent": {
+      "mot": "דרך",
+      "id": "דרך",
+      "ref": "mots/ד/דר/דרך.json"
+    },
+    "suivant": {
+      "mot": "הבין",
+      "id": "הבין",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

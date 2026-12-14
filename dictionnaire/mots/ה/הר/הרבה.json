@@ -1,0 +1,164 @@
+{
+  "id": "הרבה",
+  "lemme": "הרבה",
+  "nikud": "הַרְבֵּה",
+  "prononciation": "har-BE",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de quantité",
+  "racine": "ר-ב-ה",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 89
+  },
+  "themes": [
+    "nombres",
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "במידה רבה; כמות גדולה של דברים.",
+        "fr": "En grande quantité ; un grand nombre de."
+      },
+      "traductions": {
+        "fr": [
+          "beaucoup",
+          "beaucoup de"
+        ],
+        "en": [
+          "a lot",
+          "many",
+          "much"
+        ],
+        "es": [
+          "mucho",
+          "muchos"
+        ],
+        "ru": [
+          "много"
+        ],
+        "ar": [
+          "كثير",
+          "كثيرا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש לי הרבה עבודה היום.",
+          "fr": "J'ai beaucoup de travail aujourd'hui."
+        },
+        {
+          "he": "הרבה אנשים לומדים עברית באולפן.",
+          "fr": "Beaucoup de gens apprennent l'hébreu à l'oulpan."
+        },
+        {
+          "he": "תודה, עזרת לי הרבה.",
+          "fr": "Merci, tu m'as beaucoup aidé."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "המון",
+      "note": "énormément, des tas de ; familier",
+      "ref": null
+    },
+    {
+      "mot": "רב",
+      "note": "nombreux, abondant ; adjectif, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "קצת",
+      "note": "un peu",
+      "ref": "mots/ק/קצ/קצת.json"
+    },
+    {
+      "mot": "מעט",
+      "note": "peu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "מאוד",
+      "note": "très",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    {
+      "mot": "יותר",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "הרבה יותר",
+      "fr": "beaucoup plus"
+    },
+    {
+      "he": "הרבה זמן",
+      "fr": "longtemps",
+      "litteral": "beaucoup de temps"
+    },
+    {
+      "he": "הכי הרבה",
+      "fr": "le plus"
+    },
+    {
+      "he": "כל כך הרבה",
+      "fr": "tellement, tant de"
+    },
+    {
+      "he": "לא הרבה",
+      "fr": "pas beaucoup"
+    }
+  ],
+  "humour": {
+    "he": "יש לי הרבה סבלנות. פשוט אין לי הרבה זמן להשתמש בה.",
+    "fr": "J'ai beaucoup de patience. Je n'ai simplement pas beaucoup de temps pour m'en servir."
+  },
+  "note": "Invariable, et placé devant le nom sans préposition : הרבה ספרים (beaucoup de livres). Ne pas le confondre avec מאוד (« très »), qui suit un adjectif : טוב מאוד, mais הרבה כסף.",
+  "image": {
+    "sujet": "a big pile of many colorful balls next to one single ball",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ה/הר/הרבה.json",
+    "page": "mots/ה/הר/index.json",
+    "precedent": {
+      "mot": "הם",
+      "id": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    "suivant": {
+      "mot": "ו",
+      "id": "ו",
+      "ref": "mots/ו/ו/ו.json"
+    },
+    "racine": "racines/ר-ב-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

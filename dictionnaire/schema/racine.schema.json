@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "olimtalk/dictionnaire/racine.schema.json",
+  "title": "Famille d'une racine hébraïque",
+  "description": "Tous les mots courants d'une racine, binyan par binyan pour les verbes, qu'ils aient déjà leur fiche ou non. Les « ref » sont écrits par construire.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "racine",
+    "sens",
+    "mots"
+  ],
+  "properties": {
+    "racine": {
+      "type": "string",
+      "pattern": "^[אבגדהוזחטיכלמנסעפצקרשת](-[אבגדהוזחטיכלמנסעפצקרשת]){1,4}$"
+    },
+    "sens": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "L'idée commune aux mots de la racine, en français."
+    },
+    "note": {
+      "type": "string"
+    },
+    "mots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mot",
+          "nature",
+          "fr"
+        ],
+        "properties": {
+          "mot": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Entrée de dictionnaire, sans nikud, orthographe pleine ; verbe à la 3e personne du masculin singulier du passé."
+          },
+          "id": {
+            "type": "string",
+            "description": "Seulement pour viser un homographe."
+          },
+          "nikud": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nature": {
+            "$ref": "mot.schema.json#/$defs/nature"
+          },
+          "binyan": {
+            "enum": [
+              "paal",
+              "nifal",
+              "piel",
+              "pual",
+              "hifil",
+              "hufal",
+              "hitpael"
+            ]
+          },
+          "fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

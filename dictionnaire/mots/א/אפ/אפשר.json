@@ -1,0 +1,199 @@
+{
+  "id": "אפשר",
+  "lemme": "אפשר",
+  "nikud": "אֶפְשָׁר",
+  "prononciation": "ef-SHAR",
+  "nature": "adverbe",
+  "nature_detail": "mot modal invariable, suivi de l'infinitif",
+  "racine": "א-פ-ש-ר",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 174
+  },
+  "themes": [
+    "grammaire",
+    "communication",
+    "politesse"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "ניתן לעשות; יכול להיות; מותר.",
+        "fr": "Il est possible de, on peut ; c'est permis."
+      },
+      "traductions": {
+        "fr": [
+          "il est possible (de)",
+          "on peut"
+        ],
+        "en": [
+          "it is possible",
+          "one can"
+        ],
+        "es": [
+          "se puede",
+          "es posible"
+        ],
+        "ru": [
+          "можно",
+          "возможно"
+        ],
+        "ar": [
+          "يمكن",
+          "من الممكن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אפשר לשלם בכרטיס אשראי?",
+          "fr": "On peut payer par carte de crédit ?"
+        },
+        {
+          "he": "אפשר להגיע לשם ברכבת.",
+          "fr": "On peut y aller en train."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פותחת בקשה מנומסת.",
+        "fr": "Introduit une demande polie."
+      },
+      "traductions": {
+        "fr": [
+          "puis-je (avoir)",
+          "est-ce possible"
+        ],
+        "en": [
+          "may I",
+          "can I have"
+        ],
+        "es": [
+          "puedo",
+          "me da"
+        ],
+        "ru": [
+          "можно (мне)"
+        ],
+        "ar": [
+          "هل يمكن",
+          "ممكن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אפשר כוס מים, בבקשה?",
+          "fr": "Je peux avoir un verre d'eau, s'il vous plaît ?"
+        },
+        {
+          "he": "אפשר לשבת כאן?",
+          "fr": "Je peux m'asseoir ici ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ניתן",
+      "note": "il est possible, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "מותר",
+      "note": "il est permis",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אי אפשר",
+      "note": "impossible",
+      "ref": null
+    },
+    {
+      "mot": "אסור",
+      "note": "interdit",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    {
+      "mot": "אולי",
+      "ref": "mots/א/או/אולי.json"
+    },
+    {
+      "mot": "אפשרות",
+      "note": "possibilité",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אי אפשר",
+      "fr": "impossible, on ne peut pas"
+    },
+    {
+      "he": "אם אפשר",
+      "fr": "si possible"
+    },
+    {
+      "he": "אפשר לעזור?",
+      "fr": "je peux vous aider ?"
+    },
+    {
+      "he": "כמה שאפשר",
+      "fr": "autant que possible"
+    },
+    {
+      "he": "איך אפשר?",
+      "fr": "comment est-ce possible ?"
+    },
+    {
+      "he": "אפשר לחשוב!",
+      "fr": "tu parles ! à t'entendre, on croirait… (ironique)",
+      "litteral": "on peut penser !"
+    }
+  ],
+  "humour": {
+    "he": "הכול אפשר, רק לא מחר לפני עשר.",
+    "fr": "Tout est possible, sauf demain avant dix heures."
+  },
+  "note": "אפשר ne se conjugue pas et se construit sans sujet : אפשר לבוא? « on peut venir ? ». Avec une personne, on emploie יכול : אני יכול לבוא.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אפ/אפשר.json",
+    "page": "mots/א/אפ/index.json",
+    "precedent": {
+      "mot": "אני",
+      "id": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    },
+    "suivant": {
+      "mot": "את",
+      "id": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    "racine": "racines/א-פ-ש-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "בו",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בו/page.md",
+  "fiches": [
+    {
+      "id": "בוקר",
+      "lemme": "בוקר",
+      "nikud": "בֹּקֶר",
+      "nature": "nom",
+      "glose": "matin, matinée",
+      "ref": "mots/ב/בו/בוקר.json"
+    }
+  ]
+}

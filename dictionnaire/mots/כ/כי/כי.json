@@ -1,0 +1,175 @@
+{
+  "id": "כי",
+  "lemme": "כי",
+  "nikud": "כִּי",
+  "prononciation": "ki",
+  "nature": "conjonction",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 76
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת חיבור המציינת סיבה: מפני ש.",
+        "fr": "Mot de liaison qui introduit la cause."
+      },
+      "traductions": {
+        "fr": [
+          "parce que",
+          "car"
+        ],
+        "en": [
+          "because"
+        ],
+        "es": [
+          "porque"
+        ],
+        "ru": [
+          "потому что",
+          "так как"
+        ],
+        "ar": [
+          "لأن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "לא באתי כי הייתי חולה.",
+          "fr": "Je ne suis pas venu parce que j'étais malade."
+        },
+        {
+          "he": "למה? כי ככה.",
+          "fr": "Pourquoi ? Parce que c'est comme ça."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "בלשון גבוהה או רשמית: ש, אחרי פועלי אמירה וידיעה.",
+        "fr": "Dans la langue soutenue ou officielle : que, après les verbes dire, annoncer, savoir."
+      },
+      "traductions": {
+        "fr": [
+          "que"
+        ],
+        "en": [
+          "that"
+        ],
+        "es": [
+          "que"
+        ],
+        "ru": [
+          "что"
+        ],
+        "ar": [
+          "أن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המשרד הודיע כי הבקשה אושרה.",
+          "fr": "Le ministère a annoncé que la demande avait été approuvée."
+        },
+        {
+          "he": "ידוע כי המחירים עלו.",
+          "fr": "On sait que les prix ont augmenté."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מפני",
+      "note": "מפני ש… : parce que, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "בגלל",
+      "note": "בגלל ש… : parce que, familier ; בגלל + nom : à cause de",
+      "ref": null
+    },
+    {
+      "mot": "ש",
+      "note": "que, dans la langue courante",
+      "ref": "mots/ש/ש/ש.json"
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    {
+      "mot": "לכן",
+      "note": "c'est pourquoi",
+      "ref": null
+    },
+    {
+      "mot": "אז",
+      "ref": "mots/א/אז/אז.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כי ככה",
+      "fr": "parce que c'est comme ça"
+    },
+    {
+      "he": "כי אם",
+      "fr": "mais, sinon (soutenu) : לא… כי אם…, non pas… mais…"
+    },
+    {
+      "he": "אף כי",
+      "fr": "bien que (soutenu)"
+    },
+    {
+      "he": "כי טוב",
+      "fr": "« que c'était bon » (Genèse 1) ; פעמיים כי טוב, « deux fois bon », désigne le mardi, jour faste"
+    }
+  ],
+  "humour": {
+    "he": "\"כי ככה\" היא תשובה מלאה בעברית. אין ערעור.",
+    "fr": "« Ki kakha » (parce que c'est comme ça) est une réponse complète en hébreu. Sans appel."
+  },
+  "note": "Dans la langue de tous les jours, « que » se dit ש et « parce que » se dit כי. Mais dans les journaux et les courriers officiels, כי remplace souvent ש : הוא אמר כי… = il a dit que…",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/כ/כי/כי.json",
+    "page": "mots/כ/כי/index.json",
+    "precedent": {
+      "mot": "יש",
+      "id": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    "suivant": {
+      "mot": "כל",
+      "id": "כל",
+      "ref": "mots/כ/כל/כל.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

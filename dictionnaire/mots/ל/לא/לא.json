@@ -1,0 +1,171 @@
+{
+  "id": "לא",
+  "lemme": "לא",
+  "nikud": "לֹא",
+  "prononciation": "lo",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de négation",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 5
+  },
+  "themes": [
+    "grammaire",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שלילה; ההפך מכן.",
+        "fr": "Mot de refus ; le contraire de oui."
+      },
+      "traductions": {
+        "fr": [
+          "non"
+        ],
+        "en": [
+          "no"
+        ],
+        "es": [
+          "no"
+        ],
+        "ru": [
+          "нет"
+        ],
+        "ar": [
+          "لا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "רוצה קפה? לא, תודה.",
+          "fr": "Tu veux un café ? Non, merci."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שוללת פועל, תואר או משפט.",
+        "fr": "Rend négatif un verbe, un adjectif ou une phrase."
+      },
+      "traductions": {
+        "fr": [
+          "ne… pas"
+        ],
+        "en": [
+          "not"
+        ],
+        "es": [
+          "no"
+        ],
+        "ru": [
+          "не"
+        ],
+        "ar": [
+          "لا",
+          "لم",
+          "ليس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא מבין.",
+          "fr": "Je ne comprends pas."
+        },
+        {
+          "he": "זה לא רחוק מכאן.",
+          "fr": "Ce n'est pas loin d'ici."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [
+    {
+      "mot": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    {
+      "mot": "בלי",
+      "note": "sans",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לא נורא",
+      "fr": "ce n'est pas grave",
+      "litteral": "pas terrible"
+    },
+    {
+      "he": "לא משנה",
+      "fr": "peu importe"
+    },
+    {
+      "he": "למה לא?",
+      "fr": "pourquoi pas ?"
+    },
+    {
+      "he": "עוד לא",
+      "fr": "pas encore"
+    },
+    {
+      "he": "בכלל לא",
+      "fr": "pas du tout"
+    },
+    {
+      "he": "לא יכול להיות!",
+      "fr": "ce n'est pas possible !"
+    },
+    {
+      "he": "לא בא לי",
+      "fr": "je n'ai pas envie (familier)",
+      "litteral": "ça ne me vient pas"
+    }
+  ],
+  "humour": {
+    "he": "ישראלי אף פעם לא אומר 'אני לא יודע'; הוא אומר 'תמשיך ישר ותשאל שם'.",
+    "fr": "Un Israélien ne dit jamais « je ne sais pas » ; il dit « continue tout droit et demande là-bas »."
+  },
+  "note": "Pour interdire, on n'emploie pas לא mais אַל suivi du futur : אל תדאג (ne t'inquiète pas). Au présent, la langue soutenue et les panneaux préfèrent אין : אין כניסה (entrée interdite).",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ל/לא/לא.json",
+    "page": "mots/ל/לא/index.json",
+    "precedent": {
+      "mot": "ל",
+      "id": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    "suivant": {
+      "mot": "לב",
+      "id": "לב",
+      "ref": "mots/ל/לב/לב.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

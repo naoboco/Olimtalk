@@ -1,0 +1,165 @@
+{
+  "id": "שם",
+  "lemme": "שם",
+  "nikud": "שָׁם",
+  "prononciation": "sham",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de lieu",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 38
+  },
+  "themes": [
+    "lieux",
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "במקום ההוא; לא כאן.",
+        "fr": "À cet endroit-là, pas ici."
+      },
+      "traductions": {
+        "fr": [
+          "là",
+          "là-bas",
+          "y"
+        ],
+        "en": [
+          "there"
+        ],
+        "es": [
+          "allí",
+          "allá",
+          "ahí"
+        ],
+        "ru": [
+          "там"
+        ],
+        "ar": [
+          "هناك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הייתי שם אתמול.",
+          "fr": "J'y étais hier."
+        },
+        {
+          "he": "מה יש שם?",
+          "fr": "Qu'est-ce qu'il y a là-bas ?"
+        },
+        {
+          "he": "שים את זה שם, בבקשה.",
+          "fr": "Mets ça là, s'il te plaît."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [
+    {
+      "mot": "פה",
+      "note": "ici",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    {
+      "mot": "כאן",
+      "note": "ici",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "שם",
+      "id": "שם-2",
+      "note": "שֵׁם, le nom",
+      "ref": "mots/ש/שמ/שם-2.json"
+    },
+    {
+      "mot": "לשם",
+      "note": "vers là-bas",
+      "ref": null
+    },
+    {
+      "mot": "משם",
+      "note": "de là-bas",
+      "ref": null
+    },
+    {
+      "mot": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "פה ושם",
+      "fr": "çà et là, par-ci par-là"
+    },
+    {
+      "he": "אי שם",
+      "fr": "quelque part, là-bas au loin"
+    },
+    {
+      "he": "שם למעלה",
+      "fr": "là-haut"
+    },
+    {
+      "he": "לשם",
+      "fr": "là-bas, avec mouvement : אני הולך לשם, j'y vais"
+    },
+    {
+      "he": "משם",
+      "fr": "de là, de là-bas"
+    }
+  ],
+  "humour": {
+    "he": "הדשא תמיד ירוק יותר שם, עד שמגיעים לשם ורואים את חשבון המים.",
+    "fr": "L'herbe est toujours plus verte là-bas, jusqu'à ce qu'on y arrive et qu'on voie la facture d'eau."
+  },
+  "note": "Trois mots s'écrivent שם : שָׁם (sham, là-bas), שֵׁם (shem, le nom) et שָׂם (sam, il a mis). Avec un mouvement, on dit לשם.",
+  "image": {
+    "sujet": "a person pointing with an outstretched arm toward a distant house on a hill",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ש/שמ/שם.json",
+    "page": "mots/ש/שמ/index.json",
+    "precedent": {
+      "mot": "שלום",
+      "id": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    "suivant": {
+      "mot": "שם",
+      "id": "שם-2",
+      "ref": "mots/ש/שמ/שם-2.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "שם",
+        "id": "שם-2",
+        "nature": "nom",
+        "ref": "mots/ש/שמ/שם-2.json"
+      }
+    ],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

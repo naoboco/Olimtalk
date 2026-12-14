@@ -1,35 +1,544 @@
 {
-  "total": 6,
+  "total": 77,
   "racines": [
     {
       "racine": "א-ה-ב",
-      "mots": 2,
+      "sens": "aimer",
+      "mots": 8,
+      "fiches": 2,
       "ref": "racines/א-ה-ב.json"
     },
     {
-      "racine": "ב-י-ת",
+      "racine": "א-ח-ד",
+      "sens": null,
       "mots": 1,
+      "fiches": 1,
+      "ref": "racines/א-ח-ד.json"
+    },
+    {
+      "racine": "א-ח-ר",
+      "sens": null,
+      "mots": 2,
+      "fiches": 2,
+      "ref": "racines/א-ח-ר.json"
+    },
+    {
+      "racine": "א-כ-ל",
+      "sens": null,
+      "mots": 2,
+      "fiches": 2,
+      "ref": "racines/א-כ-ל.json"
+    },
+    {
+      "racine": "א-מ-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/א-מ-נ.json"
+    },
+    {
+      "racine": "א-מ-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/א-מ-ר.json"
+    },
+    {
+      "racine": "א-פ-ש-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/א-פ-ש-ר.json"
+    },
+    {
+      "racine": "ב-ו-א",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ב-ו-א.json"
+    },
+    {
+      "racine": "ב-י-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ב-י-נ.json"
+    },
+    {
+      "racine": "ב-י-ת",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
       "ref": "racines/ב-י-ת.json"
     },
     {
-      "racine": "ג-ד-ל",
+      "racine": "ב-ע-ה",
+      "sens": null,
       "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ב-ע-ה.json"
+    },
+    {
+      "racine": "ב-ק-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ב-ק-ר.json"
+    },
+    {
+      "racine": "ב-ק-ש",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ב-ק-ש.json"
+    },
+    {
+      "racine": "ג-ד-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
       "ref": "racines/ג-ד-ל.json"
     },
     {
       "racine": "ד-ב-ר",
-      "mots": 1,
+      "sens": null,
+      "mots": 2,
+      "fiches": 2,
       "ref": "racines/ד-ב-ר.json"
     },
     {
-      "racine": "ק-ט-נ",
+      "racine": "ד-ר-כ",
+      "sens": null,
       "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ד-ר-כ.json"
+    },
+    {
+      "racine": "ה-י-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ה-י-ה.json"
+    },
+    {
+      "racine": "ה-ל-כ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ה-ל-כ.json"
+    },
+    {
+      "racine": "ו-ת-ק",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ו-ת-ק.json"
+    },
+    {
+      "racine": "ז-כ-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ז-כ-ר.json"
+    },
+    {
+      "racine": "ז-מ-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ז-מ-נ.json"
+    },
+    {
+      "racine": "ח-ב-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ח-ב-ר.json"
+    },
+    {
+      "racine": "ח-ד-ש",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ח-ד-ש.json"
+    },
+    {
+      "racine": "ח-י-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ח-י-ה.json"
+    },
+    {
+      "racine": "ח-ש-ב",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ח-ש-ב.json"
+    },
+    {
+      "racine": "ט-ו-ב",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ט-ו-ב.json"
+    },
+    {
+      "racine": "ט-ע-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ט-ע-ה.json"
+    },
+    {
+      "racine": "י-ד-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-ד-ה.json"
+    },
+    {
+      "racine": "י-ד-ע",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-ד-ע.json"
+    },
+    {
+      "racine": "י-ו-מ",
+      "sens": null,
+      "mots": 2,
+      "fiches": 2,
+      "ref": "racines/י-ו-מ.json"
+    },
+    {
+      "racine": "י-כ-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-כ-ל.json"
+    },
+    {
+      "racine": "י-ל-ד",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-ל-ד.json"
+    },
+    {
+      "racine": "י-נ-ק",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-נ-ק.json"
+    },
+    {
+      "racine": "י-פ-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/י-פ-ה.json"
+    },
+    {
+      "racine": "כ-ו-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/כ-ו-נ.json"
+    },
+    {
+      "racine": "כ-ל-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/כ-ל-ל.json"
+    },
+    {
+      "racine": "כ-ס-פ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/כ-ס-פ.json"
+    },
+    {
+      "racine": "ל-ב-ב",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ל-ב-ב.json"
+    },
+    {
+      "racine": "ל-י-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ל-י-ל.json"
+    },
+    {
+      "racine": "ל-מ-ד",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ל-מ-ד.json"
+    },
+    {
+      "racine": "ל-ק-ח",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ל-ק-ח.json"
+    },
+    {
+      "racine": "מ-ל-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/מ-ל-ל.json"
+    },
+    {
+      "racine": "מ-צ-א",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/מ-צ-א.json"
+    },
+    {
+      "racine": "נ-ס-ע",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/נ-ס-ע.json"
+    },
+    {
+      "racine": "נ-ת-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/נ-ת-נ.json"
+    },
+    {
+      "racine": "ס-ד-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ס-ד-ר.json"
+    },
+    {
+      "racine": "ס-ו-פ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ס-ו-פ.json"
+    },
+    {
+      "racine": "ס-ל-ח",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ס-ל-ח.json"
+    },
+    {
+      "racine": "ס-פ-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ס-פ-ר.json"
+    },
+    {
+      "racine": "ע-ב-ד",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ע-ב-ד.json"
+    },
+    {
+      "racine": "ע-ו-ד",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ע-ו-ד.json"
+    },
+    {
+      "racine": "ע-ז-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ע-ז-ר.json"
+    },
+    {
+      "racine": "ע-ל-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ע-ל-ה.json"
+    },
+    {
+      "racine": "ע-ש-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ע-ש-ה.json"
+    },
+    {
+      "racine": "פ-ע-מ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/פ-ע-מ.json"
+    },
+    {
+      "racine": "פ-ש-ט",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/פ-ש-ט.json"
+    },
+    {
+      "racine": "צ-ע-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/צ-ע-ר.json"
+    },
+    {
+      "racine": "צ-ר-כ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/צ-ר-כ.json"
+    },
+    {
+      "racine": "ק-ו-מ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ק-ו-מ.json"
+    },
+    {
+      "racine": "ק-ט-נ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
       "ref": "racines/ק-ט-נ.json"
     },
     {
-      "racine": "ש-ל-מ",
+      "racine": "ק-ל-ל",
+      "sens": null,
       "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ק-ל-ל.json"
+    },
+    {
+      "racine": "ק-נ-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ק-נ-ה.json"
+    },
+    {
+      "racine": "ק-ר-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ק-ר-ה.json"
+    },
+    {
+      "racine": "ק-ש-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ק-ש-ה.json"
+    },
+    {
+      "racine": "ר-א-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-א-ה.json"
+    },
+    {
+      "racine": "ר-א-ש",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-א-ש.json"
+    },
+    {
+      "racine": "ר-ב-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-ב-ה.json"
+    },
+    {
+      "racine": "ר-ע-ע",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-ע-ע.json"
+    },
+    {
+      "racine": "ר-פ-א",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-פ-א.json"
+    },
+    {
+      "racine": "ר-צ-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ר-צ-ה.json"
+    },
+    {
+      "racine": "ש-א-ל",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ש-א-ל.json"
+    },
+    {
+      "racine": "ש-ו-ב",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ש-ו-ב.json"
+    },
+    {
+      "racine": "ש-ל-מ",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
       "ref": "racines/ש-ל-מ.json"
+    },
+    {
+      "racine": "ש-מ-ע",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ש-מ-ע.json"
+    },
+    {
+      "racine": "ש-נ-ה",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ש-נ-ה.json"
+    },
+    {
+      "racine": "ש-פ-ח",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ש-פ-ח.json"
+    },
+    {
+      "racine": "ת-ו-ר",
+      "sens": null,
+      "mots": 1,
+      "fiches": 1,
+      "ref": "racines/ת-ו-ר.json"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "racine": "ג-ד-ל",
+  "sens": null,
   "mots": [
     {
-      "id": "גדול",
-      "lemme": "גדול",
+      "mot": "גדול",
       "nikud": "גָּדוֹל",
       "nature": "adjectif",
-      "glose": "grand, gros",
+      "fr": "grand, gros",
       "ref": "mots/ג/גד/גדול.json"
     }
   ]

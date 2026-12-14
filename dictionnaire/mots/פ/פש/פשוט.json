@@ -1,0 +1,223 @@
+{
+  "id": "פשוט",
+  "lemme": "פשוט",
+  "nikud": "פָּשׁוּט",
+  "prononciation": "pa-SHUT",
+  "nature": "adjectif",
+  "racine": "פ-ש-ט",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "פשוטה",
+      "nikud": "פְּשׁוּטָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "פשוטים",
+      "nikud": "פְּשׁוּטִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "פשוטות",
+      "nikud": "פְּשׁוּטוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 74
+  },
+  "themes": [
+    "qualites"
+  ],
+  "sens": [
+    {
+      "definition": {
+        "he": "לא מסובך; קל להבנה או לביצוע.",
+        "fr": "Qui n'est pas compliqué ; facile à comprendre ou à faire."
+      },
+      "traductions": {
+        "fr": [
+          "simple",
+          "facile"
+        ],
+        "en": [
+          "simple",
+          "easy"
+        ],
+        "es": [
+          "sencillo",
+          "simple"
+        ],
+        "ru": [
+          "простой"
+        ],
+        "ar": [
+          "بسيط",
+          "سهل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "התשובה פשוטה מאוד.",
+          "fr": "La réponse est très simple."
+        },
+        {
+          "he": "זה לא פשוט לעבור לארץ חדשה.",
+          "fr": "Ce n'est pas simple de s'installer dans un nouveau pays."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "רגיל, צנוע, בלי קישוטים.",
+        "fr": "Ordinaire, modeste, sans ornement."
+      },
+      "traductions": {
+        "fr": [
+          "simple",
+          "modeste",
+          "ordinaire"
+        ],
+        "en": [
+          "plain",
+          "modest",
+          "ordinary"
+        ],
+        "es": [
+          "sencillo",
+          "modesto"
+        ],
+        "ru": [
+          "простой",
+          "скромный"
+        ],
+        "ar": [
+          "بسيط",
+          "متواضع"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הם אנשים פשוטים וטובים.",
+          "fr": "Ce sont des gens simples et bons."
+        }
+      ]
+    },
+    {
+      "nature": "adverbe",
+      "definition": {
+        "he": "בלי סיבה מיוחדת; ממש (להדגשה).",
+        "fr": "Tout simplement, vraiment (pour insister)."
+      },
+      "traductions": {
+        "fr": [
+          "tout simplement",
+          "simplement"
+        ],
+        "en": [
+          "simply",
+          "just"
+        ],
+        "es": [
+          "simplemente"
+        ],
+        "ru": [
+          "просто"
+        ],
+        "ar": [
+          "ببساطة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "פשוט שכחתי.",
+          "fr": "J'ai tout simplement oublié."
+        },
+        {
+          "he": "האוכל פשוט מעולה!",
+          "fr": "La nourriture est tout simplement excellente !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "קל",
+      "note": "facile",
+      "ref": "mots/ק/קל/קל.json"
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מסובך",
+      "note": "compliqué",
+      "ref": null
+    },
+    {
+      "mot": "מורכב",
+      "note": "complexe",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    {
+      "mot": "פשטות",
+      "note": "simplicité",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "פשוט מאוד",
+      "fr": "c'est très simple ; tout bonnement"
+    },
+    {
+      "he": "לא פשוט",
+      "fr": "pas évident, pas facile"
+    },
+    {
+      "he": "פשוטו כמשמעו",
+      "fr": "au sens propre, littéralement"
+    },
+    {
+      "he": "האדם הפשוט",
+      "fr": "l'homme de la rue",
+      "litteral": "l'homme simple"
+    }
+  ],
+  "humour": {
+    "he": "\"זה פשוט מאוד\", אמר הפקיד, ונתן לי שבעה טפסים.",
+    "fr": "« C'est très simple », dit l'employé, et il me tendit sept formulaires."
+  },
+  "image": null,
+  "navigation": {
+    "chemin": "mots/פ/פש/פשוט.json",
+    "page": "mots/פ/פש/index.json",
+    "precedent": {
+      "mot": "פעם",
+      "id": "פעם",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    "suivant": {
+      "mot": "צעיר",
+      "id": "צעיר",
+      "ref": "mots/צ/צע/צעיר.json"
+    },
+    "racine": "racines/פ-ש-ט.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

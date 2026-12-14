@@ -1,0 +1,15 @@
+{
+  "page": "ו",
+  "lettre": "mots/ו/index.json",
+  "lisible": "mots/ו/ו/page.md",
+  "fiches": [
+    {
+      "id": "ו",
+      "lemme": "ו",
+      "nikud": "וְ",
+      "nature": "conjonction",
+      "glose": "et",
+      "ref": "mots/ו/ו/ו.json"
+    }
+  ]
+}

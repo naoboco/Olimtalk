@@ -1,0 +1,15 @@
+{
+  "page": "עז",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עז/page.md",
+  "fiches": [
+    {
+      "id": "עזר",
+      "lemme": "עזר",
+      "nikud": "עָזַר",
+      "nature": "verbe",
+      "glose": "aider",
+      "ref": "mots/ע/עז/עזר.json"
+    }
+  ]
+}

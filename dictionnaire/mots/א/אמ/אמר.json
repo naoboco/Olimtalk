@@ -1,0 +1,242 @@
+{
+  "id": "אמר",
+  "lemme": "אמר",
+  "nikud": "אָמַר",
+  "prononciation": "a-MAR",
+  "nature": "verbe",
+  "racine": "א-מ-ר",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״א",
+    "regit": [
+      "ל",
+      "את"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לומר",
+      "nikud": "לוֹמַר"
+    },
+    {
+      "type": "present",
+      "he": "אומר",
+      "nikud": "אוֹמֵר"
+    },
+    {
+      "type": "present_feminin",
+      "he": "אומרת",
+      "nikud": "אוֹמֶרֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יאמר",
+      "nikud": "יֹאמַר"
+    },
+    {
+      "type": "imperatif",
+      "he": "אמור",
+      "nikud": "אֱמֹר"
+    },
+    {
+      "type": "nom_action",
+      "he": "אמירה",
+      "nikud": "אֲמִירָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 25
+  },
+  "themes": [
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הביע דבר במילים; מסר דברים למישהו.",
+        "fr": "Exprimer quelque chose par des mots ; le faire savoir à quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "dire"
+        ],
+        "en": [
+          "to say",
+          "to tell"
+        ],
+        "es": [
+          "decir"
+        ],
+        "ru": [
+          "сказать",
+          "говорить"
+        ],
+        "ar": [
+          "قال"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אמרת? לא שמעתי.",
+          "fr": "Qu'est-ce que tu as dit ? Je n'ai pas entendu."
+        },
+        {
+          "he": "הרופא אמר לי לנוח.",
+          "fr": "Le médecin m'a dit de me reposer."
+        },
+        {
+          "he": "איך אומרים תודה בצרפתית?",
+          "fr": "Comment dit-on « merci » en français ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פירושו, משמעותו (בביטוי 'זה אומר').",
+        "fr": "Signifier, vouloir dire (dans זה אומר)."
+      },
+      "traductions": {
+        "fr": [
+          "signifier",
+          "vouloir dire"
+        ],
+        "en": [
+          "to mean"
+        ],
+        "es": [
+          "significar",
+          "querer decir"
+        ],
+        "ru": [
+          "значить",
+          "означать"
+        ],
+        "ar": [
+          "عنى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה זה אומר?",
+          "fr": "Qu'est-ce que ça veut dire ?"
+        },
+        {
+          "he": "זאת אומרת שהמשרד סגור מחר.",
+          "fr": "Cela veut dire que le bureau est fermé demain."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "הגיד",
+      "note": "dire ; le plus courant au futur et à l'infinitif",
+      "ref": null
+    },
+    {
+      "mot": "סיפר",
+      "note": "raconter",
+      "ref": null
+    },
+    {
+      "mot": "ציין",
+      "note": "indiquer, faire remarquer",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שתק",
+      "note": "se taire",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "שאל",
+      "ref": "mots/ש/שא/שאל.json"
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "זאת אומרת",
+      "fr": "c'est-à-dire"
+    },
+    {
+      "he": "מה אתה אומר!",
+      "fr": "sans blague !",
+      "litteral": "qu'est-ce que tu dis !"
+    },
+    {
+      "he": "כמו שאומרים",
+      "fr": "comme on dit"
+    },
+    {
+      "he": "קל לומר",
+      "fr": "facile à dire"
+    },
+    {
+      "he": "אין מה לומר",
+      "fr": "il n'y a rien à redire, chapeau"
+    },
+    {
+      "he": "אמר ועשה",
+      "fr": "aussitôt dit, aussitôt fait",
+      "litteral": "il a dit et il a fait"
+    }
+  ],
+  "humour": {
+    "he": "'אמרתי לך': המשפט האהוב על כל מי שצדק פעם אחת.",
+    "fr": "« Je te l'avais dit » : la phrase préférée de tous ceux qui ont eu raison une fois."
+  },
+  "note": "Dans la langue parlée, אמר s'emploie surtout au passé et au présent ; au futur, à l'impératif et à l'infinitif, on préfère הגיד : אני אגיד לך, תגיד לי, להגיד. L'infinitif soigné est לומר.",
+  "image": {
+    "sujet": "a person speaking, with an empty speech bubble coming from the mouth",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אמ/אמר.json",
+    "page": "mots/א/אמ/index.json",
+    "precedent": {
+      "mot": "אם",
+      "id": "אם",
+      "ref": "mots/א/אמ/אם.json"
+    },
+    "suivant": {
+      "mot": "אמת",
+      "id": "אמת",
+      "ref": "mots/א/אמ/אמת.json"
+    },
+    "racine": "racines/א-מ-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

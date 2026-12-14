@@ -1,0 +1,175 @@
+{
+  "id": "אז",
+  "lemme": "אז",
+  "nikud": "אָז",
+  "prononciation": "AZ",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 26
+  },
+  "themes": [
+    "grammaire",
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "בזמן ההוא, בעבר או בעתיד.",
+        "fr": "À ce moment-là, dans le passé ou dans l'avenir."
+      },
+      "traductions": {
+        "fr": [
+          "alors",
+          "à cette époque"
+        ],
+        "en": [
+          "then",
+          "at that time"
+        ],
+        "es": [
+          "entonces",
+          "en aquel momento"
+        ],
+        "ru": [
+          "тогда"
+        ],
+        "ar": [
+          "حينئذ",
+          "آنذاك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "גרנו אז בפריז.",
+          "fr": "Nous habitions alors à Paris."
+        },
+        {
+          "he": "אז עוד לא היו טלפונים חכמים.",
+          "fr": "À l'époque, il n'y avait pas encore de smartphones."
+        }
+      ]
+    },
+    {
+      "nature": "conjonction",
+      "definition": {
+        "he": "מילת קישור: לכן, אם כך.",
+        "fr": "Mot de liaison : donc, dans ce cas."
+      },
+      "traductions": {
+        "fr": [
+          "alors",
+          "donc"
+        ],
+        "en": [
+          "so",
+          "then"
+        ],
+        "es": [
+          "entonces",
+          "así que"
+        ],
+        "ru": [
+          "так что",
+          "значит",
+          "тогда"
+        ],
+        "ar": [
+          "إذن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין אוטובוס, אז נלך ברגל.",
+          "fr": "Il n'y a pas de bus, alors nous irons à pied."
+        },
+        {
+          "he": "אז מה עושים עכשיו?",
+          "fr": "Alors, qu'est-ce qu'on fait maintenant ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "לכן",
+      "note": "donc, c'est pourquoi",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "עכשיו",
+      "note": "maintenant",
+      "ref": "mots/ע/עכ/עכשיו.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "מאז",
+      "note": "depuis",
+      "ref": null
+    },
+    {
+      "mot": "אחר כך",
+      "note": "ensuite",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אז מה?",
+      "fr": "et alors ?"
+    },
+    {
+      "he": "מאז",
+      "fr": "depuis, depuis lors"
+    },
+    {
+      "he": "אז ככה",
+      "fr": "alors voilà (pour commencer une explication, familier)"
+    },
+    {
+      "he": "אז יאללה",
+      "fr": "bon, allez (familier)"
+    }
+  ],
+  "humour": {
+    "he": "'אז מה?': שתי מילים שמסיימות כל ויכוח בלי לנצח בו.",
+    "fr": "« Et alors ? » : deux mots qui terminent toute dispute sans la gagner."
+  },
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אז/אז.json",
+    "page": "mots/א/אז/index.json",
+    "precedent": {
+      "mot": "אולי",
+      "id": "אולי",
+      "ref": "mots/א/או/אולי.json"
+    },
+    "suivant": {
+      "mot": "אחד",
+      "id": "אחד",
+      "ref": "mots/א/אח/אחד.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "כמ",
+  "lettre": "mots/כ/index.json",
+  "lisible": "mots/כ/כמ/page.md",
+  "fiches": [
+    {
+      "id": "כמה",
+      "lemme": "כמה",
+      "nikud": "כַּמָּה",
+      "nature": "adverbe",
+      "glose": "combien",
+      "ref": "mots/כ/כמ/כמה.json"
+    }
+  ]
+}

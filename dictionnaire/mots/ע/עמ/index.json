@@ -1,0 +1,15 @@
+{
+  "page": "עמ",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עמ/page.md",
+  "fiches": [
+    {
+      "id": "עם",
+      "lemme": "עם",
+      "nikud": "עִם",
+      "nature": "preposition",
+      "glose": "avec",
+      "ref": "mots/ע/עמ/עם.json"
+    }
+  ]
+}

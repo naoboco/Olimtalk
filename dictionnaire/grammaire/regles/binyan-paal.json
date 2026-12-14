@@ -1,0 +1,395 @@
+{
+  "id": "binyan-paal",
+  "titre": "Le binyan pa'al",
+  "titre_he": "בִּנְיַן פָּעַל (קַל)",
+  "categorie": "binyan",
+  "niveau": 1,
+  "resume": "Le pa'al est le binyan de base, le plus fréquent : il porte le sens simple de la racine, sans préfixe ni lettre redoublée.",
+  "explication": [
+    "Un verbe hébreu naît d'une racine, en général trois consonnes, coulée dans l'un des sept moules appelés binyanim. Le pa'al, qu'on appelle aussi קל (« léger »), est le plus simple : au passé, les trois lettres de la racine apparaissent seules, vocalisées a-a (כָּתַב, il a écrit).",
+    "On le reconnaît au présent à la voyelle o après la première lettre (כּוֹתֵב), et à l'infinitif à la forme לִכְתֹּב : ל, puis la racine avec un o avant la dernière lettre."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "L'action simple, à la voix active. Une grande partie des verbes du quotidien sont au pa'al.",
+      "exemples": [
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit"
+        },
+        {
+          "he": "למד",
+          "nikud": "לָמַד",
+          "fr": "il a appris, il a étudié"
+        },
+        {
+          "he": "אכל",
+          "nikud": "אָכַל",
+          "fr": "il a mangé"
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre formes à retenir",
+      "texte": "Infinitif, présent, passé, futur : avec ces quatre formes, on reconstruit tout le tableau.",
+      "exemples": [
+        {
+          "he": "לכתוב",
+          "nikud": "לִכְתֹּב",
+          "fr": "écrire"
+        },
+        {
+          "he": "כותב",
+          "nikud": "כּוֹתֵב",
+          "fr": "il écrit"
+        },
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit"
+        },
+        {
+          "he": "יכתוב",
+          "nikud": "יִכְתֹּב",
+          "fr": "il écrira"
+        }
+      ]
+    },
+    {
+      "titre": "Futur en o, futur en a",
+      "texte": "La plupart des verbes ont un futur en o (יִכְתֹּב). Ceux dont la deuxième ou la troisième lettre est une gutturale, et quelques autres, ont un futur en a.",
+      "exemples": [
+        {
+          "he": "ישמע",
+          "nikud": "יִשְׁמַע",
+          "fr": "il entendra"
+        },
+        {
+          "he": "ישאל",
+          "nikud": "יִשְׁאַל",
+          "fr": "il demandera"
+        },
+        {
+          "he": "ילמד",
+          "nikud": "יִלְמַד",
+          "fr": "il apprendra"
+        }
+      ]
+    },
+    {
+      "titre": "Son passif",
+      "texte": "Le passif du pa'al se dit au nif'al (נִכְתַּב, il a été écrit). L'état qui en résulte se dit avec le participe passif en a-ou.",
+      "exemples": [
+        {
+          "he": "כתוב",
+          "nikud": "כָּתוּב",
+          "fr": "écrit"
+        },
+        {
+          "he": "סגור",
+          "nikud": "סָגוּר",
+          "fr": "fermé"
+        },
+        {
+          "he": "פתוח",
+          "nikud": "פָּתוּחַ",
+          "fr": "ouvert"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "כתב",
+    "nikud": "כָּתַב",
+    "fr": "écrire",
+    "ref": null
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "לכתוב",
+      "nikud": "לִכְתֹּב"
+    },
+    "present": {
+      "ms": {
+        "he": "כותב",
+        "nikud": "כּוֹתֵב"
+      },
+      "fs": {
+        "he": "כותבת",
+        "nikud": "כּוֹתֶבֶת"
+      },
+      "mp": {
+        "he": "כותבים",
+        "nikud": "כּוֹתְבִים"
+      },
+      "fp": {
+        "he": "כותבות",
+        "nikud": "כּוֹתְבוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "כתבתי",
+        "nikud": "כָּתַבְתִּי"
+      },
+      "2ms": {
+        "he": "כתבת",
+        "nikud": "כָּתַבְתָּ"
+      },
+      "2fs": {
+        "he": "כתבת",
+        "nikud": "כָּתַבְתְּ"
+      },
+      "3ms": {
+        "he": "כתב",
+        "nikud": "כָּתַב"
+      },
+      "3fs": {
+        "he": "כתבה",
+        "nikud": "כָּתְבָה"
+      },
+      "1p": {
+        "he": "כתבנו",
+        "nikud": "כָּתַבְנוּ"
+      },
+      "2mp": {
+        "he": "כתבתם",
+        "nikud": "כְּתַבְתֶּם"
+      },
+      "2fp": {
+        "he": "כתבתן",
+        "nikud": "כְּתַבְתֶּן"
+      },
+      "3p": {
+        "he": "כתבו",
+        "nikud": "כָּתְבוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אכתוב",
+        "nikud": "אֶכְתֹּב"
+      },
+      "2ms": {
+        "he": "תכתוב",
+        "nikud": "תִּכְתֹּב"
+      },
+      "2fs": {
+        "he": "תכתבי",
+        "nikud": "תִּכְתְּבִי"
+      },
+      "3ms": {
+        "he": "יכתוב",
+        "nikud": "יִכְתֹּב"
+      },
+      "3fs": {
+        "he": "תכתוב",
+        "nikud": "תִּכְתֹּב"
+      },
+      "1p": {
+        "he": "נכתוב",
+        "nikud": "נִכְתֹּב"
+      },
+      "2p": {
+        "he": "תכתבו",
+        "nikud": "תִּכְתְּבוּ"
+      },
+      "3p": {
+        "he": "יכתבו",
+        "nikud": "יִכְתְּבוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "כתוב",
+        "nikud": "כְּתֹב"
+      },
+      "fs": {
+        "he": "כתבי",
+        "nikud": "כִּתְבִי"
+      },
+      "p": {
+        "he": "כתבו",
+        "nikud": "כִּתְבוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "כתבתי לך הודעה בבוקר.",
+        "fr": "Je t'ai écrit un message ce matin."
+      },
+      {
+        "temps": "present",
+        "he": "היא כותבת ספר על סבתא שלה.",
+        "fr": "Elle écrit un livre sur sa grand-mère."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר נכתוב את המכתב ביחד.",
+        "fr": "Demain, nous écrirons la lettre ensemble."
+      },
+      {
+        "temps": "imperatif",
+        "he": "כתוב את השם שלך כאן, בבקשה.",
+        "fr": "Écris ton nom ici, s'il te plaît."
+      },
+      {
+        "temps": "infinitif",
+        "he": "קשה לי לכתוב בעברית.",
+        "fr": "J'ai du mal à écrire en hébreu."
+      }
+    ],
+    "note": "Dans la langue parlée, le futur sert souvent d'impératif : תכתוב לי (écris-moi)."
+  },
+  "pieges": [
+    "Au passé, אתם et אתן portent l'accent sur la terminaison et la première voyelle se réduit (כְּתַבְתֶּם). À l'oral, on entend presque toujours כָּתַבְתֶּם.",
+    "Le présent s'accorde en genre et en nombre, pas en personne : אני כותב (un homme), אני כותבת (une femme).",
+    "Sans nikud, l'infinitif, le futur et l'impératif prennent un ו : לכתוב, יכתוב, כתוב."
+  ],
+  "mots": [
+    {
+      "mot": "כתב",
+      "ref": null
+    },
+    {
+      "mot": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    {
+      "mot": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "mot": "למד",
+      "ref": "mots/ל/למ/למד.json"
+    },
+    {
+      "mot": "שמע",
+      "ref": "mots/ש/שמ/שמע.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-paal.json",
+    "lisible": "grammaire/binyan-paal.md",
+    "fiches": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "ref": "mots/א/אה/אהב.json"
+      },
+      {
+        "mot": "אכל",
+        "id": "אכל",
+        "ref": "mots/א/אכ/אכל.json"
+      },
+      {
+        "mot": "אמר",
+        "id": "אמר",
+        "ref": "mots/א/אמ/אמר.json"
+      },
+      {
+        "mot": "בא",
+        "id": "בא",
+        "ref": "mots/ב/בא/בא.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "הלך",
+        "id": "הלך",
+        "ref": "mots/ה/הל/הלך.json"
+      },
+      {
+        "mot": "זכר",
+        "id": "זכר",
+        "ref": "mots/ז/זכ/זכר.json"
+      },
+      {
+        "mot": "חשב",
+        "id": "חשב",
+        "ref": "mots/ח/חש/חשב.json"
+      },
+      {
+        "mot": "ידע",
+        "id": "ידע",
+        "ref": "mots/י/יד/ידע.json"
+      },
+      {
+        "mot": "יכול",
+        "id": "יכול",
+        "ref": "mots/י/יכ/יכול.json"
+      },
+      {
+        "mot": "למד",
+        "id": "למד",
+        "ref": "mots/ל/למ/למד.json"
+      },
+      {
+        "mot": "לקח",
+        "id": "לקח",
+        "ref": "mots/ל/לק/לקח.json"
+      },
+      {
+        "mot": "מצא",
+        "id": "מצא",
+        "ref": "mots/מ/מצ/מצא.json"
+      },
+      {
+        "mot": "נסע",
+        "id": "נסע",
+        "ref": "mots/נ/נס/נסע.json"
+      },
+      {
+        "mot": "נתן",
+        "id": "נתן",
+        "ref": "mots/נ/נת/נתן.json"
+      },
+      {
+        "mot": "עזר",
+        "id": "עזר",
+        "ref": "mots/ע/עז/עזר.json"
+      },
+      {
+        "mot": "עשה",
+        "id": "עשה",
+        "ref": "mots/ע/עש/עשה.json"
+      },
+      {
+        "mot": "קנה",
+        "id": "קנה",
+        "ref": "mots/ק/קנ/קנה.json"
+      },
+      {
+        "mot": "קרה",
+        "id": "קרה",
+        "ref": "mots/ק/קר/קרה.json"
+      },
+      {
+        "mot": "ראה",
+        "id": "ראה",
+        "ref": "mots/ר/רא/ראה.json"
+      },
+      {
+        "mot": "רצה",
+        "id": "רצה",
+        "ref": "mots/ר/רצ/רצה.json"
+      },
+      {
+        "mot": "שאל",
+        "id": "שאל",
+        "ref": "mots/ש/שא/שאל.json"
+      },
+      {
+        "mot": "שמע",
+        "id": "שמע",
+        "ref": "mots/ש/שמ/שמע.json"
+      }
+    ]
+  }
+}

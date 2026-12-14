@@ -1,0 +1,173 @@
+{
+  "id": "איך",
+  "lemme": "איך",
+  "nikud": "אֵיךְ",
+  "prononciation": "EKH",
+  "nature": "adverbe",
+  "nature_detail": "adverbe interrogatif et exclamatif",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 52
+  },
+  "themes": [
+    "grammaire",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה: באיזו דרך? באיזה אופן?",
+        "fr": "Mot interrogatif : de quelle manière ?"
+      },
+      "traductions": {
+        "fr": [
+          "comment"
+        ],
+        "en": [
+          "how"
+        ],
+        "es": [
+          "cómo"
+        ],
+        "ru": [
+          "как"
+        ],
+        "ar": [
+          "كيف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איך מגיעים לתחנה המרכזית?",
+          "fr": "Comment va-t-on à la gare routière ?"
+        },
+        {
+          "he": "איך קוראים לך?",
+          "fr": "Comment t'appelles-tu ?"
+        },
+        {
+          "he": "איך אומרים את זה בעברית?",
+          "fr": "Comment dit-on cela en hébreu ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מילת קריאה להבעת התפעלות או הפתעה.",
+        "fr": "Mot exclamatif qui exprime l'admiration ou la surprise."
+      },
+      "traductions": {
+        "fr": [
+          "comme (exclamatif)",
+          "que"
+        ],
+        "en": [
+          "how (exclamation)"
+        ],
+        "es": [
+          "cómo (exclamativo)",
+          "qué"
+        ],
+        "ru": [
+          "как (восклицание)"
+        ],
+        "ar": [
+          "كم",
+          "ما (للتعجب)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איך גדלת!",
+          "fr": "Comme tu as grandi !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כיצד",
+      "note": "plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "איך קוראים לך?",
+      "fr": "comment t'appelles-tu ?",
+      "litteral": "comment t'appelle-t-on ?"
+    },
+    {
+      "he": "איך הולך?",
+      "fr": "comment ça va ? (familier)",
+      "litteral": "comment ça marche ?"
+    },
+    {
+      "he": "איך אומרים…?",
+      "fr": "comment dit-on… ?"
+    },
+    {
+      "he": "איכשהו",
+      "fr": "d'une façon ou d'une autre, tant bien que mal"
+    },
+    {
+      "he": "איך לא",
+      "fr": "bien sûr, évidemment (souvent ironique)",
+      "litteral": "comment non"
+    }
+  ],
+  "humour": {
+    "he": "'איך הולך?' 'אל תשאל.' ובכל זאת כולם שואלים.",
+    "fr": "« Comment ça va ? » « Ne demande pas. » Et pourtant tout le monde demande."
+  },
+  "note": "Le ך final se prononce kh : EKH.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אי/איך.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "אחרי",
+      "id": "אחרי",
+      "ref": "mots/א/אח/אחרי.json"
+    },
+    "suivant": {
+      "mot": "אימא",
+      "id": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "id": "על",
+  "lemme": "על",
+  "nikud": "עַל",
+  "prononciation": "al",
+  "nature": "preposition",
+  "racine": null,
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "עליי",
+      "nikud": "עָלַי",
+      "note": "sur moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עליך",
+      "nikud": "עָלֶיךָ",
+      "note": "sur toi (à un homme) ; à une femme : עָלַיִךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עליו",
+      "nikud": "עָלָיו",
+      "note": "sur lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עליה",
+      "nikud": "עָלֶיהָ",
+      "note": "sur elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עלינו",
+      "nikud": "עָלֵינוּ",
+      "note": "sur nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עליהם",
+      "nikud": "עֲלֵיהֶם",
+      "note": "sur eux"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 13
+  },
+  "themes": [
+    "grammaire",
+    "lieux"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת מקום מעל דבר ובמגע איתו.",
+        "fr": "Indique la position au-dessus d'une chose, à son contact."
+      },
+      "traductions": {
+        "fr": [
+          "sur"
+        ],
+        "en": [
+          "on",
+          "upon"
+        ],
+        "es": [
+          "sobre",
+          "en"
+        ],
+        "ru": [
+          "на"
+        ],
+        "ar": [
+          "على"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המפתחות על השולחן.",
+          "fr": "Les clés sont sur la table."
+        },
+        {
+          "he": "תלינו תמונה על הקיר.",
+          "fr": "Nous avons accroché un tableau au mur."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בעניין, בנושא.",
+        "fr": "À propos de, au sujet de."
+      },
+      "traductions": {
+        "fr": [
+          "de",
+          "sur",
+          "au sujet de"
+        ],
+        "en": [
+          "about"
+        ],
+        "es": [
+          "sobre",
+          "acerca de"
+        ],
+        "ru": [
+          "о",
+          "об"
+        ],
+        "ar": [
+          "عن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "דיברנו על העבודה החדשה.",
+          "fr": "Nous avons parlé du nouveau travail."
+        },
+        {
+          "he": "על מה אתה חושב?",
+          "fr": "À quoi penses-tu ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת חובה או אחריות המוטלת על מישהו.",
+        "fr": "Indique une obligation ou une charge qui pèse sur quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "à la charge de"
+        ],
+        "en": [
+          "up to (someone)",
+          "on (someone)"
+        ],
+        "es": [
+          "a cargo de"
+        ],
+        "ru": [
+          "на (ком-то лежит)"
+        ],
+        "ar": [
+          "على (واجب)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הקפה עליי!",
+          "fr": "Le café est pour moi !"
+        },
+        {
+          "he": "עליך להביא תעודת זהות.",
+          "fr": "Vous devez apporter votre carte d'identité."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מעל",
+      "note": "au-dessus de",
+      "ref": null
+    },
+    {
+      "mot": "אודות",
+      "note": "au sujet de, soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מתחת",
+      "note": "sous, en dessous",
+      "ref": null
+    },
+    {
+      "mot": "תחת",
+      "note": "sous, soutenu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "אל",
+      "note": "vers",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "על יד",
+      "fr": "à côté de",
+      "litteral": "sur la main de"
+    },
+    {
+      "he": "על פי",
+      "fr": "selon, d'après",
+      "litteral": "sur la bouche de"
+    },
+    {
+      "he": "על לא דבר",
+      "fr": "de rien, il n'y a pas de quoi"
+    },
+    {
+      "he": "על כל פנים",
+      "fr": "en tout cas"
+    },
+    {
+      "he": "על האש",
+      "fr": "barbecue",
+      "litteral": "sur le feu"
+    },
+    {
+      "he": "על הפנים",
+      "fr": "nul, catastrophique (argot)",
+      "litteral": "sur la figure"
+    },
+    {
+      "he": "על בטוח",
+      "fr": "à coup sûr (familier)"
+    }
+  ],
+  "humour": {
+    "he": "שאלו אותו מה שלומו; הוא ענה 'על הפנים', וכולם הבינו שהכול כרגיל.",
+    "fr": "On lui a demandé comment il allait ; il a répondu « al hapanim », et tout le monde a compris que tout était comme d'habitude."
+  },
+  "note": "Beaucoup de verbes régissent על là où le français met autre chose : לחשוב על (penser à), להסתכל על (regarder), לשמור על (veiller sur), לכעוס על (être en colère contre). Avec un suffixe, על prend des formes de pluriel : עליי, עליך, עליו.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ע/על/על.json",
+    "page": "mots/ע/על/index.json",
+    "precedent": {
+      "mot": "עכשיו",
+      "id": "עכשיו",
+      "ref": "mots/ע/עכ/עכשיו.json"
+    },
+    "suivant": {
+      "mot": "עם",
+      "id": "עם",
+      "ref": "mots/ע/עמ/עם.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

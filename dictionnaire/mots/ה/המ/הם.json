@@ -1,0 +1,159 @@
+{
+  "id": "הם",
+  "lemme": "הם",
+  "nikud": "הֵם",
+  "prononciation": "hem",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 3e personne du masculin pluriel",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף לנסתרים: אנשים או דברים רבים שמדברים עליהם, זכרים או זכרים ונקבות יחד.",
+        "fr": "Pronom qui désigne plusieurs hommes, plusieurs choses de genre masculin, ou un groupe mixte."
+      },
+      "traductions": {
+        "fr": [
+          "ils",
+          "eux"
+        ],
+        "en": [
+          "they",
+          "them"
+        ],
+        "es": [
+          "ellos"
+        ],
+        "ru": [
+          "они"
+        ],
+        "ar": [
+          "هم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הם גרים בקומה השלישית.",
+          "fr": "Ils habitent au troisième étage."
+        },
+        {
+          "he": "ההורים שלי? הם בחוץ לארץ.",
+          "fr": "Mes parents ? Ils sont à l'étranger."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מחבר בין נושא ברבים לנשוא במשפט בלי פועל.",
+        "fr": "Relie un sujet pluriel et son attribut : il tient la place de « sont »."
+      },
+      "traductions": {
+        "fr": [
+          "sont (verbe être au présent)"
+        ],
+        "en": [
+          "are"
+        ],
+        "es": [
+          "son"
+        ],
+        "ru": [
+          "это",
+          "являются"
+        ],
+        "ar": [
+          "هم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הילדים הם העתיד שלנו.",
+          "fr": "Les enfants sont notre avenir."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "היא",
+      "ref": "mots/ה/הי/היא.json"
+    },
+    {
+      "mot": "הן",
+      "note": "elles",
+      "ref": null
+    },
+    {
+      "mot": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בימים ההם",
+      "fr": "en ce temps-là",
+      "litteral": "dans ces jours-là"
+    },
+    {
+      "he": "האנשים ההם",
+      "fr": "ces gens-là"
+    },
+    {
+      "he": "הם והן",
+      "fr": "eux et elles"
+    }
+  ],
+  "humour": {
+    "he": "\"הם\" תמיד אשמים. מי זה \"הם\"? אף אחד לא יודע, אבל זה לא אנחנו.",
+    "fr": "C'est toujours la faute à « eux ». Qui ça, « eux » ? Personne ne le sait, mais ce n'est pas nous."
+  },
+  "note": "Pour un groupe uniquement féminin on dit הן (hen), mais la langue parlée emploie souvent הם pour tout le monde. Un seul homme dans le groupe suffit à imposer הם.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ה/המ/הם.json",
+    "page": "mots/ה/המ/index.json",
+    "precedent": {
+      "mot": "הלך",
+      "id": "הלך",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    "suivant": {
+      "mot": "הרבה",
+      "id": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

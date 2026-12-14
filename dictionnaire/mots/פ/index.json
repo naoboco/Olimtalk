@@ -1,0 +1,28 @@
+{
+  "lettre": "פ",
+  "nom": "pé",
+  "fiches": 4,
+  "pages": [
+    {
+      "page": "פה",
+      "fiches": 2,
+      "premier": "פה",
+      "dernier": "פה",
+      "ref": "mots/פ/פה/index.json"
+    },
+    {
+      "page": "פע",
+      "fiches": 1,
+      "premier": "פעם",
+      "dernier": "פעם",
+      "ref": "mots/פ/פע/index.json"
+    },
+    {
+      "page": "פש",
+      "fiches": 1,
+      "premier": "פשוט",
+      "dernier": "פשוט",
+      "ref": "mots/פ/פש/index.json"
+    }
+  ]
+}

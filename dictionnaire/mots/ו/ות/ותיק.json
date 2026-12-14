@@ -1,0 +1,209 @@
+{
+  "id": "ותיק",
+  "lemme": "ותיק",
+  "nikud": "וָתִיק",
+  "prononciation": "va-TIK",
+  "nature": "adjectif",
+  "racine": "ו-ת-ק",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "ותיקה",
+      "nikud": "וָתִיקָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "ותיקים",
+      "nikud": "וָתִיקִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "ותיקות",
+      "nikud": "וָתִיקוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 2,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1821
+  },
+  "themes": [
+    "qualites",
+    "societe",
+    "travail"
+  ],
+  "origine": {
+    "periode": "mishnaique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שנמצא במקום או עוסק בדבר כבר זמן רב; בעל ניסיון.",
+        "fr": "Qui est dans un lieu, un poste ou un métier depuis longtemps ; expérimenté."
+      },
+      "traductions": {
+        "fr": [
+          "ancien",
+          "chevronné",
+          "de longue date"
+        ],
+        "en": [
+          "veteran",
+          "long-standing",
+          "senior"
+        ],
+        "es": [
+          "veterano",
+          "antiguo"
+        ],
+        "ru": [
+          "опытный",
+          "давний"
+        ],
+        "ar": [
+          "قديم",
+          "مخضرم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היא העובדת הכי ותיקה במשרד.",
+          "fr": "C'est l'employée la plus ancienne du bureau."
+        },
+        {
+          "he": "אני עולה חדש, אבל השכנים שלי ותיקים בארץ.",
+          "fr": "Je suis nouvel immigrant, mais mes voisins sont dans le pays depuis longtemps."
+        }
+      ]
+    },
+    {
+      "nature": "nom",
+      "definition": {
+        "he": "אדם מבוגר (אזרח ותיק), או מי שחי או משרת זמן רב במקום.",
+        "fr": "Personne âgée (dans la langue de l'administration), ou personne installée ou en poste de longue date."
+      },
+      "traductions": {
+        "fr": [
+          "senior",
+          "ancien",
+          "vétéran"
+        ],
+        "en": [
+          "senior citizen",
+          "veteran",
+          "old-timer"
+        ],
+        "es": [
+          "persona mayor",
+          "veterano"
+        ],
+        "ru": [
+          "пенсионер",
+          "старожил",
+          "ветеран"
+        ],
+        "ar": [
+          "مسن",
+          "محارب قديم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש הנחה לאזרחים ותיקים באוטובוס.",
+          "fr": "Il y a une réduction pour les seniors dans le bus."
+        },
+        {
+          "he": "הוותיקים עוזרים לעולים החדשים.",
+          "fr": "Les anciens aident les nouveaux immigrants."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מנוסה",
+      "note": "expérimenté",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    },
+    {
+      "mot": "טירון",
+      "note": "débutant, bleu",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "עולה",
+      "ref": "mots/ע/עו/עולה.json"
+    },
+    {
+      "mot": "ותק",
+      "note": "ancienneté",
+      "ref": null
+    },
+    {
+      "mot": "ישן",
+      "note": "vieux, pour une chose",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אזרח ותיק",
+      "fr": "senior, personne du troisième âge (terme officiel)",
+      "litteral": "citoyen de longue date"
+    },
+    {
+      "he": "עולה ותיק",
+      "fr": "immigrant installé depuis longtemps"
+    },
+    {
+      "he": "חבר ותיק",
+      "fr": "vieil ami, ami de longue date"
+    },
+    {
+      "he": "ותיק בארץ",
+      "fr": "installé dans le pays depuis longtemps"
+    }
+  ],
+  "humour": {
+    "he": "עולה ותיק הוא עולה חדש שהפסיק להתלונן על הלחות והתחיל להתלונן על העולים החדשים.",
+    "fr": "Un immigrant « vatik », c'est un nouvel immigrant qui a cessé de se plaindre de l'humidité pour se plaindre des nouveaux immigrants."
+  },
+  "note": "ותיק ne veut pas dire « vieux » : il mesure l'ancienneté, pas l'âge. Un meuble ancien est ישן, une personne âgée est מבוגר ou זקן ; אזרח ותיק est le terme officiel et poli pour « senior ». Après l'article, le ו se double à l'écrit : הוותיקים.",
+  "image": {
+    "sujet": "an experienced older worker with gray hair showing a young newcomer how to do a task",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ו/ות/ותיק.json",
+    "page": "mots/ו/ות/index.json",
+    "precedent": {
+      "mot": "ו",
+      "id": "ו",
+      "ref": "mots/ו/ו/ו.json"
+    },
+    "suivant": {
+      "mot": "זה",
+      "id": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    "racine": "racines/ו-ת-ק.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

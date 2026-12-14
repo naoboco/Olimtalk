@@ -4,6 +4,8 @@ Un dictionnaire d'hébreu moderne rangé comme un dictionnaire papier, mais fait
 par une IA : **un fichier par mot**, dans un dossier par lettre puis par couple de premières lettres, avec la
 nature du mot, sa définition, ses traductions (français, anglais, espagnol, russe, arabe), ses formes, sa racine,
 des exemples, des synonymes, des contraires, des expressions, et des renvois vers les fichiers des autres mots.
+Autour des mots : le tableau de conjugaison de chaque verbe, la famille complète de chaque racine, des règles de
+grammaire liées aux fiches, et des phrases d'exemple qui racontent l'histoire d'Israël depuis 1948.
 
 **Où il en est.** Un dictionnaire d'hébreu compte environ 45 000 entrées principales, 75 000 à 80 000 avec les
 expressions composées. Celui-ci se remplit par lots, des mots les plus fréquents vers les plus rares :
@@ -20,14 +22,20 @@ mots/א/index.json              la lettre alef : ses pages
 mots/א/אה/index.json           la page « alef-hé » : ses fiches, avec une glose
 mots/א/אה/page.md              la même page, lisible comme une page de dictionnaire
 mots/א/אה/אהבה.json            une fiche
-racines/א-ה-ב.json             tous les mots d'une racine
-index/formes/ל.json            d'une forme (לאהוב, אוהבת, בתים) vers sa fiche
+racines/א-ה-ב.json             la famille d'une racine : tous ses mots courants, binyan par binyan
+racines/index.json             toutes les racines, avec leur sens
+grammaire/regles/binyan-paal.json   une règle de grammaire (explication, exemples, tableau, fiches liées)
+grammaire/binyan-paal.md       la même, lisible ; grammaire/index.json et GRAMMAIRE.md en font le sommaire
+HISTOIRE.md                    les phrases d'histoire de toutes les fiches, par année
+index/histoire.json            les mêmes, pour un programme
+index/binyanim.json            les verbes par binyan
+index/formes/ל.json            d'une forme (לאהוב, אוהבת, אהבתי, בתים) vers sa fiche
 index/traductions/fr/a.json    d'un mot français vers les fiches (de même en, es, ru, ar)
 index/frequence.json           les fiches par fréquence dans l'hébreu parlé
 index/natures.json  themes.json  niveaux.json
 index/liens-manquants.json     mots cités par des fiches et qui n'ont pas encore la leur
 index/images-a-produire.json   images attendues
-schema/mot.schema.json         le format exact d'une fiche
+schema/                        les formats exacts : mot, racine, regle
 sources/                       liste de fréquence et sa licence
 outils/                        les programmes qui rangent et vérifient
 ```
@@ -51,13 +59,18 @@ Règles de rangement :
 | un mot vu dans un texte (conjugué, au pluriel, avec ou sans ו / י) | `index/formes/<1re lettre>.json`, qui donne l'`id` de la fiche |
 | l'hébreu d'un mot français, anglais, espagnol, russe ou arabe | `index/traductions/<langue>/<initiale>.json` |
 | les mots d'une racine | `racines/<racine>.json` |
+| comment se conjugue un verbe | sa fiche, champ `conjugaison` ; le binyan entier : `grammaire/regles/binyan-<nom>.json` |
+| les verbes d'un binyan | `index/binyanim.json` |
+| une règle de grammaire | `grammaire/index.json`, puis `grammaire/regles/<id>.json` |
+| un fait d'histoire, une année | `index/histoire.json` |
 | les mots d'un thème, d'une nature, d'un niveau | `index/themes.json`, `natures.json`, `niveaux.json` |
 | à feuilleter | `index.json`, puis `mots/<lettre>/index.json`, puis la page |
 
 Dans une fiche, tout renvoi porte `ref`, le chemin du fichier visé depuis ce dossier (`null` si la fiche n'existe
-pas encore). Le bloc `navigation` donne le mot précédent, le suivant, la page, la racine, les mots de la même
-racine et les homographes. Préfixes d'un mot rencontré dans un texte (ו, ה, ב, ל, כ, מ, ש) : les retirer avant de
-chercher, chacun a sa fiche.
+pas encore). Le bloc `navigation` donne le mot précédent, le suivant, la page, la racine, la famille de la racine
+(`famille`, avec ou sans fiche), les homographes, et les règles de grammaire qui concernent le mot (`grammaire`).
+Une règle donne en retour, dans son propre bloc `navigation`, les fiches qui lui sont liées. Préfixes d'un mot
+rencontré dans un texte (ו, ה, ב, ל, כ, מ, ש) : les retirer avant de chercher, chacun a sa fiche.
 
 ## Ce que contient une fiche
 
@@ -66,12 +79,15 @@ chercher, chacun a sa fiche.
 | `lemme`, `nikud`, `prononciation` | le mot, vocalisé, et ses syllabes (`a-ha-VA`, majuscules = accent) |
 | `nature`, `nature_detail` | nom, verbe, adjectif, adverbe, pronom, préposition, conjonction… |
 | `racine`, `grammaire`, `formes` | racine ; genre, binyan, préposition régie ; pluriel, féminin, infinitif, présent, futur… |
+| `conjugaison` | verbes : infinitif, présent, passé, futur, impératif à toutes les personnes, et des phrases types |
 | `registre`, `niveau`, `frequence`, `themes`, `origine` | courant, familier, soutenu… ; palier 0 à 6 ; rang de fréquence ; thèmes ; époque |
 | `sens[]` | pour chaque sens : définition (hébreu, français), traductions dans les cinq langues, exemples |
+| `histoire` | une ou deux phrases qui emploient le mot et racontent un fait daté de l'histoire d'Israël |
 | `synonymes`, `antonymes`, `voir_aussi` | renvois vers d'autres fiches |
 | `expressions` | expressions courantes où le mot apparaît |
 | `humour` | une phrase amusante ou cynique avec le mot |
 | `note` | piège ou remarque d'usage |
+| `regles` | règles de grammaire liées à la main (les autres liens sont posés par l'outil) |
 | `image` | ce que l'image doit montrer, et son fichier une fois produite |
 | `navigation`, `meta` | écrits par les outils |
 
@@ -83,13 +99,24 @@ Node 22, sans rien installer. Depuis la racine du dépôt :
 
 ```
 node dictionnaire/outils/suivant.mjs --n 100      les prochains mots à écrire, par fréquence
-node dictionnaire/outils/importer.mjs lot.json    vérifie un lot de fiches et les range (tout ou rien)
-node dictionnaire/outils/construire.mjs           relie les fiches, réécrit index, racines et pages
+node dictionnaire/outils/importer.mjs lot.json    vérifie un lot (fiches, racines, règles) et le range (tout ou rien)
+node dictionnaire/outils/completer.mjs ajouts.json   ajoute des champs à des fiches existantes (tout ou rien)
+node dictionnaire/outils/construire.mjs           relie fiches, racines et règles ; réécrit index et pages
 node dictionnaire/outils/construire.mjs --verifier   échoue si une fiche est fausse ou un index périmé
 ```
 
-Ajouter des mots : suivre `GUIDE-REDACTION.md`. On ne modifie jamais à la main `index.json`, `SOMMAIRE.md`,
-`index/`, `racines/`, les `index.json` et `page.md` de `mots/`, ni le bloc `navigation` d'une fiche.
+Ajouter des mots, des racines ou des règles : suivre `GUIDE-REDACTION.md`. On ne modifie jamais à la main
+`index.json`, `SOMMAIRE.md`, `GRAMMAIRE.md`, `HISTOIRE.md`, `index/`, les `index.json`, les `page.md`, les `.md` de
+`grammaire/`, ni les blocs `navigation` et les `ref`. Les fiches, les familles de racines et les règles se
+corrigent dans leur fichier, puis `construire.mjs`.
+
+## Ce qui est sûr et ce qui ne l'est pas
+
+Les outils vérifient la forme : le format, les lettres du nikud, les marques de personne d'un tableau de
+conjugaison, la concordance entre les formes-clés et le tableau, l'existence des règles et des fiches visées.
+Ils ne vérifient pas le fond : une voyelle plausible mais fausse, une date, un nom. Les phrases d'histoire sont
+écrites à partir de faits connus et datés, sans source citée ; avant tout usage public, les relire avec une
+chronologie de référence, et les tableaux de conjugaison avec un conjugueur (Pealim, tables de l'Académie).
 
 ## Images
 

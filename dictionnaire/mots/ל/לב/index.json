@@ -1,0 +1,15 @@
+{
+  "page": "לב",
+  "lettre": "mots/ל/index.json",
+  "lisible": "mots/ל/לב/page.md",
+  "fiches": [
+    {
+      "id": "לב",
+      "lemme": "לב",
+      "nikud": "לֵב",
+      "nature": "nom",
+      "glose": "cœur",
+      "ref": "mots/ל/לב/לב.json"
+    }
+  ]
+}

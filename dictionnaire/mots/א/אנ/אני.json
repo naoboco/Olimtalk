@@ -1,0 +1,144 @@
+{
+  "id": "אני",
+  "lemme": "אני",
+  "nikud": "אֲנִי",
+  "prononciation": "a-NI",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 1re personne du singulier",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin_et_feminin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף למדבר או למדברת.",
+        "fr": "Pronom par lequel la personne qui parle se désigne, homme ou femme."
+      },
+      "traductions": {
+        "fr": [
+          "je",
+          "moi"
+        ],
+        "en": [
+          "I",
+          "me"
+        ],
+        "es": [
+          "yo"
+        ],
+        "ru": [
+          "я"
+        ],
+        "ar": [
+          "أنا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני עולה חדש מצרפת.",
+          "fr": "Je suis un nouvel immigrant de France."
+        },
+        {
+          "he": "גם אני רוצה קפה.",
+          "fr": "Moi aussi, je veux un café."
+        },
+        {
+          "he": "מי שם? זה אני.",
+          "fr": "Qui est là ? C'est moi."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אנוכי",
+      "note": "biblique et littéraire",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אתה",
+      "ref": "mots/א/את/אתה.json"
+    },
+    {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "mot": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "גם אני",
+      "fr": "moi aussi"
+    },
+    {
+      "he": "אני ואתה",
+      "fr": "toi et moi",
+      "litteral": "moi et toi"
+    },
+    {
+      "he": "אני מאמין",
+      "fr": "credo, profession de foi",
+      "litteral": "je crois"
+    },
+    {
+      "he": "אם אין אני לי, מי לי?",
+      "fr": "Si je ne suis pas pour moi, qui le sera ? (Hillel, Pirké Avot 1, 14)"
+    }
+  ],
+  "humour": {
+    "he": "אני לא מאחר; כולם פשוט מגיעים מוקדם מדי.",
+    "fr": "Je ne suis pas en retard ; ce sont les autres qui arrivent trop tôt."
+  },
+  "note": "Pas de verbe « être » au présent : אני עייף, « je suis fatigué ». L'adjectif et le verbe s'accordent avec la personne qui parle : אני עייפה pour une femme.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אנ/אני.json",
+    "page": "mots/א/אנ/index.json",
+    "precedent": {
+      "mot": "אנחנו",
+      "id": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    "suivant": {
+      "mot": "אפשר",
+      "id": "אפשר",
+      "ref": "mots/א/אפ/אפשר.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

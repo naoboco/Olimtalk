@@ -1,0 +1,15 @@
+{
+  "page": "רצ",
+  "lettre": "mots/ר/index.json",
+  "lisible": "mots/ר/רצ/page.md",
+  "fiches": [
+    {
+      "id": "רצה",
+      "lemme": "רצה",
+      "nikud": "רָצָה",
+      "nature": "verbe",
+      "glose": "vouloir",
+      "ref": "mots/ר/רצ/רצה.json"
+    }
+  ]
+}

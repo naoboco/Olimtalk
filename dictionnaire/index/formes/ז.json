@@ -1,0 +1,64 @@
+{
+  "זאת": [
+    {
+      "id": "זה",
+      "type": "feminin"
+    }
+  ],
+  "זה": [
+    {
+      "id": "זה",
+      "type": "lemme"
+    }
+  ],
+  "זו": [
+    {
+      "id": "זה",
+      "type": "feminin"
+    }
+  ],
+  "זוכר": [
+    {
+      "id": "זכר",
+      "type": "present"
+    }
+  ],
+  "זוכרת": [
+    {
+      "id": "זכר",
+      "type": "present_feminin"
+    }
+  ],
+  "זכור": [
+    {
+      "id": "זכר",
+      "type": "imperatif"
+    },
+    {
+      "id": "זכר",
+      "type": "participe_passif"
+    }
+  ],
+  "זכר": [
+    {
+      "id": "זכר",
+      "type": "lemme"
+    },
+    {
+      "id": "זכר",
+      "type": "imperatif"
+    }
+  ],
+  "זמן": [
+    {
+      "id": "זמן",
+      "type": "lemme"
+    }
+  ],
+  "זמנים": [
+    {
+      "id": "זמן",
+      "type": "pluriel"
+    }
+  ]
+}

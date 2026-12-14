@@ -1,0 +1,172 @@
+{
+  "id": "אולי",
+  "lemme": "אולי",
+  "nikud": "אוּלַי",
+  "prononciation": "u-LAI",
+  "nature": "adverbe",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 58
+  },
+  "themes": [
+    "grammaire",
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילה המביעה ספק או אפשרות: ייתכן.",
+        "fr": "Exprime le doute ou la possibilité : il se peut que."
+      },
+      "traductions": {
+        "fr": [
+          "peut-être"
+        ],
+        "en": [
+          "maybe",
+          "perhaps"
+        ],
+        "es": [
+          "quizás",
+          "tal vez"
+        ],
+        "ru": [
+          "может быть",
+          "возможно"
+        ],
+        "ar": [
+          "ربما",
+          "لعل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אולי יירד גשם מחר.",
+          "fr": "Il pleuvra peut-être demain."
+        },
+        {
+          "he": "אולי הוא שכח.",
+          "fr": "Il a peut-être oublié."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "פותחת הצעה מנומסת.",
+        "fr": "Introduit une proposition, une suggestion polie."
+      },
+      "traductions": {
+        "fr": [
+          "et si…",
+          "pourquoi ne pas"
+        ],
+        "en": [
+          "how about",
+          "why not"
+        ],
+        "es": [
+          "y si",
+          "qué tal si"
+        ],
+        "ru": [
+          "может",
+          "а что если"
+        ],
+        "ar": [
+          "ما رأيك أن"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אולי נלך לים?",
+          "fr": "Et si on allait à la mer ?"
+        },
+        {
+          "he": "אולי תשב?",
+          "fr": "Tu ne veux pas t'asseoir ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "ייתכן",
+      "note": "il se peut, plus soutenu",
+      "ref": null
+    },
+    {
+      "mot": "כנראה",
+      "note": "apparemment, sans doute",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "בטוח",
+      "note": "sûr, certain",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אפשר",
+      "ref": "mots/א/אפ/אפשר.json"
+    },
+    {
+      "mot": "אם",
+      "ref": "mots/א/אמ/אם.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אולי כן, אולי לא",
+      "fr": "peut-être que oui, peut-être que non"
+    },
+    {
+      "he": "אולי בכל זאת",
+      "fr": "peut-être quand même"
+    },
+    {
+      "he": "אולי די?",
+      "fr": "ça suffit, non ? (agacé, familier)"
+    }
+  ],
+  "humour": {
+    "he": "אולי: הדרך המנומסת ביותר לומר לא.",
+    "fr": "« Peut-être » : la façon la plus polie de dire non."
+  },
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/או/אולי.json",
+    "page": "mots/א/או/index.json",
+    "precedent": {
+      "mot": "אוכל",
+      "id": "אוכל",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    "suivant": {
+      "mot": "אז",
+      "id": "אז",
+      "ref": "mots/א/אז/אז.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

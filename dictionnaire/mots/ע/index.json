@@ -1,0 +1,63 @@
+{
+  "lettre": "ע",
+  "nom": "ayin",
+  "fiches": 9,
+  "pages": [
+    {
+      "page": "עב",
+      "fiches": 1,
+      "premier": "עבודה",
+      "dernier": "עבודה",
+      "ref": "mots/ע/עב/index.json"
+    },
+    {
+      "page": "עו",
+      "fiches": 2,
+      "premier": "עוד",
+      "dernier": "עולה",
+      "ref": "mots/ע/עו/index.json"
+    },
+    {
+      "page": "עז",
+      "fiches": 1,
+      "premier": "עזר",
+      "dernier": "עזר",
+      "ref": "mots/ע/עז/index.json"
+    },
+    {
+      "page": "עי",
+      "fiches": 1,
+      "premier": "עיר",
+      "dernier": "עיר",
+      "ref": "mots/ע/עי/index.json"
+    },
+    {
+      "page": "עכ",
+      "fiches": 1,
+      "premier": "עכשיו",
+      "dernier": "עכשיו",
+      "ref": "mots/ע/עכ/index.json"
+    },
+    {
+      "page": "על",
+      "fiches": 1,
+      "premier": "על",
+      "dernier": "על",
+      "ref": "mots/ע/על/index.json"
+    },
+    {
+      "page": "עמ",
+      "fiches": 1,
+      "premier": "עם",
+      "dernier": "עם",
+      "ref": "mots/ע/עמ/index.json"
+    },
+    {
+      "page": "עש",
+      "fiches": 1,
+      "premier": "עשה",
+      "dernier": "עשה",
+      "ref": "mots/ע/עש/index.json"
+    }
+  ]
+}

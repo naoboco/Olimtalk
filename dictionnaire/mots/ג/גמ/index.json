@@ -1,0 +1,15 @@
+{
+  "page": "גמ",
+  "lettre": "mots/ג/index.json",
+  "lisible": "mots/ג/גמ/page.md",
+  "fiches": [
+    {
+      "id": "גם",
+      "lemme": "גם",
+      "nikud": "גַּם",
+      "nature": "adverbe",
+      "glose": "aussi, également",
+      "ref": "mots/ג/גמ/גם.json"
+    }
+  ]
+}

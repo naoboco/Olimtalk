@@ -1,0 +1,15 @@
+{
+  "page": "חש",
+  "lettre": "mots/ח/index.json",
+  "lisible": "mots/ח/חש/page.md",
+  "fiches": [
+    {
+      "id": "חשב",
+      "lemme": "חשב",
+      "nikud": "חָשַׁב",
+      "nature": "verbe",
+      "glose": "penser, réfléchir",
+      "ref": "mots/ח/חש/חשב.json"
+    }
+  ]
+}

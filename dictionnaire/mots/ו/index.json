@@ -1,0 +1,21 @@
+{
+  "lettre": "ו",
+  "nom": "vav",
+  "fiches": 2,
+  "pages": [
+    {
+      "page": "ו",
+      "fiches": 1,
+      "premier": "ו",
+      "dernier": "ו",
+      "ref": "mots/ו/ו/index.json"
+    },
+    {
+      "page": "ות",
+      "fiches": 1,
+      "premier": "ותיק",
+      "dernier": "ותיק",
+      "ref": "mots/ו/ות/index.json"
+    }
+  ]
+}

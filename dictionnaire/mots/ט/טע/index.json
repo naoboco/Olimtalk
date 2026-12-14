@@ -1,0 +1,15 @@
+{
+  "page": "טע",
+  "lettre": "mots/ט/index.json",
+  "lisible": "mots/ט/טע/page.md",
+  "fiches": [
+    {
+      "id": "טעות",
+      "lemme": "טעות",
+      "nikud": "טָעוּת",
+      "nature": "nom",
+      "glose": "erreur, faute",
+      "ref": "mots/ט/טע/טעות.json"
+    }
+  ]
+}

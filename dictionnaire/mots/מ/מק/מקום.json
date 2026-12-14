@@ -1,0 +1,239 @@
+{
+  "id": "מקום",
+  "lemme": "מקום",
+  "nikud": "מָקוֹם",
+  "prononciation": "ma-KOM",
+  "nature": "nom",
+  "racine": "ק-ו-מ",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "מקומות",
+      "nikud": "מְקוֹמוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "מקום",
+      "nikud": "מְקוֹם"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 98
+  },
+  "themes": [
+    "lieux",
+    "ville"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שטח או נקודה שאפשר להיות בהם.",
+        "fr": "Portion d'espace, point où l'on peut se trouver."
+      },
+      "traductions": {
+        "fr": [
+          "endroit",
+          "lieu"
+        ],
+        "en": [
+          "place"
+        ],
+        "es": [
+          "lugar",
+          "sitio"
+        ],
+        "ru": [
+          "место"
+        ],
+        "ar": [
+          "مكان"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה מקום יפה לטיול.",
+          "fr": "C'est un bel endroit pour une promenade."
+        },
+        {
+          "he": "באיזה מקום נפגשים?",
+          "fr": "À quel endroit se retrouve-t-on ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שטח פנוי, או כיסא שמיועד למישהו.",
+        "fr": "Espace libre, ou siège destiné à quelqu'un."
+      },
+      "traductions": {
+        "fr": [
+          "place"
+        ],
+        "en": [
+          "room",
+          "seat"
+        ],
+        "es": [
+          "sitio",
+          "asiento"
+        ],
+        "ru": [
+          "место"
+        ],
+        "ar": [
+          "مكان",
+          "مقعد"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "יש מקום באוטובוס?",
+          "fr": "Y a-t-il de la place dans le bus ?"
+        },
+        {
+          "he": "סליחה, המקום הזה תפוס?",
+          "fr": "Pardon, cette place est-elle prise ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "דירוג בתחרות או ברשימה.",
+        "fr": "Rang dans un classement."
+      },
+      "traductions": {
+        "fr": [
+          "place (rang)"
+        ],
+        "en": [
+          "place (rank)"
+        ],
+        "es": [
+          "puesto"
+        ],
+        "ru": [
+          "место (в рейтинге)"
+        ],
+        "ar": [
+          "مركز",
+          "مرتبة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הקבוצה סיימה במקום הראשון.",
+          "fr": "L'équipe a fini à la première place."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אתר",
+      "note": "site",
+      "ref": null
+    },
+    {
+      "mot": "אזור",
+      "note": "zone, région",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "פה",
+      "ref": "mots/פ/פה/פה.json"
+    },
+    {
+      "mot": "שם",
+      "ref": "mots/ש/שמ/שם.json"
+    },
+    {
+      "mot": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    {
+      "mot": "קם",
+      "note": "se lever, même racine",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "במקום",
+      "fr": "à la place de ; sur place"
+    },
+    {
+      "he": "מקום עבודה",
+      "fr": "lieu de travail"
+    },
+    {
+      "he": "מקום מגורים",
+      "fr": "lieu de résidence"
+    },
+    {
+      "he": "מקום חניה",
+      "fr": "place de parking"
+    },
+    {
+      "he": "בכל מקום",
+      "fr": "partout"
+    },
+    {
+      "he": "בשום מקום",
+      "fr": "nulle part"
+    },
+    {
+      "he": "אין מקום",
+      "fr": "il n'y a pas de place"
+    },
+    {
+      "he": "ממלא מקום",
+      "fr": "remplaçant",
+      "litteral": "qui remplit la place"
+    }
+  ],
+  "humour": {
+    "he": "בתל אביב קל יותר למצוא אהבה ממקום חניה.",
+    "fr": "À Tel-Aviv, il est plus facile de trouver l'amour qu'une place de parking."
+  },
+  "note": "במקום a deux sens : « sur place » (נשאר במקום) et « à la place de » (תה במקום קפה). Le pluriel est en ־ות bien que le mot soit masculin : מקומות יפים.",
+  "image": {
+    "sujet": "a red location pin marking a spot on a simple map",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/מ/מק/מקום.json",
+    "page": "mots/מ/מק/index.json",
+    "precedent": {
+      "mot": "מצא",
+      "id": "מצא",
+      "ref": "mots/מ/מצ/מצא.json"
+    },
+    "suivant": {
+      "mot": "משפחה",
+      "id": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    "racine": "racines/ק-ו-מ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

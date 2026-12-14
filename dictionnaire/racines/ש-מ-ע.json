@@ -1,0 +1,14 @@
+{
+  "racine": "ש-מ-ע",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "שמע",
+      "nikud": "שָׁמַע",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "entendre",
+      "ref": "mots/ש/שמ/שמע.json"
+    }
+  ]
+}

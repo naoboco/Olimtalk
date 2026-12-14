@@ -1,0 +1,15 @@
+{
+  "page": "תמ",
+  "lettre": "mots/ת/index.json",
+  "lisible": "mots/ת/תמ/page.md",
+  "fiches": [
+    {
+      "id": "תמיד",
+      "lemme": "תמיד",
+      "nikud": "תָּמִיד",
+      "nature": "adverbe",
+      "glose": "toujours, tout le temps",
+      "ref": "mots/ת/תמ/תמיד.json"
+    }
+  ]
+}

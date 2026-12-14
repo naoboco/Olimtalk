@@ -1,0 +1,31 @@
+{
+  "page": "אח",
+  "lettre": "mots/א/index.json",
+  "lisible": "mots/א/אח/page.md",
+  "fiches": [
+    {
+      "id": "אחד",
+      "lemme": "אחד",
+      "nikud": "אֶחָד",
+      "nature": "numeral",
+      "glose": "un",
+      "ref": "mots/א/אח/אחד.json"
+    },
+    {
+      "id": "אחר",
+      "lemme": "אחר",
+      "nikud": "אַחֵר",
+      "nature": "adjectif",
+      "glose": "autre, différent",
+      "ref": "mots/א/אח/אחר.json"
+    },
+    {
+      "id": "אחרי",
+      "lemme": "אחרי",
+      "nikud": "אַחֲרֵי",
+      "nature": "preposition",
+      "glose": "après",
+      "ref": "mots/א/אח/אחרי.json"
+    }
+  ]
+}

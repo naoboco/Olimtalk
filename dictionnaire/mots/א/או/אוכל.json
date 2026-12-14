@@ -1,0 +1,157 @@
+{
+  "id": "אוכל",
+  "lemme": "אוכל",
+  "nikud": "אֹכֶל",
+  "prononciation": "O-khel",
+  "nature": "nom",
+  "racine": "א-כ-ל",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 228
+  },
+  "themes": [
+    "nourriture"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כל מה שאוכלים; מזון.",
+        "fr": "Tout ce qui se mange ; les aliments, le repas."
+      },
+      "traductions": {
+        "fr": [
+          "nourriture",
+          "à manger"
+        ],
+        "en": [
+          "food"
+        ],
+        "es": [
+          "comida"
+        ],
+        "ru": [
+          "еда",
+          "пища"
+        ],
+        "ar": [
+          "طعام",
+          "أكل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האוכל מוכן, בואו לשולחן!",
+          "fr": "Le repas est prêt, à table !"
+        },
+        {
+          "he": "אני אוהב אוכל חריף.",
+          "fr": "J'aime la nourriture épicée."
+        },
+        {
+          "he": "קנינו אוכל לשבת.",
+          "fr": "Nous avons acheté à manger pour le shabbat."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מזון",
+      "note": "aliments, plus soutenu ou technique",
+      "ref": null
+    },
+    {
+      "mot": "ארוחה",
+      "note": "repas",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אכל",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    {
+      "mot": "מים",
+      "ref": "mots/מ/מי/מים.json"
+    },
+    {
+      "mot": "מסעדה",
+      "note": "restaurant",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אוכל מהיר",
+      "fr": "restauration rapide"
+    },
+    {
+      "he": "אוכל ביתי",
+      "fr": "cuisine maison"
+    },
+    {
+      "he": "אוכל רחוב",
+      "fr": "cuisine de rue"
+    },
+    {
+      "he": "אוכל כשר",
+      "fr": "nourriture casher"
+    },
+    {
+      "he": "חדר אוכל",
+      "fr": "réfectoire, salle à manger (notamment au kibboutz)"
+    }
+  ],
+  "humour": {
+    "he": "אין דבר כזה יותר מדי אוכל; יש רק מעט מדי אורחים.",
+    "fr": "Il n'y a jamais trop à manger ; il n'y a que trop peu d'invités."
+  },
+  "note": "Accent sur la première syllabe : O-khel. S'écrit comme אוֹכֵל (o-KHEL), « je mange, il mange », présent du verbe אכל.",
+  "image": {
+    "sujet": "a plate of food with vegetables, rice and bread on a table",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/או/אוכל.json",
+    "page": "mots/א/או/index.json",
+    "precedent": {
+      "mot": "או",
+      "id": "או",
+      "ref": "mots/א/או/או.json"
+    },
+    "suivant": {
+      "mot": "אולי",
+      "id": "אולי",
+      "ref": "mots/א/או/אולי.json"
+    },
+    "racine": "racines/א-כ-ל.json",
+    "famille": [
+      {
+        "mot": "אכל",
+        "nikud": "אָכַל",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "manger",
+        "ref": "mots/א/אכ/אכל.json"
+      }
+    ],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

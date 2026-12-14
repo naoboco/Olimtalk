@@ -1,0 +1,239 @@
+{
+  "id": "אין",
+  "lemme": "אין",
+  "nikud": "אֵין",
+  "prononciation": "EN",
+  "nature": "particule",
+  "nature_detail": "négation de l'existence et de la possession",
+  "racine": null,
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "אינני",
+      "nikud": "אֵינֶנִּי",
+      "note": "je ne… pas (soutenu)"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אינו",
+      "nikud": "אֵינוֹ",
+      "note": "il n'est pas, il ne… pas (soutenu)"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אינה",
+      "nikud": "אֵינָהּ",
+      "note": "elle n'est pas, elle ne… pas (soutenu)"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "אינם",
+      "nikud": "אֵינָם",
+      "note": "ils ne sont pas, ils ne… pas (soutenu)"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 51
+  },
+  "themes": [
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילה המציינת שדבר לא קיים או לא נמצא; ההפך מ'יש'.",
+        "fr": "Indique qu'une chose n'existe pas ou n'est pas là ; le contraire de יש."
+      },
+      "traductions": {
+        "fr": [
+          "il n'y a pas"
+        ],
+        "en": [
+          "there is no",
+          "there are no"
+        ],
+        "es": [
+          "no hay"
+        ],
+        "ru": [
+          "нет"
+        ],
+        "ar": [
+          "لا يوجد",
+          "ليس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין חלב במקרר.",
+          "fr": "Il n'y a pas de lait dans le frigo."
+        },
+        {
+          "he": "אין בעיה!",
+          "fr": "Pas de problème !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם 'ל': מציינת שלמישהו חסר דבר.",
+        "fr": "Avec ל : ne pas avoir, ne pas posséder."
+      },
+      "traductions": {
+        "fr": [
+          "ne pas avoir"
+        ],
+        "en": [
+          "not to have"
+        ],
+        "es": [
+          "no tener"
+        ],
+        "ru": [
+          "нет (у кого-то)"
+        ],
+        "ar": [
+          "ليس لديه",
+          "ليس عنده"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אין לי זמן היום.",
+          "fr": "Je n'ai pas le temps aujourd'hui."
+        },
+        {
+          "he": "אין לנו מכונית.",
+          "fr": "Nous n'avons pas de voiture."
+        }
+      ]
+    },
+    {
+      "registre": "soutenu",
+      "definition": {
+        "he": "מילת שלילה בהווה, בלשון רשמית; לפני שם פועל: אסור.",
+        "fr": "Négation du présent dans la langue soignée ; devant un infinitif : il est interdit de."
+      },
+      "traductions": {
+        "fr": [
+          "ne… pas",
+          "défense de"
+        ],
+        "en": [
+          "not",
+          "do not"
+        ],
+        "es": [
+          "no",
+          "prohibido"
+        ],
+        "ru": [
+          "не",
+          "нельзя"
+        ],
+        "ar": [
+          "لا",
+          "ليس"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "המשרד אינו פתוח בימי שישי.",
+          "fr": "Le bureau n'est pas ouvert le vendredi."
+        },
+        {
+          "he": "אין לעשן כאן.",
+          "fr": "Défense de fumer ici."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [
+    {
+      "mot": "יש",
+      "ref": "mots/י/יש/יש.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    {
+      "mot": "בלי",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אין בעיה",
+      "fr": "pas de problème"
+    },
+    {
+      "he": "אין דבר",
+      "fr": "ce n'est rien, ça ne fait rien"
+    },
+    {
+      "he": "אין מה לעשות",
+      "fr": "il n'y a rien à faire, c'est comme ça"
+    },
+    {
+      "he": "אין על מה",
+      "fr": "il n'y a pas de quoi"
+    },
+    {
+      "he": "אין לי מושג",
+      "fr": "je n'en ai aucune idée"
+    },
+    {
+      "he": "אין ברירה",
+      "fr": "on n'a pas le choix"
+    },
+    {
+      "he": "אין מצב",
+      "fr": "pas question, impossible (argot)",
+      "litteral": "il n'y a pas de situation"
+    },
+    {
+      "he": "אין כמו בבית",
+      "fr": "rien ne vaut la maison"
+    }
+  ],
+  "humour": {
+    "he": "אין בעיה: שתי המילים שאחריהן מתחילות כל הבעיות.",
+    "fr": "« Pas de problème » : les deux mots après lesquels commencent tous les problèmes."
+  },
+  "note": "L'hébreu n'a pas de verbe « avoir » : « je n'ai pas » se dit אין לי, mot à mot « il n'y a pas à moi ». Au passé : לא היה ; au futur : לא יהיה.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/א/אי/אין.json",
+    "page": "mots/א/אי/index.json",
+    "precedent": {
+      "mot": "אימא",
+      "id": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    "suivant": {
+      "mot": "איפה",
+      "id": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

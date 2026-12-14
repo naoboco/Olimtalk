@@ -1,7 +1,135 @@
 {
+  "paper": [
+    {
+      "id": "עבודה",
+      "sens": 3
+    }
+  ],
+  "pardon": [
+    {
+      "id": "סליחה",
+      "sens": 2
+    }
+  ],
+  "path": [
+    {
+      "id": "דרך",
+      "sens": 1
+    }
+  ],
   "peace": [
     {
       "id": "שלום",
+      "sens": 1
+    }
+  ],
+  "people": [
+    {
+      "id": "איש",
+      "sens": 2
+    }
+  ],
+  "perhaps": [
+    {
+      "id": "אולי",
+      "sens": 1
+    }
+  ],
+  "period": [
+    {
+      "id": "זמן",
+      "sens": 2
+    }
+  ],
+  "person": [
+    {
+      "id": "איש",
+      "sens": 2
+    }
+  ],
+  "person called up to the torah": [
+    {
+      "id": "עולה",
+      "sens": 2
+    }
+  ],
+  "phone": [
+    {
+      "id": "טלפון",
+      "sens": 1
+    }
+  ],
+  "phone call": [
+    {
+      "id": "טלפון",
+      "sens": 2
+    }
+  ],
+  "physician": [
+    {
+      "id": "רופא",
+      "sens": 1
+    }
+  ],
+  "pilgrim": [
+    {
+      "id": "עולה",
+      "sens": 2
+    }
+  ],
+  "place": [
+    {
+      "id": "מקום",
+      "sens": 1
+    },
+    {
+      "id": "מקום",
+      "sens": 3
+    }
+  ],
+  "plain": [
+    {
+      "id": "פשוט",
+      "sens": 2
+    }
+  ],
+  "plan": [
+    {
+      "id": "חשב",
+      "sens": 3
+    }
+  ],
+  "please": [
+    {
+      "id": "בבקשה",
+      "sens": 1
+    }
+  ],
+  "pretty": [
+    {
+      "id": "יפה",
+      "sens": 1
+    }
+  ],
+  "problem": [
+    {
+      "id": "בעיה",
+      "sens": 1
+    },
+    {
+      "id": "בעיה",
+      "sens": 2
+    }
+  ],
+  "proper": [
+    {
+      "id": "נכון",
+      "sens": 3
+    }
+  ],
+  "purchase": [
+    {
+      "id": "קנה",
       "sens": 1
     }
   ]

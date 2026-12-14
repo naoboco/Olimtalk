@@ -1,0 +1,221 @@
+{
+  "id": "עם",
+  "lemme": "עם",
+  "nikud": "עִם",
+  "prononciation": "im",
+  "nature": "preposition",
+  "racine": null,
+  "formes": [
+    {
+      "type": "avec_suffixe",
+      "he": "איתי",
+      "nikud": "אִתִּי",
+      "note": "avec moi"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "איתך",
+      "nikud": "אִתְּךָ",
+      "note": "avec toi (à un homme) ; à une femme : אִתָּךְ"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "איתו",
+      "nikud": "אִתּוֹ",
+      "note": "avec lui"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "איתה",
+      "nikud": "אִתָּהּ",
+      "note": "avec elle"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "איתנו",
+      "nikud": "אִתָּנוּ",
+      "note": "avec nous"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "איתם",
+      "nikud": "אִתָּם",
+      "note": "avec eux"
+    },
+    {
+      "type": "avec_suffixe",
+      "he": "עימי",
+      "nikud": "עִמִּי",
+      "note": "avec moi (soutenu)"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 24
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת יחס המציינת שיתוף או ליווי: יחד, בחברת.",
+        "fr": "Indique l'accompagnement : en compagnie de, ensemble."
+      },
+      "traductions": {
+        "fr": [
+          "avec"
+        ],
+        "en": [
+          "with"
+        ],
+        "es": [
+          "con"
+        ],
+        "ru": [
+          "с"
+        ],
+        "ar": [
+          "مع"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני גר עם שני שותפים.",
+          "fr": "J'habite avec deux colocataires."
+        },
+        {
+          "he": "את באה איתנו לים?",
+          "fr": "Tu viens avec nous à la plage ?"
+        },
+        {
+          "he": "דיברתי עם המורה.",
+          "fr": "J'ai parlé avec le professeur."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מציינת דבר שיש בו או שנוסף אליו דבר אחר.",
+        "fr": "Indique ce qu'une chose contient ou ce qui s'y ajoute."
+      },
+      "traductions": {
+        "fr": [
+          "avec",
+          "à (contenant)"
+        ],
+        "en": [
+          "with"
+        ],
+        "es": [
+          "con"
+        ],
+        "ru": [
+          "с"
+        ],
+        "ar": [
+          "مع",
+          "بـ"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "קפה עם חלב, בבקשה.",
+          "fr": "Un café au lait, s'il vous plaît."
+        },
+        {
+          "he": "דירה עם מרפסת.",
+          "fr": "Un appartement avec balcon."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "יחד",
+      "note": "ensemble",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "בלי",
+      "note": "sans",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "אצל",
+      "note": "chez",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יחד עם",
+      "fr": "ensemble avec, en même temps que"
+    },
+    {
+      "he": "עם זאת",
+      "fr": "cependant, néanmoins"
+    },
+    {
+      "he": "עם הזמן",
+      "fr": "avec le temps"
+    },
+    {
+      "he": "מה איתך?",
+      "fr": "et toi, quoi de neuf ? qu'est-ce qui t'arrive ?",
+      "litteral": "quoi avec toi ?"
+    },
+    {
+      "he": "עם כל הכבוד",
+      "fr": "avec tout le respect que je vous dois"
+    },
+    {
+      "he": "בוא איתי",
+      "fr": "viens avec moi"
+    }
+  ],
+  "humour": {
+    "he": "עם חברים כאלה, מי צריך אויבים?",
+    "fr": "Avec des amis pareils, qui a besoin d'ennemis ?"
+  },
+  "note": "Avec un pronom, la langue courante dit איתי, איתך, איתו… ; עימי, עימך appartiennent à la langue soutenue. Homographe : עַם (am), « peuple », comme dans עם ישראל ; sans nikud, les deux s'écrivent עם. Le moyen (« écrire avec un stylo ») se dit plutôt avec ב : לכתוב בעט.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ע/עמ/עם.json",
+    "page": "mots/ע/עמ/index.json",
+    "precedent": {
+      "mot": "על",
+      "id": "על",
+      "ref": "mots/ע/על/על.json"
+    },
+    "suivant": {
+      "mot": "עשה",
+      "id": "עשה",
+      "ref": "mots/ע/עש/עשה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

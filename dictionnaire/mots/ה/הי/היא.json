@@ -1,0 +1,154 @@
+{
+  "id": "היא",
+  "lemme": "היא",
+  "nikud": "הִיא",
+  "prononciation": "hi",
+  "nature": "pronom",
+  "nature_detail": "pronom personnel, 3e personne du féminin singulier",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 1,
+    "lemme_source": "הוא"
+  },
+  "themes": [
+    "grammaire",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "כינוי גוף לנסתרת: האישה, הילדה או הדבר ממין נקבה שמדברים עליהם.",
+        "fr": "Pronom qui désigne la femme, la fille ou la chose de genre féminin dont on parle."
+      },
+      "traductions": {
+        "fr": [
+          "elle"
+        ],
+        "en": [
+          "she",
+          "it"
+        ],
+        "es": [
+          "ella"
+        ],
+        "ru": [
+          "она"
+        ],
+        "ar": [
+          "هي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היא עובדת בבית חולים.",
+          "fr": "Elle travaille à l'hôpital."
+        },
+        {
+          "he": "איפה המכונית? היא בחנייה.",
+          "fr": "Où est la voiture ? Elle est au parking."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מחברת בין נושא ממין נקבה לנשוא במשפט בלי פועל.",
+        "fr": "Relie un sujet féminin et son attribut : elle tient la place de « est »."
+      },
+      "traductions": {
+        "fr": [
+          "est (verbe être au présent)"
+        ],
+        "en": [
+          "is"
+        ],
+        "es": [
+          "es"
+        ],
+        "ru": [
+          "это",
+          "является"
+        ],
+        "ar": [
+          "هي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ירושלים היא בירת ישראל.",
+          "fr": "Jérusalem est la capitale d'Israël."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    {
+      "mot": "את",
+      "id": "את-2",
+      "note": "tu, à une femme",
+      "ref": "mots/א/את/את-2.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "הוא והיא",
+      "fr": "lui et elle"
+    },
+    {
+      "he": "והיא שעמדה",
+      "fr": "« c'est elle qui a tenu bon » : passage chanté de la Haggada de Pessah"
+    },
+    {
+      "he": "היא היא",
+      "fr": "c'est précisément elle, c'est cela même (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "היא לא מאחרת; כל השאר פשוט מקדימים.",
+    "fr": "Elle n'est pas en retard ; ce sont les autres qui sont en avance."
+  },
+  "note": "Se prononce « hi ». Piège de l'oreille : הוא (hou) veut dire « il » et היא (hi) veut dire « elle », alors que l'anglais « he » désigne un homme. Tout nom féminin se reprend par היא, même une chose.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ה/הי/היא.json",
+    "page": "mots/ה/הי/index.json",
+    "precedent": {
+      "mot": "הוא",
+      "id": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    "suivant": {
+      "mot": "היה",
+      "id": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

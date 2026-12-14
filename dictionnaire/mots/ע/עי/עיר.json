@@ -1,0 +1,176 @@
+{
+  "id": "עיר",
+  "lemme": "עיר",
+  "nikud": "עִיר",
+  "prononciation": "ir",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "feminin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "ערים",
+      "nikud": "עָרִים"
+    },
+    {
+      "type": "etat_construit_pluriel",
+      "he": "ערי",
+      "nikud": "עָרֵי"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 226
+  },
+  "themes": [
+    "ville",
+    "lieux"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "יישוב גדול שיש בו הרבה בתים, רחובות ותושבים.",
+        "fr": "Grande agglomération, avec beaucoup de maisons, de rues et d'habitants."
+      },
+      "traductions": {
+        "fr": [
+          "ville"
+        ],
+        "en": [
+          "city",
+          "town"
+        ],
+        "es": [
+          "ciudad"
+        ],
+        "ru": [
+          "город"
+        ],
+        "ar": [
+          "مدينة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ירושלים היא עיר עתיקה מאוד.",
+          "fr": "Jérusalem est une ville très ancienne."
+        },
+        {
+          "he": "אני גר במרכז העיר.",
+          "fr": "J'habite au centre-ville."
+        },
+        {
+          "he": "באיזו עיר נולדת?",
+          "fr": "Dans quelle ville es-tu né ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "יישוב",
+      "note": "localité",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "כפר",
+      "note": "village",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "עירייה",
+      "note": "mairie, municipalité",
+      "ref": null
+    },
+    {
+      "mot": "רחוב",
+      "note": "rue",
+      "ref": null
+    },
+    {
+      "mot": "שכונה",
+      "note": "quartier",
+      "ref": null
+    },
+    {
+      "mot": "מדינה",
+      "note": "État, pays",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מרכז העיר",
+      "fr": "le centre-ville"
+    },
+    {
+      "he": "ראש העיר",
+      "fr": "le maire",
+      "litteral": "la tête de la ville"
+    },
+    {
+      "he": "עיר הבירה",
+      "fr": "la capitale"
+    },
+    {
+      "he": "העיר העתיקה",
+      "fr": "la Vieille Ville"
+    },
+    {
+      "he": "עיר הקודש",
+      "fr": "la Ville sainte, Jérusalem"
+    },
+    {
+      "he": "עיר פיתוח",
+      "fr": "ville de développement"
+    },
+    {
+      "he": "עיר מקלט",
+      "fr": "ville de refuge (dans la Bible)"
+    }
+  ],
+  "humour": {
+    "he": "בכל עיר בישראל יש רחוב הרצל, ואף אחד לא מוצא בו חניה.",
+    "fr": "Dans chaque ville d'Israël il y a une rue Herzl, et personne n'y trouve de place."
+  },
+  "note": "Nom féminin sans marque de féminin : עיר גדולה, עיר יפה. Pluriel irrégulier : עָרִים (a-RIM).",
+  "image": {
+    "sujet": "a city skyline with tall buildings, a few trees and a street in front",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ע/עי/עיר.json",
+    "page": "mots/ע/עי/index.json",
+    "precedent": {
+      "mot": "עזר",
+      "id": "עזר",
+      "ref": "mots/ע/עז/עזר.json"
+    },
+    "suivant": {
+      "mot": "עכשיו",
+      "id": "עכשיו",
+      "ref": "mots/ע/עכ/עכשיו.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

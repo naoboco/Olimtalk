@@ -1,0 +1,202 @@
+{
+  "id": "בסדר",
+  "lemme": "בסדר",
+  "nikud": "בְּסֵדֶר",
+  "prononciation": "be-SE-der",
+  "nature": "adverbe",
+  "racine": "ס-ד-ר",
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 27,
+    "lemme_source": "סדר"
+  },
+  "themes": [
+    "politesse",
+    "communication"
+  ],
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת הסכמה: טוב, אני מסכים.",
+        "fr": "Mot d'accord : bien, entendu."
+      },
+      "traductions": {
+        "fr": [
+          "d'accord",
+          "entendu"
+        ],
+        "en": [
+          "okay",
+          "all right"
+        ],
+        "es": [
+          "de acuerdo",
+          "vale"
+        ],
+        "ru": [
+          "хорошо",
+          "ладно"
+        ],
+        "ar": [
+          "تمام",
+          "حسنا",
+          "موافق"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "ניפגש בחמש? בסדר.",
+          "fr": "On se voit à cinq heures ? D'accord."
+        },
+        {
+          "he": "בסדר, אני אתקשר מחר.",
+          "fr": "D'accord, j'appellerai demain."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "במצב תקין או טוב; כמו שצריך.",
+        "fr": "En bon état, en règle ; comme il faut."
+      },
+      "traductions": {
+        "fr": [
+          "en ordre",
+          "bien",
+          "correct"
+        ],
+        "en": [
+          "fine",
+          "in order"
+        ],
+        "es": [
+          "bien",
+          "en orden"
+        ],
+        "ru": [
+          "в порядке",
+          "нормально"
+        ],
+        "ar": [
+          "بخير",
+          "على ما يرام"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הכול בסדר?",
+          "fr": "Tout va bien ?"
+        },
+        {
+          "he": "המסמכים שלך בסדר.",
+          "fr": "Tes documents sont en règle."
+        },
+        {
+          "he": "הוא בחור בסדר.",
+          "fr": "C'est un type bien."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "סבבה",
+      "note": "super, ça marche (argot, de l'arabe)",
+      "ref": null
+    },
+    {
+      "mot": "אוקיי",
+      "note": "OK",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "סדר",
+      "note": "ordre",
+      "ref": null
+    },
+    {
+      "mot": "מסודר",
+      "note": "rangé, en règle",
+      "ref": null
+    },
+    {
+      "mot": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    },
+    {
+      "mot": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "הכול בסדר",
+      "fr": "tout va bien"
+    },
+    {
+      "he": "בסדר גמור",
+      "fr": "parfaitement, très bien"
+    },
+    {
+      "he": "לא בסדר",
+      "fr": "pas correct, pas bien"
+    },
+    {
+      "he": "יהיה בסדר",
+      "fr": "ça va aller"
+    },
+    {
+      "he": "זה בסדר",
+      "fr": "ce n'est pas grave ; ça va"
+    },
+    {
+      "he": "אתה בסדר?",
+      "fr": "ça va ? tu vas bien ? (à un homme)"
+    }
+  ],
+  "humour": {
+    "he": "'יהיה בסדר': התוכנית הלאומית לכל מצב.",
+    "fr": "« Ça va aller » : le plan national pour toute situation."
+  },
+  "note": "Formé de ב (dans) et de סדר (ordre) : mot à mot « en ordre ». Accent sur SE : be-SE-der. Invariable.",
+  "image": {
+    "sujet": "a hand giving a thumbs up",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ב/בס/בסדר.json",
+    "page": "mots/ב/בס/index.json",
+    "precedent": {
+      "mot": "בן",
+      "id": "בן",
+      "ref": "mots/ב/בנ/בן.json"
+    },
+    "suivant": {
+      "mot": "בעיה",
+      "id": "בעיה",
+      "ref": "mots/ב/בע/בעיה.json"
+    },
+    "racine": "racines/ס-ד-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

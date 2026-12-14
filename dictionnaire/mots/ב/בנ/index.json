@@ -1,0 +1,15 @@
+{
+  "page": "בנ",
+  "lettre": "mots/ב/index.json",
+  "lisible": "mots/ב/בנ/page.md",
+  "fiches": [
+    {
+      "id": "בן",
+      "lemme": "בן",
+      "nikud": "בֵּן",
+      "nature": "nom",
+      "glose": "fils",
+      "ref": "mots/ב/בנ/בן.json"
+    }
+  ]
+}

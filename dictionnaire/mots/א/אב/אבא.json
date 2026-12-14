@@ -1,0 +1,144 @@
+{
+  "id": "אבא",
+  "lemme": "אבא",
+  "nikud": "אַבָּא",
+  "prononciation": "A-ba",
+  "nature": "nom",
+  "racine": null,
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "אבות",
+      "nikud": "אָבוֹת",
+      "note": "pluriel de אב, qui sert aussi pour אבא"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 144
+  },
+  "themes": [
+    "famille",
+    "personnes"
+  ],
+  "origine": {
+    "periode": "mishnaique",
+    "emprunt": "araméen"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "האב במשפחה; כך ילדים קוראים לאביהם.",
+        "fr": "Le père ; nom que les enfants donnent à leur père."
+      },
+      "traductions": {
+        "fr": [
+          "papa",
+          "père"
+        ],
+        "en": [
+          "dad",
+          "father"
+        ],
+        "es": [
+          "papá",
+          "padre"
+        ],
+        "ru": [
+          "папа",
+          "отец"
+        ],
+        "ar": [
+          "بابا",
+          "أب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אבא שלי עובד בבית חולים.",
+          "fr": "Mon père travaille à l'hôpital."
+        },
+        {
+          "he": "אבא, אתה יכול לעזור לי?",
+          "fr": "Papa, tu peux m'aider ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "אב",
+      "note": "père, plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "mot": "בן",
+      "ref": "mots/ב/בנ/בן.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "הורה",
+      "note": "parent",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אבא ואימא",
+      "fr": "papa et maman"
+    },
+    {
+      "he": "אבא שבשמיים",
+      "fr": "notre Père qui est aux cieux (Dieu)",
+      "litteral": "papa qui est au ciel"
+    },
+    {
+      "he": "יום האב",
+      "fr": "la fête des pères"
+    }
+  ],
+  "humour": {
+    "he": "אבא יודע הכול; מה שהוא לא יודע, הוא שואל את אימא.",
+    "fr": "Papa sait tout ; ce qu'il ne sait pas, il le demande à maman."
+  },
+  "note": "L'accent tombe sur la première syllabe : A-ba. « Mon père » se dit אבא שלי ; la forme אבי est soutenue.",
+  "image": {
+    "sujet": "a father holding his young child's hand, both smiling",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/א/אב/אבא.json",
+    "page": "mots/א/אב/index.json",
+    "precedent": null,
+    "suivant": {
+      "mot": "אבל",
+      "id": "אבל",
+      "ref": "mots/א/אב/אבל.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

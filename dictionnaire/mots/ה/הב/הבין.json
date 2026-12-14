@@ -1,0 +1,217 @@
+{
+  "id": "הבין",
+  "lemme": "הבין",
+  "nikud": "הֵבִין",
+  "prononciation": "he-VIN",
+  "nature": "verbe",
+  "racine": "ב-י-נ",
+  "grammaire": {
+    "binyan": "hifil",
+    "gizra": "ע״י",
+    "regit": [
+      "את",
+      "ב"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "להבין",
+      "nikud": "לְהָבִין"
+    },
+    {
+      "type": "present",
+      "he": "מבין",
+      "nikud": "מֵבִין"
+    },
+    {
+      "type": "present_feminin",
+      "he": "מבינה",
+      "nikud": "מְבִינָה"
+    },
+    {
+      "type": "futur",
+      "he": "יבין",
+      "nikud": "יָבִין"
+    },
+    {
+      "type": "imperatif",
+      "he": "הבן",
+      "nikud": "הָבֵן"
+    },
+    {
+      "type": "nom_action",
+      "he": "הבנה",
+      "nikud": "הֲבָנָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 106
+  },
+  "themes": [
+    "pensee",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "תפס בשכלו את המשמעות של דבר.",
+        "fr": "Saisir par l'esprit le sens de quelque chose."
+      },
+      "traductions": {
+        "fr": [
+          "comprendre"
+        ],
+        "en": [
+          "to understand"
+        ],
+        "es": [
+          "entender",
+          "comprender"
+        ],
+        "ru": [
+          "понимать",
+          "понять"
+        ],
+        "ar": [
+          "فهم"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני לא מבין, אפשר לדבר לאט יותר?",
+          "fr": "Je ne comprends pas, pouvez-vous parler plus lentement ?"
+        },
+        {
+          "he": "הבנת את השאלה?",
+          "fr": "Tu as compris la question ?"
+        },
+        {
+          "he": "עכשיו הבנתי!",
+          "fr": "Maintenant j'ai compris !"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עם ב: יודע היטב תחום מסוים.",
+        "fr": "Avec ב : s'y connaître dans un domaine."
+      },
+      "traductions": {
+        "fr": [
+          "s'y connaître (en)"
+        ],
+        "en": [
+          "to be knowledgeable (about)"
+        ],
+        "es": [
+          "entender (de)"
+        ],
+        "ru": [
+          "разбираться (в)"
+        ],
+        "ar": [
+          "فهم (في)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא מבין במכוניות.",
+          "fr": "Il s'y connaît en voitures."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "תפס",
+      "note": "saisir, piger ; familier dans ce sens",
+      "ref": null
+    },
+    {
+      "mot": "קלט",
+      "note": "capter, familier",
+      "ref": null
+    }
+  ],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    {
+      "mot": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "הסביר",
+      "note": "expliquer",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "הבנתי",
+      "fr": "compris, j'ai compris"
+    },
+    {
+      "he": "אי הבנה",
+      "fr": "malentendu",
+      "litteral": "non-compréhension"
+    },
+    {
+      "he": "מבין עניין",
+      "fr": "fin connaisseur, quelqu'un qui saisit vite"
+    },
+    {
+      "he": "מובן מאליו",
+      "fr": "cela va de soi",
+      "litteral": "compris de lui-même"
+    },
+    {
+      "he": "לא מבין מהחיים שלו",
+      "fr": "il ne comprend rien à rien (argot)",
+      "litteral": "il ne comprend pas de sa vie"
+    }
+  ],
+  "humour": {
+    "he": "הבנתי הכול, חוץ ממה שאמרת.",
+    "fr": "J'ai tout compris, sauf ce que tu as dit."
+  },
+  "note": "La phrase la plus utile du nouvel immigrant : אני לא מבין (un homme), אני לא מבינה (une femme). L'accent est sur la fin : me-VIN, me-vi-NA.",
+  "image": {
+    "sujet": "a person with a glowing light bulb above the head, looking enlightened",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ה/הב/הבין.json",
+    "page": "mots/ה/הב/index.json",
+    "precedent": {
+      "mot": "ה",
+      "id": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    },
+    "suivant": {
+      "mot": "הוא",
+      "id": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    "racine": "racines/ב-י-נ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

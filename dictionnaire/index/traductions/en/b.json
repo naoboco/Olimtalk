@@ -1,14 +1,138 @@
 {
+  "baby": [
+    {
+      "id": "תינוק",
+      "sens": 1
+    }
+  ],
+  "bad": [
+    {
+      "id": "רע",
+      "sens": 1
+    }
+  ],
+  "badly": [
+    {
+      "id": "רע",
+      "sens": 3
+    }
+  ],
+  "be": [
+    {
+      "id": "היה",
+      "sens": 1
+    }
+  ],
+  "be able to": [
+    {
+      "id": "יכול",
+      "sens": 1
+    }
+  ],
+  "be going to": [
+    {
+      "id": "הלך",
+      "sens": 3
+    }
+  ],
+  "be knowledgeable": [
+    {
+      "id": "הבין",
+      "sens": 2
+    }
+  ],
+  "beautiful": [
+    {
+      "id": "יפה",
+      "sens": 1
+    }
+  ],
+  "because": [
+    {
+      "id": "כי",
+      "sens": 1
+    }
+  ],
+  "because of": [
+    {
+      "id": "מ",
+      "sens": 3
+    }
+  ],
+  "beginning": [
+    {
+      "id": "ראש",
+      "sens": 3
+    }
+  ],
+  "behind": [
+    {
+      "id": "אחרי",
+      "sens": 2
+    }
+  ],
+  "believe": [
+    {
+      "id": "חשב",
+      "sens": 2
+    }
+  ],
   "big": [
     {
       "id": "גדול",
       "sens": 1
     }
   ],
+  "book": [
+    {
+      "id": "ספר",
+      "sens": 1
+    },
+    {
+      "id": "ספר",
+      "sens": 2
+    }
+  ],
+  "borrow": [
+    {
+      "id": "שאל",
+      "sens": 2
+    }
+  ],
+  "boy": [
+    {
+      "id": "בן",
+      "sens": 2
+    },
+    {
+      "id": "ילד",
+      "sens": 1
+    }
+  ],
+  "boyfriend": [
+    {
+      "id": "חבר",
+      "sens": 2
+    }
+  ],
   "but": [
     {
       "id": "אבל",
       "sens": 1
+    },
+    {
+      "id": "ו",
+      "sens": 2
+    }
+  ],
+  "buy": [
+    {
+      "id": "קנה",
+      "sens": 1
+    },
+    {
+      "id": "קנה",
+      "sens": 3
     }
   ],
   "by": [

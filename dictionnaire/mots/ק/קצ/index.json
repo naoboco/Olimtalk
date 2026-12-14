@@ -1,0 +1,15 @@
+{
+  "page": "קצ",
+  "lettre": "mots/ק/index.json",
+  "lisible": "mots/ק/קצ/page.md",
+  "fiches": [
+    {
+      "id": "קצת",
+      "lemme": "קצת",
+      "nikud": "קְצָת",
+      "nature": "adverbe",
+      "glose": "un peu",
+      "ref": "mots/ק/קצ/קצת.json"
+    }
+  ]
+}

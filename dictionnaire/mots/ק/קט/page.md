@@ -23,13 +23,15 @@
    - en : minor, slight · es : pequeño, menor · ru : небольшой, незначительный · ar : بسيط, صغير
    - *זו רק בעיה קטנה.* — Ce n'est qu'un petit problème.
 
+**Histoire, 1948** (Les débuts de l'État) : בסוף 1948 הייתה ישראל מדינה קטנה של כ-800 אלף תושבים. — Fin 1948, Israël est un petit pays d'environ 800 000 habitants.
+
 **Formes** : féminin קְטַנָּה · pluriel קְטַנִּים · féminin pluriel קְטַנּוֹת
 
 **Synonymes** : זעיר (minuscule) · קטנטן (tout petit, affectueux)
 
 **Contraires** : [גדול](../../ג/גד/page.md#גדול)
 
-**Voir aussi** : קצת · צעיר
+**Voir aussi** : [קצת](../../ק/קצ/page.md#קצת) · [צעיר](../../צ/צע/page.md#צעיר)
 
 **Expressions**
 

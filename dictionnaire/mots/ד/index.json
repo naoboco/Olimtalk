@@ -1,14 +1,28 @@
 {
   "lettre": "ד",
   "nom": "dalet",
-  "fiches": 1,
+  "fiches": 3,
   "pages": [
+    {
+      "page": "דב",
+      "fiches": 1,
+      "premier": "דבר",
+      "dernier": "דבר",
+      "ref": "mots/ד/דב/index.json"
+    },
     {
       "page": "די",
       "fiches": 1,
       "premier": "דיבר",
       "dernier": "דיבר",
       "ref": "mots/ד/די/index.json"
+    },
+    {
+      "page": "דר",
+      "fiches": 1,
+      "premier": "דרך",
+      "dernier": "דרך",
+      "ref": "mots/ד/דר/index.json"
     }
   ]
 }

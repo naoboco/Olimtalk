@@ -1,0 +1,149 @@
+{
+  "id": "לילה",
+  "lemme": "לילה",
+  "nikud": "לַיְלָה",
+  "prononciation": "LAI-la",
+  "nature": "nom",
+  "racine": "ל-י-ל",
+  "grammaire": {
+    "genre": "masculin"
+  },
+  "formes": [
+    {
+      "type": "pluriel",
+      "he": "לילות",
+      "nikud": "לֵילוֹת"
+    },
+    {
+      "type": "etat_construit",
+      "he": "ליל",
+      "nikud": "לֵיל"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 124
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "הזמן החשוך שבין הערב לבוקר.",
+        "fr": "Partie sombre de la journée, entre le soir et le matin."
+      },
+      "traductions": {
+        "fr": [
+          "nuit"
+        ],
+        "en": [
+          "night"
+        ],
+        "es": [
+          "noche"
+        ],
+        "ru": [
+          "ночь"
+        ],
+        "ar": [
+          "ليل",
+          "ليلة"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "עבדתי כל הלילה.",
+          "fr": "J'ai travaillé toute la nuit."
+        },
+        {
+          "he": "בלילה קר במדבר.",
+          "fr": "La nuit, il fait froid dans le désert."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "ערב",
+      "note": "soir",
+      "ref": null
+    },
+    {
+      "mot": "בוקר",
+      "ref": "mots/ב/בו/בוקר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לילה טוב",
+      "fr": "bonne nuit"
+    },
+    {
+      "he": "באמצע הלילה",
+      "fr": "au milieu de la nuit"
+    },
+    {
+      "he": "ליל שבת",
+      "fr": "le vendredi soir",
+      "litteral": "nuit de shabbat"
+    },
+    {
+      "he": "ליל הסדר",
+      "fr": "le soir du Séder de Pessah"
+    },
+    {
+      "he": "לילה לבן",
+      "fr": "nuit blanche"
+    },
+    {
+      "he": "חיי לילה",
+      "fr": "vie nocturne"
+    }
+  ],
+  "humour": {
+    "he": "תינוק שישן כל הלילה? רק אצל השכנים.",
+    "fr": "Un bébé qui dort toute la nuit ? Seulement chez les voisins."
+  },
+  "note": "Nom masculin malgré sa finale en ה : לילה טוב, לילה ארוך. Le pluriel est en ־ות : לֵילוֹת (lei-LOT).",
+  "image": {
+    "sujet": "a crescent moon and stars in a dark blue night sky above quiet rooftops",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ל/לי/לילה.json",
+    "page": "mots/ל/לי/index.json",
+    "precedent": {
+      "mot": "לב",
+      "id": "לב",
+      "ref": "mots/ל/לב/לב.json"
+    },
+    "suivant": {
+      "mot": "למד",
+      "id": "למד",
+      "ref": "mots/ל/למ/למד.json"
+    },
+    "racine": "racines/ל-י-ל.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

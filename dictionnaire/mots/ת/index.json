@@ -1,0 +1,35 @@
+{
+  "lettre": "ת",
+  "nom": "tav",
+  "fiches": 5,
+  "pages": [
+    {
+      "page": "תו",
+      "fiches": 2,
+      "premier": "תודה",
+      "dernier": "תור",
+      "ref": "mots/ת/תו/index.json"
+    },
+    {
+      "page": "תי",
+      "fiches": 1,
+      "premier": "תינוק",
+      "dernier": "תינוק",
+      "ref": "mots/ת/תי/index.json"
+    },
+    {
+      "page": "תמ",
+      "fiches": 1,
+      "premier": "תמיד",
+      "dernier": "תמיד",
+      "ref": "mots/ת/תמ/index.json"
+    },
+    {
+      "page": "תש",
+      "fiches": 1,
+      "premier": "תשובה",
+      "dernier": "תשובה",
+      "ref": "mots/ת/תש/index.json"
+    }
+  ]
+}

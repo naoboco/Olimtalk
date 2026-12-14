@@ -1,0 +1,279 @@
+{
+  "id": "הלך",
+  "lemme": "הלך",
+  "nikud": "הָלַךְ",
+  "prononciation": "ha-LAKH",
+  "nature": "verbe",
+  "racine": "ה-ל-כ",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "חריג (נוטה כמו פ״י)",
+    "regit": [
+      "ל",
+      "אל"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "ללכת",
+      "nikud": "לָלֶכֶת"
+    },
+    {
+      "type": "present",
+      "he": "הולך",
+      "nikud": "הוֹלֵךְ"
+    },
+    {
+      "type": "present_feminin",
+      "he": "הולכת",
+      "nikud": "הוֹלֶכֶת"
+    },
+    {
+      "type": "futur",
+      "he": "ילך",
+      "nikud": "יֵלֵךְ"
+    },
+    {
+      "type": "imperatif",
+      "he": "לך",
+      "nikud": "לֵךְ"
+    },
+    {
+      "type": "nom_action",
+      "he": "הליכה",
+      "nikud": "הֲלִיכָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 32
+  },
+  "themes": [
+    "mouvement"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "נע ממקום למקום ברגל.",
+        "fr": "Se déplacer à pied d'un endroit à un autre."
+      },
+      "traductions": {
+        "fr": [
+          "aller",
+          "marcher"
+        ],
+        "en": [
+          "to go",
+          "to walk"
+        ],
+        "es": [
+          "ir",
+          "caminar"
+        ],
+        "ru": [
+          "идти",
+          "ходить"
+        ],
+        "ar": [
+          "ذهب",
+          "مشى"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני הולך לעבודה ברגל.",
+          "fr": "Je vais au travail à pied."
+        },
+        {
+          "he": "הלכנו לים אתמול.",
+          "fr": "Nous sommes allés à la mer hier."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "עזב את המקום.",
+        "fr": "Quitter un lieu, s'en aller."
+      },
+      "traductions": {
+        "fr": [
+          "partir",
+          "s'en aller"
+        ],
+        "en": [
+          "to leave",
+          "to go away"
+        ],
+        "es": [
+          "irse"
+        ],
+        "ru": [
+          "уходить",
+          "уйти"
+        ],
+        "ar": [
+          "ذهب",
+          "غادر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האורחים הלכו בחצות.",
+          "fr": "Les invités sont partis à minuit."
+        },
+        {
+          "he": "אל תלך, חכה רגע!",
+          "fr": "Ne pars pas, attends une seconde !"
+        }
+      ]
+    },
+    {
+      "registre": "familier",
+      "definition": {
+        "he": "עם שם פועל: עומד לעשות דבר בקרוב.",
+        "fr": "Suivi d'un infinitif : être sur le point de faire quelque chose (futur proche de la langue parlée)."
+      },
+      "traductions": {
+        "fr": [
+          "aller (faire)"
+        ],
+        "en": [
+          "to be going to"
+        ],
+        "es": [
+          "ir a"
+        ],
+        "ru": [
+          "собираться"
+        ],
+        "ar": [
+          "سوف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מה אתה הולך לעשות עכשיו?",
+          "fr": "Qu'est-ce que tu vas faire maintenant ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "צעד",
+      "note": "marcher, faire des pas ; plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "בא",
+      "note": "venir",
+      "ref": "mots/ב/בא/בא.json"
+    },
+    {
+      "mot": "חזר",
+      "note": "revenir",
+      "ref": null
+    },
+    {
+      "mot": "נשאר",
+      "note": "rester",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "נסע",
+      "note": "aller en véhicule",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    {
+      "mot": "דרך",
+      "ref": "mots/ד/דר/דרך.json"
+    },
+    {
+      "mot": "יצא",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לך תדע",
+      "fr": "va savoir"
+    },
+    {
+      "he": "הלך לאיבוד",
+      "fr": "il s'est perdu ; cela s'est perdu",
+      "litteral": "il est allé à la perte"
+    },
+    {
+      "he": "הולך רגל",
+      "fr": "piéton"
+    },
+    {
+      "he": "מה הולך?",
+      "fr": "quoi de neuf ? qu'est-ce qui se passe ? (familier)",
+      "litteral": "qu'est-ce qui va ?"
+    },
+    {
+      "he": "הלך לעולמו",
+      "fr": "il est décédé (soutenu)",
+      "litteral": "il est allé vers son monde"
+    },
+    {
+      "he": "הולך לו",
+      "fr": "tout lui réussit (familier)",
+      "litteral": "ça va pour lui"
+    },
+    {
+      "he": "יאללה, הולכים",
+      "fr": "allez, on y va (familier)"
+    }
+  ],
+  "humour": {
+    "he": "הלכתי לחדר כושר. הלכתי, ראיתי, חזרתי הביתה.",
+    "fr": "Je suis allé à la salle de sport. J'y suis allé, j'ai vu, je suis rentré chez moi."
+  },
+  "note": "הלך, c'est aller à pied ; en voiture, en bus ou en train on dit נסע, en avion טס. Conjugaison irrégulière : le ה disparaît au futur, à l'impératif et à l'infinitif (אלך, לך, ללכת).",
+  "image": {
+    "sujet": "a person walking along a path, side view, mid-stride",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ה/הל/הלך.json",
+    "page": "mots/ה/הל/index.json",
+    "precedent": {
+      "mot": "היום",
+      "id": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    "suivant": {
+      "mot": "הם",
+      "id": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    "racine": "racines/ה-ל-כ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

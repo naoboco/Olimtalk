@@ -1,0 +1,20 @@
+{
+  "racine": "י-ו-מ",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "היום",
+      "nikud": "הַיּוֹם",
+      "nature": "adverbe",
+      "fr": "aujourd'hui",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "mot": "יום",
+      "nikud": "יוֹם",
+      "nature": "nom",
+      "fr": "jour, journée",
+      "ref": "mots/י/יו/יום.json"
+    }
+  ]
+}

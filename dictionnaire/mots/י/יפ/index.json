@@ -1,0 +1,15 @@
+{
+  "page": "יפ",
+  "lettre": "mots/י/index.json",
+  "lisible": "mots/י/יפ/page.md",
+  "fiches": [
+    {
+      "id": "יפה",
+      "lemme": "יפה",
+      "nikud": "יָפֶה",
+      "nature": "adjectif",
+      "glose": "beau, joli",
+      "ref": "mots/י/יפ/יפה.json"
+    }
+  ]
+}

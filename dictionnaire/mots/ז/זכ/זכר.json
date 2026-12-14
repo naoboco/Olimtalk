@@ -1,0 +1,189 @@
+{
+  "id": "זכר",
+  "lemme": "זכר",
+  "nikud": "זָכַר",
+  "prononciation": "za-KHAR",
+  "nature": "verbe",
+  "racine": "ז-כ-ר",
+  "grammaire": {
+    "binyan": "paal",
+    "regit": [
+      "את",
+      "ש"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לזכור",
+      "nikud": "לִזְכֹּר"
+    },
+    {
+      "type": "present",
+      "he": "זוכר",
+      "nikud": "זוֹכֵר"
+    },
+    {
+      "type": "present_feminin",
+      "he": "זוכרת",
+      "nikud": "זוֹכֶרֶת"
+    },
+    {
+      "type": "futur",
+      "he": "יזכור",
+      "nikud": "יִזְכֹּר"
+    },
+    {
+      "type": "imperatif",
+      "he": "זכור",
+      "nikud": "זְכֹר"
+    },
+    {
+      "type": "participe_passif",
+      "he": "זכור",
+      "nikud": "זָכוּר",
+      "note": "dont on se souvient : זכור לי ש…, je me souviens que…"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 232
+  },
+  "themes": [
+    "pensee"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שמר בזיכרונו; לא שכח.",
+        "fr": "Garder en mémoire, ne pas oublier."
+      },
+      "traductions": {
+        "fr": [
+          "se souvenir",
+          "se rappeler"
+        ],
+        "en": [
+          "to remember"
+        ],
+        "es": [
+          "recordar",
+          "acordarse"
+        ],
+        "ru": [
+          "помнить"
+        ],
+        "ar": [
+          "تذكر"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אתה זוכר אותי?",
+          "fr": "Tu te souviens de moi ?"
+        },
+        {
+          "he": "אני לא זוכר איפה שמתי את המפתחות.",
+          "fr": "Je ne me rappelle pas où j'ai mis les clés."
+        },
+        {
+          "he": "תזכור לקנות חלב.",
+          "fr": "Pense à acheter du lait."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "נזכר",
+      "note": "se rappeler soudain, se remémorer",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שכח",
+      "note": "oublier",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "זיכרון",
+      "note": "mémoire, souvenir",
+      "ref": null
+    },
+    {
+      "mot": "הזכיר",
+      "note": "rappeler à quelqu'un, mentionner",
+      "ref": null
+    },
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "אם אני זוכר נכון",
+      "fr": "si je me souviens bien"
+    },
+    {
+      "he": "זכור לטוב",
+      "fr": "de bonne mémoire, dont on garde un bon souvenir"
+    },
+    {
+      "he": "לזכור ולא לשכוח",
+      "fr": "se souvenir et ne pas oublier (formule des commémorations)"
+    },
+    {
+      "he": "זכור את יום השבת לקדשו",
+      "nikud": "זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ",
+      "fr": "Souviens-toi du jour du shabbat pour le sanctifier (Exode 20, 8)"
+    }
+  ],
+  "humour": {
+    "he": "אני זוכר הכול. חוץ משמות, פנים, תאריכים, ואיפה החניתי.",
+    "fr": "Je me souviens de tout. Sauf des noms, des visages, des dates, et de l'endroit où je me suis garé."
+  },
+  "note": "Verbe direct en hébreu : זוכר את… (se souvenir de…). Homographes : זָכָר (za-KHAR) signifie « mâle, masculin » et זֵכֶר (ZE-kher) « souvenir, trace ».",
+  "image": {
+    "sujet": "a person with a thought bubble showing an old photograph",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ז/זכ/זכר.json",
+    "page": "mots/ז/זכ/index.json",
+    "precedent": {
+      "mot": "זה",
+      "id": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    "suivant": {
+      "mot": "זמן",
+      "id": "זמן",
+      "ref": "mots/ז/זמ/זמן.json"
+    },
+    "racine": "racines/ז-כ-ר.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

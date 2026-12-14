@@ -1,0 +1,249 @@
+{
+  "id": "נכון",
+  "lemme": "נכון",
+  "nikud": "נָכוֹן",
+  "prononciation": "na-KHON",
+  "nature": "adjectif",
+  "racine": "כ-ו-נ",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "נכונה",
+      "nikud": "נְכוֹנָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "נכונים",
+      "nikud": "נְכוֹנִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "נכונות",
+      "nikud": "נְכוֹנוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 49
+  },
+  "themes": [
+    "qualites",
+    "pensee",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מתאים לאמת או לעובדות; בלי טעות.",
+        "fr": "Conforme à la vérité ou aux faits ; sans erreur."
+      },
+      "traductions": {
+        "fr": [
+          "juste",
+          "exact",
+          "correct"
+        ],
+        "en": [
+          "correct",
+          "right",
+          "true"
+        ],
+        "es": [
+          "correcto",
+          "cierto"
+        ],
+        "ru": [
+          "правильный",
+          "верный"
+        ],
+        "ar": [
+          "صحيح"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זו התשובה הנכונה.",
+          "fr": "C'est la bonne réponse."
+        },
+        {
+          "he": "הכתובת לא נכונה.",
+          "fr": "L'adresse n'est pas correcte."
+        }
+      ]
+    },
+    {
+      "nature": "adverbe",
+      "definition": {
+        "he": "מילה לאישור או לבקשת אישור: כן, אכן.",
+        "fr": "Pour confirmer ou demander confirmation : c'est vrai, n'est-ce pas."
+      },
+      "traductions": {
+        "fr": [
+          "c'est vrai",
+          "n'est-ce pas"
+        ],
+        "en": [
+          "right",
+          "that's right"
+        ],
+        "es": [
+          "es verdad",
+          "¿verdad?"
+        ],
+        "ru": [
+          "верно",
+          "правда"
+        ],
+        "ar": [
+          "صحيح",
+          "أليس كذلك"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "נכון, שכחתי לגמרי.",
+          "fr": "C'est vrai, j'ai complètement oublié."
+        },
+        {
+          "he": "אתה בא מחר, נכון?",
+          "fr": "Tu viens demain, n'est-ce pas ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "מתאים, ראוי.",
+        "fr": "Qui convient, approprié."
+      },
+      "traductions": {
+        "fr": [
+          "bon (qui convient)",
+          "approprié"
+        ],
+        "en": [
+          "right (suitable)",
+          "proper"
+        ],
+        "es": [
+          "adecuado"
+        ],
+        "ru": [
+          "подходящий",
+          "нужный"
+        ],
+        "ar": [
+          "مناسب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה לא הזמן הנכון לדבר על זה.",
+          "fr": "Ce n'est pas le bon moment pour en parler."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מדויק",
+      "note": "précis",
+      "ref": null
+    },
+    {
+      "mot": "אמיתי",
+      "note": "vrai",
+      "ref": null
+    },
+    {
+      "mot": "צודק",
+      "note": "qui a raison, pour une personne",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שגוי",
+      "note": "erroné",
+      "ref": null
+    },
+    {
+      "mot": "מוטעה",
+      "note": "fautif",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "אמת",
+      "ref": "mots/א/אמ/אמת.json"
+    },
+    {
+      "mot": "טעות",
+      "ref": "mots/ט/טע/טעות.json"
+    },
+    {
+      "mot": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "לא נכון",
+      "fr": "c'est faux"
+    },
+    {
+      "he": "נכון מאוד",
+      "fr": "tout à fait exact"
+    },
+    {
+      "he": "נכון לעכשיו",
+      "fr": "à l'heure actuelle, pour l'instant"
+    },
+    {
+      "he": "נכון או לא נכון",
+      "fr": "vrai ou faux"
+    },
+    {
+      "he": "אל נכון",
+      "fr": "certainement (soutenu)"
+    }
+  ],
+  "humour": {
+    "he": "נכון, אתה צודק. עכשיו נעשה את זה בדרך שלי.",
+    "fr": "C'est vrai, tu as raison. Maintenant, on va le faire à ma façon."
+  },
+  "note": "Une réponse est נכונה, mais une personne « a raison » se dit צודק : אתה צודק, et non אתה נכון. En fin de phrase, נכון ? sert de « n'est-ce pas ? ».",
+  "image": {
+    "sujet": "a large green check mark",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/נ/נכ/נכון.json",
+    "page": "mots/נ/נכ/index.json",
+    "precedent": {
+      "mot": "משפחה",
+      "id": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    "suivant": {
+      "mot": "נסע",
+      "id": "נסע",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    "racine": "racines/כ-ו-נ.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

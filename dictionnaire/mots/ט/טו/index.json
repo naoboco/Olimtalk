@@ -1,0 +1,15 @@
+{
+  "page": "טו",
+  "lettre": "mots/ט/index.json",
+  "lisible": "mots/ט/טו/page.md",
+  "fiches": [
+    {
+      "id": "טוב",
+      "lemme": "טוב",
+      "nikud": "טוֹב",
+      "nature": "adjectif",
+      "glose": "bon",
+      "ref": "mots/ט/טו/טוב.json"
+    }
+  ]
+}

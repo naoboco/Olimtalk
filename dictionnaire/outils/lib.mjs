@@ -70,11 +70,29 @@ export function lireFiches() {
   return out;
 }
 
+/** Les fichiers JSON d'un dossier (hors index.json), sous la forme { chemin, entree }. */
+export function lireDossier(dossier) {
+  const abs = path.join(DICO, dossier);
+  if (!fs.existsSync(abs)) return [];
+  return fs.readdirSync(abs).filter((f) => f.endsWith('.json') && f !== 'index.json').sort()
+    .map((f) => ({ chemin: `${dossier}/${f}`, entree: lireJson(path.join(abs, f)) }));
+}
+
 // ── Schéma : un petit interprète du sous-ensemble de JSON Schema que la fiche utilise ──
 const typeDe = (v) => (v === null ? 'null' : Array.isArray(v) ? 'array' : Number.isInteger(v) ? 'integer' : typeof v);
 
+const schemas = new Map();
+export function schema(nom) {
+  if (!schemas.has(nom)) schemas.set(nom, lireJson(path.join(DICO, 'schema', nom)));
+  return schemas.get(nom);
+}
+
 export function validerSchema(v, s, tout = s, ou = '') {
-  if (s.$ref) s = tout.$defs[s.$ref.split('/').pop()];
+  if (s.$ref) {
+    const [fichier, pointeur] = s.$ref.split('#');
+    if (fichier) tout = schema(fichier);
+    s = tout.$defs[pointeur.split('/').pop()];
+  }
   const ici = ou || 'fiche';
   if (s.anyOf) {
     return s.anyOf.some((x) => validerSchema(v, x, tout, ou).length === 0) ? [] : [`${ici} : aucune des formes admises ne convient`];
@@ -148,12 +166,67 @@ const ECRITURES = {
   fr: /[a-zà-ÿœ]/i, en: /[a-z]/i, es: /[a-záéíóúüñ]/i, ru: /[а-яё]/i, ar: /[؀-ۿ]/,
 };
 
-let schema;
+// ── Conjugaison : chaque personne porte une marque que l'on peut contrôler sans connaître le verbe ──
+const MARQUES = {
+  present: { fs: /[תה]$/, mp: /ים$/, fp: /ות$/ },
+  passe: { '1s': /תי$/, '2ms': /ת$/, '2fs': /ת$/, '3fs': /ה$/, '1p': /נו$/, '2mp': /תם$/, '2fp': /תן$/, '3p': /ו$/ },
+  futur: { '1s': /^א/, '2ms': /^ת/, '2fs': /^ת.*י$/, '3ms': /^י/, '3fs': /^ת/, '1p': /^נ/, '2p': /^ת.*ו$/, '3p': /^י.*ו$/ },
+  imperatif: { fs: /י$/, p: /ו$/ },
+};
+export const TEMPS = ['present', 'passe', 'futur', 'imperatif'];
+
+export function verifierConjugaison(c, ou = 'conjugaison') {
+  const e = [];
+  const forme = (x, ici, marque) => {
+    if (!HEBREU.test(x.he) || x.he !== sansNikud(x.he)) e.push(`${ici}.he : hébreu sans nikud attendu`);
+    if (x.nikud) e.push(...verifierNikud(x.nikud, x.he, `${ici}.nikud`));
+    if (marque && !marque.test(x.he)) e.push(`${ici} : « ${x.he} » n'a pas la marque de cette personne`);
+  };
+  if (c.infinitif) forme(c.infinitif, `${ou}.infinitif`, /^ל/);
+  for (const temps of TEMPS) for (const [p, x] of Object.entries(c[temps] ?? {})) forme(x, `${ou}.${temps}.${p}`, MARQUES[temps][p]);
+  c.exemples.forEach((x, i) => {
+    if (!HEBREU.test(x.he) || x.he !== sansNikud(x.he)) e.push(`${ou}.exemples[${i}].he : hébreu sans nikud attendu`);
+    if (!c[x.temps]) e.push(`${ou}.exemples[${i}] : exemple au « ${x.temps} », temps absent du tableau`);
+  });
+  for (const temps of ['passe', 'futur']) if (!c.exemples.some((x) => x.temps === temps)) e.push(`${ou}.exemples : il manque une phrase au « ${temps} »`);
+  return e;
+}
+
+/** Une famille de racine (racines/<racine>.json). */
+export function verifierRacine(r) {
+  const erreurs = validerSchema(r, schema('racine.schema.json'));
+  if (erreurs.length) return erreurs;
+  r.mots.forEach((m, i) => {
+    if (!HEBREU.test(m.mot) || m.mot !== sansNikud(m.mot)) erreurs.push(`mots[${i}].mot : lemme hébreu sans nikud attendu`);
+    if (m.nikud) erreurs.push(...verifierNikud(m.nikud, m.mot, `mots[${i}].nikud`));
+    if (m.nature === 'verbe' && !m.binyan) erreurs.push(`mots[${i}] : binyan manquant pour le verbe « ${m.mot} »`);
+    if (m.nature !== 'verbe' && m.binyan) erreurs.push(`mots[${i}] : binyan donné pour un mot qui n'est pas un verbe`);
+  });
+  const vus = r.mots.map((m) => m.id ?? idDe(m.mot));
+  vus.forEach((x, i) => { if (vus.indexOf(x) !== i) erreurs.push(`mots : « ${x} » figure deux fois`); });
+  return erreurs;
+}
+
+/** Une règle de grammaire (grammaire/regles/<id>.json). */
+export function verifierRegle(r) {
+  const erreurs = validerSchema(r, schema('regle.schema.json'));
+  if (erreurs.length) return erreurs;
+  r.points.forEach((pt, i) => (pt.exemples ?? []).forEach((x, j) => {
+    const ou = `points[${i}].exemples[${j}]`;
+    if (!HEBREU.test(x.he) || x.he !== sansNikud(x.he)) erreurs.push(`${ou}.he : hébreu sans nikud attendu`);
+    if (x.nikud) erreurs.push(...verifierNikud(x.nikud, x.he, `${ou}.nikud`));
+  }));
+  if (r.conjugaison) erreurs.push(...verifierConjugaison(r.conjugaison));
+  if (r.conjugaison && !r.modele) erreurs.push('modele : à donner avec le tableau de conjugaison');
+  if (r.modele) erreurs.push(...verifierNikud(r.modele.nikud, r.modele.mot, 'modele.nikud'));
+  if (r.voir_aussi?.includes(r.id)) erreurs.push('voir_aussi : la règle renvoie à elle-même');
+  return erreurs;
+}
+
 let rangs;
 /** Renvoie { erreurs, avertissements } pour une fiche. */
 export function verifierFiche(f) {
-  schema ??= lireJson(path.join(DICO, 'schema', 'mot.schema.json'));
-  const erreurs = validerSchema(f, schema);
+  const erreurs = validerSchema(f, schema('mot.schema.json'));
   const avertissements = [];
   if (erreurs.length) return { erreurs, avertissements };
 
@@ -184,6 +257,24 @@ export function verifierFiche(f) {
     for (const t of ['infinitif', 'present', 'futur']) if (!types.has(t)) erreurs.push(`verbe : forme « ${t} » manquante`);
     if (!f.racine) avertissements.push('verbe sans racine');
   }
+  if (f.conjugaison) {
+    const c = f.conjugaison;
+    if (f.nature !== 'verbe') erreurs.push('conjugaison : réservée aux verbes');
+    erreurs.push(...verifierConjugaison(c));
+    if (c.passe['3ms'].he !== f.lemme) erreurs.push(`conjugaison.passe.3ms : « ${c.passe['3ms'].he} » devrait être le lemme « ${f.lemme} »`);
+    if (f.nikud && c.passe['3ms'].nikud && c.passe['3ms'].nikud !== f.nikud) erreurs.push('conjugaison.passe.3ms.nikud : diffère du nikud de la fiche');
+    // Les formes-clés et le tableau doivent dire la même chose.
+    const cles = { infinitif: c.infinitif, present: c.present?.ms, present_feminin: c.present?.fs, futur: c.futur['3ms'], imperatif: c.imperatif?.ms };
+    for (const x of f.formes ?? []) {
+      const dansTableau = cles[x.type];
+      if (dansTableau && dansTableau.he !== x.he) erreurs.push(`formes « ${x.type} » : « ${x.he} », mais le tableau donne « ${dansTableau.he} »`);
+      if (dansTableau && dansTableau.nikud && x.nikud && dansTableau.nikud !== x.nikud) erreurs.push(`formes « ${x.type} » : nikud « ${x.nikud} », mais le tableau donne « ${dansTableau.nikud} »`);
+    }
+  }
+  (f.histoire ?? []).forEach((h, i) => {
+    if (!HEBREU.test(h.he) || h.he !== sansNikud(h.he)) erreurs.push(`histoire[${i}].he : hébreu sans nikud attendu`);
+    if (!ECRITURES.fr.test(h.fr) || !ECRITURES.fr.test(h.repere)) erreurs.push(`histoire[${i}] : fr et repere en français`);
+  });
   if (f.nature === 'nom' && !g.genre) erreurs.push('nom : grammaire.genre manquant');
   if (f.nature === 'adjectif' && !g.invariable && !types.has('feminin')) erreurs.push('adjectif : forme « feminin » manquante');
   for (const t of f.themes) if (!THEMES.includes(t)) avertissements.push(`thème inconnu « ${t} »`);
@@ -221,8 +312,9 @@ export function verifierFiche(f) {
 }
 
 /** Les champs d'une fiche dans leur ordre de lecture ; « navigation » est toujours recalculé. */
-const ORDRE = ['id', 'lemme', 'nikud', 'prononciation', 'nature', 'nature_detail', 'racine', 'grammaire', 'formes', 'registre', 'niveau',
-  'frequence', 'themes', 'origine', 'sens', 'synonymes', 'antonymes', 'voir_aussi', 'expressions', 'humour', 'note', 'image', 'navigation', 'meta'];
+const ORDRE = ['id', 'lemme', 'nikud', 'prononciation', 'nature', 'nature_detail', 'racine', 'grammaire', 'formes', 'conjugaison', 'registre',
+  'niveau', 'frequence', 'themes', 'origine', 'sens', 'histoire', 'synonymes', 'antonymes', 'voir_aussi', 'expressions', 'humour', 'note', 'regles',
+  'image', 'navigation', 'meta'];
 export function ordonner(f) {
   const out = {};
   for (const k of ORDRE) if (k in f) out[k] = f[k];

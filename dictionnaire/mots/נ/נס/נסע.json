@@ -1,0 +1,237 @@
+{
+  "id": "נסע",
+  "lemme": "נסע",
+  "nikud": "נָסַע",
+  "prononciation": "na-SA",
+  "nature": "verbe",
+  "racine": "נ-ס-ע",
+  "grammaire": {
+    "binyan": "paal",
+    "gizra": "פ״נ",
+    "regit": [
+      "ל",
+      "ב"
+    ]
+  },
+  "formes": [
+    {
+      "type": "infinitif",
+      "he": "לנסוע",
+      "nikud": "לִנְסֹעַ"
+    },
+    {
+      "type": "present",
+      "he": "נוסע",
+      "nikud": "נוֹסֵעַ"
+    },
+    {
+      "type": "present_feminin",
+      "he": "נוסעת",
+      "nikud": "נוֹסַעַת"
+    },
+    {
+      "type": "futur",
+      "he": "ייסע",
+      "nikud": "יִסַּע"
+    },
+    {
+      "type": "imperatif",
+      "he": "סע",
+      "nikud": "סַע"
+    },
+    {
+      "type": "nom_action",
+      "he": "נסיעה",
+      "nikud": "נְסִיעָה"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 1,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 351
+  },
+  "themes": [
+    "transports",
+    "mouvement"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "עבר ממקום למקום בכלי רכב.",
+        "fr": "Se déplacer d'un lieu à un autre en véhicule."
+      },
+      "traductions": {
+        "fr": [
+          "aller (en véhicule)",
+          "voyager",
+          "rouler"
+        ],
+        "en": [
+          "to travel",
+          "to go (by vehicle)",
+          "to drive"
+        ],
+        "es": [
+          "viajar",
+          "ir (en vehículo)"
+        ],
+        "ru": [
+          "ехать",
+          "ездить"
+        ],
+        "ar": [
+          "سافر",
+          "ذهب (بمركبة)"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני נוסע לעבודה באוטובוס.",
+          "fr": "Je vais au travail en bus."
+        },
+        {
+          "he": "בקיץ ניסע לצרפת.",
+          "fr": "Cet été, nous irons en France."
+        },
+        {
+          "he": "הרכבת נוסעת מהר.",
+          "fr": "Le train roule vite."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "יצא לדרך; עזב מקום ברכב.",
+        "fr": "Se mettre en route, quitter un lieu en véhicule."
+      },
+      "traductions": {
+        "fr": [
+          "partir (en véhicule)"
+        ],
+        "en": [
+          "to leave (by vehicle)"
+        ],
+        "es": [
+          "irse",
+          "salir (en vehículo)"
+        ],
+        "ru": [
+          "уезжать",
+          "уехать"
+        ],
+        "ar": [
+          "غادر",
+          "رحل"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "האוטובוס כבר נסע.",
+          "fr": "Le bus est déjà parti."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "טייל",
+      "note": "voyager pour le plaisir, se promener",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "נשאר",
+      "note": "rester",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "הלך",
+      "note": "aller à pied",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "נהג",
+      "note": "conduire",
+      "ref": null
+    },
+    {
+      "mot": "טס",
+      "note": "aller en avion",
+      "ref": null
+    },
+    {
+      "mot": "נסיעה",
+      "note": "trajet, voyage",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "נסיעה טובה!",
+      "fr": "bon voyage ! bonne route !"
+    },
+    {
+      "he": "לנסוע לחו״ל",
+      "fr": "partir à l'étranger"
+    },
+    {
+      "he": "לנסוע בטרמפים",
+      "fr": "voyager en stop"
+    },
+    {
+      "he": "סע לשלום",
+      "fr": "bonne route",
+      "litteral": "va en paix"
+    },
+    {
+      "he": "לנסוע ברוורס",
+      "fr": "faire marche arrière (familier)"
+    }
+  ],
+  "humour": {
+    "he": "נסעתי חמש דקות וחיפשתי חניה חצי שעה.",
+    "fr": "J'ai roulé cinq minutes et cherché une place pendant une demi-heure."
+  },
+  "note": "Piège majeur du francophone : « aller » se dit הלך à pied et נסע dès qu'il y a un véhicule (bus, voiture, train) ; en avion, on dit טס. Le נ tombe au futur et à l'impératif : יִסַּע, סַע.",
+  "image": {
+    "sujet": "a small car driving along a road with hills in the background",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/נ/נס/נסע.json",
+    "page": "mots/נ/נס/index.json",
+    "precedent": {
+      "mot": "נכון",
+      "id": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    "suivant": {
+      "mot": "נתן",
+      "id": "נתן",
+      "ref": "mots/נ/נת/נתן.json"
+    },
+    "racine": "racines/נ-ס-ע.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": [
+      {
+        "regle": "binyan-paal",
+        "titre": "Le binyan pa'al",
+        "ref": "grammaire/regles/binyan-paal.json"
+      }
+    ]
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -56,6 +56,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2003,
+      "repere": "Ilan Ramon, premier astronaute israélien",
+      "he": "אילן רמון היה הישראלי הראשון בחלל, אבל מעבורת החלל קולומביה לא חזרה מהמשימה ב-2003.",
+      "fr": "Ilan Ramon fut le premier Israélien dans l'espace, mais la navette Columbia n'est pas revenue de sa mission, en 2003."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אך",
@@ -99,7 +107,11 @@
   "navigation": {
     "chemin": "mots/א/אב/אבל.json",
     "page": "mots/א/אב/index.json",
-    "precedent": null,
+    "precedent": {
+      "mot": "אבא",
+      "id": "אבא",
+      "ref": "mots/א/אב/אבא.json"
+    },
     "suivant": {
       "mot": "אהב",
       "id": "אהב",
@@ -107,7 +119,8 @@
     },
     "racine": null,
     "famille": [],
-    "homographes": []
+    "homographes": [],
+    "grammaire": []
   },
   "meta": {
     "schema": 1,

@@ -1,0 +1,56 @@
+{
+  "סוף": [
+    {
+      "id": "סוף",
+      "type": "lemme"
+    }
+  ],
+  "סופו": [
+    {
+      "id": "סוף",
+      "type": "avec_suffixe"
+    }
+  ],
+  "סליחה": [
+    {
+      "id": "סליחה",
+      "type": "lemme"
+    }
+  ],
+  "סליחות": [
+    {
+      "id": "סליחה",
+      "type": "pluriel"
+    }
+  ],
+  "סליחת": [
+    {
+      "id": "סליחה",
+      "type": "etat_construit"
+    }
+  ],
+  "סע": [
+    {
+      "id": "נסע",
+      "type": "imperatif"
+    }
+  ],
+  "ספר": [
+    {
+      "id": "ספר",
+      "type": "lemme"
+    }
+  ],
+  "ספרי": [
+    {
+      "id": "ספר",
+      "type": "etat_construit_pluriel"
+    }
+  ],
+  "ספרים": [
+    {
+      "id": "ספר",
+      "type": "pluriel"
+    }
+  ]
+}

@@ -5,16 +5,112 @@
       "sens": 1
     }
   ],
+  "papa": [
+    {
+      "id": "אבא",
+      "sens": 1
+    }
+  ],
   "par": [
     {
       "id": "ב",
       "sens": 3
+    },
+    {
+      "id": "דרך",
+      "sens": 3
+    }
+  ],
+  "parce que": [
+    {
+      "id": "כי",
+      "sens": 1
+    }
+  ],
+  "pardon": [
+    {
+      "id": "סליחה",
+      "sens": 1
+    },
+    {
+      "id": "סליחה",
+      "sens": 2
     }
   ],
   "parler": [
     {
       "id": "דיבר",
       "sens": 1
+    }
+  ],
+  "parmi": [
+    {
+      "id": "מ",
+      "sens": 3
+    }
+  ],
+  "parole": [
+    {
+      "id": "דבר",
+      "sens": 3
+    },
+    {
+      "id": "מילה",
+      "sens": 2
+    }
+  ],
+  "partir": [
+    {
+      "id": "הלך",
+      "sens": 2
+    },
+    {
+      "id": "נסע",
+      "sens": 2
+    }
+  ],
+  "passer": [
+    {
+      "id": "עשה",
+      "sens": 3
+    }
+  ],
+  "pèlerin": [
+    {
+      "id": "עולה",
+      "sens": 2
+    }
+  ],
+  "penser": [
+    {
+      "id": "חשב",
+      "sens": 1
+    },
+    {
+      "id": "חשב",
+      "sens": 2
+    }
+  ],
+  "père": [
+    {
+      "id": "אבא",
+      "sens": 1
+    }
+  ],
+  "permettre": [
+    {
+      "id": "נתן",
+      "sens": 2
+    }
+  ],
+  "personne": [
+    {
+      "id": "איש",
+      "sens": 2
+    },
+    {
+      "id": "איש",
+      "sens": 3
     }
   ],
   "petit": [
@@ -31,10 +127,132 @@
       "sens": 3
     }
   ],
+  "petit ami": [
+    {
+      "id": "חבר",
+      "sens": 2
+    }
+  ],
+  "peut-être": [
+    {
+      "id": "אולי",
+      "sens": 1
+    }
+  ],
+  "place": [
+    {
+      "id": "מקום",
+      "sens": 2
+    },
+    {
+      "id": "מקום",
+      "sens": 3
+    }
+  ],
+  "plus": [
+    {
+      "id": "עוד",
+      "sens": 1
+    }
+  ],
+  "plusieurs": [
+    {
+      "id": "כמה",
+      "sens": 2
+    }
+  ],
+  "poser une question": [
+    {
+      "id": "שאל",
+      "sens": 1
+    }
+  ],
+  "pour": [
+    {
+      "id": "ל",
+      "sens": 2
+    }
+  ],
   "pourquoi": [
     {
       "id": "למה",
       "sens": 1
+    }
+  ],
+  "pourquoi ne pas": [
+    {
+      "id": "אולי",
+      "sens": 2
+    }
+  ],
+  "pouvoir": [
+    {
+      "id": "יכול",
+      "sens": 1
+    },
+    {
+      "id": "יכול",
+      "sens": 2
+    }
+  ],
+  "prendre": [
+    {
+      "id": "לקח",
+      "sens": 1
+    },
+    {
+      "id": "לקח",
+      "sens": 2
+    },
+    {
+      "id": "לקח",
+      "sens": 3
+    }
+  ],
+  "prénom": [
+    {
+      "id": "שם-2",
+      "sens": 1
+    }
+  ],
+  "préparer": [
+    {
+      "id": "עשה",
+      "sens": 2
+    }
+  ],
+  "problème": [
+    {
+      "id": "בעיה",
+      "sens": 1
+    },
+    {
+      "id": "בעיה",
+      "sens": 2
+    }
+  ],
+  "prochain": [
+    {
+      "id": "בא",
+      "sens": 3
+    }
+  ],
+  "promesse": [
+    {
+      "id": "מילה",
+      "sens": 2
+    }
+  ],
+  "propos": [
+    {
+      "id": "דבר",
+      "sens": 3
+    }
+  ],
+  "puis-je": [
+    {
+      "id": "אפשר",
+      "sens": 2
     }
   ]
 }

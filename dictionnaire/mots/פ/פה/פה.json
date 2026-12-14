@@ -1,0 +1,157 @@
+{
+  "id": "פה",
+  "lemme": "פה",
+  "nikud": "פֹּה",
+  "prononciation": "po",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de lieu",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 129
+  },
+  "themes": [
+    "lieux",
+    "grammaire"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "במקום הזה; כאן.",
+        "fr": "À cet endroit-ci, là où l'on se trouve."
+      },
+      "traductions": {
+        "fr": [
+          "ici"
+        ],
+        "en": [
+          "here"
+        ],
+        "es": [
+          "aquí",
+          "acá"
+        ],
+        "ru": [
+          "здесь",
+          "тут"
+        ],
+        "ar": [
+          "هنا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני גר פה כבר שנתיים.",
+          "fr": "J'habite ici depuis deux ans déjà."
+        },
+        {
+          "he": "מה אתה עושה פה?",
+          "fr": "Qu'est-ce que tu fais ici ?"
+        },
+        {
+          "he": "יש פה מישהו שמדבר צרפתית?",
+          "fr": "Y a-t-il ici quelqu'un qui parle français ?"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כאן",
+      "note": "même sens, un peu plus soutenu",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "שם",
+      "note": "là-bas",
+      "ref": "mots/ש/שמ/שם.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "פה",
+      "id": "פה-2",
+      "note": "פֶּה, la bouche",
+      "ref": "mots/פ/פה/פה-2.json"
+    },
+    {
+      "mot": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    {
+      "mot": "הנה",
+      "note": "ici, avec mouvement ; voici",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "פה ושם",
+      "fr": "çà et là, par-ci par-là",
+      "litteral": "ici et là"
+    },
+    {
+      "he": "מפה לשם",
+      "fr": "de fil en aiguille (familier)",
+      "litteral": "d'ici à là-bas"
+    },
+    {
+      "he": "עד פה",
+      "fr": "jusqu'ici ; ça suffit"
+    },
+    {
+      "he": "אני לא מפה",
+      "fr": "je ne suis pas d'ici"
+    }
+  ],
+  "humour": {
+    "he": "פה זה לא אירופה: ככה מסבירים בישראל כל דבר שלא עובד.",
+    "fr": "« Ici, ce n'est pas l'Europe » : c'est ainsi qu'on explique, en Israël, tout ce qui ne marche pas."
+  },
+  "note": "S'écrit comme פֶּה (pé), la bouche : sans nikud, seul le contexte tranche. פה et כאן sont interchangeables ; pour « viens ici », on dit plutôt בוא הנה.",
+  "image": {
+    "sujet": "a red location pin stuck in the ground, a person standing right next to it and pointing down at the spot",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/פ/פה/פה.json",
+    "page": "mots/פ/פה/index.json",
+    "precedent": {
+      "mot": "עשה",
+      "id": "עשה",
+      "ref": "mots/ע/עש/עשה.json"
+    },
+    "suivant": {
+      "mot": "פה",
+      "id": "פה-2",
+      "ref": "mots/פ/פה/פה-2.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [
+      {
+        "mot": "פה",
+        "id": "פה-2",
+        "nature": "nom",
+        "ref": "mots/פ/פה/פה-2.json"
+      }
+    ],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

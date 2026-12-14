@@ -1,0 +1,15 @@
+{
+  "page": "מ",
+  "lettre": "mots/מ/index.json",
+  "lisible": "mots/מ/מ/page.md",
+  "fiches": [
+    {
+      "id": "מ",
+      "lemme": "מ",
+      "nikud": "מִ",
+      "nature": "preposition",
+      "glose": "de, depuis",
+      "ref": "mots/מ/מ/מ.json"
+    }
+  ]
+}

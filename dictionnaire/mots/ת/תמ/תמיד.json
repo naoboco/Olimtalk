@@ -1,0 +1,160 @@
+{
+  "id": "תמיד",
+  "lemme": "תמיד",
+  "nikud": "תָּמִיד",
+  "prononciation": "ta-MID",
+  "nature": "adverbe",
+  "nature_detail": "adverbe de temps",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 142
+  },
+  "themes": [
+    "temps"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "בכל זמן; בלי הפסקה או בלי יוצא מן הכלל.",
+        "fr": "En tout temps ; sans interruption ou sans exception."
+      },
+      "traductions": {
+        "fr": [
+          "toujours",
+          "tout le temps"
+        ],
+        "en": [
+          "always"
+        ],
+        "es": [
+          "siempre"
+        ],
+        "ru": [
+          "всегда"
+        ],
+        "ar": [
+          "دائما"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא תמיד מאחר.",
+          "fr": "Il est toujours en retard."
+        },
+        {
+          "he": "אני תמיד שותה קפה בבוקר.",
+          "fr": "Je bois toujours un café le matin."
+        },
+        {
+          "he": "תמיד רציתי לגור ליד הים.",
+          "fr": "J'ai toujours voulu habiter près de la mer."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "כל הזמן",
+      "note": "tout le temps",
+      "ref": null
+    },
+    {
+      "mot": "לעולם",
+      "note": "à jamais ; avec לא : jamais",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "אף פעם",
+      "note": "jamais (avec לא)",
+      "ref": null
+    },
+    {
+      "mot": "לפעמים",
+      "note": "parfois",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "פעם",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    {
+      "mot": "עדיין",
+      "note": "encore, toujours (ce qui dure)",
+      "ref": null
+    },
+    {
+      "mot": "תמידי",
+      "note": "permanent",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "כמו תמיד",
+      "fr": "comme toujours"
+    },
+    {
+      "he": "לא תמיד",
+      "fr": "pas toujours"
+    },
+    {
+      "he": "לתמיד",
+      "fr": "pour toujours"
+    },
+    {
+      "he": "מאז ומתמיד",
+      "fr": "depuis toujours"
+    },
+    {
+      "he": "אחת ולתמיד",
+      "fr": "une fois pour toutes"
+    },
+    {
+      "he": "נר תמיד",
+      "fr": "lumière perpétuelle (à la synagogue)"
+    }
+  ],
+  "humour": {
+    "he": "אני תמיד מגיע בזמן; רק השעון תמיד ממהר.",
+    "fr": "J'arrive toujours à l'heure ; c'est la montre qui avance toujours."
+  },
+  "note": "תמיד traduit « toujours » au sens de « à chaque fois ». Pour « toujours » au sens de « encore » (il dort toujours), on dit עדיין : הוא עדיין ישן.",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/ת/תמ/תמיד.json",
+    "page": "mots/ת/תמ/index.json",
+    "precedent": {
+      "mot": "תינוק",
+      "id": "תינוק",
+      "ref": "mots/ת/תי/תינוק.json"
+    },
+    "suivant": {
+      "mot": "תשובה",
+      "id": "תשובה",
+      "ref": "mots/ת/תש/תשובה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "זמ",
+  "lettre": "mots/ז/index.json",
+  "lisible": "mots/ז/זמ/page.md",
+  "fiches": [
+    {
+      "id": "זמן",
+      "lemme": "זמן",
+      "nikud": "זְמַן",
+      "nature": "nom",
+      "glose": "temps",
+      "ref": "mots/ז/זמ/זמן.json"
+    }
+  ]
+}

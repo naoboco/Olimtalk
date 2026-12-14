@@ -1,0 +1,289 @@
+{
+  "id": "טוב",
+  "lemme": "טוב",
+  "nikud": "טוֹב",
+  "prononciation": "tov",
+  "nature": "adjectif",
+  "racine": "ט-ו-ב",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "טובה",
+      "nikud": "טוֹבָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "טובים",
+      "nikud": "טוֹבִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "טובות",
+      "nikud": "טוֹבוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 21
+  },
+  "themes": [
+    "qualites",
+    "politesse"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שיש בו איכות, תועלת או הנאה; ההפך מרע.",
+        "fr": "Qui a de la qualité, qui est utile ou agréable ; le contraire de mauvais."
+      },
+      "traductions": {
+        "fr": [
+          "bon"
+        ],
+        "en": [
+          "good"
+        ],
+        "es": [
+          "bueno"
+        ],
+        "ru": [
+          "хороший"
+        ],
+        "ar": [
+          "جيد",
+          "طيب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה ספר טוב.",
+          "fr": "C'est un bon livre."
+        },
+        {
+          "he": "האוכל פה טוב מאוד.",
+          "fr": "La nourriture ici est très bonne."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "שעושה טוב לאחרים; בעל לב נדיב.",
+        "fr": "Qui fait du bien aux autres, généreux."
+      },
+      "traductions": {
+        "fr": [
+          "gentil",
+          "bon"
+        ],
+        "en": [
+          "kind",
+          "good"
+        ],
+        "es": [
+          "bueno",
+          "bondadoso"
+        ],
+        "ru": [
+          "добрый"
+        ],
+        "ar": [
+          "طيب"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא איש טוב, תמיד עוזר לכולם.",
+          "fr": "C'est un homme bon, il aide toujours tout le monde."
+        }
+      ]
+    },
+    {
+      "nature": "adverbe",
+      "definition": {
+        "he": "כראוי, היטב; וגם מילת הסכמה.",
+        "fr": "Bien, comme il faut ; sert aussi à dire « bon », « d'accord »."
+      },
+      "traductions": {
+        "fr": [
+          "bien",
+          "bon",
+          "d'accord"
+        ],
+        "en": [
+          "well",
+          "fine",
+          "okay"
+        ],
+        "es": [
+          "bien",
+          "bueno",
+          "vale"
+        ],
+        "ru": [
+          "хорошо",
+          "ладно"
+        ],
+        "ar": [
+          "جيدا",
+          "طيب",
+          "حسنا"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "אני מרגיש טוב.",
+          "fr": "Je me sens bien."
+        },
+        {
+          "he": "טוב, נדבר מחר.",
+          "fr": "Bon, on se parle demain."
+        }
+      ]
+    },
+    {
+      "nature": "nom",
+      "definition": {
+        "he": "מה שמועיל ונכון; ההפך מרע.",
+        "fr": "Ce qui est bien, le bien."
+      },
+      "traductions": {
+        "fr": [
+          "bien (le bien)"
+        ],
+        "en": [
+          "good (the good)"
+        ],
+        "es": [
+          "bien (el bien)"
+        ],
+        "ru": [
+          "добро",
+          "благо"
+        ],
+        "ar": [
+          "خير"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "הוא תמיד רואה את הטוב שבאנשים.",
+          "fr": "Il voit toujours le bien chez les gens."
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "מצוין",
+      "note": "excellent",
+      "ref": null
+    },
+    {
+      "mot": "יפה",
+      "note": "bien, joli",
+      "ref": "mots/י/יפ/יפה.json"
+    },
+    {
+      "mot": "נחמד",
+      "note": "sympathique, gentil",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "רע",
+      "ref": "mots/ר/רע/רע.json"
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "טובה",
+      "note": "faveur, service",
+      "ref": null
+    },
+    {
+      "mot": "היטב",
+      "note": "bien ; adverbe soutenu",
+      "ref": null
+    },
+    {
+      "mot": "בסדר",
+      "ref": "mots/ב/בס/בסדר.json"
+    }
+  ],
+  "expressions": [
+    {
+      "he": "בוקר טוב",
+      "fr": "bonjour (le matin)",
+      "litteral": "bon matin"
+    },
+    {
+      "he": "ערב טוב",
+      "fr": "bonsoir"
+    },
+    {
+      "he": "לילה טוב",
+      "fr": "bonne nuit"
+    },
+    {
+      "he": "מזל טוב",
+      "fr": "félicitations",
+      "litteral": "bonne chance"
+    },
+    {
+      "he": "כל טוב",
+      "fr": "bonne continuation, portez-vous bien",
+      "litteral": "tout le bien"
+    },
+    {
+      "he": "שנה טובה",
+      "fr": "bonne année"
+    },
+    {
+      "he": "טוב מאוד",
+      "fr": "très bien"
+    },
+    {
+      "he": "יותר טוב",
+      "fr": "mieux, meilleur"
+    }
+  ],
+  "humour": {
+    "he": "\"טוב, טוב\" בעברית פירושו: שמעתי אותך, ואני לא מתכוון לעשות כלום.",
+    "fr": "« Tov, tov » en hébreu signifie : je t'ai entendu, et je n'ai aucune intention de faire quoi que ce soit."
+  },
+  "note": "טוב sert à la fois d'adjectif (bon) et d'adverbe (bien) : אוכל טוב (une bonne cuisine), אני מרגיש טוב (je me sens bien). « Meilleur » et « mieux » se disent יותר טוב, ou טוב יותר dans une langue plus soignée.",
+  "image": {
+    "sujet": "a hand giving a thumbs up, with a smiling sun in the background",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/ט/טו/טוב.json",
+    "page": "mots/ט/טו/index.json",
+    "precedent": {
+      "mot": "חשב",
+      "id": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    "suivant": {
+      "mot": "טלפון",
+      "id": "טלפון",
+      "ref": "mots/ט/טל/טלפון.json"
+    },
+    "racine": "racines/ט-ו-ב.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

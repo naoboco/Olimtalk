@@ -1,0 +1,20 @@
+{
+  "racine": "א-ח-ר",
+  "sens": null,
+  "mots": [
+    {
+      "mot": "אחר",
+      "nikud": "אַחֵר",
+      "nature": "adjectif",
+      "fr": "autre, différent",
+      "ref": "mots/א/אח/אחר.json"
+    },
+    {
+      "mot": "אחרי",
+      "nikud": "אַחֲרֵי",
+      "nature": "preposition",
+      "fr": "après",
+      "ref": "mots/א/אח/אחרי.json"
+    }
+  ]
+}

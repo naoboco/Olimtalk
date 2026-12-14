@@ -1,0 +1,169 @@
+{
+  "id": "מי",
+  "lemme": "מי",
+  "nikud": "מִי",
+  "prononciation": "mi",
+  "nature": "pronom",
+  "nature_detail": "pronom interrogatif",
+  "racine": null,
+  "grammaire": {
+    "invariable": true
+  },
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 53
+  },
+  "themes": [
+    "grammaire",
+    "personnes",
+    "communication"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "מילת שאלה על אדם.",
+        "fr": "Mot interrogatif qui porte sur une personne."
+      },
+      "traductions": {
+        "fr": [
+          "qui"
+        ],
+        "en": [
+          "who"
+        ],
+        "es": [
+          "quién"
+        ],
+        "ru": [
+          "кто"
+        ],
+        "ar": [
+          "من"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מי שם?",
+          "fr": "Qui est là ?"
+        },
+        {
+          "he": "עם מי דיברת?",
+          "fr": "Avec qui as-tu parlé ?"
+        },
+        {
+          "he": "של מי התיק הזה?",
+          "fr": "À qui est ce sac ?"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "בצירוף 'מי ש': האדם אשר.",
+        "fr": "Suivi de ש : celui qui, quiconque."
+      },
+      "traductions": {
+        "fr": [
+          "celui qui",
+          "quiconque"
+        ],
+        "en": [
+          "whoever",
+          "the one who"
+        ],
+        "es": [
+          "quien",
+          "el que"
+        ],
+        "ru": [
+          "тот, кто"
+        ],
+        "ar": [
+          "من",
+          "الذي"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "מי שרוצה יכול לבוא.",
+          "fr": "Celui qui veut peut venir."
+        }
+      ]
+    }
+  ],
+  "synonymes": [],
+  "antonymes": [],
+  "voir_aussi": [
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    {
+      "mot": "מישהו",
+      "note": "quelqu'un",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "מי זה?",
+      "fr": "qui est-ce ?"
+    },
+    {
+      "he": "של מי?",
+      "fr": "à qui ?"
+    },
+    {
+      "he": "מי יודע",
+      "fr": "qui sait"
+    },
+    {
+      "he": "מי שמדבר!",
+      "fr": "c'est toi qui dis ça !",
+      "litteral": "qui parle !"
+    },
+    {
+      "he": "מי ייתן",
+      "fr": "si seulement, pourvu que (soutenu)",
+      "litteral": "qui donnera"
+    }
+  ],
+  "humour": {
+    "he": "'מי אחרון בתור?' היא השאלה שמחליפה בישראל את המספרים.",
+    "fr": "« Qui est le dernier dans la file ? » est la question qui, en Israël, remplace les tickets numérotés."
+  },
+  "note": "מי ne change ni au féminin ni au pluriel. Quand « qui » est complément d'objet, on ajoute את : את מי ראית ? (qui as-tu vu ?). Le « qui » relatif du français ne se traduit pas par מי mais par ש : האיש שמדבר, « l'homme qui parle ».",
+  "image": null,
+  "navigation": {
+    "chemin": "mots/מ/מי/מי.json",
+    "page": "mots/מ/מי/index.json",
+    "precedent": {
+      "mot": "מה",
+      "id": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    "suivant": {
+      "mot": "מילה",
+      "id": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    "racine": null,
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "page": "ות",
+  "lettre": "mots/ו/index.json",
+  "lisible": "mots/ו/ות/page.md",
+  "fiches": [
+    {
+      "id": "ותיק",
+      "lemme": "ותיק",
+      "nikud": "וָתִיק",
+      "nature": "adjectif",
+      "glose": "ancien, chevronné, de longue date",
+      "ref": "mots/ו/ות/ותיק.json"
+    }
+  ]
+}

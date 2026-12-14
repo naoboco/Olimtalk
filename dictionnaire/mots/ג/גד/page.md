@@ -24,6 +24,8 @@
    - en : great · es : gran · ru : великий · ar : عظيم
    - *הוא סופר גדול.* — C'est un grand écrivain.
 
+**Histoire, 1964** (Inauguration de l'Aqueduc national) : המוביל הארצי, שנחנך ב-1964, היה מפעל המים הגדול ביותר בישראל. — L'Aqueduc national, inauguré en 1964, fut le plus grand ouvrage hydraulique d'Israël.
+
 **Formes** : féminin גְּדוֹלָה · pluriel גְּדוֹלִים · féminin pluriel גְּדוֹלוֹת
 
 **Synonymes** : ענקי (géant) · עצום (énorme)

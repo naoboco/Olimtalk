@@ -17,13 +17,42 @@
    - *דיברתי עם הרופא בטלפון.* — J'ai parlé avec le médecin au téléphone.
    - *על מה אתם מדברים?* — De quoi parlez-vous ?
 
+**Histoire, 1977** (Visite d'Anouar el-Sadate à Jérusalem) : בנובמבר 1977 דיבר נשיא מצרים אנואר סאדאת בכנסת בירושלים. — En novembre 1977, le président égyptien Anouar el-Sadate prend la parole à la Knesset, à Jérusalem.
+
 **Formes** : infinitif לְדַבֵּר · présent מְדַבֵּר · présent féminin מְדַבֶּרֶת · futur יְדַבֵּר · impératif דַּבֵּר · nom d'action דִּבּוּר
+
+**Conjugaison**
+
+Infinitif : לְדַבֵּר
+
+| | passé | futur |
+|---|---|---|
+| אני | דִּבַּרְתִּי | אֲדַבֵּר |
+| אתה | דִּבַּרְתָּ | תְּדַבֵּר |
+| את | דִּבַּרְתְּ | תְּדַבְּרִי |
+| הוא | דִּבֵּר | יְדַבֵּר |
+| היא | דִּבְּרָה | תְּדַבֵּר |
+| אנחנו | דִּבַּרְנוּ | נְדַבֵּר |
+| אתם | דִּבַּרְתֶּם | תְּדַבְּרוּ |
+| אתן | דִּבַּרְתֶּן | תְּדַבְּרוּ |
+| הם, הן | דִּבְּרוּ | יְדַבְּרוּ |
+
+Présent : מְדַבֵּר (m.) · מְדַבֶּרֶת (f.) · מְדַבְּרִים (m. pl.) · מְדַבְּרוֹת (f. pl.)
+
+Impératif : דַּבֵּר (à un homme) · דַּבְּרִי (à une femme) · דַּבְּרוּ (à plusieurs)
+
+- *passé* — דיברנו שעה בטלפון. — Nous avons parlé une heure au téléphone.
+- *présent* — את מדברת מהר מדי בשבילי. — Tu parles trop vite pour moi.
+- *futur* — אדבר איתו מחר. — Je lui parlerai demain.
+- *impératif* — דבר לאט, בבקשה. — Parle lentement, s'il te plaît.
 
 **Synonymes** : שוחח (converser, plus soutenu) · פטפט (bavarder)
 
 **Contraires** : שתק (se taire)
 
-**Voir aussi** : דבר · אמר · שפה
+**Voir aussi** : [דבר](../../ד/דב/page.md#דבר) · [אמר](../../א/אמ/page.md#אמר) · שפה
+
+**Même racine ד-ב-ר** : [דבר](../../ד/דב/page.md#דבר) (chose)
 
 **Expressions**
 

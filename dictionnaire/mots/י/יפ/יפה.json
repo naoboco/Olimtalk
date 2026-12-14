@@ -1,0 +1,257 @@
+{
+  "id": "יפה",
+  "lemme": "יפה",
+  "nikud": "יָפֶה",
+  "prononciation": "ya-FE",
+  "nature": "adjectif",
+  "racine": "י-פ-ה",
+  "formes": [
+    {
+      "type": "feminin",
+      "he": "יפה",
+      "nikud": "יָפָה"
+    },
+    {
+      "type": "pluriel",
+      "he": "יפים",
+      "nikud": "יָפִים"
+    },
+    {
+      "type": "pluriel_feminin",
+      "he": "יפות",
+      "nikud": "יָפוֹת"
+    }
+  ],
+  "registre": "courant",
+  "niveau": 0,
+  "frequence": {
+    "source": "fdosh",
+    "rang": 214
+  },
+  "themes": [
+    "qualites"
+  ],
+  "origine": {
+    "periode": "biblique"
+  },
+  "sens": [
+    {
+      "definition": {
+        "he": "שנעים להסתכל עליו; ההפך ממכוער.",
+        "fr": "Agréable à regarder ; le contraire de laid."
+      },
+      "traductions": {
+        "fr": [
+          "beau",
+          "joli"
+        ],
+        "en": [
+          "beautiful",
+          "pretty",
+          "handsome"
+        ],
+        "es": [
+          "hermoso",
+          "bonito",
+          "guapo"
+        ],
+        "ru": [
+          "красивый"
+        ],
+        "ar": [
+          "جميل",
+          "حلو"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "איזה נוף יפה!",
+          "fr": "Quel beau paysage !"
+        },
+        {
+          "he": "יש לה עיניים יפות.",
+          "fr": "Elle a de beaux yeux."
+        }
+      ]
+    },
+    {
+      "definition": {
+        "he": "טוב, ראוי, נעים.",
+        "fr": "Bien, réussi, agréable (un geste, un résultat, le temps qu'il fait)."
+      },
+      "traductions": {
+        "fr": [
+          "bien",
+          "beau (geste, temps)"
+        ],
+        "en": [
+          "nice",
+          "fine"
+        ],
+        "es": [
+          "bueno",
+          "lindo"
+        ],
+        "ru": [
+          "хороший",
+          "прекрасный"
+        ],
+        "ar": [
+          "حسن",
+          "لطيف"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "זה היה יפה מצידך לעזור לי.",
+          "fr": "C'était gentil de ta part de m'aider."
+        },
+        {
+          "he": "מזג האוויר יפה היום.",
+          "fr": "Il fait beau aujourd'hui."
+        }
+      ]
+    },
+    {
+      "nature": "adverbe",
+      "definition": {
+        "he": "היטב, בצורה טובה; וגם מילת שבח.",
+        "fr": "Bien, joliment ; sert aussi à féliciter."
+      },
+      "traductions": {
+        "fr": [
+          "bien",
+          "joliment",
+          "bravo"
+        ],
+        "en": [
+          "nicely",
+          "well done"
+        ],
+        "es": [
+          "bien",
+          "muy bien"
+        ],
+        "ru": [
+          "красиво",
+          "хорошо",
+          "молодец"
+        ],
+        "ar": [
+          "جيدا",
+          "أحسنت"
+        ]
+      },
+      "exemples": [
+        {
+          "he": "היא שרה יפה.",
+          "fr": "Elle chante bien."
+        },
+        {
+          "he": "יפה מאוד, עשית עבודה טובה!",
+          "fr": "Très bien, tu as fait du bon travail !"
+        }
+      ]
+    }
+  ],
+  "synonymes": [
+    {
+      "mot": "נאה",
+      "note": "beau, de belle apparence ; soutenu",
+      "ref": null
+    },
+    {
+      "mot": "יפהפה",
+      "note": "magnifique",
+      "ref": null
+    },
+    {
+      "mot": "חמוד",
+      "note": "mignon",
+      "ref": null
+    }
+  ],
+  "antonymes": [
+    {
+      "mot": "מכוער",
+      "note": "laid",
+      "ref": null
+    }
+  ],
+  "voir_aussi": [
+    {
+      "mot": "יופי",
+      "note": "beauté ; super !",
+      "ref": null
+    },
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "נחמד",
+      "note": "sympathique",
+      "ref": null
+    }
+  ],
+  "expressions": [
+    {
+      "he": "יפה מאוד",
+      "fr": "très bien, bravo"
+    },
+    {
+      "he": "יפה לך",
+      "fr": "ça te va bien"
+    },
+    {
+      "he": "יפה אמרת",
+      "fr": "bien dit"
+    },
+    {
+      "he": "יפה שעה אחת קודם",
+      "fr": "le plus tôt sera le mieux",
+      "litteral": "plus belle une heure plus tôt"
+    },
+    {
+      "he": "יפה נפש",
+      "fr": "belle âme, idéaliste (souvent ironique)"
+    },
+    {
+      "he": "מילים יפות",
+      "fr": "de belles paroles"
+    }
+  ],
+  "humour": {
+    "he": "יפה מבחוץ, מבולגן מבפנים: זה גם התיאור של הדירה שלי.",
+    "fr": "Beau dehors, en désordre dedans : c'est aussi la description de mon appartement."
+  },
+  "note": "Le masculin יָפֶה (ya-FE) et le féminin יָפָה (ya-FA) s'écrivent tous deux יפה : c'est le nom qui dit comment lire. « Il fait beau » : מזג האוויר יפה, ou simplement יפה בחוץ.",
+  "image": {
+    "sujet": "a beautiful colorful flower in full bloom with a butterfly",
+    "fichier": null
+  },
+  "navigation": {
+    "chemin": "mots/י/יפ/יפה.json",
+    "page": "mots/י/יפ/index.json",
+    "precedent": {
+      "mot": "ילד",
+      "id": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    "suivant": {
+      "mot": "יש",
+      "id": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    "racine": "racines/י-פ-ה.json",
+    "famille": [],
+    "homographes": [],
+    "grammaire": []
+  },
+  "meta": {
+    "schema": 1,
+    "source": "ia",
+    "relu": false,
+    "cree": "2026-12-14"
+  }
+}

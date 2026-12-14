@@ -1,0 +1,15 @@
+{
+  "page": "ספ",
+  "lettre": "mots/ס/index.json",
+  "lisible": "mots/ס/ספ/page.md",
+  "fiches": [
+    {
+      "id": "ספר",
+      "lemme": "ספר",
+      "nikud": "סֵפֶר",
+      "nature": "nom",
+      "glose": "livre",
+      "ref": "mots/ס/ספ/ספר.json"
+    }
+  ]
+}

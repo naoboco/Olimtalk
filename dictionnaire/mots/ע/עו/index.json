@@ -1,0 +1,23 @@
+{
+  "page": "עו",
+  "lettre": "mots/ע/index.json",
+  "lisible": "mots/ע/עו/page.md",
+  "fiches": [
+    {
+      "id": "עוד",
+      "lemme": "עוד",
+      "nikud": "עוֹד",
+      "nature": "adverbe",
+      "glose": "encore, plus, un autre",
+      "ref": "mots/ע/עו/עוד.json"
+    },
+    {
+      "id": "עולה",
+      "lemme": "עולה",
+      "nikud": "עוֹלֶה",
+      "nature": "nom",
+      "glose": "immigrant (en Israël), olé",
+      "ref": "mots/ע/עו/עולה.json"
+    }
+  ]
+}
