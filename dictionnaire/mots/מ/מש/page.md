@@ -20,11 +20,15 @@
    - en : family (group) · es : familia (grupo) · ru : семейство · ar : فصيلة, عائلة
    - *העברית והערבית שייכות לאותה משפחת שפות.* — L'hébreu et l'arabe appartiennent à la même famille de langues.
 
+**Histoire, 1984** (Opération Moïse) : לפני מבצע משה, ב-1984, הלכו משפחות יהודיות מאתיופיה ברגל עד סודן, ומשם טסו לישראל. — Avant l'opération Moïse, en 1984, des familles juives d'Éthiopie marchent jusqu'au Soudan, d'où elles s'envolent pour Israël.
+
 **Formes** : pluriel מִשְׁפָּחוֹת · état construit מִשְׁפַּחַת
 
 **Synonymes** : חמולה (clan, grande famille (familier, de l'arabe))
 
 **Voir aussi** : [אבא](../../א/אב/page.md#אבא) · [אימא](../../א/אי/page.md#אימא) · [ילד](../../י/יל/page.md#ילד) · [בית](../../ב/בי/page.md#בית)
+
+**Même racine ש-פ-ח** : משפחתון (crèche familiale (garde d'enfants à domicile)) · משפחתיות (esprit de famille) · שפחה (servante (langue biblique)) · שם משפחה (nom de famille) · בן משפחה (membre de la famille, proche) · משפחתי (familial)
 
 **Expressions**
 
@@ -37,6 +41,8 @@
 - משפחה מורחבת — famille élargie
 
 **Pour sourire** : משפחה לא בוחרים, אבל בארוחת שישי אפשר לבחור איפה לשבת. — On ne choisit pas sa famille, mais au dîner du vendredi on peut choisir où s'asseoir.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

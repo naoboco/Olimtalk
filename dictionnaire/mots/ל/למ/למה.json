@@ -120,7 +120,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

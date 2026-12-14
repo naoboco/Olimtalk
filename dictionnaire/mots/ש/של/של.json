@@ -139,6 +139,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2021,
+      "repere": "Linoy Ashram, médaille d'or aux Jeux de Tokyo",
+      "he": "מדליית הזהב של לינוי אשרם בטוקיו, ב-2021, הייתה מדליית הזהב האולימפית הראשונה של ספורטאית ישראלית.",
+      "fr": "La médaille d'or de Linoy Ashram à Tokyo, en 2021, est la première médaille d'or olympique d'une sportive israélienne."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -201,7 +209,28 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "avoir-yesh-et-ein",
+        "titre": "« Avoir » : יש לי, אין לי",
+        "ref": "grammaire/regles/avoir-yesh-et-ein.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

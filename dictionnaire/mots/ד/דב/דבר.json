@@ -143,6 +143,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1958,
+      "repere": "Premier concours biblique, Amos Hakham",
+      "he": "ב-1958 היה חידון התנ״ך דבר חדש בישראל; המנצח הראשון, עמוס חכם, נעשה מפורסם בכל הארץ.",
+      "fr": "En 1958, le concours biblique est une chose nouvelle en Israël ; le premier vainqueur, Amos Hakham, devient célèbre dans tout le pays."
+    }
+  ],
   "synonymes": [
     {
       "mot": "עניין",
@@ -237,16 +245,102 @@
     "racine": "racines/ד-ב-ר.json",
     "famille": [
       {
+        "mot": "נדבר",
+        "nikud": "נִדְבַּר",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "se parler, se concerter",
+        "ref": null
+      },
+      {
         "mot": "דיבר",
         "nikud": "דִּבֵּר",
         "nature": "verbe",
         "binyan": "piel",
         "fr": "parler",
         "ref": "mots/ד/די/דיבר.json"
+      },
+      {
+        "mot": "הדביר",
+        "nikud": "הִדְבִּיר",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "éliminer (des nuisibles), venir à bout de",
+        "ref": null
+      },
+      {
+        "mot": "דיבור",
+        "nikud": "דִּבּוּר",
+        "nature": "nom",
+        "fr": "parole, fait de parler",
+        "ref": null
+      },
+      {
+        "mot": "דובר",
+        "nikud": "דּוֹבֵר",
+        "nature": "nom",
+        "fr": "porte-parole ; locuteur (d'une langue)",
+        "ref": null
+      },
+      {
+        "mot": "דברן",
+        "nikud": "דַּבְּרָן",
+        "nature": "nom",
+        "fr": "bavard",
+        "ref": null
+      },
+      {
+        "mot": "הידברות",
+        "nikud": "הִדָּבְרוּת",
+        "nature": "nom",
+        "fr": "dialogue, pourparlers",
+        "ref": null
+      },
+      {
+        "mot": "מדבר",
+        "nikud": "מִדְבָּר",
+        "nature": "nom",
+        "fr": "désert",
+        "ref": null
+      },
+      {
+        "mot": "הדברה",
+        "nikud": "הַדְבָּרָה",
+        "nature": "nom",
+        "fr": "désinsectisation, lutte contre les nuisibles",
+        "ref": null
+      },
+      {
+        "mot": "מדובר",
+        "nikud": "מְדֻבָּר",
+        "nature": "adjectif",
+        "fr": "parlé ; dont il est question",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

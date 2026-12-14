@@ -1,0 +1,216 @@
+{
+  "id": "demonstratifs",
+  "titre": "Les démonstratifs : זה, זאת, אלה",
+  "titre_he": "כִּנּוּיֵי הָרֶמֶז",
+  "categorie": "pronom",
+  "niveau": 0,
+  "resume": "זה (masculin), זאת (féminin) et אלה (pluriel) désignent ce qui est proche. Employés comme adjectifs, ils suivent le nom et prennent l'article comme lui.",
+  "explication": [
+    "Seul, le démonstratif est un pronom : זֶה סֵפֶר, « c'est un livre ». Il s'accorde avec le nom qui suit : זֹאת מַחְבֶּרֶת (c'est un cahier), אֵלֶּה סְפָרִים (ce sont des livres).",
+    "Pour dire « ce livre », le démonstratif se place après le nom, et tous deux prennent l'article : הַסֵּפֶר הַזֶּה, mot à mot « le livre le celui-ci ». C'est la règle de tout adjectif en hébreu.",
+    "זה sert aussi de sujet neutre, comme « ce » ou « ça » en français : זֶה טוֹב, « c'est bien »."
+  ],
+  "points": [
+    {
+      "titre": "Les trois formes",
+      "texte": "זאת a une variante de même sens, זו ; אלה s'écrit aussi אלו.",
+      "exemples": [
+        {
+          "he": "זה",
+          "nikud": "זֶה",
+          "fr": "ceci, celui-ci, ce (masculin)"
+        },
+        {
+          "he": "זאת",
+          "nikud": "זֹאת",
+          "fr": "ceci, celle-ci, cette (féminin)"
+        },
+        {
+          "he": "זו",
+          "nikud": "זוֹ",
+          "fr": "celle-ci, cette (féminin, variante)"
+        },
+        {
+          "he": "אלה",
+          "nikud": "אֵלֶּה",
+          "fr": "ceux-ci, celles-ci, ces"
+        },
+        {
+          "he": "אלו",
+          "nikud": "אֵלּוּ",
+          "fr": "ceux-ci, celles-ci, ces (variante)"
+        }
+      ]
+    },
+    {
+      "titre": "Comme pronom : « c'est… »",
+      "texte": "Le démonstratif vient en tête et s'accorde avec le nom.",
+      "exemples": [
+        {
+          "he": "זה ספר.",
+          "nikud": "זֶה סֵפֶר.",
+          "fr": "C'est un livre."
+        },
+        {
+          "he": "זאת אחותי.",
+          "nikud": "זֹאת אֲחוֹתִי.",
+          "fr": "C'est ma sœur."
+        },
+        {
+          "he": "אלה הילדים שלי.",
+          "nikud": "אֵלֶּה הַיְּלָדִים שֶׁלִּי.",
+          "fr": "Ce sont mes enfants."
+        }
+      ]
+    },
+    {
+      "titre": "Comme adjectif : « ce livre »",
+      "texte": "Après le nom, avec l'article sur les deux mots.",
+      "exemples": [
+        {
+          "he": "הספר הזה",
+          "nikud": "הַסֵּפֶר הַזֶּה",
+          "fr": "ce livre"
+        },
+        {
+          "he": "השנה הזאת",
+          "nikud": "הַשָּׁנָה הַזֹּאת",
+          "fr": "cette année"
+        },
+        {
+          "he": "העיר הזאת",
+          "nikud": "הָעִיר הַזֹּאת",
+          "fr": "cette ville"
+        },
+        {
+          "he": "הילדים האלה",
+          "nikud": "הַיְּלָדִים הָאֵלֶּה",
+          "fr": "ces enfants"
+        }
+      ]
+    },
+    {
+      "titre": "« Ce …-là »",
+      "texte": "Pour ce qui est loin, dans l'espace ou dans le temps, on emploie le pronom personnel précédé de l'article.",
+      "exemples": [
+        {
+          "he": "האיש ההוא",
+          "nikud": "הָאִישׁ הַהוּא",
+          "fr": "cet homme-là"
+        },
+        {
+          "he": "האישה ההיא",
+          "nikud": "הָאִשָּׁה הַהִיא",
+          "fr": "cette femme-là"
+        },
+        {
+          "he": "בימים ההם",
+          "nikud": "בַּיָּמִים הָהֵם",
+          "fr": "en ce temps-là"
+        }
+      ]
+    },
+    {
+      "titre": "זה, sujet neutre",
+      "texte": "Pour « c'est », « ça », sans nom précis derrière ; זה reste alors au masculin.",
+      "exemples": [
+        {
+          "he": "זה טוב.",
+          "nikud": "זֶה טוֹב.",
+          "fr": "C'est bien."
+        },
+        {
+          "he": "זה לא נכון.",
+          "nikud": "זֶה לֹא נָכוֹן.",
+          "fr": "Ce n'est pas vrai."
+        },
+        {
+          "he": "מה זה?",
+          "nikud": "מָה זֶה?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "he": "זה היה קשה.",
+          "nikud": "זֶה הָיָה קָשֶׁה.",
+          "fr": "C'était difficile."
+        }
+      ]
+    },
+    {
+      "titre": "À l'écrit : sans article",
+      "texte": "Dans la langue écrite et administrative, le démonstratif suit le nom sans aucun article ; le sens est le même.",
+      "exemples": [
+        {
+          "he": "ספר זה",
+          "nikud": "סֵפֶר זֶה",
+          "fr": "ce livre"
+        },
+        {
+          "he": "בשנה זו",
+          "nikud": "בְּשָׁנָה זוֹ",
+          "fr": "cette année, en cette année"
+        },
+        {
+          "he": "טופס זה",
+          "nikud": "טֹפֶס זֶה",
+          "fr": "ce formulaire"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Mettre le démonstratif devant le nom comme en français : זה ספר veut dire « c'est un livre », pas « ce livre ».",
+    "Mettre l'article sur un seul des deux mots : on dit הספר הזה (courant) ou ספר זה (écrit), jamais « ספר הזה ».",
+    "Accorder d'après le français : עיר est féminin, on dit העיר הזאת ; יום est masculin, היום הזה."
+  ],
+  "voir_aussi": [
+    "article-defini",
+    "accord-de-l-adjectif",
+    "pronoms-personnels",
+    "phrase-sans-verbe-etre"
+  ],
+  "mots": [
+    {
+      "mot": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    {
+      "mot": "זאת",
+      "ref": null
+    },
+    {
+      "mot": "אלה",
+      "ref": null
+    },
+    {
+      "mot": "הוא",
+      "note": "avec l'article : ההוא, « ce …-là »",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/demonstratifs.json",
+    "lisible": "grammaire/demonstratifs.md",
+    "fiches": [
+      {
+        "mot": "ה",
+        "id": "ה",
+        "ref": "mots/ה/ה/ה.json"
+      },
+      {
+        "mot": "הוא",
+        "id": "הוא",
+        "ref": "mots/ה/הו/הוא.json"
+      },
+      {
+        "mot": "זה",
+        "id": "זה",
+        "ref": "mots/ז/זה/זה.json"
+      }
+    ]
+  }
+}

@@ -106,6 +106,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2018,
+      "repere": "Netta Barzilai gagne l'Eurovision",
+      "he": "כשנטע ברזילי ניצחה באירוויזיון ב-2018 עם השיר \"טוי\", היא אמרה לקהל: תודה שבחרתם בשונה.",
+      "fr": "Quand Netta Barzilai gagne l'Eurovision en 2018 avec la chanson « Toy », elle dit au public : merci d'avoir choisi la différence."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -177,9 +185,77 @@
       "ref": "mots/ת/תו/תור.json"
     },
     "racine": "racines/י-ד-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הודה",
+        "nikud": "הוֹדָה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "remercier ; avouer, reconnaître",
+        "ref": null
+      },
+      {
+        "mot": "התוודה",
+        "nikud": "הִתְוַדָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se confesser, avouer",
+        "ref": null
+      },
+      {
+        "mot": "הודאה",
+        "nikud": "הוֹדָאָה",
+        "nature": "nom",
+        "fr": "aveu",
+        "ref": null
+      },
+      {
+        "mot": "הודיה",
+        "nikud": "הוֹדָיָה",
+        "nature": "nom",
+        "fr": "action de grâce, remerciement",
+        "ref": null
+      },
+      {
+        "mot": "וידוי",
+        "nikud": "וִדּוּי",
+        "nature": "nom",
+        "fr": "confession",
+        "ref": null
+      },
+      {
+        "mot": "הודות",
+        "nikud": "הוֹדוֹת",
+        "nature": "preposition",
+        "fr": "grâce à (suivi de ל)",
+        "ref": null
+      },
+      {
+        "mot": "אסיר תודה",
+        "nikud": "אֲסִיר תּוֹדָה",
+        "nature": "locution",
+        "fr": "reconnaissant",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

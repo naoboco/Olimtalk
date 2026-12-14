@@ -26,11 +26,15 @@
    - en : tense · es : tiempo (verbal) · ru : время (глагола) · ar : زمن (الفعل)
    - *באיזה זמן הפועל הזה?* — À quel temps est ce verbe ?
 
+**Histoire, 1963** (Démission de David Ben Gourion) : דוד בן-גוריון היה ראש הממשלה זמן רב, כמעט מאז קום המדינה. ב-1963 הוא התפטר. — David Ben Gourion a été Premier ministre pendant longtemps, presque depuis la création de l'État. En 1963, il démissionne.
+
 **Formes** : pluriel זְמַנִּים
 
 **Synonymes** : עת (temps, moment ; soutenu) · תקופה (période)
 
 **Voir aussi** : [שעה](../../ש/שע/page.md#שעה) · [יום](../../י/יו/page.md#יום) · [שנה](../../ש/שנ/page.md#שנה) · [פעם](../../פ/פע/page.md#פעם) (une fois) · הזמין (inviter, commander ; même racine)
+
+**Même racine ז-מ-נ** : זימן (pi'el, convoquer ; fournir (une occasion)) · זומן (pou'al, être convoqué) · הזמין (hif'il, inviter ; commander, réserver) · הוזמן (houf'al, être invité ; être commandé) · הזדמן (hitpa'el, se présenter (occasion), se trouver par hasard) · הזמנה (invitation ; commande, réservation) · הזדמנות (occasion, opportunité) · זימון (convocation) · זמינות (disponibilité) · מזומן (argent liquide, espèces) · זמני (temporaire, provisoire) · זמין (disponible) · בזמן (à l'heure, à temps) · מזמן (depuis longtemps, il y a longtemps)
 
 **Expressions**
 
@@ -46,6 +50,8 @@
 **Pour sourire** : בישראל "עוד חמש דקות" זה לא זמן, זו תקווה. — En Israël, « encore cinq minutes » n'est pas une durée, c'est un espoir.
 
 **À savoir** : Le temps qu'il fait se dit מזג אוויר, jamais זמן. « Une fois » se dit פעם et « l'heure » שעה : מה השעה? (quelle heure est-il ?).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md)
 
 **Origine** : biblique · dans les livres tardifs de la Bible (Ecclésiaste, Esther)
 

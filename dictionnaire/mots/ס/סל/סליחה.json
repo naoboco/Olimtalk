@@ -138,6 +138,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1997,
+      "repere": "Le roi Hussein à Beit Shemesh",
+      "he": "במרץ 1997, אחרי הפיגוע בנהריים, בא חוסיין מלך ירדן לבית שמש וביקש סליחה מהמשפחות.",
+      "fr": "En mars 1997, après l'attentat de Naharayim, le roi Hussein de Jordanie vient à Beit Shemesh et demande pardon aux familles."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מחילה",
@@ -211,9 +219,77 @@
       "ref": "mots/ס/ספ/ספר.json"
     },
     "racine": "racines/ס-ל-ח.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "סלח",
+        "nikud": "סָלַח",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "pardonner",
+        "ref": null
+      },
+      {
+        "mot": "נסלח",
+        "nikud": "נִסְלַח",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être pardonné",
+        "ref": null
+      },
+      {
+        "mot": "סליחות",
+        "nikud": "סְלִיחוֹת",
+        "nature": "nom",
+        "fr": "Selihot (prières de pénitence)",
+        "ref": null
+      },
+      {
+        "mot": "סלחנות",
+        "nikud": "סַלְחָנוּת",
+        "nature": "nom",
+        "fr": "indulgence",
+        "ref": null
+      },
+      {
+        "mot": "סלחן",
+        "nikud": "סַלְחָן",
+        "nature": "adjectif",
+        "fr": "indulgent, qui pardonne facilement",
+        "ref": null
+      },
+      {
+        "mot": "סלחני",
+        "nikud": "סַלְחָנִי",
+        "nature": "adjectif",
+        "fr": "indulgent, clément",
+        "ref": null
+      },
+      {
+        "mot": "בלתי נסלח",
+        "nikud": "בִּלְתִּי נִסְלָח",
+        "nature": "locution",
+        "fr": "impardonnable",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -135,6 +135,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1963,
+      "repere": "Démission de David Ben Gourion",
+      "he": "דוד בן-גוריון היה ראש הממשלה זמן רב, כמעט מאז קום המדינה. ב-1963 הוא התפטר.",
+      "fr": "David Ben Gourion a été Premier ministre pendant longtemps, presque depuis la création de l'État. En 1963, il démissionne."
+    }
+  ],
   "synonymes": [
     {
       "mot": "עת",
@@ -231,9 +239,129 @@
       "ref": "mots/ח/חב/חבר.json"
     },
     "racine": "racines/ז-מ-נ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "זימן",
+        "nikud": "זִמֵּן",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "convoquer ; fournir (une occasion)",
+        "ref": null
+      },
+      {
+        "mot": "זומן",
+        "nikud": "זֻמַּן",
+        "nature": "verbe",
+        "binyan": "pual",
+        "fr": "être convoqué",
+        "ref": null
+      },
+      {
+        "mot": "הזמין",
+        "nikud": "הִזְמִין",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "inviter ; commander, réserver",
+        "ref": null
+      },
+      {
+        "mot": "הוזמן",
+        "nikud": "הֻזְמַן",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être invité ; être commandé",
+        "ref": null
+      },
+      {
+        "mot": "הזדמן",
+        "nikud": "הִזְדַּמֵּן",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se présenter (occasion), se trouver par hasard",
+        "ref": null
+      },
+      {
+        "mot": "הזמנה",
+        "nikud": "הַזְמָנָה",
+        "nature": "nom",
+        "fr": "invitation ; commande, réservation",
+        "ref": null
+      },
+      {
+        "mot": "הזדמנות",
+        "nikud": "הִזְדַּמְּנוּת",
+        "nature": "nom",
+        "fr": "occasion, opportunité",
+        "ref": null
+      },
+      {
+        "mot": "זימון",
+        "nikud": "זִמּוּן",
+        "nature": "nom",
+        "fr": "convocation",
+        "ref": null
+      },
+      {
+        "mot": "זמינות",
+        "nikud": "זְמִינוּת",
+        "nature": "nom",
+        "fr": "disponibilité",
+        "ref": null
+      },
+      {
+        "mot": "מזומן",
+        "nikud": "מְזֻמָּן",
+        "nature": "nom",
+        "fr": "argent liquide, espèces",
+        "ref": null
+      },
+      {
+        "mot": "זמני",
+        "nikud": "זְמַנִּי",
+        "nature": "adjectif",
+        "fr": "temporaire, provisoire",
+        "ref": null
+      },
+      {
+        "mot": "זמין",
+        "nikud": "זָמִין",
+        "nature": "adjectif",
+        "fr": "disponible",
+        "ref": null
+      },
+      {
+        "mot": "בזמן",
+        "nikud": "בַּזְּמַן",
+        "nature": "adverbe",
+        "fr": "à l'heure, à temps",
+        "ref": null
+      },
+      {
+        "mot": "מזמן",
+        "nikud": "מִזְּמַן",
+        "nature": "adverbe",
+        "fr": "depuis longtemps, il y a longtemps",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

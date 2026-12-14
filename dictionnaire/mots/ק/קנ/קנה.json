@@ -44,6 +44,144 @@
       "nikud": "קְנִיָּה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לקנות",
+      "nikud": "לִקְנוֹת"
+    },
+    "present": {
+      "ms": {
+        "he": "קונה",
+        "nikud": "קוֹנֶה"
+      },
+      "fs": {
+        "he": "קונה",
+        "nikud": "קוֹנָה"
+      },
+      "mp": {
+        "he": "קונים",
+        "nikud": "קוֹנִים"
+      },
+      "fp": {
+        "he": "קונות",
+        "nikud": "קוֹנוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "קניתי",
+        "nikud": "קָנִיתִי"
+      },
+      "2ms": {
+        "he": "קנית",
+        "nikud": "קָנִיתָ"
+      },
+      "2fs": {
+        "he": "קנית",
+        "nikud": "קָנִית"
+      },
+      "3ms": {
+        "he": "קנה",
+        "nikud": "קָנָה"
+      },
+      "3fs": {
+        "he": "קנתה",
+        "nikud": "קָנְתָה"
+      },
+      "1p": {
+        "he": "קנינו",
+        "nikud": "קָנִינוּ"
+      },
+      "2mp": {
+        "he": "קניתם",
+        "nikud": "קְנִיתֶם"
+      },
+      "2fp": {
+        "he": "קניתן",
+        "nikud": "קְנִיתֶן"
+      },
+      "3p": {
+        "he": "קנו",
+        "nikud": "קָנוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אקנה",
+        "nikud": "אֶקְנֶה"
+      },
+      "2ms": {
+        "he": "תקנה",
+        "nikud": "תִּקְנֶה"
+      },
+      "2fs": {
+        "he": "תקני",
+        "nikud": "תִּקְנִי"
+      },
+      "3ms": {
+        "he": "יקנה",
+        "nikud": "יִקְנֶה"
+      },
+      "3fs": {
+        "he": "תקנה",
+        "nikud": "תִּקְנֶה"
+      },
+      "1p": {
+        "he": "נקנה",
+        "nikud": "נִקְנֶה"
+      },
+      "2p": {
+        "he": "תקנו",
+        "nikud": "תִּקְנוּ"
+      },
+      "3p": {
+        "he": "יקנו",
+        "nikud": "יִקְנוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "קנה",
+        "nikud": "קְנֵה"
+      },
+      "fs": {
+        "he": "קני",
+        "nikud": "קְנִי"
+      },
+      "p": {
+        "he": "קנו",
+        "nikud": "קְנוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "קניתי לחם וחלב בסופר.",
+        "fr": "J'ai acheté du pain et du lait au supermarché."
+      },
+      {
+        "temps": "present",
+        "he": "היא קונה בגדים רק במבצע.",
+        "fr": "Elle n'achète des vêtements qu'en promotion."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר נקנה כרטיסים לרכבת.",
+        "fr": "Demain, nous achèterons des billets de train."
+      },
+      {
+        "temps": "imperatif",
+        "he": "קנה לי בבקשה בקבוק מים.",
+        "fr": "Achète-moi une bouteille d'eau, s'il te plaît."
+      },
+      {
+        "temps": "infinitif",
+        "he": "איפה אפשר לקנות כרטיס רב-קו?",
+        "fr": "Où peut-on acheter une carte Rav-Kav ?"
+      }
+    ],
+    "note": "Verbe en ל״ה : le ה de la racine disparaît devant les terminaisons (קניתי, קנו) et devient ת au féminin du passé (קנתה). À l'oral, le futur sert d'impératif : תקנה לי (achète-moi)."
+  },
   "registre": "courant",
   "niveau": 1,
   "frequence": {
@@ -163,6 +301,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2017,
+      "repere": "Intel rachète Mobileye",
+      "he": "ב-2017 קנתה אינטל את מובילאיי, חברה מירושלים, בכ-15 מיליארד דולר.",
+      "fr": "En 2017, Intel achète Mobileye, une entreprise de Jérusalem, pour environ 15 milliards de dollars."
+    }
+  ],
   "synonymes": [
     {
       "mot": "רכש",
@@ -240,13 +386,68 @@
       "ref": "mots/ק/קצ/קצת.json"
     },
     "racine": "racines/ק-נ-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נקנה",
+        "nikud": "נִקְנָה",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être acheté",
+        "ref": null
+      },
+      {
+        "mot": "הקנה",
+        "nikud": "הִקְנָה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "conférer, transmettre (un savoir, un droit)",
+        "ref": null
+      },
+      {
+        "mot": "קנייה",
+        "nikud": "קְנִיָּה",
+        "nature": "nom",
+        "fr": "achat (au pluriel : les courses)",
+        "ref": null
+      },
+      {
+        "mot": "קונה",
+        "nikud": "קוֹנֶה",
+        "nature": "nom",
+        "fr": "acheteur, client",
+        "ref": null
+      },
+      {
+        "mot": "קניין",
+        "nikud": "קִנְיָן",
+        "nature": "nom",
+        "fr": "bien, propriété",
+        "ref": null
+      },
+      {
+        "mot": "קניון",
+        "nikud": "קַנְיוֹן",
+        "nature": "nom",
+        "fr": "centre commercial",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

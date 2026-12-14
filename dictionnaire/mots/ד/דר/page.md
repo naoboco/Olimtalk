@@ -25,11 +25,15 @@
    - *נסענו דרך חיפה.* — Nous sommes passés par Haïfa.
    - *אפשר להירשם דרך האתר.* — On peut s'inscrire via le site.
 
+**Histoire, 1948** (La « route de Birmanie » vers Jérusalem) : ב-1948, בזמן המצור על ירושלים, נסללה "דרך בורמה": דרך חדשה בהרים, שהביאה לעיר אוכל וציוד. — En 1948, pendant le siège de Jérusalem, on trace la « route de Birmanie » : un nouveau chemin dans les collines, qui apporte à la ville vivres et matériel.
+
 **Formes** : pluriel דְּרָכִים · état construit pluriel דַּרְכֵי · avec suffixe דַּרְכִּי (mon chemin ; par moi)
 
 **Synonymes** : כביש (route goudronnée) · שביל (sentier) · אופן (manière) · שיטה (méthode)
 
 **Voir aussi** : [הלך](../../ה/הל/page.md#הלך) · [נסע](../../נ/נס/page.md#נסע) · [מקום](../../מ/מק/page.md#מקום) · רחוב (rue)
+
+**Même racine ד-ר-כ** : דרך (pa'al, marcher sur, fouler ; armer (une arme)) · הדריך (hif'il, guider, encadrer, former) · מדריך (guide, moniteur ; manuel) · הדרכה (encadrement, formation ; visite guidée) · תדריך (briefing, consignes) · מדרכה (trottoir) · דרכון (passeport) · דרוך (tendu, en alerte ; armé (arme))
 
 **Expressions**
 
@@ -44,6 +48,8 @@
 **Pour sourire** : 'אני בדרך': בעברית מדוברת, עוד לא יצאתי מהבית. — « Je suis en route » : en hébreu parlé, je ne suis pas encore sorti de chez moi.
 
 **À savoir** : Presque toujours féminin aujourd'hui : דרך ארוכה, « une longue route » ; la Bible l'emploie aussi au masculin. Accent sur la première syllabe : DE-rekh.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

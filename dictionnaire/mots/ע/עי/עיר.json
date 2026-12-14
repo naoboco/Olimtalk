@@ -73,6 +73,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1996,
+      "repere": "Modi'in, une ville nouvelle",
+      "he": "ב-1996 הגיעו התושבים הראשונים למודיעין, עיר חדשה בין תל אביב לירושלים, שתכנן האדריכל משה ספדיה.",
+      "fr": "En 1996, les premiers habitants s'installent à Modi'in, une ville nouvelle entre Tel-Aviv et Jérusalem, dessinée par l'architecte Moshe Safdie."
+    }
+  ],
   "synonymes": [
     {
       "mot": "יישוב",
@@ -165,7 +173,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

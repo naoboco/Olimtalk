@@ -145,6 +145,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2023,
+      "repere": "La ligne rouge du tramway de Tel-Aviv",
+      "he": "ב-2023 נפתח הקו האדום של הרכבת הקלה, ומאז קל יותר לנסוע מפתח תקווה לתל אביב ולבת ים.",
+      "fr": "En 2023 ouvre la ligne rouge du tramway (en hébreu, le « train léger »), et il est depuis plus facile d'aller de Petah Tikva à Tel-Aviv et à Bat Yam."
+    }
+  ],
   "synonymes": [
     {
       "mot": "פשוט",
@@ -225,9 +233,72 @@
       "ref": "mots/ק/קנ/קנה.json"
     },
     "racine": "racines/ק-ל-ל.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "קילל",
+        "nikud": "קִלֵּל",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "maudire, injurier",
+        "ref": null
+      },
+      {
+        "mot": "הקל",
+        "nikud": "הֵקֵל",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "alléger, soulager, faciliter",
+        "ref": null
+      },
+      {
+        "mot": "קלות",
+        "nikud": "קַלּוּת",
+        "nature": "nom",
+        "fr": "légèreté, facilité",
+        "ref": null
+      },
+      {
+        "mot": "בקלות",
+        "nikud": "בְּקַלּוּת",
+        "nature": "adverbe",
+        "fr": "facilement",
+        "ref": null
+      },
+      {
+        "mot": "קליל",
+        "nikud": "קָלִיל",
+        "nature": "adjectif",
+        "fr": "léger, aérien",
+        "ref": null
+      },
+      {
+        "mot": "הקלה",
+        "nikud": "הֲקָלָה",
+        "nature": "nom",
+        "fr": "soulagement, allègement",
+        "ref": null
+      },
+      {
+        "mot": "קללה",
+        "nikud": "קְלָלָה",
+        "nature": "nom",
+        "fr": "malédiction ; juron",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

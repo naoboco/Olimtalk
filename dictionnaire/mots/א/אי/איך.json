@@ -93,6 +93,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Opération Tapis volant, les Juifs du Yémen",
+      "he": "איך הגיעו כ-49 אלף יהודים מתימן לישראל ב-1949 וב-1950? במטוסים, במבצע \"על כנפי נשרים\".",
+      "fr": "Comment environ 49 000 Juifs du Yémen sont-ils arrivés en Israël en 1949 et 1950 ? En avion, par l'opération « Sur les ailes des aigles », dite Tapis volant."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כיצד",
@@ -162,7 +170,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -1,6 +1,6 @@
 # Dictionnaire hébreu — sommaire
 
-136 fiches · 77 racines · 1 règles de grammaire · écrit par `outils/construire.mjs`
+136 fiches · 77 racines · 31 règles de grammaire · 0 images · écrit par `outils/construire.mjs`
 
 [Grammaire](GRAMMAIRE.md) · [L'histoire d'Israël par les exemples](HISTOIRE.md)
 

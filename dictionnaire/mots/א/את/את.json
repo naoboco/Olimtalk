@@ -136,7 +136,28 @@
         "ref": "mots/א/את/את-2.json"
       }
     ],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -1,13 +1,119 @@
 {
   "racine": "ק-ו-מ",
-  "sens": null,
+  "sens": "se lever, se tenir debout ; exister",
+  "note": "Les formes en י (קיים, התקיים, קיום) viennent de la variante ק-י-מ de la même racine.",
   "mots": [
+    {
+      "mot": "קם",
+      "nikud": "קָם",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "se lever",
+      "ref": null
+    },
+    {
+      "mot": "קיים",
+      "id": "קיים-2",
+      "nikud": "קִיֵּם",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "tenir (une promesse), accomplir ; organiser",
+      "ref": null
+    },
+    {
+      "mot": "הקים",
+      "nikud": "הֵקִים",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "fonder, créer, ériger",
+      "ref": null
+    },
+    {
+      "mot": "הוקם",
+      "nikud": "הוּקַם",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être fondé, être érigé",
+      "ref": null
+    },
+    {
+      "mot": "התקיים",
+      "nikud": "הִתְקַיֵּם",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "avoir lieu ; exister",
+      "ref": null
+    },
+    {
+      "mot": "התקומם",
+      "nikud": "הִתְקוֹמֵם",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se révolter, se soulever",
+      "ref": null
+    },
     {
       "mot": "מקום",
       "nikud": "מָקוֹם",
       "nature": "nom",
-      "fr": "endroit, lieu",
+      "fr": "endroit, lieu, place",
       "ref": "mots/מ/מק/מקום.json"
+    },
+    {
+      "mot": "קומה",
+      "nikud": "קוֹמָה",
+      "nature": "nom",
+      "fr": "étage ; taille (d'une personne)",
+      "ref": null
+    },
+    {
+      "mot": "הקמה",
+      "nikud": "הֲקָמָה",
+      "nature": "nom",
+      "fr": "fondation, création",
+      "ref": null
+    },
+    {
+      "mot": "קיום",
+      "nikud": "קִיּוּם",
+      "nature": "nom",
+      "fr": "existence ; accomplissement",
+      "ref": null
+    },
+    {
+      "mot": "תקומה",
+      "nikud": "תְּקוּמָה",
+      "nature": "nom",
+      "fr": "renaissance, relèvement",
+      "ref": null
+    },
+    {
+      "mot": "יקום",
+      "nikud": "יְקוּם",
+      "nature": "nom",
+      "fr": "univers",
+      "ref": null
+    },
+    {
+      "mot": "קיים",
+      "nikud": "קַיָּם",
+      "nature": "adjectif",
+      "fr": "existant",
+      "ref": null
+    },
+    {
+      "mot": "מקומי",
+      "nikud": "מְקוֹמִי",
+      "nature": "adjectif",
+      "fr": "local",
+      "ref": null
+    },
+    {
+      "mot": "במקום",
+      "nikud": "בִּמְקוֹם",
+      "nature": "preposition",
+      "fr": "à la place de, au lieu de",
+      "ref": null
     }
   ]
 }

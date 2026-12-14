@@ -95,6 +95,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1992,
+      "repere": "Yael Arad, première médaille olympique",
+      "he": "מי זכתה במדליה האולימפית הראשונה של ישראל? יעל ארד, בג'ודו, בברצלונה ב-1992.",
+      "fr": "Qui a remporté la première médaille olympique d'Israël ? Yael Arad, en judo, à Barcelone en 1992."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -158,7 +166,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      },
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

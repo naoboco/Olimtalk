@@ -144,8 +144,26 @@ l'état construit, l'accord de l'adjectif, les lettres-préfixes, les prépositi
 personnels, les nombres, racine et schème, orthographe pleine et nikud ; et toute règle qui cite le mot dans sa
 liste `mots`.
 
-**`image`** — pour ce qui se dessine : `{"sujet": "…", "fichier": null}`, le sujet décrit en anglais, concret,
-sans texte ni lettres dans l'image. `null` pour un mot-outil ou une abstraction qui ne se montre pas.
+**`image`** — pour ce qui se dessine : `{"sujet": "…", "fichier": null}`. Le sujet dit en anglais ce qu'on
+voit, concrètement, en une phrase : un objet, un être, une action, une scène simple avec un seul sujet
+(`a small cozy house with a red roof, a door and two windows, a tree beside it`). Pas de texte ni de lettres dans
+l'image, pas de personne réelle, pas de marque. `null` pour un mot-outil ou une abstraction qui ne se montre pas.
+Le style ne s'écrit pas dans la fiche : il est commun à tout le dictionnaire (`images/style.json`).
+
+## Les images
+
+`node dictionnaire/outils/images.mjs` donne les images à produire, les mots les plus fréquents d'abord, chacune
+avec la **consigne complète** à donner au générateur (style commun + sujet de la fiche) ; la même liste est dans
+`index/images-a-produire.json`. Une fois l'image produite, en carré :
+
+```
+node dictionnaire/outils/images.mjs --ranger בית maison.png --source "GPT Image 2, 2026-12-14"
+node dictionnaire/outils/construire.mjs
+```
+
+L'outil la réduit à 512 px en WebP, l'écrit dans `images/<lettre>/<mot>.webp`, et note dans la fiche son chemin
+(`image.fichier`) et sa provenance (`image.source`). Avant de ranger une image, la regarder : le bon sujet, un
+seul, aucun texte, le style des autres. Une image ratée se refait ; on ne range pas un à-peu-près.
 
 ## Une famille de racine
 

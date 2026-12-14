@@ -34,7 +34,9 @@ index/traductions/fr/a.json    d'un mot français vers les fiches (de même en, 
 index/frequence.json           les fiches par fréquence dans l'hébreu parlé
 index/natures.json  themes.json  niveaux.json
 index/liens-manquants.json     mots cités par des fiches et qui n'ont pas encore la leur
-index/images-a-produire.json   images attendues
+index/images-a-produire.json   images attendues, avec la consigne à donner au générateur
+index/images.json              images produites
+images/style.json              le style commun des images ; images/<lettre>/<mot>.webp, les images
 schema/                        les formats exacts : mot, racine, regle
 sources/                       liste de fréquence et sa licence
 outils/                        les programmes qui rangent et vérifient
@@ -88,7 +90,7 @@ rencontré dans un texte (ו, ה, ב, ל, כ, מ, ש) : les retirer avant de che
 | `humour` | une phrase amusante ou cynique avec le mot |
 | `note` | piège ou remarque d'usage |
 | `regles` | règles de grammaire liées à la main (les autres liens sont posés par l'outil) |
-| `image` | ce que l'image doit montrer, et son fichier une fois produite |
+| `image` | ce que l'image doit montrer ; son fichier et sa provenance une fois produite |
 | `navigation`, `meta` | écrits par les outils |
 
 Niveaux : 0 survie (300 premiers mots), 1 A1, 2 A2, 3 B1, 4 B2, 5 C1, 6 C2.
@@ -101,6 +103,7 @@ Node 22, sans rien installer. Depuis la racine du dépôt :
 node dictionnaire/outils/suivant.mjs --n 100      les prochains mots à écrire, par fréquence
 node dictionnaire/outils/importer.mjs lot.json    vérifie un lot (fiches, racines, règles) et le range (tout ou rien)
 node dictionnaire/outils/completer.mjs ajouts.json   ajoute des champs à des fiches existantes (tout ou rien)
+node dictionnaire/outils/images.mjs               les images à produire ; --ranger en range une
 node dictionnaire/outils/construire.mjs           relie fiches, racines et règles ; réécrit index et pages
 node dictionnaire/outils/construire.mjs --verifier   échoue si une fiche est fausse ou un index périmé
 ```
@@ -120,9 +123,12 @@ chronologie de référence, et les tableaux de conjugaison avec un conjugueur (P
 
 ## Images
 
-Chaque fiche qui s'y prête décrit son image (`image.sujet`). Aucune image n'est encore produite :
-`index/images-a-produire.json` en tient la liste, avec le chemin où ranger chacune. Par dizaines de milliers, elles
-devront être stockées hors du dépôt.
+Chaque fiche qui s'y prête décrit son image (`image.sujet`) ; le style, commun à toutes, est dans
+`images/style.json` (illustration à plat, fond blanc, sans aucun texte, carrée). `index/images-a-produire.json`
+donne pour chaque image attendue la consigne complète à passer au générateur (GPT Image ou un autre) ;
+`outils/images.mjs --ranger` range une image produite dans `images/<lettre>/<mot>.webp` et l'inscrit dans la
+fiche, avec sa provenance. `index/images.json` liste celles qui existent, `SOMMAIRE.md` en donne le compte.
+À 30 ou 40 ko l'image, quelques milliers tiennent dans le dépôt ; au-delà, elles devront être stockées ailleurs.
 
 ## Sources
 

@@ -61,6 +61,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Herzl inhumé au mont Herzl, à Jérusalem",
+      "he": "איפה קבור בנימין זאב הרצל? בהר הרצל בירושלים: ארונו הובא מווינה לישראל באוגוסט 1949.",
+      "fr": "Où Theodor Herzl est-il enterré ? Sur le mont Herzl, à Jérusalem : son cercueil a été transféré de Vienne en Israël en août 1949."
+    }
+  ],
   "synonymes": [
     {
       "mot": "היכן",
@@ -124,7 +132,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

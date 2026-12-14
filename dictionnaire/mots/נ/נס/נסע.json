@@ -45,6 +45,144 @@
       "nikud": "נְסִיעָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לנסוע",
+      "nikud": "לִנְסֹעַ"
+    },
+    "present": {
+      "ms": {
+        "he": "נוסע",
+        "nikud": "נוֹסֵעַ"
+      },
+      "fs": {
+        "he": "נוסעת",
+        "nikud": "נוֹסַעַת"
+      },
+      "mp": {
+        "he": "נוסעים",
+        "nikud": "נוֹסְעִים"
+      },
+      "fp": {
+        "he": "נוסעות",
+        "nikud": "נוֹסְעוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "נסעתי",
+        "nikud": "נָסַעְתִּי"
+      },
+      "2ms": {
+        "he": "נסעת",
+        "nikud": "נָסַעְתָּ"
+      },
+      "2fs": {
+        "he": "נסעת",
+        "nikud": "נָסַעַתְּ"
+      },
+      "3ms": {
+        "he": "נסע",
+        "nikud": "נָסַע"
+      },
+      "3fs": {
+        "he": "נסעה",
+        "nikud": "נָסְעָה"
+      },
+      "1p": {
+        "he": "נסענו",
+        "nikud": "נָסַעְנוּ"
+      },
+      "2mp": {
+        "he": "נסעתם",
+        "nikud": "נְסַעְתֶּם"
+      },
+      "2fp": {
+        "he": "נסעתן",
+        "nikud": "נְסַעְתֶּן"
+      },
+      "3p": {
+        "he": "נסעו",
+        "nikud": "נָסְעוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אסע",
+        "nikud": "אֶסַּע"
+      },
+      "2ms": {
+        "he": "תיסע",
+        "nikud": "תִּסַּע"
+      },
+      "2fs": {
+        "he": "תיסעי",
+        "nikud": "תִּסְּעִי"
+      },
+      "3ms": {
+        "he": "ייסע",
+        "nikud": "יִסַּע"
+      },
+      "3fs": {
+        "he": "תיסע",
+        "nikud": "תִּסַּע"
+      },
+      "1p": {
+        "he": "ניסע",
+        "nikud": "נִסַּע"
+      },
+      "2p": {
+        "he": "תיסעו",
+        "nikud": "תִּסְּעוּ"
+      },
+      "3p": {
+        "he": "ייסעו",
+        "nikud": "יִסְּעוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "סע",
+        "nikud": "סַע"
+      },
+      "fs": {
+        "he": "סעי",
+        "nikud": "סְעִי"
+      },
+      "p": {
+        "he": "סעו",
+        "nikud": "סְעוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "נסענו לירושלים ברכבת.",
+        "fr": "Nous sommes allés à Jérusalem en train."
+      },
+      {
+        "temps": "present",
+        "he": "האוטובוס הזה נוסע לתחנה המרכזית?",
+        "fr": "Ce bus va-t-il à la gare routière centrale ?"
+      },
+      {
+        "temps": "futur",
+        "he": "בקיץ ניסע לצפון עם הילדים.",
+        "fr": "Cet été, nous irons dans le Nord avec les enfants."
+      },
+      {
+        "temps": "imperatif",
+        "he": "סע לאט, הכביש רטוב.",
+        "fr": "Roule doucement, la route est mouillée."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני צריכה לנסוע לעבודה מוקדם מחר.",
+        "fr": "Je dois partir au travail tôt demain."
+      }
+    ],
+    "note": "Verbe en פ״נ : le נ disparaît au futur, remplacé par un dagesh (יִסַּע), et à l'impératif (סַע) ; il reste à l'infinitif (לִנְסֹעַ). Sans nikud, le futur prend un י (ייסע, תיסע, ניסע), sauf à la première personne (אסע). À l'oral, le futur remplace souvent l'impératif : תיסע לאט."
+  },
   "registre": "courant",
   "niveau": 1,
   "frequence": {
@@ -136,6 +274,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1991,
+      "repere": "Conférence de Madrid",
+      "he": "באוקטובר 1991 נסע ראש הממשלה יצחק שמיר לוועידת מדריד, ועידת שלום עם שכנות ישראל.",
+      "fr": "En octobre 1991, le Premier ministre Yitzhak Shamir se rend à la conférence de Madrid, une conférence de paix avec les voisins d'Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "טייל",
@@ -218,13 +364,68 @@
       "ref": "mots/נ/נת/נתן.json"
     },
     "racine": "racines/נ-ס-ע.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הסיע",
+        "nikud": "הִסִּיעַ",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "transporter, conduire (quelqu'un)",
+        "ref": null
+      },
+      {
+        "mot": "הוסע",
+        "nikud": "הֻסַּע",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être transporté",
+        "ref": null
+      },
+      {
+        "mot": "נסיעה",
+        "nikud": "נְסִיעָה",
+        "nature": "nom",
+        "fr": "trajet, voyage",
+        "ref": null
+      },
+      {
+        "mot": "נוסע",
+        "nikud": "נוֹסֵעַ",
+        "nature": "nom",
+        "fr": "passager, voyageur",
+        "ref": null
+      },
+      {
+        "mot": "הסעה",
+        "nikud": "הַסָּעָה",
+        "nature": "nom",
+        "fr": "transport organisé, navette",
+        "ref": null
+      },
+      {
+        "mot": "מסע",
+        "nikud": "מַסָּע",
+        "nature": "nom",
+        "fr": "voyage, périple, expédition",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

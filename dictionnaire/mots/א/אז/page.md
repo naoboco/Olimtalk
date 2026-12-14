@@ -21,6 +21,8 @@
    - *אין אוטובוס, אז נלך ברגל.* — Il n'y a pas de bus, alors nous irons à pied.
    - *אז מה עושים עכשיו?* — Alors, qu'est-ce qu'on fait maintenant ?
 
+**Histoire, 1953** (Ben Gourion s'installe à Sdé Boker) : ב-1953 עבר דוד בן-גוריון לגור בקיבוץ שדה בוקר בנגב; הוא היה אז בן 67. — En 1953, David Ben Gourion part vivre au kibboutz Sdé Boker, dans le Néguev ; il a alors 67 ans.
+
 **Synonymes** : לכן (donc, c'est pourquoi)
 
 **Contraires** : [עכשיו](../../ע/עכ/page.md#עכשיו) (maintenant)

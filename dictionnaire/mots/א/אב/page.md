@@ -16,6 +16,8 @@
    - *אבא שלי עובד בבית חולים.* — Mon père travaille à l'hôpital.
    - *אבא, אתה יכול לעזור לי?* — Papa, tu peux m'aider ?
 
+**Histoire, 1953** (Moshé Dayan chef d'état-major) : ב-1953 התמנה משה דיין לרמטכ״ל; אבא שלו, שמואל דיין, היה אז חבר כנסת. — En 1953, Moshé Dayan est nommé chef d'état-major ; son père, Shmuel Dayan, est alors député à la Knesset.
+
 **Formes** : pluriel אָבוֹת (pluriel de אב, qui sert aussi pour אבא)
 
 **Synonymes** : אב (père, plus soutenu)
@@ -31,6 +33,8 @@
 **Pour sourire** : אבא יודע הכול; מה שהוא לא יודע, הוא שואל את אימא. — Papa sait tout ; ce qu'il ne sait pas, il le demande à maman.
 
 **À savoir** : L'accent tombe sur la première syllabe : A-ba. « Mon père » se dit אבא שלי ; la forme אבי est soutenue.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md)
 
 **Origine** : mishnaique · emprunt (araméen)
 

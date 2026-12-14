@@ -25,6 +25,8 @@
    - en : to (infinitive) · es : (marca del infinitivo) · ru : (показатель инфинитива) · ar : (علامة المصدر)
    - *אני רוצה ללמוד עברית.* — Je veux apprendre l'hébreu.
 
+**Histoire, 1986** (Natan Sharansky arrive en Israël) : ב-1986 יצא נתן שרנסקי מהכלא בברית המועצות והגיע לישראל. — En 1986, Natan Sharansky sort de prison en Union soviétique et arrive en Israël.
+
 **Formes** : avec suffixe לִי (à moi) · avec suffixe לְךָ (à toi (à un homme) ; à une femme : לָךְ) · avec suffixe לוֹ (à lui) · avec suffixe לָהּ (à elle) · avec suffixe לָנוּ (à nous) · avec suffixe לָכֶם (à vous) · avec suffixe לָהֶם (à eux)
 
 **Synonymes** : אל (vers, plus soutenu)
@@ -43,6 +45,8 @@
 **Pour sourire** : יש לי רעיון: נדחה את זה למחר. — J'ai une idée : remettons ça à demain.
 
 **À savoir** : S'écrit collé au mot qui suit. Avec l'article ה, les deux fusionnent : לַבַּיִת (à la maison). « Avoir » se dit יש ל… : יש לי, « j'ai ». Devant l'infinitif, la voyelle dépend du verbe : לִכְתֹּב, לַעֲבֹד, לָלֶכֶת.
+
+**Grammaire** : [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [« Avoir » : יש לי, אין לי](../../../grammaire/avoir-yesh-et-ein.md) · [La possession](../../../grammaire/possession.md)
 
 **Origine** : biblique
 

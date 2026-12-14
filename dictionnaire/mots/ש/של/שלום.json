@@ -228,9 +228,130 @@
       "ref": "mots/ש/שמ/שם.json"
     },
     "racine": "racines/ש-ל-מ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "שילם",
+        "nikud": "שִׁלֵּם",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "payer",
+        "ref": null
+      },
+      {
+        "mot": "שולם",
+        "nikud": "שֻׁלַּם",
+        "nature": "verbe",
+        "binyan": "pual",
+        "fr": "être payé",
+        "ref": null
+      },
+      {
+        "mot": "השלים",
+        "nikud": "הִשְׁלִים",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "compléter, achever ; se réconcilier ; se résigner",
+        "ref": null
+      },
+      {
+        "mot": "הושלם",
+        "nikud": "הֻשְׁלַם",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être achevé",
+        "ref": null
+      },
+      {
+        "mot": "השתלם",
+        "nikud": "הִשְׁתַּלֵּם",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se perfectionner ; valoir la peine",
+        "ref": null
+      },
+      {
+        "mot": "שלם",
+        "nikud": "שָׁלֵם",
+        "nature": "adjectif",
+        "fr": "entier, complet",
+        "ref": null
+      },
+      {
+        "mot": "שלמות",
+        "nikud": "שְׁלֵמוּת",
+        "nature": "nom",
+        "fr": "perfection, intégrité",
+        "ref": null
+      },
+      {
+        "mot": "תשלום",
+        "nikud": "תַּשְׁלוּם",
+        "nature": "nom",
+        "fr": "paiement",
+        "ref": null
+      },
+      {
+        "mot": "השלמה",
+        "nikud": "הַשְׁלָמָה",
+        "nature": "nom",
+        "fr": "achèvement ; complément ; résignation",
+        "ref": null
+      },
+      {
+        "mot": "השתלמות",
+        "nikud": "הִשְׁתַּלְּמוּת",
+        "nature": "nom",
+        "fr": "formation continue, stage",
+        "ref": null
+      },
+      {
+        "mot": "מושלם",
+        "nikud": "מֻשְׁלָם",
+        "nature": "adjectif",
+        "fr": "parfait",
+        "ref": null
+      },
+      {
+        "mot": "משתלם",
+        "nikud": "מִשְׁתַּלֵּם",
+        "nature": "adjectif",
+        "fr": "rentable, avantageux",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

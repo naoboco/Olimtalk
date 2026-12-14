@@ -17,6 +17,8 @@
    - *תודה רבה, עזרת לי מאוד.* — Merci beaucoup, tu m'as beaucoup aidé.
    - *אני מאוד עייף היום.* — Je suis très fatigué aujourd'hui.
 
+**Histoire, 1985** (Hyperinflation et plan de stabilisation) : ב-1984 הייתה האינפלציה בישראל גבוהה מאוד, יותר מ-400 אחוזים בשנה; תוכנית הייצוב של 1985 הורידה אותה. — En 1984, l'inflation en Israël est très élevée, plus de 400 % par an ; le plan de stabilisation de 1985 la fait baisser.
+
 **Synonymes** : ממש (vraiment, familier) · נורא (terriblement, familier) · ביותר (extrêmement, soutenu)
 
 **Contraires** : [קצת](../../ק/קצ/page.md#קצת) · מעט (peu)
@@ -33,6 +35,8 @@
 **Pour sourire** : הכול דחוף מאוד, חוץ ממה שביקשת אתה. — Tout est très urgent, sauf ce que tu as demandé, toi.
 
 **À savoir** : מאוד se place en principe après l'adjectif (טוב מאוד) ; dans la langue parlée, on l'entend aussi devant (מאוד טוב). On écrit מאוד sans nikud et מְאֹד avec.
+
+**Grammaire** : [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md) · [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [Le comparatif et le superlatif](../../../grammaire/comparatif-et-superlatif.md)
 
 **Origine** : biblique
 

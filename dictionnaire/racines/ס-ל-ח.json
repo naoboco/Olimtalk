@@ -1,13 +1,64 @@
 {
   "racine": "ס-ל-ח",
-  "sens": null,
+  "sens": "pardonner",
   "mots": [
+    {
+      "mot": "סלח",
+      "nikud": "סָלַח",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "pardonner",
+      "ref": null
+    },
+    {
+      "mot": "נסלח",
+      "nikud": "נִסְלַח",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être pardonné",
+      "ref": null
+    },
     {
       "mot": "סליחה",
       "nikud": "סְלִיחָה",
       "nature": "nom",
-      "fr": "pardon, excusez-moi",
+      "fr": "pardon ; excusez-moi",
       "ref": "mots/ס/סל/סליחה.json"
+    },
+    {
+      "mot": "סליחות",
+      "nikud": "סְלִיחוֹת",
+      "nature": "nom",
+      "fr": "Selihot (prières de pénitence)",
+      "ref": null
+    },
+    {
+      "mot": "סלחנות",
+      "nikud": "סַלְחָנוּת",
+      "nature": "nom",
+      "fr": "indulgence",
+      "ref": null
+    },
+    {
+      "mot": "סלחן",
+      "nikud": "סַלְחָן",
+      "nature": "adjectif",
+      "fr": "indulgent, qui pardonne facilement",
+      "ref": null
+    },
+    {
+      "mot": "סלחני",
+      "nikud": "סַלְחָנִי",
+      "nature": "adjectif",
+      "fr": "indulgent, clément",
+      "ref": null
+    },
+    {
+      "mot": "בלתי נסלח",
+      "nikud": "בִּלְתִּי נִסְלָח",
+      "nature": "locution",
+      "fr": "impardonnable",
+      "ref": null
     }
   ]
 }

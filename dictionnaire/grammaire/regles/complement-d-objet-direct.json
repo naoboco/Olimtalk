@@ -1,0 +1,256 @@
+{
+  "id": "complement-d-objet-direct",
+  "titre": "את, la marque du complément d'objet direct",
+  "titre_he": "אֶת וְהַמֻּשָּׂא הַיָּשִׁיר",
+  "categorie": "preposition",
+  "niveau": 0,
+  "resume": "Devant un complément d'objet direct défini, on met le petit mot את, qui ne se traduit pas ; devant un complément indéfini, on ne met rien.",
+  "explication": [
+    "Le complément d'objet direct est ce qui suit le verbe sans préposition en français : « je lis le livre ». En hébreu, quand ce complément est défini, il est précédé de אֶת : אֲנִי קוֹרֵא אֶת הַסֵּפֶר. Ce mot n'a pas d'équivalent français.",
+    "Un complément est défini dans quatre cas : il porte l'article ה, c'est un nom propre, il porte un possessif, ou c'est un démonstratif ou un pronom. Dans tous les autres cas, pas de את : אֲנִי קוֹרֵא סֵפֶר, « je lis un livre ».",
+    "Avec un pronom, את se fléchit : אוֹתִי, אוֹתְךָ, אוֹתוֹ (« me, te, le »)."
+  ],
+  "points": [
+    {
+      "titre": "Complément défini : avec את",
+      "texte": "Nom avec l'article, nom propre de personne ou de lieu, démonstratif.",
+      "exemples": [
+        {
+          "he": "אני קורא את הספר.",
+          "nikud": "אֲנִי קוֹרֵא אֶת הַסֵּפֶר.",
+          "fr": "Je lis le livre."
+        },
+        {
+          "he": "ראיתי את דני.",
+          "nikud": "רָאִיתִי אֶת דָּנִי.",
+          "fr": "J'ai vu Dani."
+        },
+        {
+          "he": "היא אוהבת את תל אביב.",
+          "nikud": "הִיא אוֹהֶבֶת אֶת תֵּל אָבִיב.",
+          "fr": "Elle aime Tel-Aviv."
+        },
+        {
+          "he": "קח את זה.",
+          "nikud": "קַח אֶת זֶה.",
+          "fr": "Prends ça."
+        }
+      ]
+    },
+    {
+      "titre": "Complément indéfini : sans את",
+      "texte": "« Un », « une », « des », « du » : rien devant le nom.",
+      "exemples": [
+        {
+          "he": "אני קורא ספר.",
+          "nikud": "אֲנִי קוֹרֵא סֵפֶר.",
+          "fr": "Je lis un livre."
+        },
+        {
+          "he": "קניתי לחם וחלב.",
+          "nikud": "קָנִיתִי לֶחֶם וְחָלָב.",
+          "fr": "J'ai acheté du pain et du lait."
+        },
+        {
+          "he": "אנחנו מחפשים דירה.",
+          "nikud": "אֲנַחְנוּ מְחַפְּשִׂים דִּירָה.",
+          "fr": "Nous cherchons un appartement."
+        }
+      ]
+    },
+    {
+      "titre": "Avec un possessif",
+      "texte": "Un nom qui porte un suffixe possessif, ou qui est suivi de שלי, שלך… avec l'article, est défini.",
+      "exemples": [
+        {
+          "he": "פגשתי את אחותו.",
+          "nikud": "פָּגַשְׁתִּי אֶת אֲחוֹתוֹ.",
+          "fr": "J'ai rencontré sa sœur."
+        },
+        {
+          "he": "שכחתי את הטלפון שלי.",
+          "nikud": "שָׁכַחְתִּי אֶת הַטֵּלֵפוֹן שֶׁלִּי.",
+          "fr": "J'ai oublié mon téléphone."
+        },
+        {
+          "he": "הוא מכיר את ההורים שלה.",
+          "nikud": "הוּא מַכִּיר אֶת הַהוֹרִים שֶׁלָּהּ.",
+          "fr": "Il connaît ses parents (à elle)."
+        }
+      ]
+    },
+    {
+      "titre": "Avec un pronom : אותי, אותך, אותו",
+      "texte": "Le pronom complément se place après le verbe.",
+      "exemples": [
+        {
+          "he": "הוא מכיר אותי.",
+          "nikud": "הוּא מַכִּיר אוֹתִי.",
+          "fr": "Il me connaît."
+        },
+        {
+          "he": "אני אוהב אותך.",
+          "nikud": "אֲנִי אוֹהֵב אוֹתָךְ.",
+          "fr": "Je t'aime. (un homme à une femme)"
+        },
+        {
+          "he": "ראית אותו?",
+          "nikud": "רָאִיתָ אוֹתוֹ?",
+          "fr": "Tu l'as vu ? (à un homme)"
+        },
+        {
+          "he": "שמענו אותם.",
+          "nikud": "שָׁמַעְנוּ אוֹתָם.",
+          "fr": "Nous les avons entendus."
+        }
+      ]
+    },
+    {
+      "titre": "Dans une question : את מי, את מה",
+      "texte": "« Qui », complément, se dit את מי. Pour « quoi », on dit en général מה seul ; את מה s'emploie quand on choisit parmi des choses précises.",
+      "exemples": [
+        {
+          "he": "את מי ראית?",
+          "nikud": "אֶת מִי רָאִיתָ?",
+          "fr": "Qui as-tu vu ?"
+        },
+        {
+          "he": "מה אתה רוצה?",
+          "nikud": "מָה אַתָּה רוֹצֶה?",
+          "fr": "Que veux-tu ?"
+        },
+        {
+          "he": "את מה אתה רוצה?",
+          "nikud": "אֶת מָה אַתָּה רוֹצֶה?",
+          "fr": "Lequel veux-tu ?"
+        }
+      ]
+    },
+    {
+      "titre": "Les verbes qui ne prennent pas את",
+      "texte": "את ne s'emploie qu'avec un complément direct. Beaucoup de verbes hébreux demandent une préposition là où le français n'en met pas.",
+      "exemples": [
+        {
+          "he": "עזרתי לדני.",
+          "nikud": "עָזַרְתִּי לְדָנִי.",
+          "fr": "J'ai aidé Dani."
+        },
+        {
+          "he": "היא מחכה לאוטובוס.",
+          "nikud": "הִיא מְחַכָּה לָאוֹטוֹבּוּס.",
+          "fr": "Elle attend l'autobus."
+        },
+        {
+          "he": "השתמשתי במחשב.",
+          "nikud": "הִשְׁתַּמַּשְׁתִּי בַּמַּחְשֵׁב.",
+          "fr": "J'ai utilisé l'ordinateur."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Oublier את devant un nom défini : « אני אוהב הספר » est une faute ; il faut אני אוהב את הספר.",
+    "Mettre את devant un nom indéfini : « קניתי את ספר » est impossible.",
+    "Confondre את (èt), la marque du complément, avec את (at), « tu » au féminin : ils s'écrivent pareil sans nikud.",
+    "Croire que את rend toujours le complément direct français : « aider quelqu'un » se dit לעזור ל…, « attendre quelqu'un » לחכות ל…."
+  ],
+  "voir_aussi": [
+    "article-defini",
+    "prepositions-avec-suffixes",
+    "verbes-et-prepositions",
+    "possession",
+    "pronoms-personnels"
+  ],
+  "mots": [
+    {
+      "mot": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "mot": "את",
+      "id": "את-2",
+      "note": "homographe : « tu » au féminin",
+      "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "mot": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    },
+    {
+      "mot": "ראה",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    {
+      "mot": "אהב",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    {
+      "mot": "לקח",
+      "ref": "mots/ל/לק/לקח.json"
+    },
+    {
+      "mot": "עזר",
+      "note": "se construit avec ל, sans את",
+      "ref": "mots/ע/עז/עזר.json"
+    },
+    {
+      "mot": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/complement-d-objet-direct.json",
+    "lisible": "grammaire/complement-d-objet-direct.md",
+    "fiches": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "ref": "mots/א/אה/אהב.json"
+      },
+      {
+        "mot": "את",
+        "id": "את",
+        "ref": "mots/א/את/את.json"
+      },
+      {
+        "mot": "את",
+        "id": "את-2",
+        "ref": "mots/א/את/את-2.json"
+      },
+      {
+        "mot": "ה",
+        "id": "ה",
+        "ref": "mots/ה/ה/ה.json"
+      },
+      {
+        "mot": "לקח",
+        "id": "לקח",
+        "ref": "mots/ל/לק/לקח.json"
+      },
+      {
+        "mot": "מה",
+        "id": "מה",
+        "ref": "mots/מ/מה/מה.json"
+      },
+      {
+        "mot": "מי",
+        "id": "מי",
+        "ref": "mots/מ/מי/מי.json"
+      },
+      {
+        "mot": "עזר",
+        "id": "עזר",
+        "ref": "mots/ע/עז/עזר.json"
+      },
+      {
+        "mot": "ראה",
+        "id": "ראה",
+        "ref": "mots/ר/רא/ראה.json"
+      }
+    ]
+  }
+}

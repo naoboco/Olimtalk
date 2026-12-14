@@ -25,6 +25,8 @@
    - *פשוט שכחתי.* — J'ai tout simplement oublié.
    - *האוכל פשוט מעולה!* — La nourriture est tout simplement excellente !
 
+**Histoire, 2013** (Google rachète Waze) : ב-2013 קנתה גוגל את "ווייז", אפליקציה ישראלית עם רעיון פשוט: הנהגים מספרים זה לזה איפה יש פקק. — En 2013, Google rachète Waze, une application israélienne née d'une idée simple : les conducteurs se signalent les uns aux autres où il y a un bouchon.
+
 **Formes** : féminin פְּשׁוּטָה · pluriel פְּשׁוּטִים · féminin pluriel פְּשׁוּטוֹת
 
 **Synonymes** : [קל](../../ק/קל/page.md#קל) (facile)
@@ -32,6 +34,8 @@
 **Contraires** : מסובך (compliqué) · מורכב (complexe)
 
 **Voir aussi** : [קשה](../../ק/קש/page.md#קשה) · פשטות (simplicité)
+
+**Même racine פ-ש-ט** : פשט (pa'al, ôter (un vêtement) ; s'étendre ; faire une descente (police, armée)) · פישט (pi'el, simplifier) · הפשיט (hif'il, déshabiller ; rendre abstrait) · התפשט (hitpa'el, se déshabiller ; se répandre, se propager) · פשטות (simplicité) · פישוט (simplification) · פשיטה (descente, raid) · פשיטת רגל (faillite) · התפשטות (propagation, expansion) · מופשט (abstrait)
 
 **Expressions**
 
@@ -41,5 +45,7 @@
 - האדם הפשוט — l'homme de la rue (mot à mot : l'homme simple)
 
 **Pour sourire** : "זה פשוט מאוד", אמר הפקיד, ונתן לי שבעה טפסים. — « C'est très simple », dit l'employé, et il me tendit sept formulaires.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 Fiche : [פשוט.json](פשוט.json) · non relue

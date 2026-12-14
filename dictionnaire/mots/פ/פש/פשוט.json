@@ -142,6 +142,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2013,
+      "repere": "Google rachète Waze",
+      "he": "ב-2013 קנתה גוגל את \"ווייז\", אפליקציה ישראלית עם רעיון פשוט: הנהגים מספרים זה לזה איפה יש פקק.",
+      "fr": "En 2013, Google rachète Waze, une application israélienne née d'une idée simple : les conducteurs se signalent les uns aux autres où il y a un bouchon."
+    }
+  ],
   "synonymes": [
     {
       "mot": "קל",
@@ -210,9 +218,95 @@
       "ref": "mots/צ/צע/צעיר.json"
     },
     "racine": "racines/פ-ש-ט.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "פשט",
+        "nikud": "פָּשַׁט",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "ôter (un vêtement) ; s'étendre ; faire une descente (police, armée)",
+        "ref": null
+      },
+      {
+        "mot": "פישט",
+        "nikud": "פִּשֵּׁט",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "simplifier",
+        "ref": null
+      },
+      {
+        "mot": "הפשיט",
+        "nikud": "הִפְשִׁיט",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "déshabiller ; rendre abstrait",
+        "ref": null
+      },
+      {
+        "mot": "התפשט",
+        "nikud": "הִתְפַּשֵּׁט",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se déshabiller ; se répandre, se propager",
+        "ref": null
+      },
+      {
+        "mot": "פשטות",
+        "nikud": "פַּשְׁטוּת",
+        "nature": "nom",
+        "fr": "simplicité",
+        "ref": null
+      },
+      {
+        "mot": "פישוט",
+        "nikud": "פִּשּׁוּט",
+        "nature": "nom",
+        "fr": "simplification",
+        "ref": null
+      },
+      {
+        "mot": "פשיטה",
+        "nikud": "פְּשִׁיטָה",
+        "nature": "nom",
+        "fr": "descente, raid",
+        "ref": null
+      },
+      {
+        "mot": "פשיטת רגל",
+        "nikud": "פְּשִׁיטַת רֶגֶל",
+        "nature": "locution",
+        "fr": "faillite",
+        "ref": null
+      },
+      {
+        "mot": "התפשטות",
+        "nikud": "הִתְפַּשְּׁטוּת",
+        "nature": "nom",
+        "fr": "propagation, expansion",
+        "ref": null
+      },
+      {
+        "mot": "מופשט",
+        "nikud": "מֻפְשָׁט",
+        "nature": "adjectif",
+        "fr": "abstrait",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

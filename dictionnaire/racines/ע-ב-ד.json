@@ -1,13 +1,95 @@
 {
   "racine": "ע-ב-ד",
-  "sens": null,
+  "sens": "travailler, servir",
+  "note": "עובדה vient de l'araméen, où la racine veut dire « faire ».",
   "mots": [
+    {
+      "mot": "עבד",
+      "nikud": "עָבַד",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "travailler",
+      "ref": null
+    },
+    {
+      "mot": "עיבד",
+      "nikud": "עִבֵּד",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "traiter (des données), adapter (une œuvre), travailler (la terre)",
+      "ref": null
+    },
+    {
+      "mot": "העביד",
+      "nikud": "הֶעֱבִיד",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire travailler, employer",
+      "ref": null
+    },
     {
       "mot": "עבודה",
       "nikud": "עֲבוֹדָה",
       "nature": "nom",
       "fr": "travail",
       "ref": "mots/ע/עב/עבודה.json"
+    },
+    {
+      "mot": "עובד",
+      "nikud": "עוֹבֵד",
+      "nature": "nom",
+      "fr": "travailleur, employé",
+      "ref": null
+    },
+    {
+      "mot": "מעביד",
+      "nikud": "מַעֲבִיד",
+      "nature": "nom",
+      "fr": "employeur",
+      "ref": null
+    },
+    {
+      "mot": "מעבדה",
+      "nikud": "מַעְבָּדָה",
+      "nature": "nom",
+      "fr": "laboratoire",
+      "ref": null
+    },
+    {
+      "mot": "עיבוד",
+      "nikud": "עִבּוּד",
+      "nature": "nom",
+      "fr": "traitement (de données) ; adaptation",
+      "ref": null
+    },
+    {
+      "mot": "מעבד",
+      "nikud": "מְעַבֵּד",
+      "nature": "nom",
+      "fr": "processeur",
+      "ref": null
+    },
+    {
+      "mot": "עבד",
+      "id": "עבד-2",
+      "nikud": "עֶבֶד",
+      "nature": "nom",
+      "fr": "esclave, serviteur",
+      "ref": null
+    },
+    {
+      "mot": "עבדות",
+      "nikud": "עַבְדוּת",
+      "nature": "nom",
+      "fr": "esclavage",
+      "ref": null
+    },
+    {
+      "mot": "עובדה",
+      "nikud": "עֻבְדָּה",
+      "nature": "nom",
+      "fr": "fait (ce qui est réel)",
+      "ref": null
     }
   ]
 }

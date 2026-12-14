@@ -84,6 +84,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2024,
+      "repere": "Jeux olympiques de Paris : sept médailles",
+      "he": "שנת 2024 הייתה שנה של שיא לספורט הישראלי: במשחקים האולימפיים בפריז זכתה ישראל בשבע מדליות.",
+      "fr": "L'année 2024 est une année record pour le sport israélien : aux Jeux olympiques de Paris, Israël remporte sept médailles."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -168,9 +176,115 @@
       "ref": "mots/ש/שע/שעה.json"
     },
     "racine": "racines/ש-נ-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "שינה",
+        "nikud": "שִׁנָּה",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "changer, modifier",
+        "ref": null
+      },
+      {
+        "mot": "השתנה",
+        "nikud": "הִשְׁתַּנָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "changer, se transformer",
+        "ref": null
+      },
+      {
+        "mot": "שנתי",
+        "nikud": "שְׁנָתִי",
+        "nature": "adjectif",
+        "fr": "annuel",
+        "ref": null
+      },
+      {
+        "mot": "שנתיים",
+        "nikud": "שְׁנָתַיִם",
+        "nature": "nom",
+        "fr": "deux ans",
+        "ref": null
+      },
+      {
+        "mot": "שנתון",
+        "nikud": "שְׁנָתוֹן",
+        "nature": "nom",
+        "fr": "annuaire ; classe d'âge, promotion",
+        "ref": null
+      },
+      {
+        "mot": "שני",
+        "nikud": "שֵׁנִי",
+        "nature": "numeral",
+        "fr": "deuxième, second",
+        "ref": null
+      },
+      {
+        "mot": "שניים",
+        "nikud": "שְׁנַיִם",
+        "nature": "numeral",
+        "fr": "deux",
+        "ref": null
+      },
+      {
+        "mot": "שונה",
+        "nikud": "שׁוֹנֶה",
+        "nature": "adjectif",
+        "fr": "différent",
+        "ref": null
+      },
+      {
+        "mot": "שינוי",
+        "nikud": "שִׁנּוּי",
+        "nature": "nom",
+        "fr": "changement",
+        "ref": null
+      },
+      {
+        "mot": "שוני",
+        "nikud": "שֹׁנִי",
+        "nature": "nom",
+        "fr": "différence",
+        "ref": null
+      },
+      {
+        "mot": "משנה",
+        "nikud": "מִשְׁנָה",
+        "nature": "nom",
+        "fr": "la Michna (« l'enseignement répété »)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "nombres",
+        "titre": "Les nombres",
+        "ref": "grammaire/regles/nombres.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

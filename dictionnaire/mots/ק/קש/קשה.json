@@ -155,6 +155,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2006,
+      "repere": "Deuxième guerre du Liban",
+      "he": "בקיץ 2006, במלחמת לבנון השנייה, עברו על תושבי הצפון שבועות קשים: אלפי רקטות נפלו על האזור.",
+      "fr": "À l'été 2006, pendant la deuxième guerre du Liban, les habitants du Nord vivent des semaines difficiles : des milliers de roquettes tombent sur la région."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מסובך",
@@ -240,9 +248,65 @@
       "ref": "mots/ר/רא/ראה.json"
     },
     "racine": "racines/ק-ש-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הקשה",
+        "nikud": "הִקְשָׁה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "rendre difficile ; durcir ; objecter",
+        "ref": null
+      },
+      {
+        "mot": "התקשה",
+        "nikud": "הִתְקַשָּׁה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "avoir du mal (à) ; durcir",
+        "ref": null
+      },
+      {
+        "mot": "קושי",
+        "nikud": "קֹשִׁי",
+        "nature": "nom",
+        "fr": "difficulté",
+        "ref": null
+      },
+      {
+        "mot": "בקושי",
+        "nikud": "בְּקֹשִׁי",
+        "nature": "adverbe",
+        "fr": "à peine, difficilement",
+        "ref": null
+      },
+      {
+        "mot": "קושיה",
+        "nikud": "קֻשְׁיָה",
+        "nature": "nom",
+        "fr": "question difficile, objection",
+        "ref": null
+      },
+      {
+        "mot": "קשות",
+        "nikud": "קָשׁוֹת",
+        "nature": "adverbe",
+        "fr": "durement, gravement",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

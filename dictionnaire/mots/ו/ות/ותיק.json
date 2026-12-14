@@ -120,6 +120,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1963,
+      "repere": "Zalman Shazar, troisième président",
+      "he": "ב-1963 נבחר זלמן שזר, סופר ועיתונאי ותיק, לנשיא השלישי של ישראל.",
+      "fr": "En 1963, Zalman Shazar, écrivain et journaliste chevronné, est élu troisième président d'Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מנוסה",
@@ -196,9 +204,28 @@
       "ref": "mots/ז/זה/זה.json"
     },
     "racine": "racines/ו-ת-ק.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ותק",
+        "nikud": "וֶתֶק",
+        "nature": "nom",
+        "fr": "ancienneté (au travail)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

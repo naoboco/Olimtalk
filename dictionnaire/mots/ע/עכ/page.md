@@ -17,6 +17,8 @@
    - *עכשיו תורך.* — Maintenant, c'est ton tour.
    - *מה עושים עכשיו?* — Que fait-on maintenant ?
 
+**Histoire, 1985** (Le nouveau shekel) : ב-1985 בא השקל החדש במקום השקל הישן, והוא הכסף של ישראל עד עכשיו. — En 1985, le nouveau shekel remplace l'ancien ; c'est la monnaie d'Israël jusqu'à maintenant.
+
 **Synonymes** : כעת (à présent, soutenu) · כרגע (en ce moment, pour l'instant)
 
 **Contraires** : [אז](../../א/אז/page.md#אז) (alors, à cette époque) · אחר כך (plus tard, ensuite)
@@ -35,6 +37,8 @@
 **Pour sourire** : 'אני בא עכשיו' בעברית פירושו: עוד לא יצאתי מהבית. — « J'arrive maintenant », en hébreu, signifie : je ne suis pas encore sorti de chez moi.
 
 **À savoir** : S'écrit עכשיו avec un י qui ne se prononce pas : akh-SHAV. Avec nikud, le י disparaît : עַכְשָׁו.
+
+**Grammaire** : [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md)
 
 **Origine** : mishnaique
 

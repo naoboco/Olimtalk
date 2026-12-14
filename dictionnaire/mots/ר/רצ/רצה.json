@@ -34,6 +34,130 @@
       "nikud": "יִרְצֶה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לרצות",
+      "nikud": "לִרְצוֹת"
+    },
+    "present": {
+      "ms": {
+        "he": "רוצה",
+        "nikud": "רוֹצֶה"
+      },
+      "fs": {
+        "he": "רוצה",
+        "nikud": "רוֹצָה"
+      },
+      "mp": {
+        "he": "רוצים",
+        "nikud": "רוֹצִים"
+      },
+      "fp": {
+        "he": "רוצות",
+        "nikud": "רוֹצוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "רציתי",
+        "nikud": "רָצִיתִי"
+      },
+      "2ms": {
+        "he": "רצית",
+        "nikud": "רָצִיתָ"
+      },
+      "2fs": {
+        "he": "רצית",
+        "nikud": "רָצִית"
+      },
+      "3ms": {
+        "he": "רצה",
+        "nikud": "רָצָה"
+      },
+      "3fs": {
+        "he": "רצתה",
+        "nikud": "רָצְתָה"
+      },
+      "1p": {
+        "he": "רצינו",
+        "nikud": "רָצִינוּ"
+      },
+      "2mp": {
+        "he": "רציתם",
+        "nikud": "רְצִיתֶם"
+      },
+      "2fp": {
+        "he": "רציתן",
+        "nikud": "רְצִיתֶן"
+      },
+      "3p": {
+        "he": "רצו",
+        "nikud": "רָצוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "ארצה",
+        "nikud": "אֶרְצֶה"
+      },
+      "2ms": {
+        "he": "תרצה",
+        "nikud": "תִּרְצֶה"
+      },
+      "2fs": {
+        "he": "תרצי",
+        "nikud": "תִּרְצִי"
+      },
+      "3ms": {
+        "he": "ירצה",
+        "nikud": "יִרְצֶה"
+      },
+      "3fs": {
+        "he": "תרצה",
+        "nikud": "תִּרְצֶה"
+      },
+      "1p": {
+        "he": "נרצה",
+        "nikud": "נִרְצֶה"
+      },
+      "2p": {
+        "he": "תרצו",
+        "nikud": "תִּרְצוּ"
+      },
+      "3p": {
+        "he": "ירצו",
+        "nikud": "יִרְצוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "רציתי לשאול אותך משהו.",
+        "fr": "Je voulais te demander quelque chose."
+      },
+      {
+        "temps": "passe",
+        "he": "הם לא רצו לחכות בתור.",
+        "fr": "Ils n'ont pas voulu faire la queue."
+      },
+      {
+        "temps": "present",
+        "he": "מה את רוצה לשתות?",
+        "fr": "Que veux-tu boire ? (à une femme)"
+      },
+      {
+        "temps": "futur",
+        "he": "בוא מתי שתרצה.",
+        "fr": "Viens quand tu voudras."
+      },
+      {
+        "temps": "infinitif",
+        "he": "כדי להצליח צריך קודם כול לרצות.",
+        "fr": "Pour réussir, il faut d'abord vouloir."
+      }
+    ],
+    "note": "Pas d'impératif dans l'usage. Le passé sert de formule polie : רציתי לשאול (je voulais demander). Après רצה ש…, le verbe se met au futur : אני רוצה שתבוא (je veux que tu viennes)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -120,6 +244,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2019,
+      "repere": "La sonde Bereshit atteint la Lune",
+      "he": "שלושה מהנדסים צעירים רצו להנחית חללית ישראלית על הירח; ב-11 באפריל 2019 החללית שלהם, \"בראשית\", הגיעה לירח אבל התרסקה בנחיתה.",
+      "fr": "Trois jeunes ingénieurs voulaient poser une sonde israélienne sur la Lune ; le 11 avril 2019, leur sonde, « Bereshit », atteint la Lune mais s'écrase à l'alunissage."
+    }
+  ],
   "synonymes": [
     {
       "mot": "חפץ",
@@ -204,13 +336,85 @@
       "ref": "mots/ר/רק/רק.json"
     },
     "racine": "racines/ר-צ-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ריצה",
+        "nikud": "רִצָּה",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "purger (une peine) ; contenter",
+        "ref": null
+      },
+      {
+        "mot": "התרצה",
+        "nikud": "הִתְרַצָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se laisser convaincre, céder",
+        "ref": null
+      },
+      {
+        "mot": "רצון",
+        "nikud": "רָצוֹן",
+        "nature": "nom",
+        "fr": "volonté, désir",
+        "ref": null
+      },
+      {
+        "mot": "ברצון",
+        "nikud": "בְּרָצוֹן",
+        "nature": "adverbe",
+        "fr": "volontiers",
+        "ref": null
+      },
+      {
+        "mot": "רצוי",
+        "nikud": "רָצוּי",
+        "nature": "adjectif",
+        "fr": "souhaitable",
+        "ref": null
+      },
+      {
+        "mot": "מרוצה",
+        "nikud": "מְרֻצֶּה",
+        "nature": "adjectif",
+        "fr": "content, satisfait",
+        "ref": null
+      },
+      {
+        "mot": "שביעות רצון",
+        "nikud": "שְׂבִיעוּת רָצוֹן",
+        "nature": "locution",
+        "fr": "satisfaction",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

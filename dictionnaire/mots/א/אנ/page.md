@@ -16,6 +16,8 @@
    - *אנחנו גרים בנתניה.* — Nous habitons à Netanya.
    - *אנחנו לא מבינים את המכתב.* — Nous ne comprenons pas la lettre.
 
+**Histoire, 1977** (Le Maccabi Tel-Aviv bat le CSKA Moscou, Tal Brody) : ב-1977 ניצחה מכבי תל אביב את צסק״א מוסקבה, וטל ברודי אמר: "אנחנו על המפה, ואנחנו נשארים על המפה". — En 1977, le Maccabi Tel-Aviv bat le CSKA Moscou, et Tal Brody déclare : « Nous sommes sur la carte, et nous restons sur la carte ».
+
 **Synonymes** : אנו (soutenu, surtout à l'écrit)
 
 **Voir aussi** : [אני](../../א/אנ/page.md#אני) · [הם](../../ה/המ/page.md#הם) · אתם (vous, à plusieurs)
@@ -28,6 +30,8 @@
 **Pour sourire** : 'אנחנו נחזור אליך': בתרגום חופשי, אל תחכה ליד הטלפון. — « Nous vous rappellerons » : en traduction libre, n'attendez pas près du téléphone.
 
 **À savoir** : Au présent, le verbe se met au pluriel : אנחנו גרים (des hommes ou un groupe mixte), אנחנו גרות (des femmes).
+
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md)
 
 **Origine** : biblique
 
@@ -48,6 +52,8 @@ Fiche : [אנחנו.json](אנחנו.json) · non relue
    - *גם אני רוצה קפה.* — Moi aussi, je veux un café.
    - *מי שם? זה אני.* — Qui est là ? C'est moi.
 
+**Histoire, 1949** (Oulpan Etzion, le premier oulpan) : גם אני לומד עברית באולפן: האולפן הראשון, אולפן עציון, נפתח בירושלים ב-1949. — Moi aussi, j'apprends l'hébreu à l'oulpan : le premier, l'oulpan Etzion, a ouvert à Jérusalem en 1949.
+
 **Synonymes** : אנוכי (biblique et littéraire)
 
 **Voir aussi** : [אתה](../../א/את/page.md#אתה) · [את](../../א/את/page.md#את-2) · [אנחנו](../../א/אנ/page.md#אנחנו) · [הוא](../../ה/הו/page.md#הוא)
@@ -62,6 +68,8 @@ Fiche : [אנחנו.json](אנחנו.json) · non relue
 **Pour sourire** : אני לא מאחר; כולם פשוט מגיעים מוקדם מדי. — Je ne suis pas en retard ; ce sont les autres qui arrivent trop tôt.
 
 **À savoir** : Pas de verbe « être » au présent : אני עייף, « je suis fatigué ». L'adjectif et le verbe s'accordent avec la personne qui parle : אני עייפה pour une femme.
+
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md) · [La phrase sans verbe « être »](../../../grammaire/phrase-sans-verbe-etre.md)
 
 **Origine** : biblique
 

@@ -139,6 +139,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1967,
+      "repere": "Moshé Dayan, ministre de la Défense",
+      "he": "ב-1 ביוני 1967, כמה ימים לפני מלחמת ששת הימים, התמנה משה דיין לשר הביטחון.",
+      "fr": "Le 1er juin 1967, quelques jours avant la guerre des Six Jours, Moshé Dayan est nommé ministre de la Défense."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אחדים",
@@ -219,7 +227,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "nombres",
+        "titre": "Les nombres",
+        "ref": "grammaire/regles/nombres.json"
+      },
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

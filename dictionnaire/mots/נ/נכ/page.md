@@ -25,6 +25,8 @@
    - en : right (suitable), proper · es : adecuado · ru : подходящий, нужный · ar : مناسب
    - *זה לא הזמן הנכון לדבר על זה.* — Ce n'est pas le bon moment pour en parler.
 
+**Histoire, 1999** (Ehud Barak Premier ministre) : מי ניצח בבחירות במאי 1999? התשובה הנכונה היא אהוד ברק, והוא היה לראש הממשלה. — Qui a gagné les élections de mai 1999 ? La bonne réponse est Ehud Barak, qui devient Premier ministre.
+
 **Formes** : féminin נְכוֹנָה · pluriel נְכוֹנִים · féminin pluriel נְכוֹנוֹת
 
 **Synonymes** : מדויק (précis) · אמיתי (vrai) · צודק (qui a raison, pour une personne)
@@ -32,6 +34,8 @@
 **Contraires** : שגוי (erroné) · מוטעה (fautif)
 
 **Voir aussi** : [אמת](../../א/אמ/page.md#אמת) · [טעות](../../ט/טע/page.md#טעות) · [כן](../../כ/כנ/page.md#כן)
+
+**Même racine כ-ו-נ** : כיוון (pi'el, diriger, orienter, régler (une montre)) · הכין (hif'il, préparer) · הוכן (houf'al, être préparé) · התכוון (hitpa'el, avoir l'intention, vouloir dire) · התכונן (hitpa'el, se préparer) · הכנה (préparation) · כוונה (intention) · כיוון (direction, sens) · תכונה (caractéristique, trait de caractère) · נכונות (exactitude ; disposition (à faire quelque chose)) · מכונה (machine) · מכונית (voiture) · מכון (institut) · מוכן (prêt)
 
 **Expressions**
 
@@ -44,6 +48,8 @@
 **Pour sourire** : נכון, אתה צודק. עכשיו נעשה את זה בדרך שלי. — C'est vrai, tu as raison. Maintenant, on va le faire à ma façon.
 
 **À savoir** : Une réponse est נכונה, mais une personne « a raison » se dit צודק : אתה צודק, et non אתה נכון. En fin de phrase, נכון ? sert de « n'est-ce pas ? ».
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [Poser une question](../../../grammaire/questions.md)
 
 **Origine** : biblique
 

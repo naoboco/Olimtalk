@@ -180,6 +180,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2000,
+      "repere": "Retrait de Tsahal du Sud-Liban",
+      "he": "במאי 2000 יצא צה\"ל מדרום לבנון, אחרי 18 שנים.",
+      "fr": "En mai 2000, Tsahal se retire du Sud-Liban, après dix-huit ans."
+    }
+  ],
   "synonymes": [],
   "antonymes": [
     {
@@ -252,7 +260,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

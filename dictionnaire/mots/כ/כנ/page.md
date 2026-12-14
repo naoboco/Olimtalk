@@ -26,6 +26,8 @@
    - *אם כן, מה עושים עכשיו?* — S'il en est ainsi, que fait-on maintenant ?
    - *כמו כן, יש להביא תעודת זהות.* — De même, il faut apporter sa carte d'identité.
 
+**Histoire, 1978** (La Knesset approuve les accords de Camp David) : בסוף ספטמבר 1978 הצביעה הכנסת על הסכמי קמפ דייוויד. רוב גדול של חברי הכנסת אמר כן. — Fin septembre 1978, la Knesset vote sur les accords de Camp David. Une large majorité des députés dit oui.
+
 **Synonymes** : בטח (bien sûr ; familier) · [נכון](../../נ/נכ/page.md#נכון) (exact) · [בסדר](../../ב/בס/page.md#בסדר) (d'accord)
 
 **Contraires** : [לא](../../ל/לא/page.md#לא)
@@ -46,6 +48,8 @@
 **Pour sourire** : "כן, כן": בעברית שני כן הם לפעמים לא אחד. — « Ken, ken » : en hébreu, deux oui font parfois un non.
 
 **À savoir** : Pour contredire une phrase négative, le français dit « si » ; l'hébreu dit simplement כן, ou insiste avec דווקא כן. Homographes : כֵּן est aussi un adjectif (« honnête, sincère ») et un nom (« socle, support »).
+
+**Grammaire** : [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md) · [Poser une question](../../../grammaire/questions.md)
 
 **Origine** : biblique
 

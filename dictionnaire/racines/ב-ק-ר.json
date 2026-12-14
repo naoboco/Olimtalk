@@ -1,13 +1,57 @@
 {
   "racine": "ב-ק-ר",
   "sens": null,
+  "note": "Trois familles s'écrivent avec ces lettres : le matin (בוקר), l'examen et la visite (ביקר, ביקור, ביקורת, בקרה), le bétail (בקר).",
   "mots": [
+    {
+      "mot": "ביקר",
+      "nikud": "בִּקֵּר",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "rendre visite, visiter ; critiquer",
+      "ref": null
+    },
     {
       "mot": "בוקר",
       "nikud": "בֹּקֶר",
       "nature": "nom",
-      "fr": "matin, matinée",
+      "fr": "matin",
       "ref": "mots/ב/בו/בוקר.json"
+    },
+    {
+      "mot": "ביקור",
+      "nikud": "בִּקּוּר",
+      "nature": "nom",
+      "fr": "visite",
+      "ref": null
+    },
+    {
+      "mot": "ביקורת",
+      "nikud": "בִּקֹּרֶת",
+      "nature": "nom",
+      "fr": "critique ; contrôle, inspection",
+      "ref": null
+    },
+    {
+      "mot": "מבקר",
+      "nikud": "מְבַקֵּר",
+      "nature": "nom",
+      "fr": "visiteur ; critique ; contrôleur",
+      "ref": null
+    },
+    {
+      "mot": "בקרה",
+      "nikud": "בַּקָּרָה",
+      "nature": "nom",
+      "fr": "contrôle, régulation",
+      "ref": null
+    },
+    {
+      "mot": "בקר",
+      "nikud": "בָּקָר",
+      "nature": "nom",
+      "fr": "bétail, bovins",
+      "ref": null
     }
   ]
 }

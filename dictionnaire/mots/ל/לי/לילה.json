@@ -68,6 +68,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1991,
+      "repere": "Guerre du Golfe, les chambres étanches",
+      "he": "בינואר 1991, במלחמת המפרץ, נשמעו אזעקות בלילה, ואנשים נכנסו לחדר האטום עם מסכות גז.",
+      "fr": "En janvier 1991, pendant la guerre du Golfe, les sirènes retentissent la nuit et les gens entrent dans la chambre étanche avec leurs masques à gaz."
+    }
+  ],
   "synonymes": [],
   "antonymes": [
     {
@@ -136,9 +144,54 @@
       "ref": "mots/ל/למ/למד.json"
     },
     "racine": "racines/ל-י-ל.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ליל",
+        "nikud": "לַיִל",
+        "nature": "nom",
+        "fr": "nuit (littéraire) ; à l'état construit לֵיל : ליל הסדר, la nuit du Séder",
+        "ref": null
+      },
+      {
+        "mot": "לילי",
+        "nikud": "לֵילִי",
+        "nature": "adjectif",
+        "fr": "nocturne, de nuit",
+        "ref": null
+      },
+      {
+        "mot": "הלילה",
+        "nikud": "הַלַּיְלָה",
+        "nature": "adverbe",
+        "fr": "cette nuit, ce soir",
+        "ref": null
+      },
+      {
+        "mot": "לילה טוב",
+        "nikud": "לַיְלָה טוֹב",
+        "nature": "locution",
+        "fr": "bonne nuit",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

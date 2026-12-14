@@ -1,13 +1,80 @@
 {
   "racine": "ר-פ-א",
-  "sens": null,
+  "sens": "guérir, soigner",
+  "note": "תרופה vient d'une forme voisine de la racine (ר-ו-פ) ; on la range ici, avec les mots de la guérison.",
   "mots": [
+    {
+      "mot": "נרפא",
+      "nikud": "נִרְפָּא",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "guérir, se rétablir",
+      "ref": null
+    },
+    {
+      "mot": "ריפא",
+      "nikud": "רִפֵּא",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "guérir, soigner",
+      "ref": null
+    },
+    {
+      "mot": "התרפא",
+      "nikud": "הִתְרַפֵּא",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se soigner, guérir",
+      "ref": null
+    },
     {
       "mot": "רופא",
       "nikud": "רוֹפֵא",
       "nature": "nom",
-      "fr": "médecin, docteur",
+      "fr": "médecin",
       "ref": "mots/ר/רו/רופא.json"
+    },
+    {
+      "mot": "רפואה",
+      "nikud": "רְפוּאָה",
+      "nature": "nom",
+      "fr": "médecine ; guérison",
+      "ref": null
+    },
+    {
+      "mot": "רפואי",
+      "nikud": "רְפוּאִי",
+      "nature": "adjectif",
+      "fr": "médical",
+      "ref": null
+    },
+    {
+      "mot": "תרופה",
+      "nikud": "תְּרוּפָה",
+      "nature": "nom",
+      "fr": "médicament",
+      "ref": null
+    },
+    {
+      "mot": "מרפאה",
+      "nikud": "מִרְפָּאָה",
+      "nature": "nom",
+      "fr": "dispensaire, cabinet médical",
+      "ref": null
+    },
+    {
+      "mot": "ריפוי",
+      "nikud": "רִפּוּי",
+      "nature": "nom",
+      "fr": "guérison, thérapie",
+      "ref": null
+    },
+    {
+      "mot": "מרפא",
+      "nikud": "מַרְפֵּא",
+      "nature": "nom",
+      "fr": "remède, guérison",
+      "ref": null
     }
   ]
 }

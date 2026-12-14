@@ -1,6 +1,6 @@
 {
   "racine": "נ-ת-נ",
-  "sens": null,
+  "sens": "donner",
   "mots": [
     {
       "mot": "נתן",
@@ -9,6 +9,63 @@
       "binyan": "paal",
       "fr": "donner",
       "ref": "mots/נ/נת/נתן.json"
+    },
+    {
+      "mot": "ניתן",
+      "nikud": "נִתַּן",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être donné ; être possible (ניתן ל…)",
+      "ref": null
+    },
+    {
+      "mot": "נתינה",
+      "nikud": "נְתִינָה",
+      "nature": "nom",
+      "fr": "don, fait de donner",
+      "ref": null
+    },
+    {
+      "mot": "מתנה",
+      "nikud": "מַתָּנָה",
+      "nature": "nom",
+      "fr": "cadeau",
+      "ref": null
+    },
+    {
+      "mot": "מתן",
+      "nikud": "מַתָּן",
+      "nature": "nom",
+      "fr": "don, remise (מתן תורה : le don de la Torah)",
+      "ref": null
+    },
+    {
+      "mot": "נתון",
+      "nikud": "נָתוּן",
+      "nature": "nom",
+      "fr": "donnée (au pluriel נתונים : données)",
+      "ref": null
+    },
+    {
+      "mot": "נתין",
+      "nikud": "נָתִין",
+      "nature": "nom",
+      "fr": "sujet, ressortissant (d'un État)",
+      "ref": null
+    },
+    {
+      "mot": "נתינות",
+      "nikud": "נְתִינוּת",
+      "nature": "nom",
+      "fr": "nationalité, sujétion",
+      "ref": null
+    },
+    {
+      "mot": "משא ומתן",
+      "nikud": "מַשָּׂא וּמַתָּן",
+      "nature": "locution",
+      "fr": "négociation",
+      "ref": null
     }
   ]
 }

@@ -21,11 +21,15 @@
    - en : book (of the Bible) · es : libro (de la Biblia) · ru : книга (Библии) · ar : سفر
    - *ספר בראשית הוא הספר הראשון בתורה.* — La Genèse est le premier livre de la Torah.
 
+**Histoire, 1988** (Meir Shalev, « Roman roussi ») : ב-1988 יצא הספר "רומן רוסי", הרומן הראשון של מאיר שלו, על חלוצים בעמק יזרעאל. — En 1988 paraît le livre « Roman roussi » (« roman russe »), premier roman de Meir Shalev, sur des pionniers de la vallée de Jezréel.
+
 **Formes** : pluriel סְפָרִים · état construit pluriel סִפְרֵי
 
 **Synonymes** : כרך (volume, tome) · חיבור (ouvrage, soutenu)
 
 **Voir aussi** : ספרייה (bibliothèque) · סופר (écrivain) · סיפור (histoire, récit) · קרא (lire) · [מילה](../../מ/מי/page.md#מילה)
+
+**Même racine ס-פ-ר** : ספר (pa'al, compter) · סיפר (pi'el, raconter) · הסתפר (hitpa'el, se faire couper les cheveux) · סיפור (histoire, récit) · ספרות (littérature) · ספרייה (bibliothèque) · סופר (écrivain ; scribe) · בית ספר (école) · מספר (nombre, numéro) · ספירה (comptage, décompte) · ספרה (chiffre) · ספר (coiffeur) · מספרה (salon de coiffure) · מספריים (ciseaux)
 
 **Expressions**
 
@@ -41,6 +45,8 @@
 **Pour sourire** : קניתי ספר על דחיינות. אקרא אותו מחר. — J'ai acheté un livre sur la procrastination. Je le lirai demain.
 
 **À savoir** : Trois autres mots s'écrivent ספר sans nikud : סַפָּר (sa-PAR), le coiffeur ; סָפַר (sa-FAR), « il a compté » ; סְפָר (sfar), la zone frontalière. « Il a raconté » s'écrit סיפר en orthographe pleine, סִפֵּר avec nikud.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md) · [La possession](../../../grammaire/possession.md)
 
 **Origine** : biblique
 

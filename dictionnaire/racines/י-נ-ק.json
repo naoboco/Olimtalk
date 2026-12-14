@@ -1,13 +1,71 @@
 {
   "racine": "י-נ-ק",
-  "sens": null,
+  "sens": "téter",
   "mots": [
+    {
+      "mot": "ינק",
+      "nikud": "יָנַק",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "téter",
+      "ref": null
+    },
+    {
+      "mot": "היניק",
+      "nikud": "הֵינִיק",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "allaiter",
+      "ref": null
+    },
     {
       "mot": "תינוק",
       "nikud": "תִּינוֹק",
       "nature": "nom",
-      "fr": "bébé, nourrisson",
+      "fr": "bébé",
       "ref": "mots/ת/תי/תינוק.json"
+    },
+    {
+      "mot": "תינוקת",
+      "nikud": "תִּינֹקֶת",
+      "nature": "nom",
+      "fr": "bébé (fille)",
+      "ref": null
+    },
+    {
+      "mot": "תינוקי",
+      "nikud": "תִּינוֹקִי",
+      "nature": "adjectif",
+      "fr": "de bébé ; puéril",
+      "ref": null
+    },
+    {
+      "mot": "יונק",
+      "nikud": "יוֹנֵק",
+      "nature": "nom",
+      "fr": "mammifère",
+      "ref": null
+    },
+    {
+      "mot": "יניקה",
+      "nikud": "יְנִיקָה",
+      "nature": "nom",
+      "fr": "tétée, succion",
+      "ref": null
+    },
+    {
+      "mot": "הנקה",
+      "nikud": "הֲנָקָה",
+      "nature": "nom",
+      "fr": "allaitement",
+      "ref": null
+    },
+    {
+      "mot": "ינקות",
+      "nikud": "יַנְקוּת",
+      "nature": "nom",
+      "fr": "petite enfance",
+      "ref": null
     }
   ]
 }

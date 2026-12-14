@@ -1,0 +1,372 @@
+{
+  "id": "accord-de-l-adjectif",
+  "titre": "L'accord de l'adjectif",
+  "titre_he": "הַתְאָמַת שֵׁם הַתֹּאַר",
+  "categorie": "adjectif",
+  "niveau": 0,
+  "resume": "L'adjectif se place après le nom et s'accorde avec lui trois fois : en genre, en nombre et en article.",
+  "explication": [
+    "L'adjectif a quatre formes : masculin singulier, féminin singulier (־ה ou ־ת), masculin pluriel (־ים), féminin pluriel (־ות). Il suit toujours le nom.",
+    "Si le nom est défini (article, nom propre, suffixe possessif), l'adjectif prend lui aussi l'article. Sans cet article, on n'a plus un groupe mais une phrase : l'hébreu n'emploie pas de verbe « être » au présent.",
+    "L'accord se fait avec le genre réel du nom, pas avec sa terminaison : un masculin dont le pluriel est en ־ות garde un adjectif en ־ים."
+  ],
+  "points": [
+    {
+      "titre": "Quatre formes",
+      "texte": "Masculin et féminin, singulier et pluriel : l'adjectif copie le nom.",
+      "exemples": [
+        {
+          "he": "ילד טוב",
+          "nikud": "יֶלֶד טוֹב",
+          "fr": "un gentil garçon"
+        },
+        {
+          "he": "ילדה טובה",
+          "nikud": "יַלְדָּה טוֹבָה",
+          "fr": "une gentille fille"
+        },
+        {
+          "he": "ילדים טובים",
+          "nikud": "יְלָדִים טוֹבִים",
+          "fr": "de gentils enfants"
+        },
+        {
+          "he": "ילדות טובות",
+          "nikud": "יְלָדוֹת טוֹבוֹת",
+          "fr": "de gentilles filles"
+        }
+      ]
+    },
+    {
+      "titre": "L'article se répète",
+      "texte": "Nom défini, adjectif défini. Un nom propre ou un nom à suffixe possessif est défini sans article : son adjectif prend quand même l'article.",
+      "exemples": [
+        {
+          "he": "הילד הטוב",
+          "nikud": "הַיֶּלֶד הַטּוֹב",
+          "fr": "le gentil garçon"
+        },
+        {
+          "he": "העיר הגדולה",
+          "nikud": "הָעִיר הַגְּדוֹלָה",
+          "fr": "la grande ville"
+        },
+        {
+          "he": "הספרים החדשים",
+          "nikud": "הַסְּפָרִים הַחֲדָשִׁים",
+          "fr": "les nouveaux livres"
+        },
+        {
+          "he": "ירושלים העתיקה",
+          "nikud": "יְרוּשָׁלַיִם הָעַתִּיקָה",
+          "fr": "la vieille Jérusalem"
+        },
+        {
+          "he": "אחי הקטן",
+          "nikud": "אָחִי הַקָּטָן",
+          "fr": "mon petit frère"
+        }
+      ]
+    },
+    {
+      "titre": "Groupe ou phrase",
+      "texte": "Nom défini suivi d'un adjectif sans article : c'est une phrase au présent, « … est … ».",
+      "exemples": [
+        {
+          "he": "הבית הגדול",
+          "nikud": "הַבַּיִת הַגָּדוֹל",
+          "fr": "la grande maison"
+        },
+        {
+          "he": "הבית גדול",
+          "nikud": "הַבַּיִת גָּדוֹל",
+          "fr": "La maison est grande."
+        },
+        {
+          "he": "הילדה יפה",
+          "nikud": "הַיַּלְדָּה יָפָה",
+          "fr": "La fille est belle."
+        },
+        {
+          "he": "האוכל טוב מאוד",
+          "nikud": "הָאֹכֶל טוֹב מְאֹד",
+          "fr": "La nourriture est très bonne."
+        }
+      ]
+    },
+    {
+      "titre": "L'accord suit le genre, pas la terminaison",
+      "texte": "Il faut connaître le genre du nom : un pluriel en ־ות peut être masculin, un pluriel en ־ים féminin, et bien des féminins n'ont aucune marque.",
+      "exemples": [
+        {
+          "he": "שולחנות גדולים",
+          "nikud": "שֻׁלְחָנוֹת גְּדוֹלִים",
+          "fr": "de grandes tables (שולחן est masculin)"
+        },
+        {
+          "he": "שנים טובות",
+          "nikud": "שָׁנִים טוֹבוֹת",
+          "fr": "de bonnes années (שנה est féminin)"
+        },
+        {
+          "he": "עיר גדולה",
+          "nikud": "עִיר גְּדוֹלָה",
+          "fr": "une grande ville (עיר est féminin)"
+        },
+        {
+          "he": "לילה טוב",
+          "nikud": "לַיְלָה טוֹב",
+          "fr": "bonne nuit (לילה est masculin)"
+        },
+        {
+          "he": "דרך ארוכה",
+          "nikud": "דֶּרֶךְ אֲרֻכָּה",
+          "fr": "un long chemin (דרך est féminin)"
+        },
+        {
+          "he": "מים קרים",
+          "nikud": "מַיִם קָרִים",
+          "fr": "de l'eau froide (מים est un pluriel)"
+        }
+      ]
+    },
+    {
+      "titre": "Former le féminin",
+      "texte": "La plupart des adjectifs ajoutent ־ה, et leur première voyelle se réduit souvent (gadol, gdola). Les adjectifs en ־י et ceux qui sont d'anciens participes prennent ־ת. Un adjectif terminé par ־ה au masculin (é) garde les mêmes lettres au féminin (a).",
+      "exemples": [
+        {
+          "he": "גדולה",
+          "nikud": "גְּדוֹלָה",
+          "fr": "grande (de גדול)"
+        },
+        {
+          "he": "קטנה",
+          "nikud": "קְטַנָּה",
+          "fr": "petite (de קטן)"
+        },
+        {
+          "he": "חדשה",
+          "nikud": "חֲדָשָׁה",
+          "fr": "nouvelle (de חדש)"
+        },
+        {
+          "he": "יפה",
+          "nikud": "יָפָה",
+          "fr": "belle (le masculin יָפֶה s'écrit pareil sans nikud)"
+        },
+        {
+          "he": "ישראלית",
+          "nikud": "יִשְׂרְאֵלִית",
+          "fr": "israélienne (de ישראלי)"
+        },
+        {
+          "he": "מעניינת",
+          "nikud": "מְעַנְיֶנֶת",
+          "fr": "intéressante (de מעניין)"
+        }
+      ]
+    },
+    {
+      "titre": "Les adjectifs en ־י",
+      "texte": "Nationalités, matières, domaines : masculin ־י, féminin ־ית, pluriels ־יים et ־יות.",
+      "exemples": [
+        {
+          "he": "אוכל ישראלי",
+          "nikud": "אֹכֶל יִשְׂרְאֵלִי",
+          "fr": "de la nourriture israélienne"
+        },
+        {
+          "he": "מוזיקה ישראלית",
+          "nikud": "מוּזִיקָה יִשְׂרְאֵלִית",
+          "fr": "de la musique israélienne"
+        },
+        {
+          "he": "שירים ישראליים",
+          "nikud": "שִׁירִים יִשְׂרְאֵלִיִּים",
+          "fr": "des chansons israéliennes"
+        },
+        {
+          "he": "חברות ישראליות",
+          "nikud": "חֲבָרוֹת יִשְׂרְאֵלִיּוֹת",
+          "fr": "des sociétés israéliennes"
+        }
+      ]
+    },
+    {
+      "titre": "Plusieurs adjectifs, démonstratif, adverbe",
+      "texte": "Le démonstratif se comporte comme un adjectif : il suit le nom et prend l'article, après les autres adjectifs. מאוד (très) se place après l'adjectif. הרבה (beaucoup de) précède le nom et ne s'accorde pas.",
+      "exemples": [
+        {
+          "he": "הבית הגדול הזה",
+          "nikud": "הַבַּיִת הַגָּדוֹל הַזֶּה",
+          "fr": "cette grande maison"
+        },
+        {
+          "he": "ילדה קטנה ויפה",
+          "nikud": "יַלְדָּה קְטַנָּה וְיָפָה",
+          "fr": "une jolie petite fille"
+        },
+        {
+          "he": "יפה מאוד",
+          "nikud": "יָפֶה מְאֹד",
+          "fr": "très beau"
+        },
+        {
+          "he": "הרבה ילדים",
+          "nikud": "הַרְבֵּה יְלָדִים",
+          "fr": "beaucoup d'enfants"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Placer l'adjectif avant le nom : on dit בית גדול, jamais גדול בית.",
+    "Oublier le second article : הבית גדול est une phrase (« la maison est grande »), pas « la grande maison ».",
+    "Accorder avec la terminaison : שולחנות גדולות est faux, שולחן est masculin.",
+    "Laisser l'adjectif au masculin quand une femme parle d'elle-même : elle dit אני עייפה (je suis fatiguée), אני מוכנה (je suis prête)."
+  ],
+  "voir_aussi": [
+    "genre-et-pluriel-des-noms",
+    "article-defini",
+    "demonstratifs",
+    "comparatif-et-superlatif",
+    "phrase-sans-verbe-etre",
+    "etat-construit"
+  ],
+  "mots": [
+    {
+      "mot": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    {
+      "mot": "קטן",
+      "ref": "mots/ק/קט/קטן.json"
+    },
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "חדש",
+      "ref": "mots/ח/חד/חדש.json"
+    },
+    {
+      "mot": "יפה",
+      "ref": "mots/י/יפ/יפה.json"
+    },
+    {
+      "mot": "רע",
+      "ref": "mots/ר/רע/רע.json"
+    },
+    {
+      "mot": "צעיר",
+      "ref": "mots/צ/צע/צעיר.json"
+    },
+    {
+      "mot": "ותיק",
+      "ref": "mots/ו/ות/ותיק.json"
+    },
+    {
+      "mot": "קשה",
+      "ref": "mots/ק/קש/קשה.json"
+    },
+    {
+      "mot": "קל",
+      "ref": "mots/ק/קל/קל.json"
+    },
+    {
+      "mot": "מאוד",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/accord-de-l-adjectif.json",
+    "lisible": "grammaire/accord-de-l-adjectif.md",
+    "fiches": [
+      {
+        "mot": "אחר",
+        "id": "אחר",
+        "ref": "mots/א/אח/אחר.json"
+      },
+      {
+        "mot": "גדול",
+        "id": "גדול",
+        "ref": "mots/ג/גד/גדול.json"
+      },
+      {
+        "mot": "הרבה",
+        "id": "הרבה",
+        "ref": "mots/ה/הר/הרבה.json"
+      },
+      {
+        "mot": "ותיק",
+        "id": "ותיק",
+        "ref": "mots/ו/ות/ותיק.json"
+      },
+      {
+        "mot": "חדש",
+        "id": "חדש",
+        "ref": "mots/ח/חד/חדש.json"
+      },
+      {
+        "mot": "טוב",
+        "id": "טוב",
+        "ref": "mots/ט/טו/טוב.json"
+      },
+      {
+        "mot": "יפה",
+        "id": "יפה",
+        "ref": "mots/י/יפ/יפה.json"
+      },
+      {
+        "mot": "מאוד",
+        "id": "מאוד",
+        "ref": "mots/מ/מא/מאוד.json"
+      },
+      {
+        "mot": "נכון",
+        "id": "נכון",
+        "ref": "mots/נ/נכ/נכון.json"
+      },
+      {
+        "mot": "פשוט",
+        "id": "פשוט",
+        "ref": "mots/פ/פש/פשוט.json"
+      },
+      {
+        "mot": "צעיר",
+        "id": "צעיר",
+        "ref": "mots/צ/צע/צעיר.json"
+      },
+      {
+        "mot": "צריך",
+        "id": "צריך",
+        "ref": "mots/צ/צר/צריך.json"
+      },
+      {
+        "mot": "קטן",
+        "id": "קטן",
+        "ref": "mots/ק/קט/קטן.json"
+      },
+      {
+        "mot": "קל",
+        "id": "קל",
+        "ref": "mots/ק/קל/קל.json"
+      },
+      {
+        "mot": "קשה",
+        "id": "קשה",
+        "ref": "mots/ק/קש/קשה.json"
+      },
+      {
+        "mot": "רע",
+        "id": "רע",
+        "ref": "mots/ר/רע/רע.json"
+      }
+    ]
+  }
+}

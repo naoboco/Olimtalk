@@ -169,6 +169,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1965,
+      "repere": "Relations diplomatiques avec l'Allemagne de l'Ouest",
+      "he": "מאז 1965 יש לישראל ולגרמניה יחסים דיפלומטיים מלאים.",
+      "fr": "Depuis 1965, Israël et l'Allemagne ont des relations diplomatiques complètes."
+    }
+  ],
   "synonymes": [
     {
       "mot": "קיים",
@@ -257,7 +265,28 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "avoir-yesh-et-ein",
+        "titre": "« Avoir » : יש לי, אין לי",
+        "ref": "grammaire/regles/avoir-yesh-et-ein.json"
+      },
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -20,6 +20,8 @@
    - en : are · es : son · ru : это, являются · ar : هم
    - *הילדים הם העתיד שלנו.* — Les enfants sont notre avenir.
 
+**Histoire, 1977** (Le Maccabi Tel-Aviv champion d'Europe de basket) : בפברואר 1977 ניצחו שחקני מכבי תל אביב את צסק״א מוסקבה, ובאפריל הם זכו בגביע אירופה בכדורסל. — En février 1977, les joueurs du Maccabi Tel-Aviv battent le CSKA Moscou, et en avril ils remportent la Coupe d'Europe de basket.
+
 **Voir aussi** : [הוא](../../ה/הו/page.md#הוא) · [היא](../../ה/הי/page.md#היא) · הן (elles) · [אנחנו](../../א/אנ/page.md#אנחנו)
 
 **Expressions**
@@ -31,6 +33,8 @@
 **Pour sourire** : "הם" תמיד אשמים. מי זה "הם"? אף אחד לא יודע, אבל זה לא אנחנו. — C'est toujours la faute à « eux ». Qui ça, « eux » ? Personne ne le sait, mais ce n'est pas nous.
 
 **À savoir** : Pour un groupe uniquement féminin on dit הן (hen), mais la langue parlée emploie souvent הם pour tout le monde. Un seul homme dans le groupe suffit à imposer הם.
+
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md) · [La phrase sans verbe « être »](../../../grammaire/phrase-sans-verbe-etre.md)
 
 **Origine** : biblique
 

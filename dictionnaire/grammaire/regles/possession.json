@@ -1,0 +1,334 @@
+{
+  "id": "possession",
+  "titre": "La possession",
+  "titre_he": "שַׁיָּכוּת",
+  "categorie": "nom",
+  "niveau": 1,
+  "resume": "« Mon », « ton », « son » se disent le plus souvent avec של suivi d'un suffixe, placé après le nom : הספר שלי, « le livre de moi ». Le suffixe peut aussi se coller directement au nom, surtout pour la famille et à l'écrit.",
+  "explication": [
+    "L'hébreu n'a pas d'adjectifs possessifs séparés comme « mon » ou « ta ». Il a une préposition, של (« de »), qui se décline : שלי, « de moi » ; שלך, « de toi »… On la place après le nom, qui garde son article : הספר שלי, mot à mot « le livre de moi ».",
+    "La forme dépend du possesseur, pas de l'objet possédé : שלו veut dire « à lui », que la chose soit masculine, féminine ou au pluriel. C'est l'inverse du français, où « son » et « sa » s'accordent avec l'objet.",
+    "Une seconde façon, plus brève, colle le suffixe au nom : ספרי, « mon livre ». Elle est courante pour les membres de la famille et dans quelques expressions, et fréquente dans la langue écrite ; ailleurs, à l'oral, elle paraît soutenue."
+  ],
+  "points": [
+    {
+      "titre": "של au singulier",
+      "texte": "Une forme par personne. À la 2ᵉ personne, l'écriture sans nikud est la même pour un homme (chelkha) et pour une femme (chelakh).",
+      "exemples": [
+        {
+          "he": "שלי",
+          "nikud": "שֶׁלִּי",
+          "fr": "à moi : mon, ma, mes"
+        },
+        {
+          "he": "שלך",
+          "nikud": "שֶׁלְּךָ",
+          "fr": "à toi (homme) : ton, ta, tes"
+        },
+        {
+          "he": "שלך",
+          "nikud": "שֶׁלָּךְ",
+          "fr": "à toi (femme) : ton, ta, tes"
+        },
+        {
+          "he": "שלו",
+          "nikud": "שֶׁלּוֹ",
+          "fr": "à lui : son, sa, ses"
+        },
+        {
+          "he": "שלה",
+          "nikud": "שֶׁלָּהּ",
+          "fr": "à elle : son, sa, ses"
+        }
+      ]
+    },
+    {
+      "titre": "של au pluriel",
+      "texte": "Le masculin sert aussi pour un groupe mixte ; dans la langue parlée, il remplace souvent le féminin.",
+      "exemples": [
+        {
+          "he": "שלנו",
+          "nikud": "שֶׁלָּנוּ",
+          "fr": "à nous : notre, nos"
+        },
+        {
+          "he": "שלכם",
+          "nikud": "שֶׁלָּכֶם",
+          "fr": "à vous (hommes, ou groupe mixte) : votre, vos"
+        },
+        {
+          "he": "שלכן",
+          "nikud": "שֶׁלָּכֶן",
+          "fr": "à vous (femmes)"
+        },
+        {
+          "he": "שלהם",
+          "nikud": "שֶׁלָּהֶם",
+          "fr": "à eux : leur, leurs"
+        },
+        {
+          "he": "שלהן",
+          "nikud": "שֶׁלָּהֶן",
+          "fr": "à elles : leur, leurs"
+        }
+      ]
+    },
+    {
+      "titre": "La place de של, et l'article",
+      "texte": "של suit le nom, et le nom garde l'article puisqu'il est défini. S'il y a un adjectif, il se place entre le nom et של. Sans article, le sens devient « un de mes… ». Avec un nom au lieu d'un pronom, של reste tel quel.",
+      "exemples": [
+        {
+          "he": "הספר שלי",
+          "nikud": "הַסֵּפֶר שֶׁלִּי",
+          "fr": "mon livre"
+        },
+        {
+          "he": "החברים שלנו",
+          "nikud": "הַחֲבֵרִים שֶׁלָּנוּ",
+          "fr": "nos amis"
+        },
+        {
+          "he": "הבית החדש שלהם",
+          "nikud": "הַבַּיִת הֶחָדָשׁ שֶׁלָּהֶם",
+          "fr": "leur nouvelle maison"
+        },
+        {
+          "he": "חבר שלי",
+          "nikud": "חָבֵר שֶׁלִּי",
+          "fr": "un ami à moi, un de mes amis"
+        },
+        {
+          "he": "הספר של דנה",
+          "nikud": "הַסֵּפֶר שֶׁל דָּנָה",
+          "fr": "le livre de Dana"
+        }
+      ]
+    },
+    {
+      "titre": "C'est le possesseur qui compte",
+      "texte": "שלו renvoie à un homme, שלה à une femme, quel que soit le genre ou le nombre de ce qui est possédé.",
+      "exemples": [
+        {
+          "he": "האחות שלו",
+          "nikud": "הָאָחוֹת שֶׁלּוֹ",
+          "fr": "sa sœur (à lui)"
+        },
+        {
+          "he": "האח שלה",
+          "nikud": "הָאָח שֶׁלָּהּ",
+          "fr": "son frère (à elle)"
+        },
+        {
+          "he": "הילדים שלו",
+          "nikud": "הַיְּלָדִים שֶׁלּוֹ",
+          "fr": "ses enfants (à lui)"
+        },
+        {
+          "he": "הילדים שלה",
+          "nikud": "הַיְּלָדִים שֶׁלָּהּ",
+          "fr": "ses enfants (à elle)"
+        }
+      ]
+    },
+    {
+      "titre": "Les suffixes collés au nom",
+      "texte": "Les mêmes suffixes peuvent s'attacher au nom, qui prend alors une forme proche de l'état construit et perd son article. À connaître surtout pour la famille et pour quelques mots courants.",
+      "exemples": [
+        {
+          "he": "אחי",
+          "nikud": "אָחִי",
+          "fr": "mon frère"
+        },
+        {
+          "he": "אחותי",
+          "nikud": "אֲחוֹתִי",
+          "fr": "ma sœur"
+        },
+        {
+          "he": "אשתו",
+          "nikud": "אִשְׁתּוֹ",
+          "fr": "sa femme"
+        },
+        {
+          "he": "בעלה",
+          "nikud": "בַּעֲלָהּ",
+          "fr": "son mari"
+        },
+        {
+          "he": "הוריי",
+          "nikud": "הוֹרַי",
+          "fr": "mes parents"
+        },
+        {
+          "he": "שמי",
+          "nikud": "שְׁמִי",
+          "fr": "mon nom"
+        }
+      ]
+    },
+    {
+      "titre": "Dans des expressions de tous les jours",
+      "texte": "Plusieurs formules très courantes contiennent un suffixe possessif collé ; on les apprend telles quelles.",
+      "exemples": [
+        {
+          "he": "מה שלומך",
+          "nikud": "מָה שְׁלוֹמְךָ",
+          "fr": "Comment vas-tu ? (à un homme ; mot à mot « quelle est ta paix ? »)"
+        },
+        {
+          "he": "לדעתי",
+          "nikud": "לְדַעְתִּי",
+          "fr": "à mon avis"
+        },
+        {
+          "he": "בעצמי",
+          "nikud": "בְּעַצְמִי",
+          "fr": "moi-même, par moi-même"
+        },
+        {
+          "he": "לבדו",
+          "nikud": "לְבַדּוֹ",
+          "fr": "tout seul (lui)"
+        }
+      ]
+    },
+    {
+      "titre": "« Avoir » et « à qui ? »",
+      "texte": "Il n'y a pas de verbe « avoir » : on dit יש ל…, « il y a à… ». Pour demander à qui est une chose : של מי. Pour répondre : זה שלי.",
+      "exemples": [
+        {
+          "he": "יש לי אח",
+          "nikud": "יֵשׁ לִי אָח",
+          "fr": "J'ai un frère."
+        },
+        {
+          "he": "של מי הטלפון הזה",
+          "nikud": "שֶׁל מִי הַטֵּלֵפוֹן הַזֶּה",
+          "fr": "À qui est ce téléphone ?"
+        },
+        {
+          "he": "זה שלי",
+          "nikud": "זֶה שֶׁלִּי",
+          "fr": "C'est à moi."
+        },
+        {
+          "he": "זה לא שלנו",
+          "nikud": "זֶה לֹא שֶׁלָּנוּ",
+          "fr": "Ce n'est pas à nous."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Mettre של avant le nom, comme « mon » en français : on dit הספר שלי, jamais שלי ספר.",
+    "Oublier l'article : ספר שלי veut dire « un de mes livres » ; « mon livre » se dit הספר שלי.",
+    "Accorder avec l'objet : « sa sœur » se dit האחות שלו si l'on parle d'un homme, האחות שלה si l'on parle d'une femme.",
+    "Garder l'article avec un suffixe collé : אחי, non האחי."
+  ],
+  "voir_aussi": [
+    "prepositions-avec-suffixes",
+    "pronoms-personnels",
+    "avoir-yesh-et-ein",
+    "etat-construit",
+    "article-defini"
+  ],
+  "mots": [
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    },
+    {
+      "mot": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    {
+      "mot": "שם",
+      "id": "שם-2",
+      "ref": "mots/ש/שמ/שם-2.json"
+    },
+    {
+      "mot": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    {
+      "mot": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    {
+      "mot": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    },
+    {
+      "mot": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/possession.json",
+    "lisible": "grammaire/possession.md",
+    "fiches": [
+      {
+        "mot": "אישה",
+        "id": "אישה",
+        "ref": "mots/א/אי/אישה.json"
+      },
+      {
+        "mot": "חבר",
+        "id": "חבר",
+        "ref": "mots/ח/חב/חבר.json"
+      },
+      {
+        "mot": "ילד",
+        "id": "ילד",
+        "ref": "mots/י/יל/ילד.json"
+      },
+      {
+        "mot": "יש",
+        "id": "יש",
+        "ref": "mots/י/יש/יש.json"
+      },
+      {
+        "mot": "ל",
+        "id": "ל",
+        "ref": "mots/ל/ל/ל.json"
+      },
+      {
+        "mot": "מי",
+        "id": "מי",
+        "ref": "mots/מ/מי/מי.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "של",
+        "id": "של",
+        "ref": "mots/ש/של/של.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      },
+      {
+        "mot": "שם",
+        "id": "שם-2",
+        "ref": "mots/ש/שמ/שם-2.json"
+      }
+    ]
+  }
+}

@@ -61,6 +61,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2009,
+      "repere": "Les cent ans de Tel-Aviv",
+      "he": "ב-2009 חגגה תל אביב מאה שנה: העיר נוסדה ב-1909, קצת פחות מארבעים שנה לפני קום המדינה.",
+      "fr": "En 2009, Tel-Aviv fête ses cent ans : la ville a été fondée en 1909, un peu moins de quarante ans avant la création de l'État."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מעט",
@@ -140,7 +148,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

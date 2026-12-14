@@ -107,6 +107,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1976,
+      "repere": "Opération d'Entebbe, Yoni Netanyahou",
+      "he": "ב-4 ביולי 1976, במבצע אנטבה, הצילו חיילי צה״ל את חייהם של יותר ממאה חטופים. יוני נתניהו, מפקד סיירת מטכ״ל, נהרג במבצע.",
+      "fr": "Le 4 juillet 1976, lors de l'opération d'Entebbe, les soldats de Tsahal sauvent la vie de plus de cent otages. Yoni Netanyahou, commandant de l'unité Sayeret Matkal, est tué pendant l'opération."
+    }
+  ],
   "synonymes": [
     {
       "mot": "קיום",
@@ -198,9 +206,97 @@
       "ref": "mots/ח/חש/חשב.json"
     },
     "racine": "racines/ח-י-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "חי",
+        "nikud": "חַי",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "vivre",
+        "ref": null
+      },
+      {
+        "mot": "החיה",
+        "nikud": "הֶחֱיָה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "ranimer, faire revivre",
+        "ref": null
+      },
+      {
+        "mot": "חיה",
+        "nikud": "חַיָּה",
+        "nature": "nom",
+        "fr": "animal, bête",
+        "ref": null
+      },
+      {
+        "mot": "חיות",
+        "nikud": "חִיּוּת",
+        "nature": "nom",
+        "fr": "vitalité",
+        "ref": null
+      },
+      {
+        "mot": "מחיה",
+        "nikud": "מִחְיָה",
+        "nature": "nom",
+        "fr": "subsistance, moyens d'existence",
+        "ref": null
+      },
+      {
+        "mot": "תחייה",
+        "nikud": "תְּחִיָּה",
+        "nature": "nom",
+        "fr": "renaissance, résurrection",
+        "ref": null
+      },
+      {
+        "mot": "החייאה",
+        "nikud": "הַחְיָאָה",
+        "nature": "nom",
+        "fr": "réanimation",
+        "ref": null
+      },
+      {
+        "mot": "חי",
+        "id": "חי-2",
+        "nikud": "חַי",
+        "nature": "adjectif",
+        "fr": "vivant",
+        "ref": null
+      },
+      {
+        "mot": "חיוני",
+        "nikud": "חִיּוּנִי",
+        "nature": "adjectif",
+        "fr": "vital, essentiel",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

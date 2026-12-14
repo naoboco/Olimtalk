@@ -69,7 +69,7 @@ Impératif : אֱהֹב (à un homme) · אֶהֱבִי (à une femme) · אֶה
 
 **À savoir** : Le verbe s'accorde avec la personne qui parle : אני אוהב אותך (un homme), אני אוהבת אותך (une femme).
 
-**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md)
+**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md) · [Les racines faibles (gzarot)](../../../grammaire/racines-faibles.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [Les sept binyanim](../../../grammaire/binyanim-vue-d-ensemble.md) · [את, la marque du complément d'objet direct](../../../grammaire/complement-d-objet-direct.md)
 
 **Origine** : biblique
 
@@ -109,6 +109,8 @@ Fiche : [אהב.json](אהב.json) · non relue
 - מכתב אהבה — lettre d'amour
 
 **Pour sourire** : אהבה היא עיוורת, אבל השכנים רואים הכול. — L'amour est aveugle, mais les voisins voient tout.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

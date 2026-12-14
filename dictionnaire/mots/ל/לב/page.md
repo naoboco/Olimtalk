@@ -24,11 +24,15 @@
    - en : center, core · es : centro, corazón (centro) · ru : центр, середина · ar : وسط, قلب
    - *המלון נמצא בלב העיר.* — L'hôtel se trouve au cœur de la ville.
 
+**Histoire, 1995** (Assassinat de Yitzhak Rabin) : ב-4 בנובמבר 1995 נרצח ראש הממשלה יצחק רבין בלב תל אביב, בסוף עצרת למען השלום. — Le 4 novembre 1995, le Premier ministre Yitzhak Rabin est assassiné au cœur de Tel-Aviv, à la fin d'un rassemblement pour la paix.
+
 **Formes** : pluriel לְבָבוֹת · avec suffixe לִבִּי (mon cœur) · variante לֵבָב (forme littéraire)
 
 **Synonymes** : מרכז (centre (sens 3))
 
 **Voir aussi** : [אהבה](../../א/אה/page.md#אהבה) · [ראש](../../ר/רא/page.md#ראש) · נשמה (âme)
+
+**Même racine ל-ב-ב** : לבב (cœur (langue soutenue)) · תשומת לב (attention) · לבבי (cordial, chaleureux) · לבביות (cordialité) · מלבב (charmant, plaisant)
 
 **Expressions**
 
@@ -44,6 +48,8 @@
 **Pour sourire** : שים לב: כשישראלי אומר 'שים לב', הוא כבר צועק. — Attention : quand un Israélien dit « fais attention », il crie déjà.
 
 **À savoir** : לשים לב (ל…) signifie « faire attention (à…) », mot à mot « mettre le cœur ». Avec un suffixe, la voyelle change et le ב redouble : לִבִּי (li-BI), « mon cœur ».
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

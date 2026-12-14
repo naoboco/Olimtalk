@@ -1,6 +1,6 @@
 {
   "racine": "ב-ו-א",
-  "sens": null,
+  "sens": "venir, arriver",
   "mots": [
     {
       "mot": "בא",
@@ -9,6 +9,43 @@
       "binyan": "paal",
       "fr": "venir, arriver",
       "ref": "mots/ב/בא/בא.json"
+    },
+    {
+      "mot": "הביא",
+      "nikud": "הֵבִיא",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "apporter, amener",
+      "ref": null
+    },
+    {
+      "mot": "הובא",
+      "nikud": "הוּבָא",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être apporté, être amené",
+      "ref": null
+    },
+    {
+      "mot": "מבוא",
+      "nikud": "מָבוֹא",
+      "nature": "nom",
+      "fr": "introduction ; entrée",
+      "ref": null
+    },
+    {
+      "mot": "תבואה",
+      "nikud": "תְּבוּאָה",
+      "nature": "nom",
+      "fr": "récolte, céréales",
+      "ref": null
+    },
+    {
+      "mot": "הבא",
+      "nikud": "הַבָּא",
+      "nature": "adjectif",
+      "fr": "prochain, suivant",
+      "ref": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "racine": "ה-ל-כ",
-  "sens": null,
+  "sens": "aller, marcher",
   "mots": [
     {
       "mot": "הלך",
@@ -9,6 +9,78 @@
       "binyan": "paal",
       "fr": "aller, marcher",
       "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "הוליך",
+      "nikud": "הוֹלִיךְ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "conduire, mener",
+      "ref": null
+    },
+    {
+      "mot": "התהלך",
+      "nikud": "הִתְהַלֵּךְ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se promener, déambuler",
+      "ref": null
+    },
+    {
+      "mot": "הליכה",
+      "nikud": "הֲלִיכָה",
+      "nature": "nom",
+      "fr": "marche",
+      "ref": null
+    },
+    {
+      "mot": "הלכה",
+      "nikud": "הֲלָכָה",
+      "nature": "nom",
+      "fr": "halakha, loi juive",
+      "ref": null
+    },
+    {
+      "mot": "מהלך",
+      "nikud": "מַהֲלָךְ",
+      "nature": "nom",
+      "fr": "démarche, étape ; cours (des événements) ; vitesse (d'une boîte)",
+      "ref": null
+    },
+    {
+      "mot": "תהליך",
+      "nikud": "תַּהֲלִיךְ",
+      "nature": "nom",
+      "fr": "processus",
+      "ref": null
+    },
+    {
+      "mot": "הליך",
+      "nikud": "הֲלִיךְ",
+      "nature": "nom",
+      "fr": "procédure",
+      "ref": null
+    },
+    {
+      "mot": "תהלוכה",
+      "nikud": "תַּהֲלוּכָה",
+      "nature": "nom",
+      "fr": "défilé, procession",
+      "ref": null
+    },
+    {
+      "mot": "הליכון",
+      "nikud": "הֲלִיכוֹן",
+      "nature": "nom",
+      "fr": "tapis de course ; déambulateur",
+      "ref": null
+    },
+    {
+      "mot": "הולך רגל",
+      "nikud": "הוֹלֵךְ רֶגֶל",
+      "nature": "nom",
+      "fr": "piéton",
+      "ref": null
     }
   ]
 }

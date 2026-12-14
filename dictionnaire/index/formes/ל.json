@@ -117,12 +117,32 @@
     {
       "id": "למד",
       "type": "present"
+    },
+    {
+      "id": "למד",
+      "type": "present ms"
+    }
+  ],
+  "לומדות": [
+    {
+      "id": "למד",
+      "type": "present fp"
+    }
+  ],
+  "לומדים": [
+    {
+      "id": "למד",
+      "type": "present mp"
     }
   ],
   "לומדת": [
     {
       "id": "למד",
       "type": "present_feminin"
+    },
+    {
+      "id": "למד",
+      "type": "present fs"
     }
   ],
   "לומר": [
@@ -135,12 +155,32 @@
     {
       "id": "לקח",
       "type": "present"
+    },
+    {
+      "id": "לקח",
+      "type": "present ms"
+    }
+  ],
+  "לוקחות": [
+    {
+      "id": "לקח",
+      "type": "present fp"
+    }
+  ],
+  "לוקחים": [
+    {
+      "id": "לקח",
+      "type": "present mp"
     }
   ],
   "לוקחת": [
     {
       "id": "לקח",
       "type": "present_feminin"
+    },
+    {
+      "id": "לקח",
+      "type": "present fs"
     }
   ],
   "לזכור": [
@@ -203,8 +243,24 @@
       "type": "imperatif"
     },
     {
+      "id": "הלך",
+      "type": "imperatif ms"
+    },
+    {
       "id": "ל",
       "type": "avec_suffixe"
+    }
+  ],
+  "לכו": [
+    {
+      "id": "הלך",
+      "type": "imperatif p"
+    }
+  ],
+  "לכי": [
+    {
+      "id": "הלך",
+      "type": "imperatif fs"
     }
   ],
   "לכם": [
@@ -239,6 +295,70 @@
     {
       "id": "למד",
       "type": "imperatif"
+    },
+    {
+      "id": "למד",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "למד",
+      "type": "imperatif ms"
+    }
+  ],
+  "למדה": [
+    {
+      "id": "למד",
+      "type": "passe 3fs"
+    }
+  ],
+  "למדו": [
+    {
+      "id": "למד",
+      "type": "passe 3p"
+    },
+    {
+      "id": "למד",
+      "type": "imperatif p"
+    }
+  ],
+  "למדי": [
+    {
+      "id": "למד",
+      "type": "imperatif fs"
+    }
+  ],
+  "למדנו": [
+    {
+      "id": "למד",
+      "type": "passe 1p"
+    }
+  ],
+  "למדת": [
+    {
+      "id": "למד",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "למד",
+      "type": "passe 2fs"
+    }
+  ],
+  "למדתי": [
+    {
+      "id": "למד",
+      "type": "passe 1s"
+    }
+  ],
+  "למדתם": [
+    {
+      "id": "למד",
+      "type": "passe 2mp"
+    }
+  ],
+  "למדתן": [
+    {
+      "id": "למד",
+      "type": "passe 2fp"
     }
   ],
   "למה": [
@@ -305,12 +425,60 @@
     {
       "id": "לקח",
       "type": "lemme"
+    },
+    {
+      "id": "לקח",
+      "type": "passe 3ms"
+    }
+  ],
+  "לקחה": [
+    {
+      "id": "לקח",
+      "type": "passe 3fs"
+    }
+  ],
+  "לקחו": [
+    {
+      "id": "לקח",
+      "type": "passe 3p"
+    }
+  ],
+  "לקחנו": [
+    {
+      "id": "לקח",
+      "type": "passe 1p"
     }
   ],
   "לקחת": [
     {
       "id": "לקח",
       "type": "infinitif"
+    },
+    {
+      "id": "לקח",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "לקח",
+      "type": "passe 2fs"
+    }
+  ],
+  "לקחתי": [
+    {
+      "id": "לקח",
+      "type": "passe 1s"
+    }
+  ],
+  "לקחתם": [
+    {
+      "id": "לקח",
+      "type": "passe 2mp"
+    }
+  ],
+  "לקחתן": [
+    {
+      "id": "לקח",
+      "type": "passe 2fp"
     }
   ],
   "לקיחה": [

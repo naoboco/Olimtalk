@@ -21,11 +21,15 @@
    - en : silver · es : plata · ru : серебро · ar : فضة
    - *קיבלתי שרשרת מכסף.* — J'ai reçu une chaîne en argent.
 
+**Histoire, 1980** (Le shekel remplace la lire) : ב-1980 החליף השקל את הלירה, והישראלים התחילו לשלם בכסף חדש. — En 1980, le shekel remplace la lire, et les Israéliens commencent à payer avec une nouvelle monnaie.
+
 **Formes** : pluriel כְּסָפִים (fonds, sommes d'argent) · avec suffixe כַּסְפִּי (mon argent (soutenu) ; couramment : הכסף שלי)
 
 **Synonymes** : ממון (fortune, argent ; soutenu) · מזומן (espèces, liquide)
 
 **Voir aussi** : שקל (shekel) · בנק (banque) · שילם (payer) · זהב (or)
+
+**Même racine כ-ס-פ** : נכסף (nif'al, aspirer à, languir (soutenu)) · הכסיף (hif'il, devenir argenté, grisonner (soutenu)) · כספת (coffre-fort) · כספומט (distributeur de billets) · כיסופים (nostalgie, désir ardent) · כספי (financier) · כסוף (argenté)
 
 **Expressions**
 
@@ -40,6 +44,8 @@
 **Pour sourire** : כסף לא קונה אושר, אבל עדיף לבכות במונית מאשר באוטובוס. — L'argent ne fait pas le bonheur, mais mieux vaut pleurer dans un taxi que dans un bus.
 
 **À savoir** : Toujours au singulier pour l'argent que l'on dépense : הרבה כסף. Le pluriel כספים appartient à la langue des finances et de l'administration (כספי ציבור, fonds publics). Accent sur la première syllabe : KE-sef.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md)
 
 **Origine** : biblique
 

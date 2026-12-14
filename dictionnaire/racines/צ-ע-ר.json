@@ -1,13 +1,59 @@
 {
   "racine": "צ-ע-ר",
-  "sens": null,
+  "sens": "être petit, jeune ; et, par ailleurs, la peine",
+  "note": "Deux idées sous les mêmes lettres : la petitesse et la jeunesse (צעיר, הצעיר), la peine (צער, הצטער).",
   "mots": [
+    {
+      "mot": "ציער",
+      "nikud": "צִעֵר",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "peiner, chagriner",
+      "ref": null
+    },
+    {
+      "mot": "הצעיר",
+      "nikud": "הִצְעִיר",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "rajeunir",
+      "ref": null
+    },
+    {
+      "mot": "הצטער",
+      "nikud": "הִצְטַעֵר",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "regretter, être désolé",
+      "ref": null
+    },
     {
       "mot": "צעיר",
       "nikud": "צָעִיר",
       "nature": "adjectif",
-      "fr": "jeune, cadet",
+      "fr": "jeune",
       "ref": "mots/צ/צע/צעיר.json"
+    },
+    {
+      "mot": "צער",
+      "nikud": "צַעַר",
+      "nature": "nom",
+      "fr": "peine, chagrin, regret",
+      "ref": null
+    },
+    {
+      "mot": "מצער",
+      "nikud": "מְצַעֵר",
+      "nature": "adjectif",
+      "fr": "regrettable, désolant",
+      "ref": null
+    },
+    {
+      "mot": "לצערי",
+      "nikud": "לְצַעֲרִי",
+      "nature": "adverbe",
+      "fr": "malheureusement (« à mon regret »)",
+      "ref": null
     }
   ]
 }

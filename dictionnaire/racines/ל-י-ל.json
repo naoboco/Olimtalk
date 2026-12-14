@@ -1,6 +1,6 @@
 {
   "racine": "ל-י-ל",
-  "sens": null,
+  "sens": "la nuit",
   "mots": [
     {
       "mot": "לילה",
@@ -8,6 +8,34 @@
       "nature": "nom",
       "fr": "nuit",
       "ref": "mots/ל/לי/לילה.json"
+    },
+    {
+      "mot": "ליל",
+      "nikud": "לַיִל",
+      "nature": "nom",
+      "fr": "nuit (littéraire) ; à l'état construit לֵיל : ליל הסדר, la nuit du Séder",
+      "ref": null
+    },
+    {
+      "mot": "לילי",
+      "nikud": "לֵילִי",
+      "nature": "adjectif",
+      "fr": "nocturne, de nuit",
+      "ref": null
+    },
+    {
+      "mot": "הלילה",
+      "nikud": "הַלַּיְלָה",
+      "nature": "adverbe",
+      "fr": "cette nuit, ce soir",
+      "ref": null
+    },
+    {
+      "mot": "לילה טוב",
+      "nikud": "לַיְלָה טוֹב",
+      "nature": "locution",
+      "fr": "bonne nuit",
+      "ref": null
     }
   ]
 }

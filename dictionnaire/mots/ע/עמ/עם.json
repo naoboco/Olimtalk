@@ -136,6 +136,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1984,
+      "repere": "Gouvernement d'union nationale, rotation Peres-Shamir",
+      "he": "ב-1984 הקים שמעון פרס ממשלת אחדות לאומית עם יצחק שמיר, ואחרי שנתיים התחלפו השניים בתפקיד ראש הממשלה.",
+      "fr": "En 1984, Shimon Peres forme un gouvernement d'union nationale avec Yitzhak Shamir ; au bout de deux ans, les deux hommes échangent leurs places à la tête du gouvernement."
+    }
+  ],
   "synonymes": [
     {
       "mot": "יחד",
@@ -210,7 +218,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

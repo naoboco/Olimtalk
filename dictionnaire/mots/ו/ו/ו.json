@@ -98,6 +98,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1978,
+      "repere": "Prix Nobel de la paix à Begin et Sadate",
+      "he": "ב-1978 קיבלו מנחם בגין ואנואר סאדאת את פרס נובל לשלום.",
+      "fr": "En 1978, Menahem Begin et Anouar el-Sadate reçoivent le prix Nobel de la paix."
+    }
+  ],
   "synonymes": [
     {
       "mot": "וכן",
@@ -164,7 +172,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

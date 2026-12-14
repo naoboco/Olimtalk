@@ -1,427 +1,597 @@
 [
   {
-    "id": "אבא",
-    "sujet": "a father holding his young child's hand, both smiling",
-    "cible": "images/א/אבא.webp"
+    "id": "ידע",
+    "glose": "savoir",
+    "sujet": "a person pointing at their own head with a small glowing light inside it",
+    "consigne": "A flat vector illustration of a person pointing at their own head with a small glowing light inside it. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/י/ידע.webp"
   },
   {
-    "id": "אהב",
-    "sujet": "a smiling person hugging a big red heart",
-    "cible": "images/א/אהב.webp"
+    "id": "כן",
+    "glose": "oui",
+    "sujet": "a large green check mark inside a circle",
+    "consigne": "A flat vector illustration of a large green check mark inside a circle. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/כ/כן.webp"
   },
   {
-    "id": "אהבה",
-    "sujet": "two hands forming a heart shape around a small red heart",
-    "cible": "images/א/אהבה.webp"
+    "id": "עשה",
+    "glose": "faire",
+    "sujet": "a person building a small wooden birdhouse with a hammer",
+    "consigne": "A flat vector illustration of a person building a small wooden birdhouse with a hammer. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ע/עשה.webp"
   },
   {
-    "id": "אוכל",
-    "sujet": "a plate of food with vegetables, rice and bread on a table",
-    "cible": "images/א/אוכל.webp"
+    "id": "טוב",
+    "glose": "bon",
+    "sujet": "a hand giving a thumbs up, with a smiling sun in the background",
+    "consigne": "A flat vector illustration of a hand giving a thumbs up, with a smiling sun in the background. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ט/טוב.webp"
   },
   {
-    "id": "אחד",
-    "sujet": "a single red apple next to a hand raising one index finger",
-    "cible": "images/א/אחד.webp"
-  },
-  {
-    "id": "אימא",
-    "sujet": "a mother hugging her young child",
-    "cible": "images/א/אימא.webp"
-  },
-  {
-    "id": "איש",
-    "sujet": "an adult man standing, simple friendly figure",
-    "cible": "images/א/איש.webp"
-  },
-  {
-    "id": "אישה",
-    "sujet": "an adult woman standing, simple friendly figure",
-    "cible": "images/א/אישה.webp"
-  },
-  {
-    "id": "אכל",
-    "sujet": "a person sitting at a table eating with a fork",
-    "cible": "images/א/אכל.webp"
+    "id": "רצה",
+    "glose": "vouloir",
+    "sujet": "a child pointing eagerly at an ice cream cone behind a shop window",
+    "consigne": "A flat vector illustration of a child pointing eagerly at an ice cream cone behind a shop window. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ר/רצה.webp"
   },
   {
     "id": "אמר",
+    "glose": "dire",
     "sujet": "a person speaking, with an empty speech bubble coming from the mouth",
+    "consigne": "A flat vector illustration of a person speaking, with an empty speech bubble coming from the mouth. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/א/אמר.webp"
   },
   {
-    "id": "בא",
-    "sujet": "a person walking toward an open door, seen arriving",
-    "cible": "images/ב/בא.webp"
-  },
-  {
-    "id": "בוקר",
-    "sujet": "a sunrise over hills with a cup of coffee in the foreground",
-    "cible": "images/ב/בוקר.webp"
-  },
-  {
-    "id": "בית",
-    "sujet": "a small cozy house with a red roof, a door and two windows, a tree beside it",
-    "cible": "images/ב/בית.webp"
-  },
-  {
-    "id": "בן",
-    "sujet": "a father and his young son standing side by side, the boy in bright color and the father faded",
-    "cible": "images/ב/בן.webp"
-  },
-  {
     "id": "בסדר",
+    "glose": "d'accord, entendu",
     "sujet": "a hand giving a thumbs up",
+    "consigne": "A flat vector illustration of a hand giving a thumbs up. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ב/בסדר.webp"
   },
   {
-    "id": "בעיה",
-    "sujet": "a person scratching their head in front of a tangled knot of string",
-    "cible": "images/ב/בעיה.webp"
+    "id": "חשב",
+    "glose": "penser, réfléchir",
+    "sujet": "a person resting chin on hand with an empty thought bubble above the head",
+    "consigne": "A flat vector illustration of a person resting chin on hand with an empty thought bubble above the head. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ח/חשב.webp"
   },
   {
-    "id": "גדול",
-    "sujet": "a big elephant standing next to a tiny mouse, the elephant in bright color and the mouse faded",
-    "cible": "images/ג/גדול.webp"
+    "id": "הלך",
+    "glose": "aller, marcher",
+    "sujet": "a person walking along a path, side view, mid-stride",
+    "consigne": "A flat vector illustration of a person walking along a path, side view, mid-stride. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ה/הלך.webp"
   },
   {
     "id": "דבר",
+    "glose": "chose",
     "sujet": "an assortment of everyday objects: a key, a book, a cup and a ball",
+    "consigne": "A flat vector illustration of an assortment of everyday objects: a key, a book, a cup and a ball. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ד/דבר.webp"
   },
   {
+    "id": "איש",
+    "glose": "homme",
+    "sujet": "an adult man standing, simple friendly figure",
+    "consigne": "A flat vector illustration of an adult man standing, simple friendly figure. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/איש.webp"
+  },
+  {
+    "id": "שם",
+    "glose": "là, là-bas, y",
+    "sujet": "a person pointing with an outstretched arm toward a distant house on a hill",
+    "consigne": "A flat vector illustration of a person pointing with an outstretched arm toward a distant house on a hill. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ש/שם.webp"
+  },
+  {
+    "id": "ראה",
+    "glose": "voir",
+    "sujet": "a person looking through binoculars at a distant mountain",
+    "consigne": "A flat vector illustration of a person looking through binoculars at a distant mountain. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ר/ראה.webp"
+  },
+  {
+    "id": "אחד",
+    "glose": "un",
+    "sujet": "a single red apple next to a hand raising one index finger",
+    "consigne": "A flat vector illustration of a single red apple next to a hand raising one index finger. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אחד.webp"
+  },
+  {
+    "id": "בא",
+    "glose": "venir, arriver",
+    "sujet": "a person walking toward an open door, seen arriving",
+    "consigne": "A flat vector illustration of a person walking toward an open door, seen arriving. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ב/בא.webp"
+  },
+  {
+    "id": "זמן",
+    "glose": "temps",
+    "sujet": "an hourglass with sand flowing, next to a round wall clock without numbers",
+    "consigne": "A flat vector illustration of an hourglass with sand flowing, next to a round wall clock without numbers. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ז/זמן.webp"
+  },
+  {
+    "id": "נכון",
+    "glose": "juste, exact, correct",
+    "sujet": "a large green check mark",
+    "consigne": "A flat vector illustration of a large green check mark. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/נ/נכון.webp"
+  },
+  {
+    "id": "בית",
+    "glose": "maison",
+    "sujet": "a small cozy house with a red roof, a door and two windows, a tree beside it",
+    "consigne": "A flat vector illustration of a small cozy house with a red roof, a door and two windows, a tree beside it. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ב/בית.webp"
+  },
+  {
     "id": "דיבר",
+    "glose": "parler",
     "sujet": "two people facing each other, each with an empty speech bubble",
+    "consigne": "A flat vector illustration of two people facing each other, each with an empty speech bubble. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ד/דיבר.webp"
   },
   {
     "id": "דרך",
+    "glose": "chemin, route, voie",
     "sujet": "a winding road leading through green hills toward the horizon",
+    "consigne": "A flat vector illustration of a winding road leading through green hills toward the horizon. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ד/דרך.webp"
   },
   {
-    "id": "הבין",
-    "sujet": "a person with a glowing light bulb above the head, looking enlightened",
-    "cible": "images/ה/הבין.webp"
-  },
-  {
-    "id": "היום",
-    "sujet": "a desk calendar page highlighted by a bright sun, no numbers or letters",
-    "cible": "images/ה/היום.webp"
-  },
-  {
-    "id": "הלך",
-    "sujet": "a person walking along a path, side view, mid-stride",
-    "cible": "images/ה/הלך.webp"
-  },
-  {
-    "id": "הרבה",
-    "sujet": "a big pile of many colorful balls next to one single ball",
-    "cible": "images/ה/הרבה.webp"
-  },
-  {
-    "id": "ותיק",
-    "sujet": "an experienced older worker with gray hair showing a young newcomer how to do a task",
-    "cible": "images/ו/ותיק.webp"
-  },
-  {
-    "id": "זכר",
-    "sujet": "a person with a thought bubble showing an old photograph",
-    "cible": "images/ז/זכר.webp"
-  },
-  {
-    "id": "זמן",
-    "sujet": "an hourglass with sand flowing, next to a round wall clock without numbers",
-    "cible": "images/ז/זמן.webp"
-  },
-  {
-    "id": "חבר",
-    "sujet": "two friends standing side by side with arms around each other's shoulders, smiling",
-    "cible": "images/ח/חבר.webp"
-  },
-  {
-    "id": "חדש",
-    "sujet": "a shiny new gift box being opened, with sparkles around it",
-    "cible": "images/ח/חדש.webp"
-  },
-  {
-    "id": "חיים",
-    "sujet": "a green sprout growing from the soil under a bright sun",
-    "cible": "images/ח/חיים.webp"
-  },
-  {
-    "id": "חשב",
-    "sujet": "a person resting chin on hand with an empty thought bubble above the head",
-    "cible": "images/ח/חשב.webp"
-  },
-  {
-    "id": "טוב",
-    "sujet": "a hand giving a thumbs up, with a smiling sun in the background",
-    "cible": "images/ט/טוב.webp"
-  },
-  {
-    "id": "טלפון",
-    "sujet": "a smartphone with a blank screen next to an old rotary telephone",
-    "cible": "images/ט/טלפון.webp"
-  },
-  {
-    "id": "טעות",
-    "sujet": "a sheet of paper marked with a big red cross, next to a pencil and an eraser",
-    "cible": "images/ט/טעות.webp"
-  },
-  {
-    "id": "יד",
-    "sujet": "an open human hand, palm facing forward, five fingers spread",
-    "cible": "images/י/יד.webp"
-  },
-  {
-    "id": "ידע",
-    "sujet": "a person pointing at their own head with a small glowing light inside it",
-    "cible": "images/י/ידע.webp"
-  },
-  {
     "id": "יום",
+    "glose": "jour, journée",
     "sujet": "a bright sun rising over green hills in a blue sky",
+    "consigne": "A flat vector illustration of a bright sun rising over green hills in a blue sky. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/י/יום.webp"
   },
   {
+    "id": "תודה",
+    "glose": "merci",
+    "sujet": "one person handing a small gift to another who holds a hand on the heart in gratitude",
+    "consigne": "A flat vector illustration of one person handing a small gift to another who holds a hand on the heart in gratitude. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ת/תודה.webp"
+  },
+  {
     "id": "ילד",
+    "glose": "enfant, garçon",
     "sujet": "a happy young boy playing with a ball on green grass",
+    "consigne": "A flat vector illustration of a happy young boy playing with a ball on green grass. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/י/ילד.webp"
   },
   {
-    "id": "יפה",
-    "sujet": "a beautiful colorful flower in full bloom with a butterfly",
-    "cible": "images/י/יפה.webp"
+    "id": "אהב",
+    "glose": "aimer",
+    "sujet": "a smiling person hugging a big red heart",
+    "consigne": "A flat vector illustration of a smiling person hugging a big red heart. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אהב.webp"
   },
   {
-    "id": "כן",
-    "sujet": "a large green check mark inside a circle",
-    "cible": "images/כ/כן.webp"
+    "id": "חיים",
+    "glose": "vie",
+    "sujet": "a green sprout growing from the soil under a bright sun",
+    "consigne": "A flat vector illustration of a green sprout growing from the soil under a bright sun. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ח/חיים.webp"
   },
   {
-    "id": "כסף",
-    "sujet": "a stack of coins and a few banknotes without any text or numbers",
-    "cible": "images/כ/כסף.webp"
+    "id": "בן",
+    "glose": "fils",
+    "sujet": "a father and his young son standing side by side, the boy in bright color and the father faded",
+    "consigne": "A flat vector illustration of a father and his young son standing side by side, the boy in bright color and the father faded. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ב/בן.webp"
   },
   {
-    "id": "לב",
-    "sujet": "a simple bright red heart",
-    "cible": "images/ל/לב.webp"
+    "id": "הרבה",
+    "glose": "beaucoup, beaucoup de",
+    "sujet": "a big pile of many colorful balls next to one single ball",
+    "consigne": "A flat vector illustration of a big pile of many colorful balls next to one single ball. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ה/הרבה.webp"
   },
   {
-    "id": "לילה",
-    "sujet": "a crescent moon and stars in a dark blue night sky above quiet rooftops",
-    "cible": "images/ל/לילה.webp"
-  },
-  {
-    "id": "למד",
-    "sujet": "a student sitting at a desk reading an open book under a small lamp",
-    "cible": "images/ל/למד.webp"
-  },
-  {
-    "id": "לקח",
-    "sujet": "a hand taking a red apple from a bowl of fruit",
-    "cible": "images/ל/לקח.webp"
-  },
-  {
-    "id": "מילה",
-    "sujet": "a speech bubble containing a few abstract wavy lines instead of letters",
-    "cible": "images/מ/מילה.webp"
-  },
-  {
-    "id": "מים",
-    "sujet": "a clear glass of water with a few drops on the side",
-    "cible": "images/מ/מים.webp"
+    "id": "שנה",
+    "glose": "année, an",
+    "sujet": "a wall calendar with twelve small month grids, decorated with a sun, a leaf, a snowflake and a flower for the four seasons, no readable text",
+    "consigne": "A flat vector illustration of a wall calendar with twelve small month grids, decorated with a sun, a leaf, a snowflake and a flower for the four seasons, no readable text. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ש/שנה.webp"
   },
   {
     "id": "מצא",
+    "glose": "trouver",
     "sujet": "a person happily holding up a key they just found, a magnifying glass on the floor nearby",
+    "consigne": "A flat vector illustration of a person happily holding up a key they just found, a magnifying glass on the floor nearby. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/מ/מצא.webp"
   },
   {
     "id": "מקום",
+    "glose": "endroit, lieu",
     "sujet": "a red location pin marking a spot on a simple map",
+    "consigne": "A flat vector illustration of a red location pin marking a spot on a simple map. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/מ/מקום.webp"
   },
   {
-    "id": "משפחה",
-    "sujet": "a family of four, two parents and two children, standing together and smiling",
-    "cible": "images/מ/משפחה.webp"
+    "id": "הבין",
+    "glose": "comprendre",
+    "sujet": "a person with a glowing light bulb above the head, looking enlightened",
+    "consigne": "A flat vector illustration of a person with a glowing light bulb above the head, looking enlightened. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ה/הבין.webp"
   },
   {
-    "id": "נכון",
-    "sujet": "a large green check mark",
-    "cible": "images/נ/נכון.webp"
+    "id": "חבר",
+    "glose": "ami, copain",
+    "sujet": "two friends standing side by side with arms around each other's shoulders, smiling",
+    "consigne": "A flat vector illustration of two friends standing side by side with arms around each other's shoulders, smiling. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ח/חבר.webp"
   },
   {
-    "id": "נסע",
-    "sujet": "a small car driving along a road with hills in the background",
-    "cible": "images/נ/נסע.webp"
+    "id": "גדול",
+    "glose": "grand, gros",
+    "sujet": "a big elephant standing next to a tiny mouse, the elephant in bright color and the mouse faded",
+    "consigne": "A flat vector illustration of a big elephant standing next to a tiny mouse, the elephant in bright color and the mouse faded. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ג/גדול.webp"
   },
   {
     "id": "נתן",
+    "glose": "donner",
     "sujet": "one hand giving a wrapped gift box to another hand",
+    "consigne": "A flat vector illustration of one hand giving a wrapped gift box to another hand. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/נ/נתן.webp"
   },
   {
-    "id": "סוף",
-    "sujet": "a road ending at a finish line with a checkered flag",
-    "cible": "images/ס/סוף.webp"
-  },
-  {
-    "id": "סליחה",
-    "sujet": "a person with a hand on the chest bowing slightly in apology",
-    "cible": "images/ס/סליחה.webp"
-  },
-  {
-    "id": "ספר",
-    "sujet": "a closed hardcover book with a blank cover lying next to an open book",
-    "cible": "images/ס/ספר.webp"
-  },
-  {
-    "id": "עבודה",
-    "sujet": "a desk with a laptop, a notebook and a cup of coffee",
-    "cible": "images/ע/עבודה.webp"
-  },
-  {
-    "id": "עולה",
-    "sujet": "a person with a suitcase walking down the stairs of an airplane, arriving in a sunny country",
-    "cible": "images/ע/עולה.webp"
-  },
-  {
-    "id": "עזר",
-    "sujet": "one person helping another carry a heavy cardboard box",
-    "cible": "images/ע/עזר.webp"
-  },
-  {
-    "id": "עיר",
-    "sujet": "a city skyline with tall buildings, a few trees and a street in front",
-    "cible": "images/ע/עיר.webp"
-  },
-  {
-    "id": "עשה",
-    "sujet": "a person building a small wooden birdhouse with a hammer",
-    "cible": "images/ע/עשה.webp"
-  },
-  {
-    "id": "פה",
-    "sujet": "a red location pin stuck in the ground, a person standing right next to it and pointing down at the spot",
-    "cible": "images/פ/פה.webp"
-  },
-  {
-    "id": "פה-2",
-    "sujet": "a smiling open mouth with lips and teeth, simple cartoon style",
-    "cible": "images/פ/פה-2.webp"
-  },
-  {
-    "id": "צעיר",
-    "sujet": "a young person with a backpack walking next to an old person with a cane, the young person in bright color and the old person faded",
-    "cible": "images/צ/צעיר.webp"
-  },
-  {
-    "id": "קטן",
-    "sujet": "a tiny mouse standing next to a big elephant, the mouse in bright color and the elephant faded",
-    "cible": "images/ק/קטן.webp"
-  },
-  {
-    "id": "קל",
-    "sujet": "a feather floating in the air next to a heavy iron weight on the ground, the feather in bright color and the weight faded",
-    "cible": "images/ק/קל.webp"
-  },
-  {
-    "id": "קנה",
-    "sujet": "a customer at a shop counter handing coins to a seller and receiving a shopping bag",
-    "cible": "images/ק/קנה.webp"
-  },
-  {
     "id": "קצת",
+    "glose": "un peu",
     "sujet": "a drinking glass with only a small amount of water at the bottom",
+    "consigne": "A flat vector illustration of a drinking glass with only a small amount of water at the bottom. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ק/קצת.webp"
   },
   {
-    "id": "קשה",
-    "sujet": "a person straining to push a huge heavy rock up a steep hill",
-    "cible": "images/ק/קשה.webp"
-  },
-  {
-    "id": "ראה",
-    "sujet": "a person looking through binoculars at a distant mountain",
-    "cible": "images/ר/ראה.webp"
-  },
-  {
-    "id": "ראש",
-    "sujet": "a human head in profile, simple cartoon style",
-    "cible": "images/ר/ראש.webp"
-  },
-  {
-    "id": "רופא",
-    "sujet": "a friendly doctor in a white coat with a stethoscope around the neck",
-    "cible": "images/ר/רופא.webp"
-  },
-  {
-    "id": "רע",
-    "sujet": "a hand giving a thumbs-down sign",
-    "cible": "images/ר/רע.webp"
-  },
-  {
-    "id": "רצה",
-    "sujet": "a child pointing eagerly at an ice cream cone behind a shop window",
-    "cible": "images/ר/רצה.webp"
-  },
-  {
-    "id": "שאל",
-    "sujet": "a student raising a hand in a classroom while the teacher turns toward them",
-    "cible": "images/ש/שאל.webp"
-  },
-  {
-    "id": "שלום",
-    "sujet": "a white dove carrying an olive branch",
-    "cible": "images/ש/שלום.webp"
-  },
-  {
-    "id": "שם",
-    "sujet": "a person pointing with an outstretched arm toward a distant house on a hill",
-    "cible": "images/ש/שם.webp"
-  },
-  {
-    "id": "שם-2",
-    "sujet": "a blank name tag sticker pinned on a shirt, with no writing on it",
-    "cible": "images/ש/שם-2.webp"
-  },
-  {
     "id": "שמע",
+    "glose": "entendre",
     "sujet": "a person cupping a hand behind one ear, sound waves reaching the ear",
+    "consigne": "A flat vector illustration of a person cupping a hand behind one ear, sound waves reaching the ear. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ש/שמע.webp"
   },
   {
-    "id": "שנה",
-    "sujet": "a wall calendar with twelve small month grids, decorated with a sun, a leaf, a snowflake and a flower for the four seasons, no readable text",
-    "cible": "images/ש/שנה.webp"
+    "id": "עבודה",
+    "glose": "travail",
+    "sujet": "a desk with a laptop, a notebook and a cup of coffee",
+    "consigne": "A flat vector illustration of a desk with a laptop, a notebook and a cup of coffee. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ע/עבודה.webp"
+  },
+  {
+    "id": "עזר",
+    "glose": "aider",
+    "sujet": "one person helping another carry a heavy cardboard box",
+    "consigne": "A flat vector illustration of one person helping another carry a heavy cardboard box. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ע/עזר.webp"
+  },
+  {
+    "id": "לילה",
+    "glose": "nuit",
+    "sujet": "a crescent moon and stars in a dark blue night sky above quiet rooftops",
+    "consigne": "A flat vector illustration of a crescent moon and stars in a dark blue night sky above quiet rooftops. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ל/לילה.webp"
+  },
+  {
+    "id": "יד",
+    "glose": "main",
+    "sujet": "an open human hand, palm facing forward, five fingers spread",
+    "consigne": "A flat vector illustration of an open human hand, palm facing forward, five fingers spread. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/י/יד.webp"
+  },
+  {
+    "id": "היום",
+    "glose": "aujourd'hui",
+    "sujet": "a desk calendar page highlighted by a bright sun, no numbers or letters",
+    "consigne": "A flat vector illustration of a desk calendar page highlighted by a bright sun, no numbers or letters. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ה/היום.webp"
+  },
+  {
+    "id": "פה",
+    "glose": "ici",
+    "sujet": "a red location pin stuck in the ground, a person standing right next to it and pointing down at the spot",
+    "consigne": "A flat vector illustration of a red location pin stuck in the ground, a person standing right next to it and pointing down at the spot. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/פ/פה.webp"
+  },
+  {
+    "id": "קטן",
+    "glose": "petit",
+    "sujet": "a tiny mouse standing next to a big elephant, the mouse in bright color and the elephant faded",
+    "consigne": "A flat vector illustration of a tiny mouse standing next to a big elephant, the mouse in bright color and the elephant faded. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ק/קטן.webp"
+  },
+  {
+    "id": "אימא",
+    "glose": "maman, mère",
+    "sujet": "a mother hugging her young child",
+    "consigne": "A flat vector illustration of a mother hugging her young child. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אימא.webp"
+  },
+  {
+    "id": "חדש",
+    "glose": "nouveau, neuf",
+    "sujet": "a shiny new gift box being opened, with sparkles around it",
+    "consigne": "A flat vector illustration of a shiny new gift box being opened, with sparkles around it. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ח/חדש.webp"
+  },
+  {
+    "id": "אבא",
+    "glose": "papa, père",
+    "sujet": "a father holding his young child's hand, both smiling",
+    "consigne": "A flat vector illustration of a father holding his young child's hand, both smiling. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אבא.webp"
+  },
+  {
+    "id": "בעיה",
+    "glose": "problème, difficulté",
+    "sujet": "a person scratching their head in front of a tangled knot of string",
+    "consigne": "A flat vector illustration of a person scratching their head in front of a tangled knot of string. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ב/בעיה.webp"
+  },
+  {
+    "id": "שלום",
+    "glose": "paix",
+    "sujet": "a white dove carrying an olive branch",
+    "consigne": "A flat vector illustration of a white dove carrying an olive branch. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ש/שלום.webp"
+  },
+  {
+    "id": "כסף",
+    "glose": "argent",
+    "sujet": "a stack of coins and a few banknotes without any text or numbers",
+    "consigne": "A flat vector illustration of a stack of coins and a few banknotes without any text or numbers. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/כ/כסף.webp"
   },
   {
     "id": "שעה",
+    "glose": "heure",
     "sujet": "a round wall clock with two hands and no numbers",
+    "consigne": "A flat vector illustration of a round wall clock with two hands and no numbers. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ש/שעה.webp"
   },
   {
-    "id": "תודה",
-    "sujet": "one person handing a small gift to another who holds a hand on the heart in gratitude",
-    "cible": "images/ת/תודה.webp"
+    "id": "ספר",
+    "glose": "livre",
+    "sujet": "a closed hardcover book with a blank cover lying next to an open book",
+    "consigne": "A flat vector illustration of a closed hardcover book with a blank cover lying next to an open book. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ס/ספר.webp"
   },
   {
-    "id": "תור",
-    "sujet": "five people waiting in line one behind another in front of a counter",
-    "cible": "images/ת/תור.webp"
+    "id": "לקח",
+    "glose": "prendre",
+    "sujet": "a hand taking a red apple from a bowl of fruit",
+    "consigne": "A flat vector illustration of a hand taking a red apple from a bowl of fruit. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ל/לקח.webp"
+  },
+  {
+    "id": "לב",
+    "glose": "cœur",
+    "sujet": "a simple bright red heart",
+    "consigne": "A flat vector illustration of a simple bright red heart. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ל/לב.webp"
+  },
+  {
+    "id": "ראש",
+    "glose": "tête",
+    "sujet": "a human head in profile, simple cartoon style",
+    "consigne": "A flat vector illustration of a human head in profile, simple cartoon style. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ר/ראש.webp"
+  },
+  {
+    "id": "שאל",
+    "glose": "demander, poser une question, interroger",
+    "sujet": "a student raising a hand in a classroom while the teacher turns toward them",
+    "consigne": "A flat vector illustration of a student raising a hand in a classroom while the teacher turns toward them. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ש/שאל.webp"
+  },
+  {
+    "id": "אכל",
+    "glose": "manger",
+    "sujet": "a person sitting at a table eating with a fork",
+    "consigne": "A flat vector illustration of a person sitting at a table eating with a fork. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אכל.webp"
+  },
+  {
+    "id": "קשה",
+    "glose": "difficile, dur",
+    "sujet": "a person straining to push a huge heavy rock up a steep hill",
+    "consigne": "A flat vector illustration of a person straining to push a huge heavy rock up a steep hill. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ק/קשה.webp"
+  },
+  {
+    "id": "משפחה",
+    "glose": "famille",
+    "sujet": "a family of four, two parents and two children, standing together and smiling",
+    "consigne": "A flat vector illustration of a family of four, two parents and two children, standing together and smiling. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/מ/משפחה.webp"
+  },
+  {
+    "id": "בוקר",
+    "glose": "matin, matinée",
+    "sujet": "a sunrise over hills with a cup of coffee in the foreground",
+    "consigne": "A flat vector illustration of a sunrise over hills with a cup of coffee in the foreground. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ב/בוקר.webp"
+  },
+  {
+    "id": "סוף",
+    "glose": "fin, bout",
+    "sujet": "a road ending at a finish line with a checkered flag",
+    "consigne": "A flat vector illustration of a road ending at a finish line with a checkered flag. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ס/סוף.webp"
+  },
+  {
+    "id": "יפה",
+    "glose": "beau, joli",
+    "sujet": "a beautiful colorful flower in full bloom with a butterfly",
+    "consigne": "A flat vector illustration of a beautiful colorful flower in full bloom with a butterfly. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/י/יפה.webp"
+  },
+  {
+    "id": "רע",
+    "glose": "mauvais",
+    "sujet": "a hand giving a thumbs-down sign",
+    "consigne": "A flat vector illustration of a hand giving a thumbs-down sign. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ר/רע.webp"
+  },
+  {
+    "id": "עיר",
+    "glose": "ville",
+    "sujet": "a city skyline with tall buildings, a few trees and a street in front",
+    "consigne": "A flat vector illustration of a city skyline with tall buildings, a few trees and a street in front. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ע/עיר.webp"
+  },
+  {
+    "id": "אוכל",
+    "glose": "nourriture, à manger",
+    "sujet": "a plate of food with vegetables, rice and bread on a table",
+    "consigne": "A flat vector illustration of a plate of food with vegetables, rice and bread on a table. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אוכל.webp"
+  },
+  {
+    "id": "זכר",
+    "glose": "se souvenir, se rappeler",
+    "sujet": "a person with a thought bubble showing an old photograph",
+    "consigne": "A flat vector illustration of a person with a thought bubble showing an old photograph. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ז/זכר.webp"
+  },
+  {
+    "id": "סליחה",
+    "glose": "pardon, excusez-moi",
+    "sujet": "a person with a hand on the chest bowing slightly in apology",
+    "consigne": "A flat vector illustration of a person with a hand on the chest bowing slightly in apology. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ס/סליחה.webp"
+  },
+  {
+    "id": "טלפון",
+    "glose": "téléphone",
+    "sujet": "a smartphone with a blank screen next to an old rotary telephone",
+    "consigne": "A flat vector illustration of a smartphone with a blank screen next to an old rotary telephone. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ט/טלפון.webp"
+  },
+  {
+    "id": "למד",
+    "glose": "apprendre, étudier",
+    "sujet": "a student sitting at a desk reading an open book under a small lamp",
+    "consigne": "A flat vector illustration of a student sitting at a desk reading an open book under a small lamp. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ל/למד.webp"
+  },
+  {
+    "id": "קנה",
+    "glose": "acheter",
+    "sujet": "a customer at a shop counter handing coins to a seller and receiving a shopping bag",
+    "consigne": "A flat vector illustration of a customer at a shop counter handing coins to a seller and receiving a shopping bag. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ק/קנה.webp"
+  },
+  {
+    "id": "נסע",
+    "glose": "aller (en véhicule), voyager, rouler",
+    "sujet": "a small car driving along a road with hills in the background",
+    "consigne": "A flat vector illustration of a small car driving along a road with hills in the background. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/נ/נסע.webp"
+  },
+  {
+    "id": "צעיר",
+    "glose": "jeune, cadet",
+    "sujet": "a young person with a backpack walking next to an old person with a cane, the young person in bright color and the old person faded",
+    "consigne": "A flat vector illustration of a young person with a backpack walking next to an old person with a cane, the young person in bright color and the old person faded. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/צ/צעיר.webp"
+  },
+  {
+    "id": "קל",
+    "glose": "facile, simple",
+    "sujet": "a feather floating in the air next to a heavy iron weight on the ground, the feather in bright color and the weight faded",
+    "consigne": "A flat vector illustration of a feather floating in the air next to a heavy iron weight on the ground, the feather in bright color and the weight faded. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ק/קל.webp"
+  },
+  {
+    "id": "אהבה",
+    "glose": "amour",
+    "sujet": "two hands forming a heart shape around a small red heart",
+    "consigne": "A flat vector illustration of two hands forming a heart shape around a small red heart. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אהבה.webp"
+  },
+  {
+    "id": "מילה",
+    "glose": "mot",
+    "sujet": "a speech bubble containing a few abstract wavy lines instead of letters",
+    "consigne": "A flat vector illustration of a speech bubble containing a few abstract wavy lines instead of letters. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/מ/מילה.webp"
+  },
+  {
+    "id": "מים",
+    "glose": "eau",
+    "sujet": "a clear glass of water with a few drops on the side",
+    "consigne": "A flat vector illustration of a clear glass of water with a few drops on the side. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/מ/מים.webp"
   },
   {
     "id": "תינוק",
+    "glose": "bébé, nourrisson",
     "sujet": "a smiling baby in a diaper sitting and holding a rattle",
+    "consigne": "A flat vector illustration of a smiling baby in a diaper sitting and holding a rattle. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ת/תינוק.webp"
   },
   {
+    "id": "רופא",
+    "glose": "médecin, docteur",
+    "sujet": "a friendly doctor in a white coat with a stethoscope around the neck",
+    "consigne": "A flat vector illustration of a friendly doctor in a white coat with a stethoscope around the neck. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ר/רופא.webp"
+  },
+  {
+    "id": "טעות",
+    "glose": "erreur, faute",
+    "sujet": "a sheet of paper marked with a big red cross, next to a pencil and an eraser",
+    "consigne": "A flat vector illustration of a sheet of paper marked with a big red cross, next to a pencil and an eraser. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ט/טעות.webp"
+  },
+  {
     "id": "תשובה",
+    "glose": "réponse",
     "sujet": "two speech bubbles facing each other, the first with a question mark and the second with a green check mark",
+    "consigne": "A flat vector illustration of two speech bubbles facing each other, the first with a question mark and the second with a green check mark. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
     "cible": "images/ת/תשובה.webp"
+  },
+  {
+    "id": "ותיק",
+    "glose": "ancien, chevronné, de longue date",
+    "sujet": "an experienced older worker with gray hair showing a young newcomer how to do a task",
+    "consigne": "A flat vector illustration of an experienced older worker with gray hair showing a young newcomer how to do a task. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ו/ותיק.webp"
+  },
+  {
+    "id": "אישה",
+    "glose": "femme",
+    "sujet": "an adult woman standing, simple friendly figure",
+    "consigne": "A flat vector illustration of an adult woman standing, simple friendly figure. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/א/אישה.webp"
+  },
+  {
+    "id": "עולה",
+    "glose": "immigrant (en Israël), olé",
+    "sujet": "a person with a suitcase walking down the stairs of an airplane, arriving in a sunny country",
+    "consigne": "A flat vector illustration of a person with a suitcase walking down the stairs of an airplane, arriving in a sunny country. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ע/עולה.webp"
+  },
+  {
+    "id": "תור",
+    "glose": "file d'attente, queue",
+    "sujet": "five people waiting in line one behind another in front of a counter",
+    "consigne": "A flat vector illustration of five people waiting in line one behind another in front of a counter. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ת/תור.webp"
+  },
+  {
+    "id": "פה-2",
+    "glose": "bouche",
+    "sujet": "a smiling open mouth with lips and teeth, simple cartoon style",
+    "consigne": "A flat vector illustration of a smiling open mouth with lips and teeth, simple cartoon style. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/פ/פה-2.webp"
+  },
+  {
+    "id": "שם-2",
+    "glose": "nom, prénom",
+    "sujet": "a blank name tag sticker pinned on a shirt, with no writing on it",
+    "consigne": "A flat vector illustration of a blank name tag sticker pinned on a shirt, with no writing on it. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+    "cible": "images/ש/שם-2.webp"
   }
 ]

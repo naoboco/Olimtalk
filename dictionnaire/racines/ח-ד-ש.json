@@ -1,13 +1,101 @@
 {
   "racine": "ח-ד-ש",
-  "sens": null,
+  "sens": "nouveau, renouveler",
   "mots": [
+    {
+      "mot": "חידש",
+      "nikud": "חִדֵּשׁ",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "renouveler ; innover",
+      "ref": null
+    },
+    {
+      "mot": "חודש",
+      "id": "חודש-2",
+      "nikud": "חֻדַּשׁ",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être renouvelé",
+      "ref": null
+    },
+    {
+      "mot": "התחדש",
+      "nikud": "הִתְחַדֵּשׁ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se renouveler ; étrenner",
+      "ref": null
+    },
+    {
+      "mot": "חודש",
+      "nikud": "חֹדֶשׁ",
+      "nature": "nom",
+      "fr": "mois",
+      "ref": null
+    },
+    {
+      "mot": "חדשות",
+      "nikud": "חֲדָשׁוֹת",
+      "nature": "nom",
+      "fr": "nouvelles, informations",
+      "ref": null
+    },
+    {
+      "mot": "חידוש",
+      "nikud": "חִדּוּשׁ",
+      "nature": "nom",
+      "fr": "nouveauté, innovation ; renouvellement",
+      "ref": null
+    },
+    {
+      "mot": "חדשנות",
+      "nikud": "חַדְשָׁנוּת",
+      "nature": "nom",
+      "fr": "innovation",
+      "ref": null
+    },
+    {
+      "mot": "התחדשות",
+      "nikud": "הִתְחַדְּשׁוּת",
+      "nature": "nom",
+      "fr": "renouveau ; rénovation (urbaine)",
+      "ref": null
+    },
     {
       "mot": "חדש",
       "nikud": "חָדָשׁ",
       "nature": "adjectif",
       "fr": "nouveau, neuf",
       "ref": "mots/ח/חד/חדש.json"
+    },
+    {
+      "mot": "חדיש",
+      "nikud": "חָדִישׁ",
+      "nature": "adjectif",
+      "fr": "moderne, dernier cri",
+      "ref": null
+    },
+    {
+      "mot": "חדשני",
+      "nikud": "חַדְשָׁנִי",
+      "nature": "adjectif",
+      "fr": "innovant",
+      "ref": null
+    },
+    {
+      "mot": "חודשי",
+      "nikud": "חָדְשִׁי",
+      "nature": "adjectif",
+      "fr": "mensuel",
+      "ref": null
+    },
+    {
+      "mot": "מחדש",
+      "nikud": "מֵחָדָשׁ",
+      "nature": "adverbe",
+      "fr": "de nouveau, à nouveau",
+      "ref": null
     }
   ]
 }

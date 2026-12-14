@@ -7,6 +7,26 @@
     {
       "id": "קנה",
       "type": "present_feminin"
+    },
+    {
+      "id": "קנה",
+      "type": "present ms"
+    },
+    {
+      "id": "קנה",
+      "type": "present fs"
+    }
+  ],
+  "קונות": [
+    {
+      "id": "קנה",
+      "type": "present fp"
+    }
+  ],
+  "קונים": [
+    {
+      "id": "קנה",
+      "type": "present mp"
     }
   ],
   "קורה": [
@@ -17,12 +37,48 @@
     {
       "id": "קרה",
       "type": "present_feminin"
+    },
+    {
+      "id": "קרה",
+      "type": "present ms"
+    },
+    {
+      "id": "קרה",
+      "type": "present fs"
+    }
+  ],
+  "קורות": [
+    {
+      "id": "קרה",
+      "type": "present fp"
+    }
+  ],
+  "קורים": [
+    {
+      "id": "קרה",
+      "type": "present mp"
     }
   ],
   "קח": [
     {
       "id": "לקח",
       "type": "imperatif"
+    },
+    {
+      "id": "לקח",
+      "type": "imperatif ms"
+    }
+  ],
+  "קחו": [
+    {
+      "id": "לקח",
+      "type": "imperatif p"
+    }
+  ],
+  "קחי": [
+    {
+      "id": "לקח",
+      "type": "imperatif fs"
     }
   ],
   "קטן": [
@@ -81,6 +137,30 @@
     {
       "id": "קנה",
       "type": "imperatif"
+    },
+    {
+      "id": "קנה",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "קנה",
+      "type": "imperatif ms"
+    }
+  ],
+  "קנו": [
+    {
+      "id": "קנה",
+      "type": "passe 3p"
+    },
+    {
+      "id": "קנה",
+      "type": "imperatif p"
+    }
+  ],
+  "קני": [
+    {
+      "id": "קנה",
+      "type": "imperatif fs"
     }
   ],
   "קניה": [
@@ -95,6 +175,46 @@
       "type": "nom_action"
     }
   ],
+  "קנינו": [
+    {
+      "id": "קנה",
+      "type": "passe 1p"
+    }
+  ],
+  "קנית": [
+    {
+      "id": "קנה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "קנה",
+      "type": "passe 2fs"
+    }
+  ],
+  "קניתי": [
+    {
+      "id": "קנה",
+      "type": "passe 1s"
+    }
+  ],
+  "קניתם": [
+    {
+      "id": "קנה",
+      "type": "passe 2mp"
+    }
+  ],
+  "קניתן": [
+    {
+      "id": "קנה",
+      "type": "passe 2fp"
+    }
+  ],
+  "קנתה": [
+    {
+      "id": "קנה",
+      "type": "passe 3fs"
+    }
+  ],
   "קצת": [
     {
       "id": "קצת",
@@ -105,6 +225,56 @@
     {
       "id": "קרה",
       "type": "lemme"
+    },
+    {
+      "id": "קרה",
+      "type": "passe 3ms"
+    }
+  ],
+  "קרו": [
+    {
+      "id": "קרה",
+      "type": "passe 3p"
+    }
+  ],
+  "קרינו": [
+    {
+      "id": "קרה",
+      "type": "passe 1p"
+    }
+  ],
+  "קרית": [
+    {
+      "id": "קרה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "קרה",
+      "type": "passe 2fs"
+    }
+  ],
+  "קריתי": [
+    {
+      "id": "קרה",
+      "type": "passe 1s"
+    }
+  ],
+  "קריתם": [
+    {
+      "id": "קרה",
+      "type": "passe 2mp"
+    }
+  ],
+  "קריתן": [
+    {
+      "id": "קרה",
+      "type": "passe 2fp"
+    }
+  ],
+  "קרתה": [
+    {
+      "id": "קרה",
+      "type": "passe 3fs"
     }
   ],
   "קשה": [

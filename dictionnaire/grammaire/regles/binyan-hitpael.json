@@ -1,0 +1,431 @@
+{
+  "id": "binyan-hitpael",
+  "titre": "Le binyan hitpa'el",
+  "titre_he": "בִּנְיַן הִתְפַּעֵל",
+  "categorie": "binyan",
+  "niveau": 2,
+  "resume": "Le hitpa'el tourne l'action vers celui qui la fait : s'habiller, se marier, s'habituer. On le reconnaît à son préfixe en ת : הִתְ au passé, מִתְ au présent, יִתְ au futur.",
+  "explication": [
+    "Le hitpa'el est le binyan des verbes que le français rend souvent par un verbe pronominal : s'habiller (הִתְלַבֵּשׁ), se laver (הִתְרַחֵץ), se marier (הִתְחַתֵּן), s'habituer (הִתְרַגֵּל). L'action ne sort pas du sujet : elle revient sur lui, se partage entre plusieurs personnes, ou le transforme.",
+    "On le reconnaît à son préfixe en ת : הִתְ au passé, מִתְ au présent, יִתְ au futur, לְהִתְ à l'infinitif. Comme au pi'el, la deuxième lettre de la racine porte un dagesh.",
+    "La correspondance avec le français n'est pas automatique. Des verbes pronominaux français ne sont pas au hitpa'el (se souvenir : זָכַר), et des verbes hitpa'el ne sont pas pronominaux en français (הִשְׁתַּמֵּשׁ, utiliser). Le binyan donne une direction, pas une traduction."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime : l'action sur soi-même",
+      "texte": "Le sujet fait l'action et la reçoit. C'est la valeur réfléchie, celle des gestes de tous les jours.",
+      "exemples": [
+        {
+          "he": "התלבש",
+          "nikud": "הִתְלַבֵּשׁ",
+          "fr": "s'habiller"
+        },
+        {
+          "he": "התרחץ",
+          "nikud": "הִתְרַחֵץ",
+          "fr": "se laver"
+        },
+        {
+          "he": "התגלח",
+          "nikud": "הִתְגַּלֵּחַ",
+          "fr": "se raser"
+        },
+        {
+          "he": "התעורר",
+          "nikud": "הִתְעוֹרֵר",
+          "fr": "se réveiller"
+        }
+      ]
+    },
+    {
+      "titre": "L'un l'autre",
+      "texte": "Avec un sujet pluriel, ou avec la préposition עִם, le hitpa'el dit une action réciproque.",
+      "exemples": [
+        {
+          "he": "התכתב",
+          "nikud": "הִתְכַּתֵּב",
+          "fr": "correspondre, s'écrire"
+        },
+        {
+          "he": "התחתן",
+          "nikud": "הִתְחַתֵּן",
+          "fr": "se marier"
+        },
+        {
+          "he": "התנשק",
+          "nikud": "הִתְנַשֵּׁק",
+          "fr": "s'embrasser"
+        }
+      ]
+    },
+    {
+      "titre": "Devenir",
+      "texte": "Le hitpa'el dit aussi un changement d'état : on devient ce que la racine décrit.",
+      "exemples": [
+        {
+          "he": "התרגל",
+          "nikud": "הִתְרַגֵּל",
+          "fr": "s'habituer"
+        },
+        {
+          "he": "התעייף",
+          "nikud": "הִתְעַיֵּף",
+          "fr": "se fatiguer"
+        },
+        {
+          "he": "התחמם",
+          "nikud": "הִתְחַמֵּם",
+          "fr": "se réchauffer"
+        },
+        {
+          "he": "התקרר",
+          "nikud": "הִתְקָרֵר",
+          "fr": "se refroidir ; prendre froid"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "Le préfixe הִתְ au passé, à l'impératif et à l'infinitif (לְהִתְ) ; מִתְ au présent ; יִתְ (תִּתְ, אֶתְ, נִתְ) au futur. Après ce préfixe, la racine se vocalise a-é, avec un dagesh dans sa deuxième lettre.",
+      "exemples": [
+        {
+          "he": "התקדם",
+          "nikud": "הִתְקַדֵּם",
+          "fr": "il a avancé, progressé"
+        },
+        {
+          "he": "מתקדם",
+          "nikud": "מִתְקַדֵּם",
+          "fr": "il avance"
+        },
+        {
+          "he": "יתקדם",
+          "nikud": "יִתְקַדֵּם",
+          "fr": "il avancera"
+        },
+        {
+          "he": "להתקדם",
+          "nikud": "לְהִתְקַדֵּם",
+          "fr": "avancer, progresser"
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre formes à retenir",
+      "texte": "Infinitif, présent, passé, futur : avec ces quatre formes, on reconstruit tout le tableau.",
+      "exemples": [
+        {
+          "he": "להתלבש",
+          "nikud": "לְהִתְלַבֵּשׁ",
+          "fr": "s'habiller"
+        },
+        {
+          "he": "מתלבש",
+          "nikud": "מִתְלַבֵּשׁ",
+          "fr": "il s'habille"
+        },
+        {
+          "he": "התלבש",
+          "nikud": "הִתְלַבֵּשׁ",
+          "fr": "il s'est habillé"
+        },
+        {
+          "he": "יתלבש",
+          "nikud": "יִתְלַבֵּשׁ",
+          "fr": "il s'habillera"
+        }
+      ]
+    },
+    {
+      "titre": "Quand la racine commence par ס, ש, צ, ז ou par ד, ט, ת",
+      "texte": "Devant ס et ש, le ת du préfixe passe après la première lettre de la racine : הִסְתַּכֵּל, הִשְׁתַּמֵּשׁ. Devant צ, il passe après elle et devient ט : הִצְטַעֵר. Devant ז, il passe après elle et devient ד : הִזְדַּקֵּן. Devant ד, ט et ת, il se fond dans la première lettre, qui prend un dagesh : הִדַּרְדֵּר.",
+      "exemples": [
+        {
+          "he": "הסתכל",
+          "nikud": "הִסְתַּכֵּל",
+          "fr": "regarder"
+        },
+        {
+          "he": "השתמש",
+          "nikud": "הִשְׁתַּמֵּשׁ",
+          "fr": "utiliser"
+        },
+        {
+          "he": "הצטער",
+          "nikud": "הִצְטַעֵר",
+          "fr": "regretter, être désolé"
+        },
+        {
+          "he": "הזדקן",
+          "nikud": "הִזְדַּקֵּן",
+          "fr": "vieillir"
+        },
+        {
+          "he": "הידרדר",
+          "nikud": "הִדַּרְדֵּר",
+          "fr": "se dégrader"
+        }
+      ]
+    },
+    {
+      "titre": "Son pendant actif : souvent un pi'el",
+      "texte": "Le hitpa'el n'a pas de passif : il est déjà tourné vers le sujet. Il répond souvent à un verbe pi'el qui, lui, agit sur quelqu'un ou quelque chose d'autre.",
+      "exemples": [
+        {
+          "he": "חימם",
+          "nikud": "חִמֵּם",
+          "fr": "chauffer, réchauffer quelque chose"
+        },
+        {
+          "he": "התחמם",
+          "nikud": "הִתְחַמֵּם",
+          "fr": "se réchauffer"
+        },
+        {
+          "he": "שינה",
+          "nikud": "שִׁנָּה",
+          "fr": "changer quelque chose"
+        },
+        {
+          "he": "השתנה",
+          "nikud": "הִשְׁתַּנָּה",
+          "fr": "changer, devenir différent"
+        }
+      ]
+    },
+    {
+      "titre": "Gutturales et racines faibles",
+      "texte": "Quand la deuxième lettre de la racine est une gutturale ou ר, elle ne prend pas de dagesh ; devant א et ר, la voyelle a s'allonge (הִתְקָרֵר, הִתְגָּרֵשׁ). Les racines creuses redoublent leur dernière lettre : הִתְעוֹרֵר, הִתְכּוֹנֵן.",
+      "exemples": [
+        {
+          "he": "התרחץ",
+          "nikud": "הִתְרַחֵץ",
+          "fr": "se laver"
+        },
+        {
+          "he": "התגרש",
+          "nikud": "הִתְגָּרֵשׁ",
+          "fr": "divorcer"
+        },
+        {
+          "he": "התעורר",
+          "nikud": "הִתְעוֹרֵר",
+          "fr": "se réveiller"
+        },
+        {
+          "he": "התכונן",
+          "nikud": "הִתְכּוֹנֵן",
+          "fr": "se préparer"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "התלבש",
+    "nikud": "הִתְלַבֵּשׁ",
+    "fr": "s'habiller",
+    "ref": null
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "להתלבש",
+      "nikud": "לְהִתְלַבֵּשׁ"
+    },
+    "present": {
+      "ms": {
+        "he": "מתלבש",
+        "nikud": "מִתְלַבֵּשׁ"
+      },
+      "fs": {
+        "he": "מתלבשת",
+        "nikud": "מִתְלַבֶּשֶׁת"
+      },
+      "mp": {
+        "he": "מתלבשים",
+        "nikud": "מִתְלַבְּשִׁים"
+      },
+      "fp": {
+        "he": "מתלבשות",
+        "nikud": "מִתְלַבְּשׁוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "התלבשתי",
+        "nikud": "הִתְלַבַּשְׁתִּי"
+      },
+      "2ms": {
+        "he": "התלבשת",
+        "nikud": "הִתְלַבַּשְׁתָּ"
+      },
+      "2fs": {
+        "he": "התלבשת",
+        "nikud": "הִתְלַבַּשְׁתְּ"
+      },
+      "3ms": {
+        "he": "התלבש",
+        "nikud": "הִתְלַבֵּשׁ"
+      },
+      "3fs": {
+        "he": "התלבשה",
+        "nikud": "הִתְלַבְּשָׁה"
+      },
+      "1p": {
+        "he": "התלבשנו",
+        "nikud": "הִתְלַבַּשְׁנוּ"
+      },
+      "2mp": {
+        "he": "התלבשתם",
+        "nikud": "הִתְלַבַּשְׁתֶּם"
+      },
+      "2fp": {
+        "he": "התלבשתן",
+        "nikud": "הִתְלַבַּשְׁתֶּן"
+      },
+      "3p": {
+        "he": "התלבשו",
+        "nikud": "הִתְלַבְּשׁוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אתלבש",
+        "nikud": "אֶתְלַבֵּשׁ"
+      },
+      "2ms": {
+        "he": "תתלבש",
+        "nikud": "תִּתְלַבֵּשׁ"
+      },
+      "2fs": {
+        "he": "תתלבשי",
+        "nikud": "תִּתְלַבְּשִׁי"
+      },
+      "3ms": {
+        "he": "יתלבש",
+        "nikud": "יִתְלַבֵּשׁ"
+      },
+      "3fs": {
+        "he": "תתלבש",
+        "nikud": "תִּתְלַבֵּשׁ"
+      },
+      "1p": {
+        "he": "נתלבש",
+        "nikud": "נִתְלַבֵּשׁ"
+      },
+      "2p": {
+        "he": "תתלבשו",
+        "nikud": "תִּתְלַבְּשׁוּ"
+      },
+      "3p": {
+        "he": "יתלבשו",
+        "nikud": "יִתְלַבְּשׁוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "התלבש",
+        "nikud": "הִתְלַבֵּשׁ"
+      },
+      "fs": {
+        "he": "התלבשי",
+        "nikud": "הִתְלַבְּשִׁי"
+      },
+      "p": {
+        "he": "התלבשו",
+        "nikud": "הִתְלַבְּשׁוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "התלבשתי מהר ויצאתי מהבית.",
+        "fr": "Je me suis habillé vite et je suis sorti de la maison."
+      },
+      {
+        "temps": "present",
+        "he": "הילדים מתלבשים לבד.",
+        "fr": "Les enfants s'habillent tout seuls."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר נתלבש חם, יהיה קר.",
+        "fr": "Demain nous nous habillerons chaudement, il fera froid."
+      },
+      {
+        "temps": "imperatif",
+        "he": "התלבשו מהר, האוטובוס מגיע!",
+        "fr": "Habillez-vous vite, le bus arrive !"
+      },
+      {
+        "temps": "infinitif",
+        "he": "לוקח לו שעה להתלבש בבוקר.",
+        "fr": "Il lui faut une heure pour s'habiller le matin."
+      }
+    ],
+    "note": "L'impératif a la même forme que le passé à la 3e personne : הִתְלַבֵּשׁ veut dire « habille-toi » ou « il s'est habillé », הִתְלַבְּשׁוּ « habillez-vous » ou « ils se sont habillés ». À l'oral, on donne plutôt l'ordre au futur : תתלבש!"
+  },
+  "pieges": [
+    "Un verbe pronominal français n'est pas toujours un hitpa'el : se souvenir se dit זָכַר, se lever קָם, se tromper טָעָה, tous au pa'al. À l'inverse, הִשְׁתַּמֵּשׁ (utiliser), הִסְתַּכֵּל (regarder) et הִתְקַשֵּׁר (téléphoner) ne sont pas pronominaux en français.",
+    "Un verbe hitpa'el ne prend presque jamais את : son complément passe par une préposition, à apprendre avec le verbe (הִשְׁתַּמֵּשׁ בְּ, הִתְחַתֵּן עִם, הִתְקַשֵּׁר לְ).",
+    "Au passé, la voyelle é devient a devant une terminaison : הִתְלַבֵּשׁ, mais הִתְלַבַּשְׁתִּי.",
+    "הִתְחִיל (commencer) n'est pas un hitpa'el : son ת appartient à la racine ת-ח-ל, c'est un hif'il."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "binyan-piel",
+    "verbes-et-prepositions",
+    "racines-faibles",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "התלבש",
+      "ref": null
+    },
+    {
+      "mot": "השתמש",
+      "ref": null
+    },
+    {
+      "mot": "הסתכל",
+      "ref": null
+    },
+    {
+      "mot": "התחתן",
+      "ref": null
+    },
+    {
+      "mot": "התקשר",
+      "ref": null
+    },
+    {
+      "mot": "התרגל",
+      "ref": null
+    },
+    {
+      "mot": "הצטער",
+      "ref": null
+    },
+    {
+      "mot": "התעורר",
+      "ref": null
+    },
+    {
+      "mot": "התקדם",
+      "ref": null
+    },
+    {
+      "mot": "השתנה",
+      "ref": null
+    },
+    {
+      "mot": "התכונן",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-hitpael.json",
+    "lisible": "grammaire/binyan-hitpael.md",
+    "fiches": []
+  }
+}

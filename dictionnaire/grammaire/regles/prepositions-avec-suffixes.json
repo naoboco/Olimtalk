@@ -1,0 +1,423 @@
+{
+  "id": "prepositions-avec-suffixes",
+  "titre": "Les prépositions avec un pronom",
+  "titre_he": "מִלּוֹת הַיַּחַס בִּנְטִיָּה",
+  "categorie": "preposition",
+  "niveau": 1,
+  "resume": "Une préposition ne se met jamais devant un pronom séparé : le pronom devient un suffixe collé à elle (לִי, « à moi » ; אִתּוֹ, « avec lui »).",
+  "explication": [
+    "En français on dit « pour moi », « avec lui ». En hébreu, la préposition et le pronom ne font qu'un mot : לִי, אִתּוֹ. Chaque préposition a ainsi dix formes, une par personne.",
+    "Il y a deux séries de suffixes. La première, celle de לִי, sert à la plupart des prépositions : ל, ב, של, את, עם, בשביל, אצל, ליד, בגלל. La seconde, celle de עָלַי, est la série des noms au pluriel : elle sert à על, אל, לפני, אחרי, בלי.",
+    "Quelques prépositions changent de forme devant un suffixe : אֶת devient אוֹת־ (אוֹתִי), עִם devient אִתּ־ (אִתִּי), מִן devient מִמֶּנּ־ (מִמֶּנִּי), בְּלִי devient בִּלְעֲדֵי־ (בִּלְעָדַי). Elles s'apprennent une à une."
+  ],
+  "points": [
+    {
+      "titre": "Le modèle ל (« à », « pour ») : le singulier",
+      "texte": "« À toi » a deux formes, qui s'écrivent pareil sans nikud : lekha à un homme, lakh à une femme.",
+      "exemples": [
+        {
+          "he": "לי",
+          "nikud": "לִי",
+          "fr": "à moi"
+        },
+        {
+          "he": "לך",
+          "nikud": "לְךָ",
+          "fr": "à toi (à un homme)"
+        },
+        {
+          "he": "לך",
+          "nikud": "לָךְ",
+          "fr": "à toi (à une femme)"
+        },
+        {
+          "he": "לו",
+          "nikud": "לוֹ",
+          "fr": "à lui"
+        },
+        {
+          "he": "לה",
+          "nikud": "לָהּ",
+          "fr": "à elle"
+        }
+      ]
+    },
+    {
+      "titre": "Le modèle ל : le pluriel",
+      "texte": "Les formes féminines לכן et להן sont rares à l'oral, où לכם et להם servent pour tous.",
+      "exemples": [
+        {
+          "he": "לנו",
+          "nikud": "לָנוּ",
+          "fr": "à nous"
+        },
+        {
+          "he": "לכם",
+          "nikud": "לָכֶם",
+          "fr": "à vous (à des hommes, ou à un groupe mixte)"
+        },
+        {
+          "he": "לכן",
+          "nikud": "לָכֶן",
+          "fr": "à vous (à des femmes)"
+        },
+        {
+          "he": "להם",
+          "nikud": "לָהֶם",
+          "fr": "à eux"
+        },
+        {
+          "he": "להן",
+          "nikud": "לָהֶן",
+          "fr": "à elles"
+        }
+      ]
+    },
+    {
+      "titre": "של, ב, בשביל, אצל, ליד : les mêmes suffixes",
+      "texte": "On ajoute les suffixes de ל à la préposition. De même בגלל (à cause de) : בגללי, בגללו.",
+      "exemples": [
+        {
+          "he": "שלי",
+          "nikud": "שֶׁלִּי",
+          "fr": "à moi, mon, ma, mes"
+        },
+        {
+          "he": "שלך",
+          "nikud": "שֶׁלָּךְ",
+          "fr": "à toi, ton, ta, tes (à une femme)"
+        },
+        {
+          "he": "בו",
+          "nikud": "בּוֹ",
+          "fr": "en lui, dedans"
+        },
+        {
+          "he": "בשבילי",
+          "nikud": "בִּשְׁבִילִי",
+          "fr": "pour moi"
+        },
+        {
+          "he": "אצלנו",
+          "nikud": "אֶצְלֵנוּ",
+          "fr": "chez nous"
+        },
+        {
+          "he": "לידי",
+          "nikud": "לְיָדִי",
+          "fr": "à côté de moi"
+        }
+      ]
+    },
+    {
+      "titre": "את devient אות־",
+      "texte": "C'est le pronom complément d'objet direct : « me, te, le, la, les ». À la deuxième personne du pluriel, la forme soignée est אֶתְכֶם ; on entend aussi אוֹתְכֶם.",
+      "exemples": [
+        {
+          "he": "אותי",
+          "nikud": "אוֹתִי",
+          "fr": "me, moi"
+        },
+        {
+          "he": "אותך",
+          "nikud": "אוֹתְךָ",
+          "fr": "te, toi (à un homme)"
+        },
+        {
+          "he": "אותך",
+          "nikud": "אוֹתָךְ",
+          "fr": "te, toi (à une femme)"
+        },
+        {
+          "he": "אותו",
+          "nikud": "אוֹתוֹ",
+          "fr": "le, lui"
+        },
+        {
+          "he": "אותה",
+          "nikud": "אוֹתָהּ",
+          "fr": "la, elle"
+        },
+        {
+          "he": "אותם",
+          "nikud": "אוֹתָם",
+          "fr": "les, eux"
+        }
+      ]
+    },
+    {
+      "titre": "עם devient אית־, מ devient ממנ־",
+      "texte": "« Avec moi » se dit איתי ; עִמִּי appartient à la langue soutenue. Pour מ, « de lui » et « de nous » ont la même forme, מִמֶּנּוּ ; à l'oral, on dit aussi מֵאִתָּנוּ pour « de nous ».",
+      "exemples": [
+        {
+          "he": "איתי",
+          "nikud": "אִתִּי",
+          "fr": "avec moi"
+        },
+        {
+          "he": "איתך",
+          "nikud": "אִתְּךָ",
+          "fr": "avec toi (à un homme)"
+        },
+        {
+          "he": "איתה",
+          "nikud": "אִתָּהּ",
+          "fr": "avec elle"
+        },
+        {
+          "he": "ממני",
+          "nikud": "מִמֶּנִּי",
+          "fr": "de moi"
+        },
+        {
+          "he": "ממך",
+          "nikud": "מִמֵּךְ",
+          "fr": "de toi (à une femme)"
+        },
+        {
+          "he": "ממנו",
+          "nikud": "מִמֶּנּוּ",
+          "fr": "de lui ; de nous"
+        }
+      ]
+    },
+    {
+      "titre": "La seconde série : על",
+      "texte": "Les suffixes sont ceux d'un nom au pluriel. Sans nikud, la première personne s'écrit avec deux י : עליי. Au pluriel : עֲלֵיכֶם (sur vous), עֲלֵיהֶם (sur eux).",
+      "exemples": [
+        {
+          "he": "עליי",
+          "nikud": "עָלַי",
+          "fr": "sur moi"
+        },
+        {
+          "he": "עליך",
+          "nikud": "עָלֶיךָ",
+          "fr": "sur toi (à un homme)"
+        },
+        {
+          "he": "עלייך",
+          "nikud": "עָלַיִךְ",
+          "fr": "sur toi (à une femme)"
+        },
+        {
+          "he": "עליו",
+          "nikud": "עָלָיו",
+          "fr": "sur lui"
+        },
+        {
+          "he": "עליה",
+          "nikud": "עָלֶיהָ",
+          "fr": "sur elle"
+        },
+        {
+          "he": "עלינו",
+          "nikud": "עָלֵינוּ",
+          "fr": "sur nous"
+        }
+      ]
+    },
+    {
+      "titre": "אל, לפני, אחרי, בלי : comme על",
+      "texte": "Mêmes terminaisons que על. בלי (sans) passe par la forme בלעדי־.",
+      "exemples": [
+        {
+          "he": "אליי",
+          "nikud": "אֵלַי",
+          "fr": "vers moi"
+        },
+        {
+          "he": "אליו",
+          "nikud": "אֵלָיו",
+          "fr": "vers lui"
+        },
+        {
+          "he": "לפניי",
+          "nikud": "לְפָנַי",
+          "fr": "devant moi, avant moi"
+        },
+        {
+          "he": "אחריו",
+          "nikud": "אַחֲרָיו",
+          "fr": "après lui, derrière lui"
+        },
+        {
+          "he": "בלעדיי",
+          "nikud": "בִּלְעָדַי",
+          "fr": "sans moi"
+        },
+        {
+          "he": "בלעדיו",
+          "nikud": "בִּלְעָדָיו",
+          "fr": "sans lui"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Traduire mot à mot « pour moi » par « בשביל אני » ou « à lui » par « ל הוא » : il faut בשבילי, לו.",
+    "Confondre לְךָ (à un homme) et לָךְ (à une femme) : sans nikud, les deux s'écrivent לך ; à l'oral, la différence s'entend.",
+    "Dire « עם אני » : « avec moi » se dit איתי.",
+    "Confondre לו (« à lui ») et לא (« non ») : ils se prononcent pareil, lo."
+  ],
+  "voir_aussi": [
+    "pronoms-personnels",
+    "complement-d-objet-direct",
+    "possession",
+    "lettres-prefixes",
+    "verbes-et-prepositions",
+    "avoir-yesh-et-ein"
+  ],
+  "mots": [
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    },
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "mot": "עם",
+      "ref": "mots/ע/עמ/עם.json"
+    },
+    {
+      "mot": "מ",
+      "ref": "mots/מ/מ/מ.json"
+    },
+    {
+      "mot": "על",
+      "ref": "mots/ע/על/על.json"
+    },
+    {
+      "mot": "אחרי",
+      "ref": "mots/א/אח/אחרי.json"
+    },
+    {
+      "mot": "אל",
+      "note": "la préposition « vers » (èl)",
+      "ref": null
+    },
+    {
+      "mot": "בשביל",
+      "ref": null
+    },
+    {
+      "mot": "אצל",
+      "ref": null
+    },
+    {
+      "mot": "לפני",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/prepositions-avec-suffixes.json",
+    "lisible": "grammaire/prepositions-avec-suffixes.md",
+    "fiches": [
+      {
+        "mot": "אחרי",
+        "id": "אחרי",
+        "ref": "mots/א/אח/אחרי.json"
+      },
+      {
+        "mot": "אין",
+        "id": "אין",
+        "ref": "mots/א/אי/אין.json"
+      },
+      {
+        "mot": "אישה",
+        "id": "אישה",
+        "ref": "mots/א/אי/אישה.json"
+      },
+      {
+        "mot": "את",
+        "id": "את",
+        "ref": "mots/א/את/את.json"
+      },
+      {
+        "mot": "ב",
+        "id": "ב",
+        "ref": "mots/ב/ב/ב.json"
+      },
+      {
+        "mot": "דרך",
+        "id": "דרך",
+        "ref": "mots/ד/דר/דרך.json"
+      },
+      {
+        "mot": "חיים",
+        "id": "חיים",
+        "ref": "mots/ח/חי/חיים.json"
+      },
+      {
+        "mot": "יש",
+        "id": "יש",
+        "ref": "mots/י/יש/יש.json"
+      },
+      {
+        "mot": "כל",
+        "id": "כל",
+        "ref": "mots/כ/כל/כל.json"
+      },
+      {
+        "mot": "כסף",
+        "id": "כסף",
+        "ref": "mots/כ/כס/כסף.json"
+      },
+      {
+        "mot": "ל",
+        "id": "ל",
+        "ref": "mots/ל/ל/ל.json"
+      },
+      {
+        "mot": "לב",
+        "id": "לב",
+        "ref": "mots/ל/לב/לב.json"
+      },
+      {
+        "mot": "מ",
+        "id": "מ",
+        "ref": "mots/מ/מ/מ.json"
+      },
+      {
+        "mot": "סוף",
+        "id": "סוף",
+        "ref": "mots/ס/סו/סוף.json"
+      },
+      {
+        "mot": "על",
+        "id": "על",
+        "ref": "mots/ע/על/על.json"
+      },
+      {
+        "mot": "עם",
+        "id": "עם",
+        "ref": "mots/ע/עמ/עם.json"
+      },
+      {
+        "mot": "פה",
+        "id": "פה-2",
+        "ref": "mots/פ/פה/פה-2.json"
+      },
+      {
+        "mot": "של",
+        "id": "של",
+        "ref": "mots/ש/של/של.json"
+      },
+      {
+        "mot": "שם",
+        "id": "שם-2",
+        "ref": "mots/ש/שמ/שם-2.json"
+      }
+    ]
+  }
+}

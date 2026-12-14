@@ -1,12 +1,80 @@
 {
   "racine": "ר-ב-ה",
-  "sens": null,
+  "sens": "être nombreux, multiplier",
+  "note": "Racine sœur : ר-ב-ב, qui donne רב (nombreux), רוב (majorité) et רבים (pluriel).",
   "mots": [
+    {
+      "mot": "רבה",
+      "nikud": "רָבָה",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "se multiplier, croître (soutenu)",
+      "ref": null
+    },
+    {
+      "mot": "הרבה",
+      "id": "הרבה-2",
+      "nikud": "הִרְבָּה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire beaucoup, multiplier",
+      "ref": null
+    },
+    {
+      "mot": "התרבה",
+      "nikud": "הִתְרַבָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se multiplier, se reproduire",
+      "ref": null
+    },
+    {
+      "mot": "ריבוי",
+      "nikud": "רִבּוּי",
+      "nature": "nom",
+      "fr": "grand nombre, multiplication ; pluriel (grammaire)",
+      "ref": null
+    },
+    {
+      "mot": "רבייה",
+      "nikud": "רְבִיָּה",
+      "nature": "nom",
+      "fr": "reproduction",
+      "ref": null
+    },
+    {
+      "mot": "ריבית",
+      "nikud": "רִבִּית",
+      "nature": "nom",
+      "fr": "intérêt (bancaire)",
+      "ref": null
+    },
+    {
+      "mot": "מרבית",
+      "nikud": "מַרְבִּית",
+      "nature": "nom",
+      "fr": "la plupart, la majeure partie",
+      "ref": null
+    },
+    {
+      "mot": "תרבות",
+      "nikud": "תַּרְבּוּת",
+      "nature": "nom",
+      "fr": "culture",
+      "ref": null
+    },
+    {
+      "mot": "מרובה",
+      "nikud": "מְרֻבֶּה",
+      "nature": "adjectif",
+      "fr": "nombreux, multiple",
+      "ref": null
+    },
     {
       "mot": "הרבה",
       "nikud": "הַרְבֵּה",
       "nature": "adverbe",
-      "fr": "beaucoup, beaucoup de",
+      "fr": "beaucoup",
       "ref": "mots/ה/הר/הרבה.json"
     }
   ]

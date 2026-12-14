@@ -1,0 +1,430 @@
+{
+  "id": "etat-construit",
+  "titre": "L'état construit (smikhout)",
+  "titre_he": "סְמִיכוּת",
+  "categorie": "nom",
+  "niveau": 2,
+  "resume": "Deux noms accolés forment un seul groupe : בית ספר, « maison de livre », l'école. Le premier nom prend une forme spéciale, l'état construit ; l'article et le pluriel ont leurs règles propres.",
+  "explication": [
+    "Pour dire « le N de N », l'hébreu peut simplement poser deux noms côte à côte, sans préposition : עוגת שוקולד, « gâteau de chocolat ». C'est la smikhout (סמיכות). Le premier nom est le mot principal ; le second le précise, comme un complément du nom en français.",
+    "Le premier nom perd son accent et se raccourcit : c'est l'état construit. Beaucoup de noms ne changent pas, mais trois changements sont réguliers : ־ה devient ־ת, ־ים devient ־י, et certaines voyelles se réduisent.",
+    "La smikhout sert surtout à former des noms composés (בית ספר, יום הולדת, חדר אוכל) et s'emploie beaucoup à l'écrit. Dans la conversation, pour une possession ordinaire, on dit plutôt של : הבית של דני."
+  ],
+  "points": [
+    {
+      "titre": "Deux noms accolés",
+      "texte": "L'ordre est celui du français : le mot principal d'abord, son complément ensuite. Rien ne les sépare.",
+      "exemples": [
+        {
+          "he": "בית ספר",
+          "nikud": "בֵּית סֵפֶר",
+          "fr": "école (« maison de livre »)"
+        },
+        {
+          "he": "יום הולדת",
+          "nikud": "יוֹם הֻלֶּדֶת",
+          "fr": "anniversaire (« jour de naissance »)"
+        },
+        {
+          "he": "עוגת שוקולד",
+          "nikud": "עוּגַת שׁוֹקוֹלָד",
+          "fr": "gâteau au chocolat"
+        },
+        {
+          "he": "חדר אוכל",
+          "nikud": "חֲדַר אֹכֶל",
+          "fr": "salle à manger, réfectoire"
+        },
+        {
+          "he": "תחנת אוטובוס",
+          "nikud": "תַּחֲנַת אוֹטוֹבּוּס",
+          "fr": "arrêt de bus"
+        },
+        {
+          "he": "קופת חולים",
+          "nikud": "קֻפַּת חוֹלִים",
+          "fr": "caisse d'assurance maladie"
+        }
+      ]
+    },
+    {
+      "titre": "Le premier nom change : ־ה devient ־ת",
+      "texte": "Un féminin en ־ה prend un ־ת à l'état construit : משפחה, משפחת ; שנה, שנת ; ארוחה, ארוחת.",
+      "exemples": [
+        {
+          "he": "משפחת כהן",
+          "nikud": "מִשְׁפַּחַת כֹּהֵן",
+          "fr": "la famille Cohen"
+        },
+        {
+          "he": "שנת לימודים",
+          "nikud": "שְׁנַת לִמּוּדִים",
+          "fr": "année scolaire"
+        },
+        {
+          "he": "ארוחת בוקר",
+          "nikud": "אֲרוּחַת בֹּקֶר",
+          "fr": "petit déjeuner"
+        },
+        {
+          "he": "מדינת ישראל",
+          "nikud": "מְדִינַת יִשְׂרָאֵל",
+          "fr": "l'État d'Israël"
+        },
+        {
+          "he": "תעודת זהות",
+          "nikud": "תְּעוּדַת זֶהוּת",
+          "fr": "carte d'identité"
+        }
+      ]
+    },
+    {
+      "titre": "Le premier nom change : ־ים devient ־י",
+      "texte": "Au pluriel masculin, la terminaison ־ים devient ־י, prononcé é. Le pluriel en ־ות garde sa terminaison.",
+      "exemples": [
+        {
+          "he": "בתי ספר",
+          "nikud": "בָּתֵּי סֵפֶר",
+          "fr": "écoles"
+        },
+        {
+          "he": "חברי כנסת",
+          "nikud": "חַבְרֵי כְּנֶסֶת",
+          "fr": "députés (« membres de la Knesset »)"
+        },
+        {
+          "he": "ילדי הגן",
+          "nikud": "יַלְדֵי הַגַּן",
+          "fr": "les enfants du jardin d'enfants"
+        },
+        {
+          "he": "נעלי ספורט",
+          "nikud": "נַעֲלֵי סְפּוֹרְט",
+          "fr": "chaussures de sport"
+        },
+        {
+          "he": "תחנות אוטובוס",
+          "nikud": "תַּחֲנוֹת אוֹטוֹבּוּס",
+          "fr": "arrêts de bus"
+        }
+      ]
+    },
+    {
+      "titre": "Des formes à connaître",
+      "texte": "Quelques noms très courants ont un état construit à voyelles raccourcies : בית, חדר, מקום, אישה, בן. Le dictionnaire donne cette forme dans chaque fiche où elle diffère.",
+      "exemples": [
+        {
+          "he": "בית חולים",
+          "nikud": "בֵּית חוֹלִים",
+          "fr": "hôpital (בַּיִת devient בֵּית)"
+        },
+        {
+          "he": "חדר שינה",
+          "nikud": "חֲדַר שֵׁנָה",
+          "fr": "chambre à coucher (חֶדֶר devient חֲדַר)"
+        },
+        {
+          "he": "מקום עבודה",
+          "nikud": "מְקוֹם עֲבוֹדָה",
+          "fr": "lieu de travail (מָקוֹם devient מְקוֹם)"
+        },
+        {
+          "he": "אשת עסקים",
+          "nikud": "אֵשֶׁת עֲסָקִים",
+          "fr": "femme d'affaires (אִשָּׁה devient אֵשֶׁת)"
+        },
+        {
+          "he": "בן דוד",
+          "nikud": "בֶּן דּוֹד",
+          "fr": "cousin (בֵּן devient בֶּן)"
+        }
+      ]
+    },
+    {
+      "titre": "L'article se met devant le second nom",
+      "texte": "Pour rendre le groupe défini, on met l'article devant le second nom seulement : tout le groupe est alors défini. Un nom propre en seconde place suffit aussi à le définir.",
+      "exemples": [
+        {
+          "he": "בית הספר",
+          "nikud": "בֵּית הַסֵּפֶר",
+          "fr": "l'école"
+        },
+        {
+          "he": "ראש הממשלה",
+          "nikud": "רֹאשׁ הַמֶּמְשָׁלָה",
+          "fr": "le Premier ministre (« la tête du gouvernement »)"
+        },
+        {
+          "he": "יום העצמאות",
+          "nikud": "יוֹם הָעַצְמָאוּת",
+          "fr": "le jour de l'Indépendance"
+        },
+        {
+          "he": "תחנת האוטובוס",
+          "nikud": "תַּחֲנַת הָאוֹטוֹבּוּס",
+          "fr": "l'arrêt de bus"
+        },
+        {
+          "he": "עיריית תל אביב",
+          "nikud": "עִירִיַּת תֵּל אָבִיב",
+          "fr": "la mairie de Tel-Aviv"
+        }
+      ]
+    },
+    {
+      "titre": "Pluriel, adjectif, accord",
+      "texte": "Le pluriel se marque sur le premier nom. L'adjectif vient après tout le groupe et s'accorde avec le premier nom, le mot principal ; le verbe aussi.",
+      "exemples": [
+        {
+          "he": "בית ספר גדול",
+          "nikud": "בֵּית סֵפֶר גָּדוֹל",
+          "fr": "une grande école"
+        },
+        {
+          "he": "בתי ספר גדולים",
+          "nikud": "בָּתֵּי סֵפֶר גְּדוֹלִים",
+          "fr": "de grandes écoles"
+        },
+        {
+          "he": "עוגת השוקולד הטובה",
+          "nikud": "עוּגַת הַשּׁוֹקוֹלָד הַטּוֹבָה",
+          "fr": "le bon gâteau au chocolat (l'adjectif s'accorde avec עוגה, féminin)"
+        },
+        {
+          "he": "ארוחת הבוקר מוכנה",
+          "nikud": "אֲרוּחַת הַבֹּקֶר מוּכָנָה",
+          "fr": "Le petit déjeuner est prêt."
+        }
+      ]
+    },
+    {
+      "titre": "Smikhout ou של ?",
+      "texte": "Les deux disent l'appartenance. של est la tournure de tous les jours, surtout avec une personne. La smikhout domine dans les noms composés, les titres, les noms d'institutions et la langue écrite. Un nom composé ne se défait pas : « l'école » ne se dit pas avec של.",
+      "exemples": [
+        {
+          "he": "הבית של דני",
+          "nikud": "הַבַּיִת שֶׁל דָּנִי",
+          "fr": "la maison de Dani"
+        },
+        {
+          "he": "בית המשפט",
+          "nikud": "בֵּית הַמִּשְׁפָּט",
+          "fr": "le tribunal"
+        },
+        {
+          "he": "הדלת של הבית",
+          "nikud": "הַדֶּלֶת שֶׁל הַבַּיִת",
+          "fr": "la porte de la maison (courant)"
+        },
+        {
+          "he": "דלת הבית",
+          "nikud": "דֶּלֶת הַבַּיִת",
+          "fr": "la porte de la maison (plus écrit)"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Mettre l'article devant le premier nom : on écrit בית הספר. La forme הבית ספר s'entend à l'oral relâché, mais ne s'écrit pas.",
+    "Garder le ־ה ou le ־ים du premier nom : on dit עוגת שוקולד et בתי ספר, non עוגה שוקולד ni בתים ספר.",
+    "Mettre le pluriel sur le second nom : « des écoles » se dit בתי ספר, non בית ספרים.",
+    "Accorder l'adjectif avec le dernier nom : dans עוגת שוקולד טובה, c'est le gâteau, féminin, qui est bon."
+  ],
+  "voir_aussi": [
+    "possession",
+    "article-defini",
+    "genre-et-pluriel-des-noms",
+    "accord-de-l-adjectif"
+  ],
+  "mots": [
+    {
+      "mot": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    {
+      "mot": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    },
+    {
+      "mot": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    {
+      "mot": "בן",
+      "ref": "mots/ב/בנ/בן.json"
+    },
+    {
+      "mot": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    {
+      "mot": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    {
+      "mot": "עבודה",
+      "ref": "mots/ע/עב/עבודה.json"
+    },
+    {
+      "mot": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    },
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/etat-construit.json",
+    "lisible": "grammaire/etat-construit.md",
+    "fiches": [
+      {
+        "mot": "אהבה",
+        "id": "אהבה",
+        "ref": "mots/א/אה/אהבה.json"
+      },
+      {
+        "mot": "אחד",
+        "id": "אחד",
+        "ref": "mots/א/אח/אחד.json"
+      },
+      {
+        "mot": "אישה",
+        "id": "אישה",
+        "ref": "mots/א/אי/אישה.json"
+      },
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "בן",
+        "id": "בן",
+        "ref": "mots/ב/בנ/בן.json"
+      },
+      {
+        "mot": "בעיה",
+        "id": "בעיה",
+        "ref": "mots/ב/בע/בעיה.json"
+      },
+      {
+        "mot": "דבר",
+        "id": "דבר",
+        "ref": "mots/ד/דב/דבר.json"
+      },
+      {
+        "mot": "חבר",
+        "id": "חבר",
+        "ref": "mots/ח/חב/חבר.json"
+      },
+      {
+        "mot": "חיים",
+        "id": "חיים",
+        "ref": "mots/ח/חי/חיים.json"
+      },
+      {
+        "mot": "יד",
+        "id": "יד",
+        "ref": "mots/י/יד/יד.json"
+      },
+      {
+        "mot": "יום",
+        "id": "יום",
+        "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "לילה",
+        "id": "לילה",
+        "ref": "mots/ל/לי/לילה.json"
+      },
+      {
+        "mot": "מילה",
+        "id": "מילה",
+        "ref": "mots/מ/מי/מילה.json"
+      },
+      {
+        "mot": "מים",
+        "id": "מים",
+        "ref": "mots/מ/מי/מים.json"
+      },
+      {
+        "mot": "מקום",
+        "id": "מקום",
+        "ref": "mots/מ/מק/מקום.json"
+      },
+      {
+        "mot": "משפחה",
+        "id": "משפחה",
+        "ref": "mots/מ/מש/משפחה.json"
+      },
+      {
+        "mot": "סליחה",
+        "id": "סליחה",
+        "ref": "mots/ס/סל/סליחה.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "עבודה",
+        "id": "עבודה",
+        "ref": "mots/ע/עב/עבודה.json"
+      },
+      {
+        "mot": "פה",
+        "id": "פה-2",
+        "ref": "mots/פ/פה/פה-2.json"
+      },
+      {
+        "mot": "ראש",
+        "id": "ראש",
+        "ref": "mots/ר/רא/ראש.json"
+      },
+      {
+        "mot": "של",
+        "id": "של",
+        "ref": "mots/ש/של/של.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      },
+      {
+        "mot": "שנה",
+        "id": "שנה",
+        "ref": "mots/ש/שנ/שנה.json"
+      },
+      {
+        "mot": "שעה",
+        "id": "שעה",
+        "ref": "mots/ש/שע/שעה.json"
+      },
+      {
+        "mot": "תודה",
+        "id": "תודה",
+        "ref": "mots/ת/תו/תודה.json"
+      },
+      {
+        "mot": "תשובה",
+        "id": "תשובה",
+        "ref": "mots/ת/תש/תשובה.json"
+      }
+    ]
+  }
+}

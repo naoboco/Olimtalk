@@ -385,6 +385,26 @@
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
       }
     ]
   },

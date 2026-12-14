@@ -163,6 +163,22 @@
     {
       "id": "ידע",
       "type": "imperatif"
+    },
+    {
+      "id": "ידע",
+      "type": "imperatif ms"
+    }
+  ],
+  "דעו": [
+    {
+      "id": "ידע",
+      "type": "imperatif p"
+    }
+  ],
+  "דעי": [
+    {
+      "id": "ידע",
+      "type": "imperatif fs"
     }
   ],
   "דרך": [

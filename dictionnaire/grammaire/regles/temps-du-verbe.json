@@ -1,0 +1,434 @@
+{
+  "id": "temps-du-verbe",
+  "titre": "Les temps du verbe",
+  "titre_he": "זְמַנֵּי הַפֹּעַל",
+  "categorie": "verbe",
+  "niveau": 1,
+  "resume": "L'hébreu a trois temps, passé, présent et futur, plus l'impératif et l'infinitif. Le passé se conjugue par des terminaisons, le futur par des préfixes, et le présent s'accorde comme un adjectif : en genre et en nombre, pas en personne.",
+  "explication": [
+    "Il n'y a ni imparfait, ni passé simple, ni plus-que-parfait, ni subjonctif : un seul passé, un seul présent, un seul futur. כָּתַבְתִּי veut dire aussi bien « j'ai écrit » que « j'écrivais » ou « j'avais écrit » ; le contexte et des mots comme כבר (déjà), אז (alors), פעם (autrefois) ou תמיד (toujours) précisent.",
+    "La terminaison du passé et le préfixe du futur disent déjà la personne : aux 1ʳᵉ et 2ᵉ personnes, le pronom est facultatif (כתבתי ou אני כתבתי). Au présent, qui ne marque pas la personne, il est nécessaire : אני כותב.",
+    "Le tableau ci-dessous reprend le verbe modèle du pa'al, כתב. Les terminaisons du passé et les préfixes du futur sont les mêmes dans tous les binyanim ; ce sont les voyelles, et parfois un préfixe, qui changent d'un binyan à l'autre."
+  ],
+  "points": [
+    {
+      "titre": "Le présent : quatre formes",
+      "texte": "Masculin singulier, féminin singulier, masculin pluriel, féminin pluriel : le présent s'accorde avec le sujet comme un adjectif, et la même forme sert pour « je », « tu » et « il ». Il traduit « j'écris » comme « je suis en train d'écrire ». C'est aussi un participe : כּוֹתֵב veut dire « qui écrit ».",
+      "exemples": [
+        {
+          "he": "אני כותב",
+          "nikud": "אֲנִי כּוֹתֵב",
+          "fr": "j'écris (un homme)"
+        },
+        {
+          "he": "את כותבת",
+          "nikud": "אַתְּ כּוֹתֶבֶת",
+          "fr": "tu écris (à une femme)"
+        },
+        {
+          "he": "אנחנו כותבים",
+          "nikud": "אֲנַחְנוּ כּוֹתְבִים",
+          "fr": "nous écrivons"
+        },
+        {
+          "he": "הן כותבות",
+          "nikud": "הֵן כּוֹתְבוֹת",
+          "fr": "elles écrivent"
+        }
+      ]
+    },
+    {
+      "titre": "Le passé : des terminaisons",
+      "texte": "La personne se marque à la fin du verbe : ־תִּי (je), ־תָּ (tu, masculin), ־תְּ (tu, féminin), rien (il), ־ָה (elle), ־נוּ (nous), ־תֶּם et ־תֶּן (vous), ־וּ (ils, elles).",
+      "exemples": [
+        {
+          "he": "כתבתי",
+          "nikud": "כָּתַבְתִּי",
+          "fr": "j'ai écrit"
+        },
+        {
+          "he": "כתבת",
+          "nikud": "כָּתַבְתָּ",
+          "fr": "tu as écrit (à un homme)"
+        },
+        {
+          "he": "כתבה",
+          "nikud": "כָּתְבָה",
+          "fr": "elle a écrit"
+        },
+        {
+          "he": "כתבנו",
+          "nikud": "כָּתַבְנוּ",
+          "fr": "nous avons écrit"
+        },
+        {
+          "he": "כתבו",
+          "nikud": "כָּתְבוּ",
+          "fr": "ils ont écrit, elles ont écrit"
+        }
+      ]
+    },
+    {
+      "titre": "Le futur : des préfixes",
+      "texte": "La personne se marque au début du verbe : א (je), ת (tu, vous, elle), י (il, ils), נ (nous). Une terminaison s'ajoute au féminin (־י) et au pluriel (־ו). La même forme, תכתוב, veut dire « tu écriras » (à un homme) et « elle écrira ».",
+      "exemples": [
+        {
+          "he": "אכתוב",
+          "nikud": "אֶכְתֹּב",
+          "fr": "j'écrirai"
+        },
+        {
+          "he": "תכתוב",
+          "nikud": "תִּכְתֹּב",
+          "fr": "tu écriras (à un homme) ; elle écrira"
+        },
+        {
+          "he": "יכתוב",
+          "nikud": "יִכְתֹּב",
+          "fr": "il écrira"
+        },
+        {
+          "he": "נכתוב",
+          "nikud": "נִכְתֹּב",
+          "fr": "nous écrirons"
+        },
+        {
+          "he": "יכתבו",
+          "nikud": "יִכְתְּבוּ",
+          "fr": "ils écriront, elles écriront"
+        }
+      ]
+    },
+    {
+      "titre": "L'impératif, et le futur qui le remplace",
+      "texte": "L'impératif a trois formes : à un homme, à une femme, à plusieurs. À l'oral, on emploie très souvent le futur à sa place ; seuls quelques impératifs courts restent d'usage constant (בוא, viens ; לך, va ; קח, prends ; תן, donne). Pour interdire, toujours אל suivi du futur.",
+      "exemples": [
+        {
+          "he": "כתוב",
+          "nikud": "כְּתֹב",
+          "fr": "écris !"
+        },
+        {
+          "he": "תכתוב לי",
+          "nikud": "תִּכְתֹּב לִי",
+          "fr": "écris-moi (le futur, à l'oral)"
+        },
+        {
+          "he": "אל תכתוב",
+          "nikud": "אַל תִּכְתֹּב",
+          "fr": "n'écris pas"
+        },
+        {
+          "he": "בוא",
+          "nikud": "בּוֹא",
+          "fr": "viens !"
+        },
+        {
+          "he": "אל תשכח",
+          "nikud": "אַל תִּשְׁכַּח",
+          "fr": "n'oublie pas"
+        }
+      ]
+    },
+    {
+      "titre": "L'infinitif",
+      "texte": "Il commence toujours par ל. Il suit les verbes et les mots qui expriment la volonté, la possibilité ou l'obligation : רוצה (vouloir), יכול (pouvoir), צריך (devoir), אוהב (aimer), אפשר (il est possible), אסור (il est interdit).",
+      "exemples": [
+        {
+          "he": "אני רוצה לכתוב",
+          "nikud": "אֲנִי רוֹצֶה לִכְתֹּב",
+          "fr": "je veux écrire"
+        },
+        {
+          "he": "צריך לדבר איתו",
+          "nikud": "צָרִיךְ לְדַבֵּר אִתּוֹ",
+          "fr": "il faut lui parler"
+        },
+        {
+          "he": "אפשר להיכנס",
+          "nikud": "אֶפְשָׁר לְהִכָּנֵס",
+          "fr": "on peut entrer"
+        }
+      ]
+    },
+    {
+      "titre": "Ni concordance des temps, ni subjonctif",
+      "texte": "Quand on rapporte des paroles, on garde le temps de la phrase d'origine : « il a dit qu'il est fatigué », « elle a dit qu'elle viendra ». Là où le français met le subjonctif, l'hébreu met ש suivi du futur. Après אם (si) et כש (quand), on emploie le futur pour une action à venir.",
+      "exemples": [
+        {
+          "he": "הוא אמר שהוא עייף",
+          "nikud": "הוּא אָמַר שֶׁהוּא עָיֵף",
+          "fr": "il a dit qu'il était fatigué (mot à mot : « qu'il est fatigué »)"
+        },
+        {
+          "he": "היא אמרה שתבוא",
+          "nikud": "הִיא אָמְרָה שֶׁתָּבוֹא",
+          "fr": "elle a dit qu'elle viendrait (mot à mot : « qu'elle viendra »)"
+        },
+        {
+          "he": "אני רוצה שתבוא",
+          "nikud": "אֲנִי רוֹצֶה שֶׁתָּבוֹא",
+          "fr": "je veux que tu viennes"
+        },
+        {
+          "he": "אם תבוא, נדבר.",
+          "fr": "Si tu viens, nous parlerons (futur des deux côtés)."
+        }
+      ]
+    },
+    {
+      "titre": "היה + présent : l'habitude et le conditionnel",
+      "texte": "Le passé de היה (être) suivi d'un verbe au présent exprime une habitude du passé (« je me levais »), ou le conditionnel (« j'apprendrais », « je voudrais »).",
+      "exemples": [
+        {
+          "he": "כשהייתי ילד, הייתי קם מוקדם.",
+          "fr": "Quand j'étais enfant, je me levais tôt."
+        },
+        {
+          "he": "אם היה לי זמן, הייתי לומד ערבית.",
+          "fr": "Si j'avais le temps, j'apprendrais l'arabe."
+        },
+        {
+          "he": "הייתי רוצה לשאול משהו",
+          "nikud": "הָיִיתִי רוֹצֶה לִשְׁאֹל מַשֶּׁהוּ",
+          "fr": "je voudrais demander quelque chose"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "כתב",
+    "nikud": "כָּתַב",
+    "fr": "écrire",
+    "ref": null
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "לכתוב",
+      "nikud": "לִכְתֹּב"
+    },
+    "present": {
+      "ms": {
+        "he": "כותב",
+        "nikud": "כּוֹתֵב"
+      },
+      "fs": {
+        "he": "כותבת",
+        "nikud": "כּוֹתֶבֶת"
+      },
+      "mp": {
+        "he": "כותבים",
+        "nikud": "כּוֹתְבִים"
+      },
+      "fp": {
+        "he": "כותבות",
+        "nikud": "כּוֹתְבוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "כתבתי",
+        "nikud": "כָּתַבְתִּי"
+      },
+      "2ms": {
+        "he": "כתבת",
+        "nikud": "כָּתַבְתָּ"
+      },
+      "2fs": {
+        "he": "כתבת",
+        "nikud": "כָּתַבְתְּ"
+      },
+      "3ms": {
+        "he": "כתב",
+        "nikud": "כָּתַב"
+      },
+      "3fs": {
+        "he": "כתבה",
+        "nikud": "כָּתְבָה"
+      },
+      "1p": {
+        "he": "כתבנו",
+        "nikud": "כָּתַבְנוּ"
+      },
+      "2mp": {
+        "he": "כתבתם",
+        "nikud": "כְּתַבְתֶּם"
+      },
+      "2fp": {
+        "he": "כתבתן",
+        "nikud": "כְּתַבְתֶּן"
+      },
+      "3p": {
+        "he": "כתבו",
+        "nikud": "כָּתְבוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אכתוב",
+        "nikud": "אֶכְתֹּב"
+      },
+      "2ms": {
+        "he": "תכתוב",
+        "nikud": "תִּכְתֹּב"
+      },
+      "2fs": {
+        "he": "תכתבי",
+        "nikud": "תִּכְתְּבִי"
+      },
+      "3ms": {
+        "he": "יכתוב",
+        "nikud": "יִכְתֹּב"
+      },
+      "3fs": {
+        "he": "תכתוב",
+        "nikud": "תִּכְתֹּב"
+      },
+      "1p": {
+        "he": "נכתוב",
+        "nikud": "נִכְתֹּב"
+      },
+      "2p": {
+        "he": "תכתבו",
+        "nikud": "תִּכְתְּבוּ"
+      },
+      "3p": {
+        "he": "יכתבו",
+        "nikud": "יִכְתְּבוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "כתוב",
+        "nikud": "כְּתֹב"
+      },
+      "fs": {
+        "he": "כתבי",
+        "nikud": "כִּתְבִי"
+      },
+      "p": {
+        "he": "כתבו",
+        "nikud": "כִּתְבוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "אתמול כתבנו לעירייה.",
+        "fr": "Hier, nous avons écrit à la mairie."
+      },
+      {
+        "temps": "present",
+        "he": "מה אתה כותב?",
+        "fr": "Qu'est-ce que tu écris ?"
+      },
+      {
+        "temps": "futur",
+        "he": "אכתוב לך כשאגיע.",
+        "fr": "Je t'écrirai quand j'arriverai."
+      },
+      {
+        "temps": "imperatif",
+        "he": "כתבי לי כשתגיעי הביתה.",
+        "fr": "Écris-moi quand tu arriveras à la maison (à une femme)."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אל תשכח לכתוב את הכתובת.",
+        "fr": "N'oublie pas d'écrire l'adresse."
+      }
+    ],
+    "note": "Les terminaisons du passé et les préfixes du futur sont les mêmes dans tous les binyanim. Les formes en ־נה du féminin pluriel (תכתובנה) appartiennent à la langue soutenue : l'hébreu d'aujourd'hui emploie le masculin."
+  },
+  "pieges": [
+    "Chercher un imparfait : « je lisais » se dit au passé (קראתי) ou, pour une habitude, הייתי קורא.",
+    "Oublier d'accorder le présent : une femme dit אני כותבת, אני רוצה (rotsa), אני יודעת.",
+    "Mettre le présent après « si » et « quand » comme en français : pour une action à venir, l'hébreu met le futur (אם תבוא, כשתגיע).",
+    "Interdire avec לא et l'impératif : on dit אל תכתוב, jamais לא כתוב."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "binyan-paal",
+    "racines-faibles",
+    "pronoms-personnels",
+    "negation",
+    "subordonnees-avec-she",
+    "phrase-sans-verbe-etre"
+  ],
+  "mots": [
+    {
+      "mot": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "בא",
+      "ref": "mots/ב/בא/בא.json"
+    },
+    {
+      "mot": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "mot": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "יכול",
+      "ref": "mots/י/יכ/יכול.json"
+    },
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    {
+      "mot": "הלך",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "כתב",
+      "note": "écrire, le verbe modèle",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/temps-du-verbe.json",
+    "lisible": "grammaire/temps-du-verbe.md",
+    "fiches": [
+      {
+        "mot": "אמר",
+        "id": "אמר",
+        "ref": "mots/א/אמ/אמר.json"
+      },
+      {
+        "mot": "בא",
+        "id": "בא",
+        "ref": "mots/ב/בא/בא.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "הלך",
+        "id": "הלך",
+        "ref": "mots/ה/הל/הלך.json"
+      },
+      {
+        "mot": "ידע",
+        "id": "ידע",
+        "ref": "mots/י/יד/ידע.json"
+      },
+      {
+        "mot": "יכול",
+        "id": "יכול",
+        "ref": "mots/י/יכ/יכול.json"
+      },
+      {
+        "mot": "רצה",
+        "id": "רצה",
+        "ref": "mots/ר/רצ/רצה.json"
+      }
+    ]
+  }
+}

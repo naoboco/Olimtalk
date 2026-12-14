@@ -1,0 +1,15 @@
+{
+  "a_quoi_sert_ce_fichier": "Le style commun des images du dictionnaire. La consigne envoyée au générateur d'images est « consigne », où {sujet} est remplacé par le champ image.sujet de la fiche. La liste des images à produire, consigne comprise, est dans index/images-a-produire.json.",
+  "modele_conseille": "GPT Image (gpt-image-2 ou plus récent)",
+  "format": "1:1",
+  "taille_de_production": "1024 × 1024",
+  "taille_rangee": "512 × 512, WebP",
+  "consigne": "A flat vector illustration of {sujet}. One clear subject, centered, filling about two thirds of the frame, with even margins around it. Simple rounded shapes with bold, clean dark navy outlines and flat colors in a warm, limited palette: teal, sunflower yellow, coral red, sky blue and cream, with soft flat shadows and no gradients. People are simple, friendly cartoon figures with varied skin tones. Friendly picture-dictionary style for language learners, easy to read at thumbnail size. Plain white background. No text, no letters, no numbers, no watermark. Square 1:1 image.",
+  "regles": [
+    "Une image par fiche, pour ce qui se montre : un objet, un être, une action, un lieu. Un mot-outil ou une abstraction n'a pas d'image (image: null).",
+    "Le sujet (image.sujet) est écrit en anglais, concret, sans texte : ce qu'on voit, pas le mot.",
+    "Aucune lettre dans l'image, ni hébraïque ni latine : les générateurs écrivent mal l'hébreu, et le mot est déjà dans la fiche.",
+    "Pas de personne réelle, pas de marque, pas de personnage protégé.",
+    "Même style pour toutes : on ne change la consigne que pour tout le dictionnaire à la fois."
+  ]
+}

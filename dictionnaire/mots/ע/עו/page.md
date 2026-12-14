@@ -26,11 +26,15 @@
    - *האוטובוס יגיע עוד חמש דקות.* — Le bus arrivera dans cinq minutes.
    - *נתראה עוד שבוע.* — On se voit dans une semaine.
 
+**Histoire, 1993** (Début de la deuxième chaîne de télévision) : בנובמבר 1993 התחיל ערוץ 2 לשדר, ולצופים בישראל היה עוד ערוץ טלוויזיה. — En novembre 1993, la deuxième chaîne commence à émettre : les téléspectateurs israéliens ont une chaîne de télévision de plus.
+
 **Synonymes** : עדיין (encore, toujours (sens 2)) · נוסף (supplémentaire (sens 1))
 
 **Contraires** : כבר (déjà) · די (assez, ça suffit)
 
 **Voir aussi** : [גם](../../ג/גמ/page.md#גם) · שוב (de nouveau) · יותר (plus)
+
+**Même racine ע-ו-ד** : עודד (pi'el, encourager) · העיד (hif'il, témoigner) · התעודד (hitpa'el, reprendre courage) · עד (témoin) · עדות (témoignage) · תעודה (certificat, attestation, pièce (תעודת זהות : carte d'identité)) · עידוד (encouragement) · מעודד (encourageant) · עוד מעט (bientôt, dans un instant) · בעוד (dans (un délai) ; tandis que)
 
 **Expressions**
 
@@ -46,6 +50,8 @@
 **Pour sourire** : 'עוד חמש דקות' היא יחידת הזמן הגמישה ביותר בישראל. — « Encore cinq minutes » est l'unité de temps la plus élastique d'Israël.
 
 **À savoir** : Le français « encore » se partage en hébreu : עוד (davantage, toujours), שוב (de nouveau) et עדיין (toujours, pas fini). « Pas encore » se dit עוד לא ou עדיין לא.
+
+**Grammaire** : [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 
@@ -70,6 +76,8 @@ Fiche : [עוד.json](עוד.json) · non relue
    - en : pilgrim, person called up to the Torah · es : peregrino, llamado a la Torá · ru : паломник, вызванный к Торе · ar : حاج, المدعو لقراءة التوراة
    - *בשבת היו שבעה עולים לתורה.* — Le shabbat, sept fidèles ont été appelés à la Torah.
 
+**Histoire, 1990** (La grande immigration de l'ex-URSS) : בשנות התשעים הגיעו לישראל כמיליון עולים מברית המועצות לשעבר. — Dans les années 1990, environ un million d'immigrants arrivent en Israël de l'ex-Union soviétique.
+
 **Formes** : féminin עוֹלָה · pluriel עוֹלִים · féminin pluriel עוֹלוֹת
 
 **Synonymes** : מהגר (immigrant en général, sans l'idée de retour en Israël)
@@ -77,6 +85,8 @@ Fiche : [עוד.json](עוד.json) · non relue
 **Contraires** : יורד (Israélien parti vivre à l'étranger ; mot à mot « celui qui descend »)
 
 **Voir aussi** : עלייה (alyah, immigration en Israël ; montée) · עלה (monter ; immigrer en Israël ; coûter) · [ותיק](../../ו/ות/page.md#ותיק) · [חדש](../../ח/חד/page.md#חדש) · אולפן (oulpan, cours d'hébreu)
+
+**Même racine ע-ל-ה** : עלה (pa'al, monter ; coûter ; immigrer en Israël) · העלה (hif'il, faire monter, augmenter ; mettre en ligne) · הועלה (houf'al, être monté, être mis en ligne) · התעלה (hitpa'el, s'élever, se surpasser) · עלייה (montée, hausse ; immigration en Israël (alyah)) · העלאה (augmentation (de salaire) ; mise en ligne) · מעלית (ascenseur) · מעלה (degré ; qualité, mérite) · עלה (feuille (d'arbre)) · תעלה (canal, fossé) · עילוי (prodige, surdoué) · עליון (supérieur, suprême) · מעולה (excellent) · למעלה (en haut, vers le haut)
 
 **Expressions**
 
@@ -90,6 +100,8 @@ Fiche : [עוד.json](עוד.json) · non relue
 **Pour sourire** : עולה חדש נשאר 'חדש' עד שהוא מתחיל להתלונן כמו כולם. — Un nouvel immigrant reste « nouveau » jusqu'au jour où il se met à râler comme tout le monde.
 
 **À savoir** : Mot à mot « celui qui monte » : on « monte » en Israël (עלייה) et l'on en « descend » (ירידה). Au féminin, le mot s'écrit de la même façon, עולה, mais se lit o-LA. La même forme est aussi le présent du verbe עלה : המחיר עולה (le prix monte), כמה זה עולה ? (combien ça coûte ?).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique · Le sens « immigrant en Israël » prolonge l'emploi biblique de עלה, « monter » vers la terre d'Israël (Esdras 2, 1).
 

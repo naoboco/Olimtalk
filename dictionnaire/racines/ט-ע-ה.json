@@ -1,13 +1,58 @@
 {
   "racine": "ט-ע-ה",
-  "sens": null,
+  "sens": "se tromper",
   "mots": [
+    {
+      "mot": "טעה",
+      "nikud": "טָעָה",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "se tromper",
+      "ref": null
+    },
+    {
+      "mot": "הטעה",
+      "nikud": "הִטְעָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "induire en erreur, tromper",
+      "ref": null
+    },
+    {
+      "mot": "הוטעה",
+      "nikud": "הֻטְעָה",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être induit en erreur",
+      "ref": null
+    },
     {
       "mot": "טעות",
       "nikud": "טָעוּת",
       "nature": "nom",
       "fr": "erreur, faute",
       "ref": "mots/ט/טע/טעות.json"
+    },
+    {
+      "mot": "הטעיה",
+      "nikud": "הַטְעָיָה",
+      "nature": "nom",
+      "fr": "tromperie, fait d'induire en erreur",
+      "ref": null
+    },
+    {
+      "mot": "מוטעה",
+      "nikud": "מֻטְעֶה",
+      "nature": "adjectif",
+      "fr": "erroné",
+      "ref": null
+    },
+    {
+      "mot": "מטעה",
+      "nikud": "מַטְעֶה",
+      "nature": "adjectif",
+      "fr": "trompeur",
+      "ref": null
     }
   ]
 }

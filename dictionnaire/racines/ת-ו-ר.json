@@ -1,13 +1,57 @@
 {
   "racine": "ת-ו-ר",
-  "sens": null,
+  "sens": "parcourir, faire le tour",
+  "note": "Le lien entre תור (le tour, la file) et le verbe תר (parcourir) est probable, sans être certain. תור désigne aussi la tourterelle : c'est un autre mot.",
   "mots": [
+    {
+      "mot": "תר",
+      "nikud": "תָּר",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "parcourir, explorer",
+      "ref": null
+    },
     {
       "mot": "תור",
       "nikud": "תּוֹר",
       "nature": "nom",
-      "fr": "file d'attente, queue",
+      "fr": "file d'attente ; tour ; rendez-vous",
       "ref": "mots/ת/תו/תור.json"
+    },
+    {
+      "mot": "בתור",
+      "nikud": "בְּתוֹר",
+      "nature": "preposition",
+      "fr": "en tant que, comme",
+      "ref": null
+    },
+    {
+      "mot": "תורן",
+      "nikud": "תּוֹרָן",
+      "nature": "nom",
+      "fr": "personne de service, de garde",
+      "ref": null
+    },
+    {
+      "mot": "תורנות",
+      "nikud": "תּוֹרָנוּת",
+      "nature": "nom",
+      "fr": "tour de service, garde",
+      "ref": null
+    },
+    {
+      "mot": "תייר",
+      "nikud": "תַּיָּר",
+      "nature": "nom",
+      "fr": "touriste",
+      "ref": null
+    },
+    {
+      "mot": "תיירות",
+      "nikud": "תַּיָּרוּת",
+      "nature": "nom",
+      "fr": "tourisme",
+      "ref": null
     }
   ]
 }

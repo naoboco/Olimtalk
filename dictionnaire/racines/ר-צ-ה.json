@@ -1,6 +1,7 @@
 {
   "racine": "ר-צ-ה",
-  "sens": null,
+  "sens": "vouloir, agréer",
+  "note": "Le verbe ריצה (רִצָּה) s'écrit comme le nom ריצה (la course à pied), qui vient de la racine ר-ו-צ.",
   "mots": [
     {
       "mot": "רצה",
@@ -9,6 +10,57 @@
       "binyan": "paal",
       "fr": "vouloir",
       "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "ריצה",
+      "nikud": "רִצָּה",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "purger (une peine) ; contenter",
+      "ref": null
+    },
+    {
+      "mot": "התרצה",
+      "nikud": "הִתְרַצָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se laisser convaincre, céder",
+      "ref": null
+    },
+    {
+      "mot": "רצון",
+      "nikud": "רָצוֹן",
+      "nature": "nom",
+      "fr": "volonté, désir",
+      "ref": null
+    },
+    {
+      "mot": "ברצון",
+      "nikud": "בְּרָצוֹן",
+      "nature": "adverbe",
+      "fr": "volontiers",
+      "ref": null
+    },
+    {
+      "mot": "רצוי",
+      "nikud": "רָצוּי",
+      "nature": "adjectif",
+      "fr": "souhaitable",
+      "ref": null
+    },
+    {
+      "mot": "מרוצה",
+      "nikud": "מְרֻצֶּה",
+      "nature": "adjectif",
+      "fr": "content, satisfait",
+      "ref": null
+    },
+    {
+      "mot": "שביעות רצון",
+      "nikud": "שְׂבִיעוּת רָצוֹן",
+      "nature": "locution",
+      "fr": "satisfaction",
+      "ref": null
     }
   ]
 }

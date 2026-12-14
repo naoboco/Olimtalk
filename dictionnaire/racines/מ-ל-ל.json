@@ -1,13 +1,78 @@
 {
   "racine": "מ-ל-ל",
-  "sens": null,
+  "sens": "le mot, la parole",
+  "note": "תמלל vient du nom תמליל : la racine s'est allongée d'un ת (ת-מ-ל-ל).",
   "mots": [
+    {
+      "mot": "תמלל",
+      "nikud": "תִּמְלֵל",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "transcrire (un enregistrement)",
+      "ref": null
+    },
     {
       "mot": "מילה",
       "nikud": "מִלָּה",
       "nature": "nom",
       "fr": "mot",
       "ref": "mots/מ/מי/מילה.json"
+    },
+    {
+      "mot": "מילון",
+      "nikud": "מִלּוֹן",
+      "nature": "nom",
+      "fr": "dictionnaire",
+      "ref": null
+    },
+    {
+      "mot": "מלל",
+      "nikud": "מֶלֶל",
+      "nature": "nom",
+      "fr": "texte, paroles ; verbiage",
+      "ref": null
+    },
+    {
+      "mot": "מילית",
+      "nikud": "מִלִּית",
+      "nature": "nom",
+      "fr": "particule (grammaire)",
+      "ref": null
+    },
+    {
+      "mot": "תמליל",
+      "nikud": "תַּמְלִיל",
+      "nature": "nom",
+      "fr": "paroles (d'une chanson) ; transcription",
+      "ref": null
+    },
+    {
+      "mot": "מילונאי",
+      "nikud": "מִלּוֹנַאי",
+      "nature": "nom",
+      "fr": "lexicographe",
+      "ref": null
+    },
+    {
+      "mot": "מילת יחס",
+      "nikud": "מִלַּת יַחַס",
+      "nature": "locution",
+      "fr": "préposition",
+      "ref": null
+    },
+    {
+      "mot": "מילולי",
+      "nikud": "מִלּוּלִי",
+      "nature": "adjectif",
+      "fr": "littéral ; verbal",
+      "ref": null
+    },
+    {
+      "mot": "מילולית",
+      "nikud": "מִלּוּלִית",
+      "nature": "adverbe",
+      "fr": "littéralement, mot à mot",
+      "ref": null
     }
   ]
 }

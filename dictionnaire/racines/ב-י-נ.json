@@ -1,6 +1,7 @@
 {
   "racine": "ב-י-נ",
-  "sens": null,
+  "sens": "comprendre, discerner",
+  "note": "La préposition בין (« entre ») est de la même racine : comprendre, c'est distinguer entre les choses.",
   "mots": [
     {
       "mot": "הבין",
@@ -9,6 +10,71 @@
       "binyan": "hifil",
       "fr": "comprendre",
       "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "הובן",
+      "nikud": "הוּבַן",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être compris",
+      "ref": null
+    },
+    {
+      "mot": "התבונן",
+      "nikud": "הִתְבּוֹנֵן",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "observer, contempler",
+      "ref": null
+    },
+    {
+      "mot": "הבנה",
+      "nikud": "הֲבָנָה",
+      "nature": "nom",
+      "fr": "compréhension",
+      "ref": null
+    },
+    {
+      "mot": "בינה",
+      "nikud": "בִּינָה",
+      "nature": "nom",
+      "fr": "intelligence, discernement",
+      "ref": null
+    },
+    {
+      "mot": "תבונה",
+      "nikud": "תְּבוּנָה",
+      "nature": "nom",
+      "fr": "sagesse, raison",
+      "ref": null
+    },
+    {
+      "mot": "נבון",
+      "nikud": "נָבוֹן",
+      "nature": "adjectif",
+      "fr": "intelligent, avisé",
+      "ref": null
+    },
+    {
+      "mot": "מובן",
+      "nikud": "מוּבָן",
+      "nature": "adjectif",
+      "fr": "compréhensible, clair",
+      "ref": null
+    },
+    {
+      "mot": "בינוני",
+      "nikud": "בֵּינוֹנִי",
+      "nature": "adjectif",
+      "fr": "moyen",
+      "ref": null
+    },
+    {
+      "mot": "בין",
+      "nikud": "בֵּין",
+      "nature": "preposition",
+      "fr": "entre, parmi",
+      "ref": null
     }
   ]
 }

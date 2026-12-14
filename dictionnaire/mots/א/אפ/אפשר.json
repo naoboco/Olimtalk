@@ -100,6 +100,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1957,
+      "repere": "Ouverture du Heikhal HaTarbout à Tel-Aviv",
+      "he": "מאז 1957 אפשר לשמוע את התזמורת הפילהרמונית הישראלית בהיכל התרבות בתל אביב.",
+      "fr": "Depuis 1957, on peut écouter l'Orchestre philharmonique d'Israël au Heikhal HaTarbout, à Tel-Aviv."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ניתן",
@@ -186,9 +194,59 @@
       "ref": "mots/א/את/את.json"
     },
     "racine": "racines/א-פ-ש-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "אפשר",
+        "id": "אפשר-2",
+        "nikud": "אִפְשֵׁר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "permettre, rendre possible",
+        "ref": null
+      },
+      {
+        "mot": "התאפשר",
+        "nikud": "הִתְאַפְשֵׁר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "devenir possible",
+        "ref": null
+      },
+      {
+        "mot": "אפשרות",
+        "nikud": "אֶפְשָׁרוּת",
+        "nature": "nom",
+        "fr": "possibilité, option",
+        "ref": null
+      },
+      {
+        "mot": "אפשרי",
+        "nikud": "אֶפְשָׁרִי",
+        "nature": "adjectif",
+        "fr": "possible",
+        "ref": null
+      },
+      {
+        "mot": "אי אפשר",
+        "nikud": "אִי אֶפְשָׁר",
+        "nature": "adverbe",
+        "fr": "il est impossible (de), on ne peut pas",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

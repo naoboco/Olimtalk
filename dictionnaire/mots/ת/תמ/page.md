@@ -17,6 +17,8 @@
    - *אני תמיד שותה קפה בבוקר.* — Je bois toujours un café le matin.
    - *תמיד רציתי לגור ליד הים.* — J'ai toujours voulu habiter près de la mer.
 
+**Histoire, 2009** (Ada Yonath, prix Nobel de chimie) : עדה יונת תמיד האמינה במחקר שלה, גם כשמדענים אחרים חשבו שהוא בלתי אפשרי; ב-2009 היא קיבלה פרס נובל לכימיה. — Ada Yonath a toujours cru en sa recherche, même quand d'autres scientifiques la jugeaient impossible ; en 2009, elle a reçu le prix Nobel de chimie.
+
 **Synonymes** : כל הזמן (tout le temps) · לעולם (à jamais ; avec לא : jamais)
 
 **Contraires** : אף פעם (jamais (avec לא)) · לפעמים (parfois)

@@ -1,13 +1,87 @@
 {
   "racine": "פ-ש-ט",
-  "sens": null,
+  "sens": "étendre, déployer ; ôter ; d'où « simple », sans rien d'ajouté",
   "mots": [
+    {
+      "mot": "פשט",
+      "nikud": "פָּשַׁט",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "ôter (un vêtement) ; s'étendre ; faire une descente (police, armée)",
+      "ref": null
+    },
+    {
+      "mot": "פישט",
+      "nikud": "פִּשֵּׁט",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "simplifier",
+      "ref": null
+    },
+    {
+      "mot": "הפשיט",
+      "nikud": "הִפְשִׁיט",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "déshabiller ; rendre abstrait",
+      "ref": null
+    },
+    {
+      "mot": "התפשט",
+      "nikud": "הִתְפַּשֵּׁט",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se déshabiller ; se répandre, se propager",
+      "ref": null
+    },
     {
       "mot": "פשוט",
       "nikud": "פָּשׁוּט",
       "nature": "adjectif",
-      "fr": "simple, facile",
+      "fr": "simple",
       "ref": "mots/פ/פש/פשוט.json"
+    },
+    {
+      "mot": "פשטות",
+      "nikud": "פַּשְׁטוּת",
+      "nature": "nom",
+      "fr": "simplicité",
+      "ref": null
+    },
+    {
+      "mot": "פישוט",
+      "nikud": "פִּשּׁוּט",
+      "nature": "nom",
+      "fr": "simplification",
+      "ref": null
+    },
+    {
+      "mot": "פשיטה",
+      "nikud": "פְּשִׁיטָה",
+      "nature": "nom",
+      "fr": "descente, raid",
+      "ref": null
+    },
+    {
+      "mot": "פשיטת רגל",
+      "nikud": "פְּשִׁיטַת רֶגֶל",
+      "nature": "locution",
+      "fr": "faillite",
+      "ref": null
+    },
+    {
+      "mot": "התפשטות",
+      "nikud": "הִתְפַּשְּׁטוּת",
+      "nature": "nom",
+      "fr": "propagation, expansion",
+      "ref": null
+    },
+    {
+      "mot": "מופשט",
+      "nikud": "מֻפְשָׁט",
+      "nature": "adjectif",
+      "fr": "abstrait",
+      "ref": null
     }
   ]
 }

@@ -1,13 +1,116 @@
 {
   "racine": "ע-ל-ה",
-  "sens": null,
+  "sens": "monter",
   "mots": [
+    {
+      "mot": "עלה",
+      "nikud": "עָלָה",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "monter ; coûter ; immigrer en Israël",
+      "ref": null
+    },
+    {
+      "mot": "העלה",
+      "nikud": "הֶעֱלָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire monter, augmenter ; mettre en ligne",
+      "ref": null
+    },
+    {
+      "mot": "הועלה",
+      "nikud": "הָעֳלָה",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être monté, être mis en ligne",
+      "ref": null
+    },
+    {
+      "mot": "התעלה",
+      "nikud": "הִתְעַלָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'élever, se surpasser",
+      "ref": null
+    },
     {
       "mot": "עולה",
       "nikud": "עוֹלֶה",
       "nature": "nom",
       "fr": "immigrant (en Israël), olé",
       "ref": "mots/ע/עו/עולה.json"
+    },
+    {
+      "mot": "עלייה",
+      "nikud": "עֲלִיָּה",
+      "nature": "nom",
+      "fr": "montée, hausse ; immigration en Israël (alyah)",
+      "ref": null
+    },
+    {
+      "mot": "העלאה",
+      "nikud": "הַעֲלָאָה",
+      "nature": "nom",
+      "fr": "augmentation (de salaire) ; mise en ligne",
+      "ref": null
+    },
+    {
+      "mot": "מעלית",
+      "nikud": "מַעֲלִית",
+      "nature": "nom",
+      "fr": "ascenseur",
+      "ref": null
+    },
+    {
+      "mot": "מעלה",
+      "nikud": "מַעֲלָה",
+      "nature": "nom",
+      "fr": "degré ; qualité, mérite",
+      "ref": null
+    },
+    {
+      "mot": "עלה",
+      "id": "עלה-2",
+      "nikud": "עָלֶה",
+      "nature": "nom",
+      "fr": "feuille (d'arbre)",
+      "ref": null
+    },
+    {
+      "mot": "תעלה",
+      "nikud": "תְּעָלָה",
+      "nature": "nom",
+      "fr": "canal, fossé",
+      "ref": null
+    },
+    {
+      "mot": "עילוי",
+      "nikud": "עִלּוּי",
+      "nature": "nom",
+      "fr": "prodige, surdoué",
+      "ref": null
+    },
+    {
+      "mot": "עליון",
+      "nikud": "עֶלְיוֹן",
+      "nature": "adjectif",
+      "fr": "supérieur, suprême",
+      "ref": null
+    },
+    {
+      "mot": "מעולה",
+      "nikud": "מְעֻלֶּה",
+      "nature": "adjectif",
+      "fr": "excellent",
+      "ref": null
+    },
+    {
+      "mot": "למעלה",
+      "nikud": "לְמַעְלָה",
+      "nature": "adverbe",
+      "fr": "en haut, vers le haut",
+      "ref": null
     }
   ]
 }

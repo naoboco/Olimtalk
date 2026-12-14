@@ -119,6 +119,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1990,
+      "repere": "La grande immigration de l'ex-URSS",
+      "he": "בשנות התשעים הגיעו לישראל כמיליון עולים מברית המועצות לשעבר.",
+      "fr": "Dans les années 1990, environ un million d'immigrants arrivent en Israël de l'ex-Union soviétique."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מהגר",
@@ -208,9 +216,124 @@
       "ref": "mots/ע/עז/עזר.json"
     },
     "racine": "racines/ע-ל-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "עלה",
+        "nikud": "עָלָה",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "monter ; coûter ; immigrer en Israël",
+        "ref": null
+      },
+      {
+        "mot": "העלה",
+        "nikud": "הֶעֱלָה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire monter, augmenter ; mettre en ligne",
+        "ref": null
+      },
+      {
+        "mot": "הועלה",
+        "nikud": "הָעֳלָה",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être monté, être mis en ligne",
+        "ref": null
+      },
+      {
+        "mot": "התעלה",
+        "nikud": "הִתְעַלָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "s'élever, se surpasser",
+        "ref": null
+      },
+      {
+        "mot": "עלייה",
+        "nikud": "עֲלִיָּה",
+        "nature": "nom",
+        "fr": "montée, hausse ; immigration en Israël (alyah)",
+        "ref": null
+      },
+      {
+        "mot": "העלאה",
+        "nikud": "הַעֲלָאָה",
+        "nature": "nom",
+        "fr": "augmentation (de salaire) ; mise en ligne",
+        "ref": null
+      },
+      {
+        "mot": "מעלית",
+        "nikud": "מַעֲלִית",
+        "nature": "nom",
+        "fr": "ascenseur",
+        "ref": null
+      },
+      {
+        "mot": "מעלה",
+        "nikud": "מַעֲלָה",
+        "nature": "nom",
+        "fr": "degré ; qualité, mérite",
+        "ref": null
+      },
+      {
+        "mot": "עלה",
+        "id": "עלה-2",
+        "nikud": "עָלֶה",
+        "nature": "nom",
+        "fr": "feuille (d'arbre)",
+        "ref": null
+      },
+      {
+        "mot": "תעלה",
+        "nikud": "תְּעָלָה",
+        "nature": "nom",
+        "fr": "canal, fossé",
+        "ref": null
+      },
+      {
+        "mot": "עילוי",
+        "nikud": "עִלּוּי",
+        "nature": "nom",
+        "fr": "prodige, surdoué",
+        "ref": null
+      },
+      {
+        "mot": "עליון",
+        "nikud": "עֶלְיוֹן",
+        "nature": "adjectif",
+        "fr": "supérieur, suprême",
+        "ref": null
+      },
+      {
+        "mot": "מעולה",
+        "nikud": "מְעֻלֶּה",
+        "nature": "adjectif",
+        "fr": "excellent",
+        "ref": null
+      },
+      {
+        "mot": "למעלה",
+        "nikud": "לְמַעְלָה",
+        "nature": "adverbe",
+        "fr": "en haut, vers le haut",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

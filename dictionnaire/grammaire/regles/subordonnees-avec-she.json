@@ -1,0 +1,278 @@
+{
+  "id": "subordonnees-avec-she",
+  "titre": "ש : « que », « qui » et les subordonnées",
+  "titre_he": "מִלַּת הַשִּׁעְבּוּד שֶׁ",
+  "categorie": "phrase",
+  "niveau": 1,
+  "resume": "La lettre ש, collée au mot qui suit, relie deux propositions : elle traduit « que » après un verbe et « qui », « que », « dont » après un nom. Elle entre aussi dans la plupart des conjonctions.",
+  "explication": [
+    "שֶׁ s'écrit toujours attaché au mot suivant, sans espace : שֶׁהוּא, שֶׁקָּרָאתִי. La consonne qui suit est redoublée (dagesh), sauf si c'est une gutturale.",
+    "Le même ש sert à deux choses que le français sépare : la complétive (« je pense que… ») et la relative (« le livre que j'ai lu »). Il ne change jamais de forme, quels que soient le genre et le nombre.",
+    "Dans une relative, quand le français dit « avec qui », « dont », « où », l'hébreu garde ש et reprend le nom plus loin par un pronom : הָאִישׁ שֶׁדִּבַּרְתִּי אִתּוֹ, mot à mot « l'homme que j'ai parlé avec lui ».",
+    "Il n'y a pas de subjonctif. Après un verbe de volonté ou une conjonction de but, la subordonnée se met au futur."
+  ],
+  "points": [
+    {
+      "titre": "« Que » après un verbe",
+      "texte": "Après dire, penser, savoir, espérer. Le temps de la subordonnée est celui des paroles ou de la pensée d'origine.",
+      "exemples": [
+        {
+          "he": "אני חושב שהוא בא.",
+          "nikud": "אֲנִי חוֹשֵׁב שֶׁהוּא בָּא.",
+          "fr": "Je pense qu'il vient."
+        },
+        {
+          "he": "אני יודע שזה קשה.",
+          "nikud": "אֲנִי יוֹדֵעַ שֶׁזֶּה קָשֶׁה.",
+          "fr": "Je sais que c'est difficile."
+        },
+        {
+          "he": "היא אמרה שאין לה זמן.",
+          "nikud": "הִיא אָמְרָה שֶׁאֵין לָהּ זְמַן.",
+          "fr": "Elle a dit qu'elle n'avait pas le temps."
+        }
+      ]
+    },
+    {
+      "titre": "« Qui », « que » après un nom",
+      "texte": "ש suit directement le nom qu'il complète.",
+      "exemples": [
+        {
+          "he": "הספר שקראתי",
+          "nikud": "הַסֵּפֶר שֶׁקָּרָאתִי",
+          "fr": "le livre que j'ai lu"
+        },
+        {
+          "he": "האישה שגרה פה",
+          "nikud": "הָאִשָּׁה שֶׁגָּרָה פֹּה",
+          "fr": "la femme qui habite ici"
+        },
+        {
+          "he": "הילדים שראינו",
+          "nikud": "הַיְּלָדִים שֶׁרָאִינוּ",
+          "fr": "les enfants que nous avons vus"
+        }
+      ]
+    },
+    {
+      "titre": "Avec une préposition : le pronom de reprise",
+      "texte": "La préposition reste près du verbe et porte un suffixe qui renvoie au nom.",
+      "exemples": [
+        {
+          "he": "האיש שדיברתי איתו",
+          "nikud": "הָאִישׁ שֶׁדִּבַּרְתִּי אִתּוֹ",
+          "fr": "l'homme avec qui j'ai parlé"
+        },
+        {
+          "he": "החברה שסיפרתי לך עליה",
+          "nikud": "הַחֲבֵרָה שֶׁסִּפַּרְתִּי לְךָ עָלֶיהָ",
+          "fr": "l'amie dont je t'ai parlé"
+        },
+        {
+          "he": "העיר שנולדתי בה",
+          "nikud": "הָעִיר שֶׁנּוֹלַדְתִּי בָּהּ",
+          "fr": "la ville où je suis né"
+        }
+      ]
+    },
+    {
+      "titre": "Le temps : כש, לפני ש, אחרי ש, עד ש",
+      "texte": "כש (quand) se colle au mot suivant ; les autres gardent leur espace avant ש.",
+      "exemples": [
+        {
+          "he": "כשהגעתי, הוא כבר הלך.",
+          "nikud": "כְּשֶׁהִגַּעְתִּי, הוּא כְּבָר הָלַךְ.",
+          "fr": "Quand je suis arrivé, il était déjà parti."
+        },
+        {
+          "he": "לפני שאתה יוצא",
+          "nikud": "לִפְנֵי שֶׁאַתָּה יוֹצֵא",
+          "fr": "avant que tu sortes"
+        },
+        {
+          "he": "אחרי שאכלנו",
+          "nikud": "אַחֲרֵי שֶׁאָכַלְנוּ",
+          "fr": "après avoir mangé"
+        },
+        {
+          "he": "חכה עד שאחזור.",
+          "nikud": "חַכֵּה עַד שֶׁאֶחְזֹר.",
+          "fr": "Attends que je revienne."
+        }
+      ]
+    },
+    {
+      "titre": "La cause et la concession : כי, בגלל ש, למרות ש",
+      "texte": "כי (parce que) est la conjonction de cause la plus courante et ne prend pas ש. בגלל ש est fréquent à l'oral ; l'écrit soigné préfère מפני ש ou משום ש.",
+      "exemples": [
+        {
+          "he": "לא באתי כי הייתי חולה.",
+          "nikud": "לֹא בָּאתִי כִּי הָיִיתִי חוֹלֶה.",
+          "fr": "Je ne suis pas venu parce que j'étais malade."
+        },
+        {
+          "he": "בגלל שירד גשם, נשארנו בבית.",
+          "nikud": "בִּגְלַל שֶׁיָּרַד גֶּשֶׁם, נִשְׁאַרְנוּ בַּבַּיִת.",
+          "fr": "Comme il pleuvait, nous sommes restés à la maison."
+        },
+        {
+          "he": "למרות שקר, יצאנו.",
+          "nikud": "לַמְרוֹת שֶׁקַּר, יָצָאנוּ.",
+          "fr": "Bien qu'il fasse froid, nous sommes sortis."
+        }
+      ]
+    },
+    {
+      "titre": "Le but et la volonté : כדי, רוצה ש",
+      "texte": "כדי est suivi de l'infinitif quand le sujet est le même, de ש et du futur quand il change. Après רוצה ש, ביקש ש : le futur.",
+      "exemples": [
+        {
+          "he": "אני לומד עברית כדי לעבוד.",
+          "nikud": "אֲנִי לוֹמֵד עִבְרִית כְּדֵי לַעֲבֹד.",
+          "fr": "J'apprends l'hébreu pour travailler."
+        },
+        {
+          "he": "דבר לאט כדי שאבין.",
+          "nikud": "דַּבֵּר לְאַט כְּדֵי שֶׁאָבִין.",
+          "fr": "Parle lentement pour que je comprenne."
+        },
+        {
+          "he": "אני רוצה שתבוא.",
+          "nikud": "אֲנִי רוֹצֶה שֶׁתָּבוֹא.",
+          "fr": "Je veux que tu viennes."
+        },
+        {
+          "he": "היא ביקשה שנחכה.",
+          "nikud": "הִיא בִּקְּשָׁה שֶׁנְּחַכֶּה.",
+          "fr": "Elle a demandé que nous attendions."
+        }
+      ]
+    },
+    {
+      "titre": "אם, « si » ; אשר, en langue soutenue",
+      "texte": "Après אם, on met le futur quand on parle de l'avenir, là où le français met le présent. אשר est l'équivalent soutenu de ש, dans les textes officiels et littéraires.",
+      "exemples": [
+        {
+          "he": "אם יהיה לי זמן, אבוא.",
+          "nikud": "אִם יִהְיֶה לִי זְמַן, אָבוֹא.",
+          "fr": "Si j'ai le temps, je viendrai."
+        },
+        {
+          "he": "אני לא יודע אם הוא בבית.",
+          "nikud": "אֲנִי לֹא יוֹדֵעַ אִם הוּא בַּבַּיִת.",
+          "fr": "Je ne sais pas s'il est à la maison."
+        },
+        {
+          "he": "הספר אשר קראתי",
+          "nikud": "הַסֵּפֶר אֲשֶׁר קָרָאתִי",
+          "fr": "le livre que j'ai lu (soutenu)"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Écrire ש séparé du mot suivant : il s'y colle toujours (שהוא, pas « ש הוא »).",
+    "Chercher un subjonctif : après רוצה ש, ביקש ש, כדי ש, on met le futur (אני רוצה שתבוא).",
+    "Appliquer la concordance des temps : « il a dit qu'il était fatigué » se dit הוא אמר שהוא עייף, au présent, comme dans ses paroles.",
+    "Chercher un mot pour « avec qui », « dont », « où » : on garde ש et on reprend par un pronom (האיש שדיברתי איתו)."
+  ],
+  "voir_aussi": [
+    "lettres-prefixes",
+    "temps-du-verbe",
+    "prepositions-avec-suffixes",
+    "questions"
+  ],
+  "mots": [
+    {
+      "mot": "ש",
+      "ref": "mots/ש/ש/ש.json"
+    },
+    {
+      "mot": "כי",
+      "ref": "mots/כ/כי/כי.json"
+    },
+    {
+      "mot": "אם",
+      "ref": "mots/א/אמ/אם.json"
+    },
+    {
+      "mot": "אחרי",
+      "note": "אחרי ש : après que",
+      "ref": "mots/א/אח/אחרי.json"
+    },
+    {
+      "mot": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "אמר",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "mot": "ידע",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    {
+      "mot": "רצה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "כדי",
+      "ref": null
+    },
+    {
+      "mot": "למרות",
+      "ref": null
+    },
+    {
+      "mot": "אשר",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/subordonnees-avec-she.json",
+    "lisible": "grammaire/subordonnees-avec-she.md",
+    "fiches": [
+      {
+        "mot": "אחרי",
+        "id": "אחרי",
+        "ref": "mots/א/אח/אחרי.json"
+      },
+      {
+        "mot": "אם",
+        "id": "אם",
+        "ref": "mots/א/אמ/אם.json"
+      },
+      {
+        "mot": "אמר",
+        "id": "אמר",
+        "ref": "mots/א/אמ/אמר.json"
+      },
+      {
+        "mot": "חשב",
+        "id": "חשב",
+        "ref": "mots/ח/חש/חשב.json"
+      },
+      {
+        "mot": "ידע",
+        "id": "ידע",
+        "ref": "mots/י/יד/ידע.json"
+      },
+      {
+        "mot": "כי",
+        "id": "כי",
+        "ref": "mots/כ/כי/כי.json"
+      },
+      {
+        "mot": "רצה",
+        "id": "רצה",
+        "ref": "mots/ר/רצ/רצה.json"
+      },
+      {
+        "mot": "ש",
+        "id": "ש",
+        "ref": "mots/ש/ש/ש.json"
+      }
+    ]
+  }
+}

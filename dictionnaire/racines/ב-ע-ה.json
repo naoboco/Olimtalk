@@ -1,6 +1,7 @@
 {
   "racine": "ב-ע-ה",
-  "sens": null,
+  "sens": "demander, poser une question",
+  "note": "Racine venue de l'araméen (בעי, « demander ») : une בעיה est d'abord une question posée. L'hébreu d'aujourd'hui n'en a gardé que בעיה et ses dérivés.",
   "mots": [
     {
       "mot": "בעיה",
@@ -8,6 +9,20 @@
       "nature": "nom",
       "fr": "problème, difficulté",
       "ref": "mots/ב/בע/בעיה.json"
+    },
+    {
+      "mot": "בעייתיות",
+      "nikud": "בְּעָיָתִיּוּת",
+      "nature": "nom",
+      "fr": "caractère problématique",
+      "ref": null
+    },
+    {
+      "mot": "בעייתי",
+      "nikud": "בְּעָיָתִי",
+      "nature": "adjectif",
+      "fr": "problématique",
+      "ref": null
     }
   ]
 }

@@ -1,13 +1,79 @@
 {
   "racine": "ש-ו-ב",
-  "sens": null,
+  "sens": "revenir, retourner",
   "mots": [
+    {
+      "mot": "שב",
+      "nikud": "שָׁב",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "revenir, retourner",
+      "ref": null
+    },
+    {
+      "mot": "השיב",
+      "nikud": "הֵשִׁיב",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "répondre ; rendre, restituer",
+      "ref": null
+    },
+    {
+      "mot": "הושב",
+      "nikud": "הוּשַׁב",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être rendu, restitué",
+      "ref": null
+    },
     {
       "mot": "תשובה",
       "nikud": "תְּשׁוּבָה",
       "nature": "nom",
-      "fr": "réponse",
+      "fr": "réponse ; repentir",
       "ref": "mots/ת/תש/תשובה.json"
+    },
+    {
+      "mot": "שוב",
+      "nikud": "שׁוּב",
+      "nature": "adverbe",
+      "fr": "de nouveau, encore",
+      "ref": null
+    },
+    {
+      "mot": "שיבה",
+      "nikud": "שִׁיבָה",
+      "nature": "nom",
+      "fr": "retour",
+      "ref": null
+    },
+    {
+      "mot": "שבות",
+      "nikud": "שְׁבוּת",
+      "nature": "nom",
+      "fr": "retour (dans חוק השבות, la Loi du retour)",
+      "ref": null
+    },
+    {
+      "mot": "השבה",
+      "nikud": "הֲשָׁבָה",
+      "nature": "nom",
+      "fr": "restitution",
+      "ref": null
+    },
+    {
+      "mot": "משוב",
+      "nikud": "מָשׁוֹב",
+      "nature": "nom",
+      "fr": "retour d'information",
+      "ref": null
+    },
+    {
+      "mot": "שובב",
+      "nikud": "שׁוֹבָב",
+      "nature": "adjectif",
+      "fr": "espiègle, polisson",
+      "ref": null
     }
   ]
 }

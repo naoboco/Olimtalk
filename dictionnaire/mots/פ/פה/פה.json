@@ -63,6 +63,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2019,
+      "repere": "L'Eurovision à Tel-Aviv",
+      "he": "במאי 2019 נערך האירוויזיון פה, בישראל: אלפי אורחים מכל אירופה הגיעו לתל אביב.",
+      "fr": "En mai 2019, l'Eurovision a lieu ici, en Israël : des milliers de visiteurs venus de toute l'Europe arrivent à Tel-Aviv."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כאן",

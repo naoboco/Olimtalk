@@ -52,7 +52,7 @@ Impératif : דַּבֵּר (à un homme) · דַּבְּרִי (à une femme) �
 
 **Voir aussi** : [דבר](../../ד/דב/page.md#דבר) · [אמר](../../א/אמ/page.md#אמר) · שפה
 
-**Même racine ד-ב-ר** : [דבר](../../ד/דב/page.md#דבר) (chose)
+**Même racine ד-ב-ר** : נדבר (nif'al, se parler, se concerter) · הדביר (hif'il, éliminer (des nuisibles), venir à bout de) · [דבר](../../ד/דב/page.md#דבר) (chose ; parole) · דיבור (parole, fait de parler) · דובר (porte-parole ; locuteur (d'une langue)) · דברן (bavard) · הידברות (dialogue, pourparlers) · מדבר (désert) · הדברה (désinsectisation, lutte contre les nuisibles) · מדובר (parlé ; dont il est question)
 
 **Expressions**
 
@@ -64,6 +64,8 @@ Impératif : דַּבֵּר (à un homme) · דַּבְּרִי (à une femme) �
 **Pour sourire** : הוא מדבר שש שפות ולא יודע לשתוק באף אחת. — Il parle six langues et ne sait se taire dans aucune.
 
 **À savoir** : Ne pas confondre avec אמר : דיבר, c'est parler ; אמר, c'est dire quelque chose. On écrit דיבר sans nikud et דִּבֵּר avec.
+
+**Grammaire** : [Le binyan pi'el](../../../grammaire/binyan-piel.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md) · [Les sept binyanim](../../../grammaire/binyanim-vue-d-ensemble.md) · [Les verbes et leurs prépositions](../../../grammaire/verbes-et-prepositions.md)
 
 **Origine** : biblique
 

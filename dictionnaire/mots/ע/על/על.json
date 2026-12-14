@@ -164,6 +164,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1983,
+      "repere": "Démission de Menahem Begin",
+      "he": "ב-1983 הודיע ראש הממשלה מנחם בגין על התפטרותו, ויצחק שמיר בא במקומו.",
+      "fr": "En 1983, le Premier ministre Menahem Begin annonce sa démission, et Yitzhak Shamir lui succède."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מעל",
@@ -259,7 +267,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

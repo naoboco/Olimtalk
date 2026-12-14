@@ -427,7 +427,12 @@
             "string",
             "null"
           ],
-          "description": "Chemin de l'image une fois produite, sinon null."
+          "description": "Chemin de l'image depuis le dossier du dictionnaire (images/<lettre>/<id>.webp) une fois produite, sinon null."
+        },
+        "source": {
+          "type": "string",
+          "minLength": 3,
+          "description": "D'où vient l'image : modèle qui l'a produite et date, ou auteur."
         }
       }
     },

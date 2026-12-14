@@ -21,6 +21,8 @@
    - en : problem (exercise) · es : problema (ejercicio) · ru : задача · ar : مسألة
    - *התלמידים פתרו בעיה בחשבון.* — Les élèves ont résolu un problème d'arithmétique.
 
+**Histoire, 1953** (Fondation de l'Académie de la langue hébraïque) : ב-1953 הוקמה האקדמיה ללשון העברית; אחת הבעיות שהיא פותרת: איך קוראים בעברית לדברים חדשים. — En 1953 est fondée l'Académie de la langue hébraïque ; l'un des problèmes qu'elle résout : comment nommer en hébreu les choses nouvelles.
+
 **Formes** : pluriel בְּעָיוֹת · état construit בְּעָיַת
 
 **Synonymes** : קושי (difficulté) · צרה (ennui, malheur) · תקלה (panne, incident)
@@ -28,6 +30,8 @@
 **Contraires** : פתרון (solution)
 
 **Voir aussi** : [תשובה](../../ת/תש/page.md#תשובה) · [קשה](../../ק/קש/page.md#קשה) · שאלה (question)
+
+**Même racine ב-ע-ה** : בעייתיות (caractère problématique) · בעייתי (problématique)
 
 **Expressions**
 
@@ -41,5 +45,7 @@
 **Pour sourire** : לכל בעיה יש פתרון; לכל פתרון יש בעיה חדשה. — À tout problème sa solution ; à toute solution son nouveau problème.
 
 **À savoir** : Trois syllabes : be-a-YA. Le ע ne s'entend presque pas, mais il sépare bien les deux voyelles.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 Fiche : [בעיה.json](בעיה.json) · non relue

@@ -152,6 +152,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1973,
+      "repere": "Mort de David Ben Gourion",
+      "he": "דוד בן-גוריון, חבר קיבוץ שדה בוקר, מת ב-1 בדצמבר 1973 ונקבר בנגב, לא רחוק מהקיבוץ.",
+      "fr": "David Ben Gourion, membre du kibboutz Sdé Boker, meurt le 1er décembre 1973 ; il est enterré dans le Néguev, non loin du kibboutz."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ידיד",
@@ -243,9 +251,140 @@
       "ref": "mots/ח/חד/חדש.json"
     },
     "racine": "racines/ח-ב-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "חבר",
+        "id": "חבר-2",
+        "nikud": "חָבַר",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "se joindre (à), s'associer",
+        "ref": null
+      },
+      {
+        "mot": "חיבר",
+        "nikud": "חִבֵּר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "relier, joindre ; composer, rédiger ; additionner",
+        "ref": null
+      },
+      {
+        "mot": "חובר",
+        "nikud": "חֻבַּר",
+        "nature": "verbe",
+        "binyan": "pual",
+        "fr": "être relié ; être composé",
+        "ref": null
+      },
+      {
+        "mot": "התחבר",
+        "nikud": "הִתְחַבֵּר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se connecter, se joindre",
+        "ref": null
+      },
+      {
+        "mot": "חברה",
+        "id": "חברה-2",
+        "nikud": "חֲבֵרָה",
+        "nature": "nom",
+        "fr": "amie ; petite amie",
+        "ref": null
+      },
+      {
+        "mot": "חברה",
+        "nikud": "חֶבְרָה",
+        "nature": "nom",
+        "fr": "société ; entreprise, compagnie",
+        "ref": null
+      },
+      {
+        "mot": "חברות",
+        "nikud": "חֲבֵרוּת",
+        "nature": "nom",
+        "fr": "amitié ; adhésion",
+        "ref": null
+      },
+      {
+        "mot": "חבורה",
+        "nikud": "חֲבוּרָה",
+        "nature": "nom",
+        "fr": "bande, groupe (d'amis)",
+        "ref": null
+      },
+      {
+        "mot": "חיבור",
+        "nikud": "חִבּוּר",
+        "nature": "nom",
+        "fr": "liaison, connexion ; rédaction ; addition",
+        "ref": null
+      },
+      {
+        "mot": "חוברת",
+        "nikud": "חוֹבֶרֶת",
+        "nature": "nom",
+        "fr": "brochure, fascicule, cahier d'exercices",
+        "ref": null
+      },
+      {
+        "mot": "מחברת",
+        "nikud": "מַחְבֶּרֶת",
+        "nature": "nom",
+        "fr": "cahier",
+        "ref": null
+      },
+      {
+        "mot": "מחבר",
+        "nikud": "מְחַבֵּר",
+        "nature": "nom",
+        "fr": "auteur",
+        "ref": null
+      },
+      {
+        "mot": "חברתי",
+        "nikud": "חֶבְרָתִי",
+        "nature": "adjectif",
+        "fr": "social",
+        "ref": null
+      },
+      {
+        "mot": "חברותי",
+        "nikud": "חַבְרוּתִי",
+        "nature": "adjectif",
+        "fr": "sociable",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

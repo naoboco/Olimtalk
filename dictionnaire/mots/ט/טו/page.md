@@ -29,6 +29,8 @@
    - en : good (the good) · es : bien (el bien) · ru : добро, благо · ar : خير
    - *הוא תמיד רואה את הטוב שבאנשים.* — Il voit toujours le bien chez les gens.
 
+**Histoire, 1964** (« Sallah Shabati », premier film israélien nommé aux Oscars) : ב-1964 יצא הסרט "סאלח שבתי" של אפרים קישון, עם חיים טופול. הסרט היה מועמד לפרס האוסקר לסרט הזר הטוב ביותר. — En 1964 sort le film « Sallah Shabati » d'Ephraïm Kishon, avec Haïm Topol. Le film est nommé à l'Oscar du meilleur film étranger.
+
 **Formes** : féminin טוֹבָה · pluriel טוֹבִים · féminin pluriel טוֹבוֹת
 
 **Synonymes** : מצוין (excellent) · [יפה](../../י/יפ/page.md#יפה) (bien, joli) · נחמד (sympathique, gentil)
@@ -36,6 +38,8 @@
 **Contraires** : [רע](../../ר/רע/page.md#רע)
 
 **Voir aussi** : טובה (faveur, service) · היטב (bien ; adverbe soutenu) · [בסדר](../../ב/בס/page.md#בסדר)
+
+**Même racine ט-ו-ב** : היטיב (hif'il, faire du bien ; bien faire, améliorer) · טוב (bonté ; ce qu'il y a de meilleur) · טובה (faveur, service) · טיב (qualité, nature (d'une chose)) · מיטב (le meilleur (de)) · הטבה (avantage, prime) · היטב (bien, comme il faut)
 
 **Expressions**
 
@@ -51,6 +55,8 @@
 **Pour sourire** : "טוב, טוב" בעברית פירושו: שמעתי אותך, ואני לא מתכוון לעשות כלום. — « Tov, tov » en hébreu signifie : je t'ai entendu, et je n'ai aucune intention de faire quoi que ce soit.
 
 **À savoir** : טוב sert à la fois d'adjectif (bon) et d'adverbe (bien) : אוכל טוב (une bonne cuisine), אני מרגיש טוב (je me sens bien). « Meilleur » et « mieux » se disent יותר טוב, ou טוב יותר dans une langue plus soignée.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md) · [Le comparatif et le superlatif](../../../grammaire/comparatif-et-superlatif.md)
 
 **Origine** : biblique
 

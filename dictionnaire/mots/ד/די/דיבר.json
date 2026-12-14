@@ -317,15 +317,106 @@
     "racine": "racines/ד-ב-ר.json",
     "famille": [
       {
+        "mot": "נדבר",
+        "nikud": "נִדְבַּר",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "se parler, se concerter",
+        "ref": null
+      },
+      {
+        "mot": "הדביר",
+        "nikud": "הִדְבִּיר",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "éliminer (des nuisibles), venir à bout de",
+        "ref": null
+      },
+      {
         "mot": "דבר",
         "nikud": "דָּבָר",
         "nature": "nom",
-        "fr": "chose",
+        "fr": "chose ; parole",
         "ref": "mots/ד/דב/דבר.json"
+      },
+      {
+        "mot": "דיבור",
+        "nikud": "דִּבּוּר",
+        "nature": "nom",
+        "fr": "parole, fait de parler",
+        "ref": null
+      },
+      {
+        "mot": "דובר",
+        "nikud": "דּוֹבֵר",
+        "nature": "nom",
+        "fr": "porte-parole ; locuteur (d'une langue)",
+        "ref": null
+      },
+      {
+        "mot": "דברן",
+        "nikud": "דַּבְּרָן",
+        "nature": "nom",
+        "fr": "bavard",
+        "ref": null
+      },
+      {
+        "mot": "הידברות",
+        "nikud": "הִדָּבְרוּת",
+        "nature": "nom",
+        "fr": "dialogue, pourparlers",
+        "ref": null
+      },
+      {
+        "mot": "מדבר",
+        "nikud": "מִדְבָּר",
+        "nature": "nom",
+        "fr": "désert",
+        "ref": null
+      },
+      {
+        "mot": "הדברה",
+        "nikud": "הַדְבָּרָה",
+        "nature": "nom",
+        "fr": "désinsectisation, lutte contre les nuisibles",
+        "ref": null
+      },
+      {
+        "mot": "מדובר",
+        "nikud": "מְדֻבָּר",
+        "nature": "adjectif",
+        "fr": "parlé ; dont il est question",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "binyan-piel",
+        "titre": "Le binyan pi'el",
+        "ref": "grammaire/regles/binyan-piel.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
+      },
+      {
+        "regle": "verbes-et-prepositions",
+        "titre": "Les verbes et leurs prépositions",
+        "ref": "grammaire/regles/verbes-et-prepositions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

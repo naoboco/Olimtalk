@@ -20,6 +20,8 @@
    - en : either, neither · es : tampoco · ru : тоже не, также не · ar : ولا, أيضا لا
    - *גם אני לא יודע.* — Moi non plus, je ne sais pas.
 
+**Histoire, 1948** (Ben Gourion, Premier ministre et ministre de la Défense) : ב-1948 היה דוד בן-גוריון לראש הממשלה הראשון של ישראל, וגם לשר הביטחון הראשון. — En 1948, David Ben Gourion devient le premier Premier ministre d'Israël, et aussi le premier ministre de la Défense.
+
 **Synonymes** : אף (aussi, même ; soutenu) · כמו כן (de même, également ; soutenu)
 
 **Contraires** : [רק](../../ר/רק/page.md#רק) (seulement)

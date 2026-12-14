@@ -1,13 +1,56 @@
 {
   "racine": "ב-י-ת",
-  "sens": null,
+  "sens": "maison",
   "mots": [
+    {
+      "mot": "ביית",
+      "nikud": "בִּיֵּת",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "domestiquer, apprivoiser",
+      "ref": null
+    },
     {
       "mot": "בית",
       "nikud": "בַּיִת",
       "nature": "nom",
       "fr": "maison",
       "ref": "mots/ב/בי/בית.json"
+    },
+    {
+      "mot": "ביתן",
+      "nikud": "בִּיתָן",
+      "nature": "nom",
+      "fr": "pavillon, stand, kiosque",
+      "ref": null
+    },
+    {
+      "mot": "ביות",
+      "nikud": "בִּיּוּת",
+      "nature": "nom",
+      "fr": "domestication",
+      "ref": null
+    },
+    {
+      "mot": "ביתי",
+      "nikud": "בֵּיתִי",
+      "nature": "adjectif",
+      "fr": "domestique, de la maison, fait maison",
+      "ref": null
+    },
+    {
+      "mot": "מבוית",
+      "nikud": "מְבֻיָּת",
+      "nature": "adjectif",
+      "fr": "domestiqué, apprivoisé",
+      "ref": null
+    },
+    {
+      "mot": "הביתה",
+      "nikud": "הַבַּיְתָה",
+      "nature": "adverbe",
+      "fr": "à la maison (en y allant)",
+      "ref": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "racine": "ל-מ-ד",
-  "sens": null,
+  "sens": "apprendre, enseigner",
   "mots": [
     {
       "mot": "למד",
@@ -9,6 +9,93 @@
       "binyan": "paal",
       "fr": "apprendre, étudier",
       "ref": "mots/ל/למ/למד.json"
+    },
+    {
+      "mot": "נלמד",
+      "nikud": "נִלְמַד",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être appris, être étudié",
+      "ref": null
+    },
+    {
+      "mot": "לימד",
+      "nikud": "לִמֵּד",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "enseigner",
+      "ref": null
+    },
+    {
+      "mot": "התלמד",
+      "nikud": "הִתְלַמֵּד",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "faire son apprentissage, se former",
+      "ref": null
+    },
+    {
+      "mot": "לימוד",
+      "nikud": "לִמּוּד",
+      "nature": "nom",
+      "fr": "étude, apprentissage (au pluriel לימודים : les études)",
+      "ref": null
+    },
+    {
+      "mot": "למידה",
+      "nikud": "לְמִידָה",
+      "nature": "nom",
+      "fr": "apprentissage",
+      "ref": null
+    },
+    {
+      "mot": "תלמיד",
+      "nikud": "תַּלְמִיד",
+      "nature": "nom",
+      "fr": "élève",
+      "ref": null
+    },
+    {
+      "mot": "תלמוד",
+      "nikud": "תַּלְמוּד",
+      "nature": "nom",
+      "fr": "Talmud ; étude",
+      "ref": null
+    },
+    {
+      "mot": "מלמד",
+      "nikud": "מְלַמֵּד",
+      "nature": "nom",
+      "fr": "maître (d'école religieuse), enseignant",
+      "ref": null
+    },
+    {
+      "mot": "מתלמד",
+      "nikud": "מִתְלַמֵּד",
+      "nature": "nom",
+      "fr": "stagiaire, apprenti",
+      "ref": null
+    },
+    {
+      "mot": "למדן",
+      "nikud": "לַמְדָן",
+      "nature": "nom",
+      "fr": "érudit, personne studieuse",
+      "ref": null
+    },
+    {
+      "mot": "לומדה",
+      "nikud": "לוֹמְדָה",
+      "nature": "nom",
+      "fr": "didacticiel",
+      "ref": null
+    },
+    {
+      "mot": "מלומד",
+      "nikud": "מְלֻמָּד",
+      "nature": "adjectif",
+      "fr": "savant, érudit",
+      "ref": null
     }
   ]
 }

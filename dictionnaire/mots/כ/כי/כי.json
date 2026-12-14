@@ -91,6 +91,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1964,
+      "repere": "Visite du pape Paul VI",
+      "he": "בינואר 1964 ביקר האפיפיור פאולוס השישי בישראל. הביקור היה היסטורי, כי אף אפיפיור לא ביקר במדינה לפניו.",
+      "fr": "En janvier 1964, le pape Paul VI se rend en Israël. La visite est historique, car aucun pape n'était venu dans le pays avant lui."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מפני",
@@ -164,7 +172,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

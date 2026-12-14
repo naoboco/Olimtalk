@@ -1,0 +1,283 @@
+{
+  "id": "comparatif-et-superlatif",
+  "titre": "Le comparatif et le superlatif",
+  "titre_he": "יוֹתֵר, פָּחוֹת, הֲכִי",
+  "categorie": "adjectif",
+  "niveau": 1,
+  "resume": "L'adjectif ne change pas de forme : on lui ajoute יותר (plus), פחות (moins) ou הכי (le plus). « Que » se dit מ, collé au mot suivant, ou מאשר.",
+  "explication": [
+    "Pour comparer, on place יותר ou פחות devant l'adjectif (ou, plus soutenu, derrière) et l'on introduit le second terme par מ, « de » : mot à mot « plus grand de moi ». L'adjectif continue de s'accorder normalement.",
+    "Pour le superlatif, la langue de tous les jours dit הכי devant l'adjectif. La langue écrite préfère ביותר après l'adjectif, lequel prend alors l'article.",
+    "Les mêmes petits mots servent avec les adverbes et les noms : יותר מהר (plus vite), יותר זמן (plus de temps), פחות כסף (moins d'argent)."
+  ],
+  "points": [
+    {
+      "titre": "Plus… que : יותר… מ",
+      "texte": "יותר se met avant ou après l'adjectif. Le second terme de la comparaison suit, introduit par מ.",
+      "exemples": [
+        {
+          "he": "הוא יותר גדול ממני",
+          "nikud": "הוּא יוֹתֵר גָּדוֹל מִמֶּנִּי",
+          "fr": "Il est plus grand que moi."
+        },
+        {
+          "he": "תל אביב גדולה יותר מחיפה",
+          "nikud": "תֵּל אָבִיב גְּדוֹלָה יוֹתֵר מֵחֵיפָה",
+          "fr": "Tel-Aviv est plus grande que Haïfa."
+        },
+        {
+          "he": "היום חם יותר מאתמול",
+          "nikud": "הַיּוֹם חַם יוֹתֵר מֵאֶתְמוֹל",
+          "fr": "Aujourd'hui, il fait plus chaud qu'hier."
+        },
+        {
+          "he": "זה יותר זול",
+          "nikud": "זֶה יוֹתֵר זוֹל",
+          "fr": "C'est moins cher (mot à mot « plus bon marché »)."
+        }
+      ]
+    },
+    {
+      "titre": "« Que » : מ ou מאשר",
+      "texte": "Devant un nom ou un pronom, מ suffit ; avec un pronom, il prend les suffixes de מן (ממני, ממך, ממנו…). Devant une préposition ou un adverbe, on emploie מאשר ; devant toute une proposition, ממה ש. Avec מ, on peut même se passer de יותר.",
+      "exemples": [
+        {
+          "he": "היא צעירה ממני",
+          "nikud": "הִיא צְעִירָה מִמֶּנִּי",
+          "fr": "Elle est plus jeune que moi."
+        },
+        {
+          "he": "בבית יותר שקט מאשר בעבודה",
+          "nikud": "בַּבַּיִת יוֹתֵר שָׁקֵט מֵאֲשֶׁר בָּעֲבוֹדָה",
+          "fr": "À la maison, c'est plus calme qu'au travail."
+        },
+        {
+          "he": "זה קשה יותר ממה שחשבתי",
+          "fr": "C'est plus difficile que ce que je pensais."
+        }
+      ]
+    },
+    {
+      "titre": "Moins que, aussi… que",
+      "texte": "פחות fonctionne comme יותר. Pour l'égalité, on dit כמו (comme), qui prend lui aussi des suffixes : כמוני, כמוך, כמוהו.",
+      "exemples": [
+        {
+          "he": "הספר הזה פחות מעניין",
+          "nikud": "הַסֵּפֶר הַזֶּה פָּחוֹת מְעַנְיֵן",
+          "fr": "Ce livre est moins intéressant."
+        },
+        {
+          "he": "יש לי פחות זמן ממך",
+          "nikud": "יֵשׁ לִי פָּחוֹת זְמַן מִמְּךָ",
+          "fr": "J'ai moins de temps que toi (à un homme)."
+        },
+        {
+          "he": "הוא גבוה כמו אבא שלו",
+          "nikud": "הוּא גָּבֹהַּ כְּמוֹ אַבָּא שֶׁלּוֹ",
+          "fr": "Il est aussi grand que son père."
+        },
+        {
+          "he": "היא גבוהה כמוך",
+          "nikud": "הִיא גְּבוֹהָה כָּמוֹךָ",
+          "fr": "Elle est aussi grande que toi (à un homme)."
+        }
+      ]
+    },
+    {
+      "titre": "Le plus : הכי et ביותר",
+      "texte": "הכי se place devant l'adjectif et ne change jamais ; le nom garde son article, l'adjectif s'accorde. Dans la langue écrite : article, adjectif, puis ביותר.",
+      "exemples": [
+        {
+          "he": "הכי טוב",
+          "nikud": "הֲכִי טוֹב",
+          "fr": "le meilleur, le mieux"
+        },
+        {
+          "he": "זאת המסעדה הכי טובה בעיר",
+          "nikud": "זֹאת הַמִּסְעָדָה הֲכִי טוֹבָה בָּעִיר",
+          "fr": "C'est le meilleur restaurant de la ville."
+        },
+        {
+          "he": "הילד הכי קטן בכיתה",
+          "nikud": "הַיֶּלֶד הֲכִי קָטָן בַּכִּתָּה",
+          "fr": "l'enfant le plus petit de la classe"
+        },
+        {
+          "he": "העיר הגדולה ביותר בארץ",
+          "nikud": "הָעִיר הַגְּדוֹלָה בְּיוֹתֵר בָּאָרֶץ",
+          "fr": "la plus grande ville du pays (soutenu)"
+        },
+        {
+          "he": "הכי הרבה",
+          "nikud": "הֲכִי הַרְבֵּה",
+          "fr": "le plus (en quantité)"
+        }
+      ]
+    },
+    {
+      "titre": "Meilleur, pire, beaucoup plus",
+      "texte": "Contrairement au français (meilleur, pire, mieux), il n'y a pas de formes irrégulières : on dit יותר טוב ou טוב יותר, יותר רע. On renforce avec הרבה (beaucoup) ou קצת (un peu), placés devant יותר.",
+      "exemples": [
+        {
+          "he": "יותר טוב",
+          "nikud": "יוֹתֵר טוֹב",
+          "fr": "meilleur, mieux"
+        },
+        {
+          "he": "טוב יותר",
+          "nikud": "טוֹב יוֹתֵר",
+          "fr": "meilleur, mieux (plus soutenu)"
+        },
+        {
+          "he": "הרבה יותר יקר",
+          "nikud": "הַרְבֵּה יוֹתֵר יָקָר",
+          "fr": "beaucoup plus cher"
+        },
+        {
+          "he": "קצת יותר לאט",
+          "nikud": "קְצָת יוֹתֵר לְאַט",
+          "fr": "un peu plus lentement"
+        },
+        {
+          "he": "יותר ויותר",
+          "nikud": "יוֹתֵר וְיוֹתֵר",
+          "fr": "de plus en plus"
+        }
+      ]
+    },
+    {
+      "titre": "Trop, assez, tellement, très",
+      "texte": "מדי (trop) et מאוד (très) se placent après l'adjectif ; מספיק (assez) et כל כך (tellement, si) avant. Devant un nom, « trop de » se dit יותר מדי.",
+      "exemples": [
+        {
+          "he": "יקר מדי",
+          "nikud": "יָקָר מִדַּי",
+          "fr": "trop cher"
+        },
+        {
+          "he": "טוב מאוד",
+          "nikud": "טוֹב מְאֹד",
+          "fr": "très bon, très bien"
+        },
+        {
+          "he": "מספיק גדול",
+          "nikud": "מַסְפִּיק גָּדוֹל",
+          "fr": "assez grand"
+        },
+        {
+          "he": "כל כך יפה",
+          "nikud": "כָּל כָּךְ יָפֶה",
+          "fr": "tellement beau, si beau"
+        },
+        {
+          "he": "יותר מדי אנשים",
+          "nikud": "יוֹתֵר מִדַּי אֲנָשִׁים",
+          "fr": "trop de gens"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Traduire « que » par ש : « plus grand que moi » se dit יותר גדול ממני, avec מ.",
+    "Chercher un mot pour « meilleur » ou « pire » : c'est יותר טוב, יותר רע ; au superlatif, הכי טוב, הכי רע.",
+    "Placer מדי ou מאוד avant l'adjectif, à la française : « trop cher » se dit יקר מדי, « très bon » טוב מאוד.",
+    "Oublier l'accord : היא יותר גדולה, הם הכי טובים. Seul l'adjectif s'accorde ; יותר, פחות et הכי ne changent pas."
+  ],
+  "voir_aussi": [
+    "accord-de-l-adjectif",
+    "prepositions-avec-suffixes",
+    "lettres-prefixes",
+    "subordonnees-avec-she"
+  ],
+  "mots": [
+    {
+      "mot": "יותר",
+      "ref": null
+    },
+    {
+      "mot": "פחות",
+      "ref": null
+    },
+    {
+      "mot": "הכי",
+      "ref": null
+    },
+    {
+      "mot": "כמו",
+      "ref": null
+    },
+    {
+      "mot": "מדי",
+      "ref": null
+    },
+    {
+      "mot": "מ",
+      "ref": "mots/מ/מ/מ.json"
+    },
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "רע",
+      "ref": "mots/ר/רע/רע.json"
+    },
+    {
+      "mot": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    {
+      "mot": "מאוד",
+      "ref": "mots/מ/מא/מאוד.json"
+    },
+    {
+      "mot": "הרבה",
+      "ref": "mots/ה/הר/הרבה.json"
+    },
+    {
+      "mot": "קצת",
+      "ref": "mots/ק/קצ/קצת.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/comparatif-et-superlatif.json",
+    "lisible": "grammaire/comparatif-et-superlatif.md",
+    "fiches": [
+      {
+        "mot": "גדול",
+        "id": "גדול",
+        "ref": "mots/ג/גד/גדול.json"
+      },
+      {
+        "mot": "הרבה",
+        "id": "הרבה",
+        "ref": "mots/ה/הר/הרבה.json"
+      },
+      {
+        "mot": "טוב",
+        "id": "טוב",
+        "ref": "mots/ט/טו/טוב.json"
+      },
+      {
+        "mot": "מ",
+        "id": "מ",
+        "ref": "mots/מ/מ/מ.json"
+      },
+      {
+        "mot": "מאוד",
+        "id": "מאוד",
+        "ref": "mots/מ/מא/מאוד.json"
+      },
+      {
+        "mot": "קצת",
+        "id": "קצת",
+        "ref": "mots/ק/קצ/קצת.json"
+      },
+      {
+        "mot": "רע",
+        "id": "רע",
+        "ref": "mots/ר/רע/רע.json"
+      }
+    ]
+  }
+}

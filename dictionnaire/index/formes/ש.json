@@ -13,36 +13,138 @@
     {
       "id": "שאל",
       "type": "imperatif"
+    },
+    {
+      "id": "שאל",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "שאל",
+      "type": "imperatif ms"
     }
   ],
   "שאלה": [
     {
       "id": "שאל",
       "type": "nom_action"
+    },
+    {
+      "id": "שאל",
+      "type": "passe 3fs"
+    }
+  ],
+  "שאלו": [
+    {
+      "id": "שאל",
+      "type": "passe 3p"
+    },
+    {
+      "id": "שאל",
+      "type": "imperatif p"
+    }
+  ],
+  "שאלי": [
+    {
+      "id": "שאל",
+      "type": "imperatif fs"
+    }
+  ],
+  "שאלנו": [
+    {
+      "id": "שאל",
+      "type": "passe 1p"
+    }
+  ],
+  "שאלת": [
+    {
+      "id": "שאל",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "שאל",
+      "type": "passe 2fs"
+    }
+  ],
+  "שאלתי": [
+    {
+      "id": "שאל",
+      "type": "passe 1s"
+    }
+  ],
+  "שאלתם": [
+    {
+      "id": "שאל",
+      "type": "passe 2mp"
+    }
+  ],
+  "שאלתן": [
+    {
+      "id": "שאל",
+      "type": "passe 2fp"
     }
   ],
   "שואל": [
     {
       "id": "שאל",
       "type": "present"
+    },
+    {
+      "id": "שאל",
+      "type": "present ms"
+    }
+  ],
+  "שואלות": [
+    {
+      "id": "שאל",
+      "type": "present fp"
+    }
+  ],
+  "שואלים": [
+    {
+      "id": "שאל",
+      "type": "present mp"
     }
   ],
   "שואלת": [
     {
       "id": "שאל",
       "type": "present_feminin"
+    },
+    {
+      "id": "שאל",
+      "type": "present fs"
     }
   ],
   "שומע": [
     {
       "id": "שמע",
       "type": "present"
+    },
+    {
+      "id": "שמע",
+      "type": "present ms"
+    }
+  ],
+  "שומעות": [
+    {
+      "id": "שמע",
+      "type": "present fp"
+    }
+  ],
+  "שומעים": [
+    {
+      "id": "שמע",
+      "type": "present mp"
     }
   ],
   "שומעת": [
     {
       "id": "שמע",
       "type": "present_feminin"
+    },
+    {
+      "id": "שמע",
+      "type": "present fs"
     }
   ],
   "של": [
@@ -149,6 +251,70 @@
     {
       "id": "שמע",
       "type": "imperatif"
+    },
+    {
+      "id": "שמע",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "שמע",
+      "type": "imperatif ms"
+    }
+  ],
+  "שמעה": [
+    {
+      "id": "שמע",
+      "type": "passe 3fs"
+    }
+  ],
+  "שמעו": [
+    {
+      "id": "שמע",
+      "type": "passe 3p"
+    },
+    {
+      "id": "שמע",
+      "type": "imperatif p"
+    }
+  ],
+  "שמעי": [
+    {
+      "id": "שמע",
+      "type": "imperatif fs"
+    }
+  ],
+  "שמענו": [
+    {
+      "id": "שמע",
+      "type": "passe 1p"
+    }
+  ],
+  "שמעת": [
+    {
+      "id": "שמע",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "שמע",
+      "type": "passe 2fs"
+    }
+  ],
+  "שמעתי": [
+    {
+      "id": "שמע",
+      "type": "passe 1s"
+    }
+  ],
+  "שמעתם": [
+    {
+      "id": "שמע",
+      "type": "passe 2mp"
+    }
+  ],
+  "שמעתן": [
+    {
+      "id": "שמע",
+      "type": "passe 2fp"
     }
   ],
   "שנה": [

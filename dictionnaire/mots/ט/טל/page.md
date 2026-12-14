@@ -21,6 +21,8 @@
    - *קיבלתי טלפון מהבנק.* — J'ai reçu un appel de la banque.
    - *אני מחכה לטלפון חשוב.* — J'attends un appel important.
 
+**Histoire, 1986** (Pelephone, premier opérateur de téléphonie mobile) : ב-1986 קמה חברת פלאפון, חברת הטלפונים הניידים הראשונה בישראל. מאז ישראלים רבים קוראים לטלפון נייד "פלאפון". — En 1986 naît la société Pelephone, première compagnie de téléphonie mobile d'Israël. Depuis, beaucoup d'Israéliens appellent un téléphone portable « pelephone ».
+
 **Formes** : pluriel טֵלֵפוֹנִים
 
 **Synonymes** : נייד (portable) · פלאפון (portable ; nom de marque devenu nom commun) · סמארטפון (smartphone)
@@ -40,6 +42,8 @@
 **Pour sourire** : הטלפון שלי חכם. חבל שזה לא מידבק. — Mon téléphone est intelligent. Dommage que ce ne soit pas contagieux.
 
 **À savoir** : Accent sur la première syllabe : TE-le-fon. « Téléphoner » se dit להתקשר, לצלצל ou לטלפן.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : moderne · emprunt (mot international, formé sur le grec)
 

@@ -44,6 +44,144 @@
       "nikud": "רְאִיָּה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לראות",
+      "nikud": "לִרְאוֹת"
+    },
+    "present": {
+      "ms": {
+        "he": "רואה",
+        "nikud": "רוֹאֶה"
+      },
+      "fs": {
+        "he": "רואה",
+        "nikud": "רוֹאָה"
+      },
+      "mp": {
+        "he": "רואים",
+        "nikud": "רוֹאִים"
+      },
+      "fp": {
+        "he": "רואות",
+        "nikud": "רוֹאוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "ראיתי",
+        "nikud": "רָאִיתִי"
+      },
+      "2ms": {
+        "he": "ראית",
+        "nikud": "רָאִיתָ"
+      },
+      "2fs": {
+        "he": "ראית",
+        "nikud": "רָאִית"
+      },
+      "3ms": {
+        "he": "ראה",
+        "nikud": "רָאָה"
+      },
+      "3fs": {
+        "he": "ראתה",
+        "nikud": "רָאֲתָה"
+      },
+      "1p": {
+        "he": "ראינו",
+        "nikud": "רָאִינוּ"
+      },
+      "2mp": {
+        "he": "ראיתם",
+        "nikud": "רְאִיתֶם"
+      },
+      "2fp": {
+        "he": "ראיתן",
+        "nikud": "רְאִיתֶן"
+      },
+      "3p": {
+        "he": "ראו",
+        "nikud": "רָאוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אראה",
+        "nikud": "אֶרְאֶה"
+      },
+      "2ms": {
+        "he": "תראה",
+        "nikud": "תִּרְאֶה"
+      },
+      "2fs": {
+        "he": "תראי",
+        "nikud": "תִּרְאִי"
+      },
+      "3ms": {
+        "he": "יראה",
+        "nikud": "יִרְאֶה"
+      },
+      "3fs": {
+        "he": "תראה",
+        "nikud": "תִּרְאֶה"
+      },
+      "1p": {
+        "he": "נראה",
+        "nikud": "נִרְאֶה"
+      },
+      "2p": {
+        "he": "תראו",
+        "nikud": "תִּרְאוּ"
+      },
+      "3p": {
+        "he": "יראו",
+        "nikud": "יִרְאוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "ראה",
+        "nikud": "רְאֵה"
+      },
+      "fs": {
+        "he": "ראי",
+        "nikud": "רְאִי"
+      },
+      "p": {
+        "he": "ראו",
+        "nikud": "רְאוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "ראיתי אותו אתמול ברחוב.",
+        "fr": "Je l'ai vu hier dans la rue."
+      },
+      {
+        "temps": "present",
+        "he": "אתם רואים את הים מהמרפסת?",
+        "fr": "Vous voyez la mer depuis le balcon ?"
+      },
+      {
+        "temps": "futur",
+        "he": "נראה מה יהיה מחר.",
+        "fr": "Nous verrons ce qui se passera demain."
+      },
+      {
+        "temps": "futur",
+        "he": "תראי איזה יופי!",
+        "fr": "Regarde comme c'est beau ! (à une femme)"
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני רוצה לראות את הסרט הזה.",
+        "fr": "Je veux voir ce film."
+      }
+    ],
+    "note": "À l'oral, le futur remplace l'impératif : תראה, תראי, תראו (regarde, regardez). L'impératif רְאֵה reste à l'écrit, par exemple dans les renvois : ראה עמוד 12 (voir page 12). Au passé, le א prend un hataf : רָאֲתָה (elle a vu)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -163,6 +301,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2022,
+      "repere": "Eytan Stibbe, deuxième Israélien dans l'espace",
+      "he": "ב-2022 טס איתן סטיבה לתחנת החלל הבין-לאומית וראה את כדור הארץ מלמעלה.",
+      "fr": "En 2022, Eytan Stibbe s'envole pour la Station spatiale internationale et voit la Terre d'en haut."
+    }
+  ],
   "synonymes": [
     {
       "mot": "הסתכל",
@@ -255,13 +401,107 @@
       "ref": "mots/ר/רא/ראש.json"
     },
     "racine": "racines/ר-א-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נראה",
+        "nikud": "נִרְאָה",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "sembler, avoir l'air ; être vu",
+        "ref": null
+      },
+      {
+        "mot": "הראה",
+        "nikud": "הֶרְאָה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "montrer",
+        "ref": null
+      },
+      {
+        "mot": "התראה",
+        "nikud": "הִתְרָאָה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se voir, se revoir",
+        "ref": null
+      },
+      {
+        "mot": "ראייה",
+        "nikud": "רְאִיָּה",
+        "nature": "nom",
+        "fr": "vue, vision",
+        "ref": null
+      },
+      {
+        "mot": "ראיה",
+        "nikud": "רְאָיָה",
+        "nature": "nom",
+        "fr": "preuve",
+        "ref": null
+      },
+      {
+        "mot": "מראה",
+        "nikud": "מַרְאָה",
+        "nature": "nom",
+        "fr": "miroir",
+        "ref": null
+      },
+      {
+        "mot": "ראי",
+        "nikud": "רְאִי",
+        "nature": "nom",
+        "fr": "miroir, glace",
+        "ref": null
+      },
+      {
+        "mot": "ראוי",
+        "nikud": "רָאוּי",
+        "nature": "adjectif",
+        "fr": "digne (de), convenable",
+        "ref": null
+      },
+      {
+        "mot": "כנראה",
+        "nikud": "כַּנִּרְאֶה",
+        "nature": "adverbe",
+        "fr": "apparemment, sans doute",
+        "ref": null
+      },
+      {
+        "mot": "להתראות",
+        "nikud": "לְהִתְרָאוֹת",
+        "nature": "interjection",
+        "fr": "au revoir",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "verbes-et-prepositions",
+        "titre": "Les verbes et leurs prépositions",
+        "ref": "grammaire/regles/verbes-et-prepositions.json"
       }
     ]
   },

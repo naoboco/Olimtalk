@@ -39,6 +39,121 @@
       "note": "j'ai pu, je pouvais"
     }
   ],
+  "conjugaison": {
+    "present": {
+      "ms": {
+        "he": "יכול",
+        "nikud": "יָכוֹל"
+      },
+      "fs": {
+        "he": "יכולה",
+        "nikud": "יְכוֹלָה"
+      },
+      "mp": {
+        "he": "יכולים",
+        "nikud": "יְכוֹלִים"
+      },
+      "fp": {
+        "he": "יכולות",
+        "nikud": "יְכוֹלוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "יכולתי",
+        "nikud": "יָכֹלְתִּי"
+      },
+      "2ms": {
+        "he": "יכולת",
+        "nikud": "יָכֹלְתָּ"
+      },
+      "2fs": {
+        "he": "יכולת",
+        "nikud": "יָכֹלְתְּ"
+      },
+      "3ms": {
+        "he": "יכול",
+        "nikud": "יָכֹל"
+      },
+      "3fs": {
+        "he": "יכלה",
+        "nikud": "יָכְלָה"
+      },
+      "1p": {
+        "he": "יכולנו",
+        "nikud": "יָכֹלְנוּ"
+      },
+      "2mp": {
+        "he": "יכולתם",
+        "nikud": "יְכָלְתֶּם"
+      },
+      "2fp": {
+        "he": "יכולתן",
+        "nikud": "יְכָלְתֶּן"
+      },
+      "3p": {
+        "he": "יכלו",
+        "nikud": "יָכְלוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אוכל",
+        "nikud": "אוּכַל"
+      },
+      "2ms": {
+        "he": "תוכל",
+        "nikud": "תּוּכַל"
+      },
+      "2fs": {
+        "he": "תוכלי",
+        "nikud": "תּוּכְלִי"
+      },
+      "3ms": {
+        "he": "יוכל",
+        "nikud": "יוּכַל"
+      },
+      "3fs": {
+        "he": "תוכל",
+        "nikud": "תּוּכַל"
+      },
+      "1p": {
+        "he": "נוכל",
+        "nikud": "נוּכַל"
+      },
+      "2p": {
+        "he": "תוכלו",
+        "nikud": "תּוּכְלוּ"
+      },
+      "3p": {
+        "he": "יוכלו",
+        "nikud": "יוּכְלוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "לא יכולתי לבוא אתמול, הייתי חולה.",
+        "fr": "Je n'ai pas pu venir hier, j'étais malade."
+      },
+      {
+        "temps": "present",
+        "he": "אתה יכול לעזור לי רגע?",
+        "fr": "Tu peux m'aider un instant ?"
+      },
+      {
+        "temps": "present",
+        "he": "אני לא יכולה היום, אולי מחר.",
+        "fr": "Je ne peux pas aujourd'hui, peut-être demain."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר נוכל לדבר בשקט.",
+        "fr": "Demain, nous pourrons parler tranquillement."
+      }
+    ],
+    "note": "Verbe à part : il n'a ni impératif ni infinitif propre (on dit להיות יכול, « être capable »). Le passé garde un o (יָכֹלְתִּי) ; avec אתם et אתן, ce o s'abrège : יְכָלְתֶּם se lit yekholtèm. Le futur est en ou : אוּכַל, יוּכַל. À la 3e personne du passé, l'oral préfère היה יכול, הייתה יכולה à יָכֹל, יָכְלָה. Il est suivi d'un infinitif, sans préposition : אני יכול לבוא."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -131,6 +246,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1968,
+      "repere": "Première émission de la télévision israélienne",
+      "he": "ב-2 במאי 1968 התחילה הטלוויזיה הישראלית לשדר. מי שהיה לו מכשיר יכול היה לראות את מצעד צה״ל בירושלים.",
+      "fr": "Le 2 mai 1968, la télévision israélienne commence à émettre. Ceux qui avaient un poste ont pu voir le défilé de Tsahal à Jérusalem."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מסוגל",
@@ -205,13 +328,48 @@
       "ref": "mots/י/יל/ילד.json"
     },
     "racine": "racines/י-כ-ל.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "יכולת",
+        "nikud": "יְכֹלֶת",
+        "nature": "nom",
+        "fr": "capacité, aptitude",
+        "ref": null
+      },
+      {
+        "mot": "כביכול",
+        "nikud": "כִּבְיָכוֹל",
+        "nature": "adverbe",
+        "fr": "soi-disant, pour ainsi dire",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

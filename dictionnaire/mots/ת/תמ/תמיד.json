@@ -61,6 +61,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2009,
+      "repere": "Ada Yonath, prix Nobel de chimie",
+      "he": "עדה יונת תמיד האמינה במחקר שלה, גם כשמדענים אחרים חשבו שהוא בלתי אפשרי; ב-2009 היא קיבלה פרס נובל לכימיה.",
+      "fr": "Ada Yonath a toujours cru en sa recherche, même quand d'autres scientifiques la jugeaient impossible ; en 2009, elle a reçu le prix Nobel de chimie."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כל הזמן",

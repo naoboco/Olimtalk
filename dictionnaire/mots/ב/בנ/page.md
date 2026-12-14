@@ -29,6 +29,8 @@
    - en : member (of), native (of) · es : miembro (de), natural (de) · ru : член, уроженец · ar : ابن, من أهل
    - *הוא בן קיבוץ.* — Il a grandi au kibboutz.
 
+**Histoire, 1949** (Yigaël Yadin, chef d'état-major à 32 ans) : ב-1949 התמנה יגאל ידין לרמטכ״ל השני של צה״ל; הוא היה רק בן 32. — En 1949, Yigaël Yadin est nommé deuxième chef d'état-major de Tsahal ; il n'a que 32 ans.
+
 **Formes** : pluriel בָּנִים · état construit בֶּן · état construit pluriel בְּנֵי · féminin בַּת (fille)
 
 **Synonymes** : [ילד](../../י/יל/page.md#ילד) (enfant, garçon)
@@ -51,6 +53,8 @@
 **Pour sourire** : בן שלוש רוצה להיות גדול; בן ארבעים רוצה לישון בצוהריים. — À trois ans, on veut être grand ; à quarante, on veut faire la sieste.
 
 **À savoir** : Pour dire l'âge, pas de verbe « avoir » : הוא בן עשר (il a dix ans), היא בת עשר (elle a dix ans). À l'état construit : בֶּן (ben) au singulier, בְּנֵי (bnei) au pluriel.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md)
 
 **Origine** : biblique
 

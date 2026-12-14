@@ -1,13 +1,88 @@
 {
   "racine": "ע-ו-ד",
-  "sens": null,
+  "sens": "encore, de nouveau ; témoigner",
+  "note": "Deux idées : la répétition, la durée (עוד, עודד) et le témoignage (עד, העיד, תעודה).",
   "mots": [
+    {
+      "mot": "עודד",
+      "nikud": "עוֹדֵד",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "encourager",
+      "ref": null
+    },
+    {
+      "mot": "העיד",
+      "nikud": "הֵעִיד",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "témoigner",
+      "ref": null
+    },
+    {
+      "mot": "התעודד",
+      "nikud": "הִתְעוֹדֵד",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "reprendre courage",
+      "ref": null
+    },
+    {
+      "mot": "עד",
+      "id": "עד-2",
+      "nikud": "עֵד",
+      "nature": "nom",
+      "fr": "témoin",
+      "ref": null
+    },
+    {
+      "mot": "עדות",
+      "nikud": "עֵדוּת",
+      "nature": "nom",
+      "fr": "témoignage",
+      "ref": null
+    },
+    {
+      "mot": "תעודה",
+      "nikud": "תְּעוּדָה",
+      "nature": "nom",
+      "fr": "certificat, attestation, pièce (תעודת זהות : carte d'identité)",
+      "ref": null
+    },
+    {
+      "mot": "עידוד",
+      "nikud": "עִדּוּד",
+      "nature": "nom",
+      "fr": "encouragement",
+      "ref": null
+    },
+    {
+      "mot": "מעודד",
+      "nikud": "מְעוֹדֵד",
+      "nature": "adjectif",
+      "fr": "encourageant",
+      "ref": null
+    },
     {
       "mot": "עוד",
       "nikud": "עוֹד",
       "nature": "adverbe",
       "fr": "encore, plus, un autre",
       "ref": "mots/ע/עו/עוד.json"
+    },
+    {
+      "mot": "עוד מעט",
+      "nikud": "עוֹד מְעַט",
+      "nature": "locution",
+      "fr": "bientôt, dans un instant",
+      "ref": null
+    },
+    {
+      "mot": "בעוד",
+      "nikud": "בְּעוֹד",
+      "nature": "preposition",
+      "fr": "dans (un délai) ; tandis que",
+      "ref": null
     }
   ]
 }

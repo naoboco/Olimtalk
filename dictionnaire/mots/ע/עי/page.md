@@ -17,6 +17,8 @@
    - *אני גר במרכז העיר.* — J'habite au centre-ville.
    - *באיזו עיר נולדת?* — Dans quelle ville es-tu né ?
 
+**Histoire, 1996** (Modi'in, une ville nouvelle) : ב-1996 הגיעו התושבים הראשונים למודיעין, עיר חדשה בין תל אביב לירושלים, שתכנן האדריכל משה ספדיה. — En 1996, les premiers habitants s'installent à Modi'in, une ville nouvelle entre Tel-Aviv et Jérusalem, dessinée par l'architecte Moshe Safdie.
+
 **Formes** : pluriel עָרִים · état construit pluriel עָרֵי
 
 **Synonymes** : יישוב (localité)
@@ -38,6 +40,8 @@
 **Pour sourire** : בכל עיר בישראל יש רחוב הרצל, ואף אחד לא מוצא בו חניה. — Dans chaque ville d'Israël il y a une rue Herzl, et personne n'y trouve de place.
 
 **À savoir** : Nom féminin sans marque de féminin : עיר גדולה, עיר יפה. Pluriel irrégulier : עָרִים (a-RIM).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md) · [L'article défini ה](../../../grammaire/article-defini.md)
 
 **Origine** : biblique
 

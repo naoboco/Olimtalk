@@ -21,6 +21,8 @@
    - *המשרד הודיע כי הבקשה אושרה.* — Le ministère a annoncé que la demande avait été approuvée.
    - *ידוע כי המחירים עלו.* — On sait que les prix ont augmenté.
 
+**Histoire, 1964** (Visite du pape Paul VI) : בינואר 1964 ביקר האפיפיור פאולוס השישי בישראל. הביקור היה היסטורי, כי אף אפיפיור לא ביקר במדינה לפניו. — En janvier 1964, le pape Paul VI se rend en Israël. La visite est historique, car aucun pape n'était venu dans le pays avant lui.
+
 **Synonymes** : מפני (מפני ש… : parce que, plus soutenu) · בגלל (בגלל ש… : parce que, familier ; בגלל + nom : à cause de) · [ש](../../ש/ש/page.md#ש) (que, dans la langue courante)
 
 **Voir aussi** : [למה](../../ל/למ/page.md#למה) · לכן (c'est pourquoi) · [אז](../../א/אז/page.md#אז)
@@ -35,6 +37,8 @@
 **Pour sourire** : "כי ככה" היא תשובה מלאה בעברית. אין ערעור. — « Ki kakha » (parce que c'est comme ça) est une réponse complète en hébreu. Sans appel.
 
 **À savoir** : Dans la langue de tous les jours, « que » se dit ש et « parce que » se dit כי. Mais dans les journaux et les courriers officiels, כי remplace souvent ש : הוא אמר כי… = il a dit que…
+
+**Grammaire** : [ש : « que », « qui » et les subordonnées](../../../grammaire/subordonnees-avec-she.md)
 
 **Origine** : biblique
 

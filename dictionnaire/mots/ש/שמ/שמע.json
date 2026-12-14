@@ -45,6 +45,144 @@
       "nikud": "שְׁמִיעָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לשמוע",
+      "nikud": "לִשְׁמֹעַ"
+    },
+    "present": {
+      "ms": {
+        "he": "שומע",
+        "nikud": "שׁוֹמֵעַ"
+      },
+      "fs": {
+        "he": "שומעת",
+        "nikud": "שׁוֹמַעַת"
+      },
+      "mp": {
+        "he": "שומעים",
+        "nikud": "שׁוֹמְעִים"
+      },
+      "fp": {
+        "he": "שומעות",
+        "nikud": "שׁוֹמְעוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "שמעתי",
+        "nikud": "שָׁמַעְתִּי"
+      },
+      "2ms": {
+        "he": "שמעת",
+        "nikud": "שָׁמַעְתָּ"
+      },
+      "2fs": {
+        "he": "שמעת",
+        "nikud": "שָׁמַעַתְּ"
+      },
+      "3ms": {
+        "he": "שמע",
+        "nikud": "שָׁמַע"
+      },
+      "3fs": {
+        "he": "שמעה",
+        "nikud": "שָׁמְעָה"
+      },
+      "1p": {
+        "he": "שמענו",
+        "nikud": "שָׁמַעְנוּ"
+      },
+      "2mp": {
+        "he": "שמעתם",
+        "nikud": "שְׁמַעְתֶּם"
+      },
+      "2fp": {
+        "he": "שמעתן",
+        "nikud": "שְׁמַעְתֶּן"
+      },
+      "3p": {
+        "he": "שמעו",
+        "nikud": "שָׁמְעוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אשמע",
+        "nikud": "אֶשְׁמַע"
+      },
+      "2ms": {
+        "he": "תשמע",
+        "nikud": "תִּשְׁמַע"
+      },
+      "2fs": {
+        "he": "תשמעי",
+        "nikud": "תִּשְׁמְעִי"
+      },
+      "3ms": {
+        "he": "ישמע",
+        "nikud": "יִשְׁמַע"
+      },
+      "3fs": {
+        "he": "תשמע",
+        "nikud": "תִּשְׁמַע"
+      },
+      "1p": {
+        "he": "נשמע",
+        "nikud": "נִשְׁמַע"
+      },
+      "2p": {
+        "he": "תשמעו",
+        "nikud": "תִּשְׁמְעוּ"
+      },
+      "3p": {
+        "he": "ישמעו",
+        "nikud": "יִשְׁמְעוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "שמע",
+        "nikud": "שְׁמַע"
+      },
+      "fs": {
+        "he": "שמעי",
+        "nikud": "שִׁמְעִי"
+      },
+      "p": {
+        "he": "שמעו",
+        "nikud": "שִׁמְעוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "שמעת את החדשות הבוקר?",
+        "fr": "Tu as entendu les nouvelles ce matin ?"
+      },
+      {
+        "temps": "present",
+        "he": "אני לא שומעת אותך, יש פה רעש.",
+        "fr": "Je ne t'entends pas, il y a du bruit ici. (une femme parle)"
+      },
+      {
+        "temps": "futur",
+        "he": "נשמע מה היא חושבת.",
+        "fr": "Nous écouterons ce qu'elle en pense."
+      },
+      {
+        "temps": "imperatif",
+        "he": "שמע, יש לי רעיון.",
+        "fr": "Écoute, j'ai une idée."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני אוהב לשמוע מוזיקה בדרך לעבודה.",
+        "fr": "J'aime écouter de la musique sur le chemin du travail."
+      }
+    ],
+    "note": "Le ע final attire la voyelle a : שׁוֹמֵעַ (patah furtif), שׁוֹמַעַת, יִשְׁמַע, et au passé שָׁמַעַתְּ (tu as entendu, à une femme). À l'oral, on dit plutôt תשמע, תשמעי (écoute) que l'impératif."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -166,6 +304,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2011,
+      "repere": "Retour de Gilad Shalit",
+      "he": "ב-18 באוקטובר 2011 שמעה כל המדינה את החדשות: גלעד שליט חזר הביתה אחרי יותר מחמש שנים בשבי.",
+      "fr": "Le 18 octobre 2011, tout le pays apprend la nouvelle : Gilad Shalit est rentré chez lui après plus de cinq ans de captivité."
+    }
+  ],
   "synonymes": [
     {
       "mot": "הקשיב",
@@ -257,13 +403,86 @@
       "ref": "mots/ש/שנ/שנה.json"
     },
     "racine": "racines/ש-מ-ע.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נשמע",
+        "nikud": "נִשְׁמַע",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "s'entendre ; sembler ; obéir (à)",
+        "ref": null
+      },
+      {
+        "mot": "השמיע",
+        "nikud": "הִשְׁמִיעַ",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire entendre, diffuser",
+        "ref": null
+      },
+      {
+        "mot": "הושמע",
+        "nikud": "הֻשְׁמַע",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être diffusé, se faire entendre",
+        "ref": null
+      },
+      {
+        "mot": "השתמע",
+        "nikud": "הִשְׁתַּמֵּעַ",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se comprendre, ressortir (de)",
+        "ref": null
+      },
+      {
+        "mot": "שמיעה",
+        "nikud": "שְׁמִיעָה",
+        "nature": "nom",
+        "fr": "ouïe, audition",
+        "ref": null
+      },
+      {
+        "mot": "שמועה",
+        "nikud": "שְׁמוּעָה",
+        "nature": "nom",
+        "fr": "rumeur",
+        "ref": null
+      },
+      {
+        "mot": "משמעות",
+        "nikud": "מַשְׁמָעוּת",
+        "nature": "nom",
+        "fr": "sens, signification",
+        "ref": null
+      },
+      {
+        "mot": "משמעותי",
+        "nikud": "מַשְׁמָעוּתִי",
+        "nature": "adjectif",
+        "fr": "significatif, important",
+        "ref": null
+      },
+      {
+        "mot": "משמעת",
+        "nikud": "מִשְׁמַעַת",
+        "nature": "nom",
+        "fr": "discipline",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

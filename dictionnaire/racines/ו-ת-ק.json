@@ -1,7 +1,14 @@
 {
   "racine": "ו-ת-ק",
-  "sens": null,
+  "sens": "ancienneté",
   "mots": [
+    {
+      "mot": "ותק",
+      "nikud": "וֶתֶק",
+      "nature": "nom",
+      "fr": "ancienneté (au travail)",
+      "ref": null
+    },
     {
       "mot": "ותיק",
       "nikud": "וָתִיק",

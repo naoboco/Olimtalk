@@ -30,6 +30,8 @@
 
 **À savoir** : Piège classique du francophone : קניתי ספר (j'ai acheté un livre, indéfini, sans את) mais קניתי את הספר (j'ai acheté le livre). Avec un pronom, את devient אותי, אותך, אותו…
 
+**Grammaire** : [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [L'article défini ה](../../../grammaire/article-defini.md) · [את, la marque du complément d'objet direct](../../../grammaire/complement-d-objet-direct.md) · [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md)
+
 **Origine** : biblique
 
 Fiche : [את.json](את.json) · non relue
@@ -62,6 +64,8 @@ Fiche : [את.json](את.json) · non relue
 
 **À savoir** : S'écrit comme את, la marque du complément d'objet : seul le contexte distingue אַתְּ (at) de אֶת (ett).
 
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md) · [את, la marque du complément d'objet direct](../../../grammaire/complement-d-objet-direct.md) · [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md)
+
 **Origine** : biblique
 
 Fiche : [את-2.json](את-2.json) · non relue
@@ -80,6 +84,8 @@ Fiche : [את-2.json](את-2.json) · non relue
    - *אתה מדבר עברית?* — Tu parles hébreu ?
    - *מה אתה עושה היום בערב?* — Que fais-tu ce soir ?
 
+**Histoire, 1952** (Yitzhak Ben-Zvi, deuxième président) : אתה יודע מי היה הנשיא השני של ישראל? יצחק בן-צבי, שנבחר ב-1952 אחרי מות חיים ויצמן. — Sais-tu qui fut le deuxième président d'Israël ? Yitzhak Ben-Zvi, élu en 1952 après la mort de Haïm Weizmann.
+
 **Voir aussi** : [את](../../א/את/page.md#את-2) · [אני](../../א/אנ/page.md#אני) · [אנחנו](../../א/אנ/page.md#אנחנו) · אתם (vous, à plusieurs)
 
 **Expressions**
@@ -91,6 +97,8 @@ Fiche : [את-2.json](את-2.json) · non relue
 **Pour sourire** : אתה צודק, אבל אני הבוס. — Tu as raison, mais c'est moi le patron.
 
 **À savoir** : L'hébreu n'a pas de vouvoiement : on dit אתה à son médecin, à son patron comme à un inconnu. À une femme : את.
+
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md)
 
 **Origine** : biblique
 

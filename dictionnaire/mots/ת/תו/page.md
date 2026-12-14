@@ -21,9 +21,13 @@
    - en : thanks, gratitude · es : agradecimiento, gratitud · ru : благодарность · ar : شكر, امتنان
    - *קיבלנו מכתב תודה מהשכנים.* — Nous avons reçu une lettre de remerciement des voisins.
 
+**Histoire, 2018** (Netta Barzilai gagne l'Eurovision) : כשנטע ברזילי ניצחה באירוויזיון ב-2018 עם השיר "טוי", היא אמרה לקהל: תודה שבחרתם בשונה. — Quand Netta Barzilai gagne l'Eurovision en 2018 avec la chanson « Toy », elle dit au public : merci d'avoir choisi la différence.
+
 **Formes** : pluriel תּוֹדוֹת · état construit תּוֹדַת
 
 **Voir aussi** : [בבקשה](../../ב/בב/page.md#בבקשה) · [סליחה](../../ס/סל/page.md#סליחה) · הודה (remercier ; avouer) · [שלום](../../ש/של/page.md#שלום)
+
+**Même racine י-ד-ה** : הודה (hif'il, remercier ; avouer, reconnaître) · התוודה (hitpa'el, se confesser, avouer) · הודאה (aveu) · הודיה (action de grâce, remerciement) · וידוי (confession) · הודות (grâce à (suivi de ל)) · אסיר תודה (reconnaissant)
 
 **Expressions**
 
@@ -37,6 +41,8 @@
 **Pour sourire** : תודה שהתקשרתם. שיחתכם חשובה לנו; אנא המתינו עוד ארבעים דקות. — Merci de votre appel. Votre appel est important pour nous ; veuillez patienter encore quarante minutes.
 
 **À savoir** : On remercie « sur » quelque chose : תודה על העזרה (préposition על). On répond בבקשה, על לא דבר ou, familièrement, בכיף. Le verbe correspondant est הודה ל : אני מודה לך, je te remercie.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 
@@ -71,11 +77,15 @@ Fiche : [תודה.json](תודה.json) · non relue
    - en : era, age · es : época, edad · ru : эпоха, век · ar : عصر
    - *תור הזהב של יהודי ספרד נמשך מאות שנים.* — L'âge d'or des Juifs d'Espagne a duré des siècles.
 
+**Histoire, 2021** (Isaac Herzog, président de l'État) : ב-2021 הגיע תורו של יצחק הרצוג: הוא נבחר לנשיא המדינה, כמו אביו, חיים הרצוג, לפניו. — En 2021 vient le tour d'Isaac Herzog : il est élu président de l'État, comme son père, Haïm Herzog, avant lui.
+
 **Formes** : pluriel תּוֹרִים
 
 **Synonymes** : פגישה (rendez-vous, réunion (sens 3)) · שורה (rangée (sens 1))
 
 **Voir aussi** : [רופא](../../ר/רו/page.md#רופא) · חיכה (attendre) · [שעה](../../ש/שע/page.md#שעה) · סדר (ordre)
+
+**Même racine ת-ו-ר** : תר (pa'al, parcourir, explorer) · בתור (en tant que, comme) · תורן (personne de service, de garde) · תורנות (tour de service, garde) · תייר (touriste) · תיירות (tourisme)
 
 **Expressions**
 
@@ -91,6 +101,8 @@ Fiche : [תודה.json](תודה.json) · non relue
 **Pour sourire** : בישראל תור הוא לא שורה, הוא המלצה. — En Israël, la file d'attente n'est pas une rangée : c'est une recommandation.
 
 **À savoir** : Faux ami du français : un « rendez-vous » chez le médecin, à la banque ou dans une administration se dit תור, pas פגישה (réunion, rencontre). Attention aussi à בתור, qui veut dire « dans la file » mais aussi « en tant que ».
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

@@ -29,6 +29,8 @@
    - en : yes!, yay! · es : ¡bien!, ¡sí! · ru : ура!, есть! · ar : رائع!, مرحى!
    - *יש! עברתי את המבחן!* — Ouais ! J'ai réussi l'examen !
 
+**Histoire, 1965** (Relations diplomatiques avec l'Allemagne de l'Ouest) : מאז 1965 יש לישראל ולגרמניה יחסים דיפלומטיים מלאים. — Depuis 1965, Israël et l'Allemagne ont des relations diplomatiques complètes.
+
 **Formes** : avec suffixe יֶשְׁנוֹ (il y a, il est là (soutenu) ; féminin יֶשְׁנָהּ, pluriel יֶשְׁנָם)
 
 **Synonymes** : קיים (il existe, existant) · נמצא (se trouve)
@@ -50,6 +52,8 @@
 **Pour sourire** : יש לי כסף, יש לי זמן, יש לי כוח. אף פעם לא באותו יום. — J'ai de l'argent, j'ai du temps, j'ai de l'énergie. Jamais le même jour.
 
 **À savoir** : L'hébreu n'a pas de verbe « avoir » : « j'ai » se dit יש לי, mot à mot « il y a à moi ». Négation : אין לי. Passé : היה לי ; futur : יהיה לי. Sur les formulaires et les panneaux, יש suivi d'un infinitif veut dire « il faut ».
+
+**Grammaire** : [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [« Avoir » : יש לי, אין לי](../../../grammaire/avoir-yesh-et-ein.md) · [La négation : לא, אין, אל](../../../grammaire/negation.md) · [La possession](../../../grammaire/possession.md)
 
 **Origine** : biblique
 

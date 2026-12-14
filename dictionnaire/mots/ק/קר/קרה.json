@@ -34,6 +34,130 @@
       "nikud": "יִקְרֶה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לקרות",
+      "nikud": "לִקְרוֹת"
+    },
+    "present": {
+      "ms": {
+        "he": "קורה",
+        "nikud": "קוֹרֶה"
+      },
+      "fs": {
+        "he": "קורה",
+        "nikud": "קוֹרָה"
+      },
+      "mp": {
+        "he": "קורים",
+        "nikud": "קוֹרִים"
+      },
+      "fp": {
+        "he": "קורות",
+        "nikud": "קוֹרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "קריתי",
+        "nikud": "קָרִיתִי"
+      },
+      "2ms": {
+        "he": "קרית",
+        "nikud": "קָרִיתָ"
+      },
+      "2fs": {
+        "he": "קרית",
+        "nikud": "קָרִית"
+      },
+      "3ms": {
+        "he": "קרה",
+        "nikud": "קָרָה"
+      },
+      "3fs": {
+        "he": "קרתה",
+        "nikud": "קָרְתָה"
+      },
+      "1p": {
+        "he": "קרינו",
+        "nikud": "קָרִינוּ"
+      },
+      "2mp": {
+        "he": "קריתם",
+        "nikud": "קְרִיתֶם"
+      },
+      "2fp": {
+        "he": "קריתן",
+        "nikud": "קְרִיתֶן"
+      },
+      "3p": {
+        "he": "קרו",
+        "nikud": "קָרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אקרה",
+        "nikud": "אֶקְרֶה"
+      },
+      "2ms": {
+        "he": "תקרה",
+        "nikud": "תִּקְרֶה"
+      },
+      "2fs": {
+        "he": "תקרי",
+        "nikud": "תִּקְרִי"
+      },
+      "3ms": {
+        "he": "יקרה",
+        "nikud": "יִקְרֶה"
+      },
+      "3fs": {
+        "he": "תקרה",
+        "nikud": "תִּקְרֶה"
+      },
+      "1p": {
+        "he": "נקרה",
+        "nikud": "נִקְרֶה"
+      },
+      "2p": {
+        "he": "תקרו",
+        "nikud": "תִּקְרוּ"
+      },
+      "3p": {
+        "he": "יקרו",
+        "nikud": "יִקְרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "מה קרה? למה אתה עצוב?",
+        "fr": "Que s'est-il passé ? Pourquoi es-tu triste ?"
+      },
+      {
+        "temps": "passe",
+        "he": "התאונה קרתה ליד הבית שלנו.",
+        "fr": "L'accident s'est produit près de chez nous."
+      },
+      {
+        "temps": "present",
+        "he": "מה קורה? הכול בסדר?",
+        "fr": "Qu'est-ce qui se passe ? Tout va bien ?"
+      },
+      {
+        "temps": "futur",
+        "he": "אל תדאג, לא יקרה כלום.",
+        "fr": "Ne t'inquiète pas, il n'arrivera rien."
+      },
+      {
+        "temps": "infinitif",
+        "he": "זה יכול לקרות לכל אחד.",
+        "fr": "Ça peut arriver à tout le monde."
+      }
+    ],
+    "note": "On ne l'emploie presque qu'à la troisième personne : ce sont les choses qui arrivent. Les autres personnes figurent au tableau pour le modèle, on ne les rencontre guère. Pas d'impératif."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -91,6 +215,14 @@
           "fr": "Ne t'inquiète pas, il n'arrivera rien."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 2021,
+      "repere": "Artem Dolgopyat, médaille d'or aux Jeux de Tokyo",
+      "he": "ב-2021 קרה בטוקיו דבר שלא קרה מאז 2004: ספורטאי ישראלי, ארטיום דולגופיאט, זכה במדליית זהב אולימפית.",
+      "fr": "En 2021, il se produit à Tokyo ce qui n'était plus arrivé depuis 2004 : un sportif israélien, Artem Dolgopyat, remporte une médaille d'or olympique."
     }
   ],
   "synonymes": [
@@ -160,13 +292,67 @@
       "ref": "mots/ק/קש/קשה.json"
     },
     "racine": "racines/ק-ר-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נקרה",
+        "nikud": "נִקְרָה",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "se trouver par hasard (sur le chemin de quelqu'un)",
+        "ref": null
+      },
+      {
+        "mot": "מקרה",
+        "nikud": "מִקְרֶה",
+        "nature": "nom",
+        "fr": "cas ; hasard",
+        "ref": null
+      },
+      {
+        "mot": "מקרי",
+        "nikud": "מִקְרִי",
+        "nature": "adjectif",
+        "fr": "fortuit, accidentel",
+        "ref": null
+      },
+      {
+        "mot": "במקרה",
+        "nikud": "בְּמִקְרֶה",
+        "nature": "adverbe",
+        "fr": "par hasard",
+        "ref": null
+      },
+      {
+        "mot": "תקרית",
+        "nikud": "תַּקְרִית",
+        "nature": "nom",
+        "fr": "incident",
+        "ref": null
+      },
+      {
+        "mot": "קורות חיים",
+        "nikud": "קוֹרוֹת חַיִּים",
+        "nature": "locution",
+        "fr": "curriculum vitae",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

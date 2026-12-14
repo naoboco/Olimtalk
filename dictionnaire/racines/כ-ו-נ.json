@@ -1,13 +1,117 @@
 {
   "racine": "כ-ו-נ",
-  "sens": null,
+  "sens": "être ferme, prêt, juste ; diriger",
   "mots": [
+    {
+      "mot": "כיוון",
+      "id": "כיוון-2",
+      "nikud": "כִּוֵּן",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "diriger, orienter, régler (une montre)",
+      "ref": null
+    },
+    {
+      "mot": "הכין",
+      "nikud": "הֵכִין",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "préparer",
+      "ref": null
+    },
+    {
+      "mot": "הוכן",
+      "nikud": "הוּכַן",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être préparé",
+      "ref": null
+    },
+    {
+      "mot": "התכוון",
+      "nikud": "הִתְכַּוֵּן",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "avoir l'intention, vouloir dire",
+      "ref": null
+    },
+    {
+      "mot": "התכונן",
+      "nikud": "הִתְכּוֹנֵן",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se préparer",
+      "ref": null
+    },
+    {
+      "mot": "הכנה",
+      "nikud": "הֲכָנָה",
+      "nature": "nom",
+      "fr": "préparation",
+      "ref": null
+    },
+    {
+      "mot": "כוונה",
+      "nikud": "כַּוָּנָה",
+      "nature": "nom",
+      "fr": "intention",
+      "ref": null
+    },
+    {
+      "mot": "כיוון",
+      "nikud": "כִּוּוּן",
+      "nature": "nom",
+      "fr": "direction, sens",
+      "ref": null
+    },
+    {
+      "mot": "תכונה",
+      "nikud": "תְּכוּנָה",
+      "nature": "nom",
+      "fr": "caractéristique, trait de caractère",
+      "ref": null
+    },
+    {
+      "mot": "נכונות",
+      "nikud": "נְכוֹנוּת",
+      "nature": "nom",
+      "fr": "exactitude ; disposition (à faire quelque chose)",
+      "ref": null
+    },
+    {
+      "mot": "מכונה",
+      "nikud": "מְכוֹנָה",
+      "nature": "nom",
+      "fr": "machine",
+      "ref": null
+    },
+    {
+      "mot": "מכונית",
+      "nikud": "מְכוֹנִית",
+      "nature": "nom",
+      "fr": "voiture",
+      "ref": null
+    },
+    {
+      "mot": "מכון",
+      "nikud": "מָכוֹן",
+      "nature": "nom",
+      "fr": "institut",
+      "ref": null
+    },
     {
       "mot": "נכון",
       "nikud": "נָכוֹן",
       "nature": "adjectif",
       "fr": "juste, exact, correct",
       "ref": "mots/נ/נכ/נכון.json"
+    },
+    {
+      "mot": "מוכן",
+      "nikud": "מוּכָן",
+      "nature": "adjectif",
+      "fr": "prêt",
+      "ref": null
     }
   ]
 }

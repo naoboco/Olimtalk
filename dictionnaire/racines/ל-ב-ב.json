@@ -1,6 +1,6 @@
 {
   "racine": "ל-ב-ב",
-  "sens": null,
+  "sens": "le cœur",
   "mots": [
     {
       "mot": "לב",
@@ -8,6 +8,41 @@
       "nature": "nom",
       "fr": "cœur",
       "ref": "mots/ל/לב/לב.json"
+    },
+    {
+      "mot": "לבב",
+      "nikud": "לֵבָב",
+      "nature": "nom",
+      "fr": "cœur (langue soutenue)",
+      "ref": null
+    },
+    {
+      "mot": "תשומת לב",
+      "nikud": "תְּשׂוּמֶת לֵב",
+      "nature": "locution",
+      "fr": "attention",
+      "ref": null
+    },
+    {
+      "mot": "לבבי",
+      "nikud": "לְבָבִי",
+      "nature": "adjectif",
+      "fr": "cordial, chaleureux",
+      "ref": null
+    },
+    {
+      "mot": "לבביות",
+      "nikud": "לְבָבִיּוּת",
+      "nature": "nom",
+      "fr": "cordialité",
+      "ref": null
+    },
+    {
+      "mot": "מלבב",
+      "nikud": "מְלַבֵּב",
+      "nature": "adjectif",
+      "fr": "charmant, plaisant",
+      "ref": null
     }
   ]
 }

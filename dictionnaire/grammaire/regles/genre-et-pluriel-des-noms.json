@@ -1,0 +1,567 @@
+{
+  "id": "genre-et-pluriel-des-noms",
+  "titre": "Le genre et le pluriel des noms",
+  "titre_he": "זָכָר וּנְקֵבָה, יָחִיד וְרַבִּים",
+  "categorie": "nom",
+  "niveau": 0,
+  "resume": "Tout nom hébreu est masculin ou féminin. Le féminin se reconnaît souvent à sa finale ־ה ou ־ת ; le pluriel se fait en ־ים pour le masculin et en ־ות pour le féminin, avec des exceptions qu'il faut apprendre.",
+  "explication": [
+    "Il n'y a pas de neutre. Le genre compte encore plus qu'en français : l'adjectif, le verbe au présent, les nombres et même « tu » et « vous » s'accordent avec lui. Il faut donc apprendre chaque nom avec son genre.",
+    "La règle de base est simple. Un nom terminé par ־ה (prononcé a) ou par ־ת est en général féminin ; les autres sont en général masculins. Au pluriel, le masculin prend ־ים, le féminin ־ות.",
+    "Mais la terminaison du pluriel ne dit pas toujours le genre : des masculins font leur pluriel en ־ות, des féminins en ־ים. Le genre, lui, ne change jamais : c'est avec lui que s'accordent l'adjectif et le verbe.",
+    "Enfin, le genre d'un nom hébreu n'est pas celui de son équivalent français : שולחן (table) est masculin, שמש (soleil) est féminin."
+  ],
+  "points": [
+    {
+      "titre": "Masculin et féminin : la règle de base",
+      "texte": "Féminin : finale ־ה prononcée a, ou finale ־ת. Masculin : le reste. Pour les personnes, le féminin se tire du masculin.",
+      "exemples": [
+        {
+          "he": "ילד",
+          "nikud": "יֶלֶד",
+          "fr": "garçon, enfant (masculin)"
+        },
+        {
+          "he": "ילדה",
+          "nikud": "יַלְדָּה",
+          "fr": "fille (féminin)"
+        },
+        {
+          "he": "ספר",
+          "nikud": "סֵפֶר",
+          "fr": "livre (masculin)"
+        },
+        {
+          "he": "משפחה",
+          "nikud": "מִשְׁפָּחָה",
+          "fr": "famille (féminin)"
+        },
+        {
+          "he": "דלת",
+          "nikud": "דֶּלֶת",
+          "fr": "porte (féminin)"
+        },
+        {
+          "he": "מכונית",
+          "nikud": "מְכוֹנִית",
+          "fr": "voiture (féminin)"
+        }
+      ]
+    },
+    {
+      "titre": "Féminins sans marque",
+      "texte": "Sont féminins, sans rien pour le montrer : les noms de villes et de pays, la plupart des parties du corps qui vont par deux (יד, רגל, עין, אוזן), et une série de mots courants à apprendre par cœur, dont אבן (pierre), רוח (vent), פעם (fois), אש (feu).",
+      "exemples": [
+        {
+          "he": "עיר",
+          "nikud": "עִיר",
+          "fr": "ville"
+        },
+        {
+          "he": "ארץ",
+          "nikud": "אֶרֶץ",
+          "fr": "pays, terre"
+        },
+        {
+          "he": "דרך",
+          "nikud": "דֶּרֶךְ",
+          "fr": "chemin, route"
+        },
+        {
+          "he": "יד",
+          "nikud": "יָד",
+          "fr": "main"
+        },
+        {
+          "he": "שמש",
+          "nikud": "שֶׁמֶשׁ",
+          "fr": "soleil"
+        },
+        {
+          "he": "כוס",
+          "nikud": "כּוֹס",
+          "fr": "verre (à boire)"
+        }
+      ]
+    },
+    {
+      "titre": "Masculins en ־ה ou en ־ת",
+      "texte": "À l'inverse, quelques noms qui finissent comme des féminins sont masculins. Un ־ה final prononcé é, et non a, annonce en général un masculin.",
+      "exemples": [
+        {
+          "he": "לילה",
+          "nikud": "לַיְלָה",
+          "fr": "nuit (masculin)"
+        },
+        {
+          "he": "מורה",
+          "nikud": "מוֹרֶה",
+          "fr": "professeur, enseignant (masculin)"
+        },
+        {
+          "he": "קפה",
+          "nikud": "קָפֶה",
+          "fr": "café (masculin)"
+        },
+        {
+          "he": "בית",
+          "nikud": "בַּיִת",
+          "fr": "maison (masculin)"
+        },
+        {
+          "he": "שירות",
+          "nikud": "שֵׁרוּת",
+          "fr": "service (masculin)"
+        },
+        {
+          "he": "צוות",
+          "nikud": "צֶוֶת",
+          "fr": "équipe (masculin)"
+        }
+      ]
+    },
+    {
+      "titre": "Le pluriel régulier : ־ים et ־ות",
+      "texte": "Au masculin, on ajoute ־ים. Au féminin, ־ות remplace le ־ה final ; un nom en ־ית fait ־יות, un nom en ־ות fait ־ויות.",
+      "exemples": [
+        {
+          "he": "תלמידים",
+          "nikud": "תַּלְמִידִים",
+          "fr": "élèves (de תלמיד)"
+        },
+        {
+          "he": "משפחות",
+          "nikud": "מִשְׁפָּחוֹת",
+          "fr": "familles (de משפחה)"
+        },
+        {
+          "he": "שאלות",
+          "nikud": "שְׁאֵלוֹת",
+          "fr": "questions (de שאלה)"
+        },
+        {
+          "he": "מכוניות",
+          "nikud": "מְכוֹנִיּוֹת",
+          "fr": "voitures (de מכונית)"
+        },
+        {
+          "he": "חנויות",
+          "nikud": "חֲנֻיּוֹת",
+          "fr": "magasins (de חנות)"
+        },
+        {
+          "he": "אפשרויות",
+          "nikud": "אֶפְשָׁרֻיּוֹת",
+          "fr": "possibilités (de אפשרות)"
+        }
+      ]
+    },
+    {
+      "titre": "Les voyelles bougent au pluriel",
+      "texte": "Quand on ajoute la terminaison, l'accent se déplace vers la fin et les voyelles du début se raccourcissent. Les noms de deux syllabes accentués sur la première (ילד, ספר, חודש) prennent tous un pluriel de même forme. Quelques pluriels très courants sont irréguliers.",
+      "exemples": [
+        {
+          "he": "ילדים",
+          "nikud": "יְלָדִים",
+          "fr": "enfants (de ילד)"
+        },
+        {
+          "he": "ספרים",
+          "nikud": "סְפָרִים",
+          "fr": "livres (de ספר)"
+        },
+        {
+          "he": "חודשים",
+          "nikud": "חֳדָשִׁים",
+          "fr": "mois, au pluriel (de חודש)"
+        },
+        {
+          "he": "דברים",
+          "nikud": "דְּבָרִים",
+          "fr": "choses (de דבר)"
+        },
+        {
+          "he": "בתים",
+          "nikud": "בָּתִּים",
+          "fr": "maisons (de בית)"
+        },
+        {
+          "he": "ימים",
+          "nikud": "יָמִים",
+          "fr": "jours (de יום)"
+        }
+      ]
+    },
+    {
+      "titre": "Les pluriels inattendus",
+      "texte": "Des masculins prennent ־ות : שולחן, מקום, לילה, et aussi אב (אבות), רחוב (רחובות), חלון (חלונות). Des féminins prennent ־ים : שנה, מילה, אישה, et aussi עיר (ערים), דרך (דרכים), פעם (פעמים). Le genre ne change pas pour autant.",
+      "exemples": [
+        {
+          "he": "שולחנות",
+          "nikud": "שֻׁלְחָנוֹת",
+          "fr": "tables (שולחן, masculin)"
+        },
+        {
+          "he": "מקומות",
+          "nikud": "מְקוֹמוֹת",
+          "fr": "lieux, places (מקום, masculin)"
+        },
+        {
+          "he": "לילות",
+          "nikud": "לֵילוֹת",
+          "fr": "nuits (לילה, masculin)"
+        },
+        {
+          "he": "שנים",
+          "nikud": "שָׁנִים",
+          "fr": "années (שנה, féminin)"
+        },
+        {
+          "he": "מילים",
+          "nikud": "מִלִּים",
+          "fr": "mots (מילה, féminin)"
+        },
+        {
+          "he": "נשים",
+          "nikud": "נָשִׁים",
+          "fr": "femmes (אישה, féminin)"
+        }
+      ]
+    },
+    {
+      "titre": "Le duel et les noms toujours au pluriel",
+      "texte": "La terminaison ־יים (a-yim) veut dire « deux » pour les unités de temps, et sert de pluriel aux choses qui vont par paires. Quelques noms n'existent qu'au pluriel, comme מים, חיים, פנים, שמיים (ciel) : l'adjectif et le verbe s'accordent alors au pluriel.",
+      "exemples": [
+        {
+          "he": "יומיים",
+          "nikud": "יוֹמַיִם",
+          "fr": "deux jours"
+        },
+        {
+          "he": "שעתיים",
+          "nikud": "שְׁעָתַיִם",
+          "fr": "deux heures"
+        },
+        {
+          "he": "עיניים",
+          "nikud": "עֵינַיִם",
+          "fr": "yeux"
+        },
+        {
+          "he": "מים",
+          "nikud": "מַיִם",
+          "fr": "eau"
+        },
+        {
+          "he": "חיים",
+          "nikud": "חַיִּים",
+          "fr": "vie"
+        },
+        {
+          "he": "פנים",
+          "nikud": "פָּנִים",
+          "fr": "visage"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Donner au nom hébreu le genre du mot français : שולחן (table) est masculin ; שמש (soleil) et כוס (verre) sont féminins.",
+    "Accorder l'adjectif avec la terminaison au lieu du genre : שולחנות גדולים (masculin), שנים טובות (féminin).",
+    "Traiter מים, חיים, פנים, שמיים comme des singuliers : « l'eau est froide » se dit המים קרים, avec l'adjectif au pluriel.",
+    "Oublier que les noms de villes et de pays sont féminins : ירושלים יפה, תל אביב גדולה."
+  ],
+  "voir_aussi": [
+    "accord-de-l-adjectif",
+    "etat-construit",
+    "article-defini",
+    "nombres",
+    "racine-et-scheme"
+  ],
+  "mots": [
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "משפחה",
+      "ref": "mots/מ/מש/משפחה.json"
+    },
+    {
+      "mot": "עיר",
+      "ref": "mots/ע/עי/עיר.json"
+    },
+    {
+      "mot": "דרך",
+      "ref": "mots/ד/דר/דרך.json"
+    },
+    {
+      "mot": "יד",
+      "ref": "mots/י/יד/יד.json"
+    },
+    {
+      "mot": "לילה",
+      "ref": "mots/ל/לי/לילה.json"
+    },
+    {
+      "mot": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    {
+      "mot": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    {
+      "mot": "מים",
+      "ref": "mots/מ/מי/מים.json"
+    },
+    {
+      "mot": "חיים",
+      "ref": "mots/ח/חי/חיים.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/genre-et-pluriel-des-noms.json",
+    "lisible": "grammaire/genre-et-pluriel-des-noms.md",
+    "fiches": [
+      {
+        "mot": "אבא",
+        "id": "אבא",
+        "ref": "mots/א/אב/אבא.json"
+      },
+      {
+        "mot": "אהבה",
+        "id": "אהבה",
+        "ref": "mots/א/אה/אהבה.json"
+      },
+      {
+        "mot": "אוכל",
+        "id": "אוכל",
+        "ref": "mots/א/או/אוכל.json"
+      },
+      {
+        "mot": "אימא",
+        "id": "אימא",
+        "ref": "mots/א/אי/אימא.json"
+      },
+      {
+        "mot": "איש",
+        "id": "איש",
+        "ref": "mots/א/אי/איש.json"
+      },
+      {
+        "mot": "אישה",
+        "id": "אישה",
+        "ref": "mots/א/אי/אישה.json"
+      },
+      {
+        "mot": "אמת",
+        "id": "אמת",
+        "ref": "mots/א/אמ/אמת.json"
+      },
+      {
+        "mot": "בוקר",
+        "id": "בוקר",
+        "ref": "mots/ב/בו/בוקר.json"
+      },
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "בן",
+        "id": "בן",
+        "ref": "mots/ב/בנ/בן.json"
+      },
+      {
+        "mot": "בעיה",
+        "id": "בעיה",
+        "ref": "mots/ב/בע/בעיה.json"
+      },
+      {
+        "mot": "דבר",
+        "id": "דבר",
+        "ref": "mots/ד/דב/דבר.json"
+      },
+      {
+        "mot": "דרך",
+        "id": "דרך",
+        "ref": "mots/ד/דר/דרך.json"
+      },
+      {
+        "mot": "זמן",
+        "id": "זמן",
+        "ref": "mots/ז/זמ/זמן.json"
+      },
+      {
+        "mot": "חבר",
+        "id": "חבר",
+        "ref": "mots/ח/חב/חבר.json"
+      },
+      {
+        "mot": "חיים",
+        "id": "חיים",
+        "ref": "mots/ח/חי/חיים.json"
+      },
+      {
+        "mot": "טלפון",
+        "id": "טלפון",
+        "ref": "mots/ט/טל/טלפון.json"
+      },
+      {
+        "mot": "טעות",
+        "id": "טעות",
+        "ref": "mots/ט/טע/טעות.json"
+      },
+      {
+        "mot": "יד",
+        "id": "יד",
+        "ref": "mots/י/יד/יד.json"
+      },
+      {
+        "mot": "יום",
+        "id": "יום",
+        "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "ילד",
+        "id": "ילד",
+        "ref": "mots/י/יל/ילד.json"
+      },
+      {
+        "mot": "כסף",
+        "id": "כסף",
+        "ref": "mots/כ/כס/כסף.json"
+      },
+      {
+        "mot": "לב",
+        "id": "לב",
+        "ref": "mots/ל/לב/לב.json"
+      },
+      {
+        "mot": "לילה",
+        "id": "לילה",
+        "ref": "mots/ל/לי/לילה.json"
+      },
+      {
+        "mot": "מילה",
+        "id": "מילה",
+        "ref": "mots/מ/מי/מילה.json"
+      },
+      {
+        "mot": "מים",
+        "id": "מים",
+        "ref": "mots/מ/מי/מים.json"
+      },
+      {
+        "mot": "מקום",
+        "id": "מקום",
+        "ref": "mots/מ/מק/מקום.json"
+      },
+      {
+        "mot": "משפחה",
+        "id": "משפחה",
+        "ref": "mots/מ/מש/משפחה.json"
+      },
+      {
+        "mot": "סוף",
+        "id": "סוף",
+        "ref": "mots/ס/סו/סוף.json"
+      },
+      {
+        "mot": "סליחה",
+        "id": "סליחה",
+        "ref": "mots/ס/סל/סליחה.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "עבודה",
+        "id": "עבודה",
+        "ref": "mots/ע/עב/עבודה.json"
+      },
+      {
+        "mot": "עולה",
+        "id": "עולה",
+        "ref": "mots/ע/עו/עולה.json"
+      },
+      {
+        "mot": "עיר",
+        "id": "עיר",
+        "ref": "mots/ע/עי/עיר.json"
+      },
+      {
+        "mot": "פה",
+        "id": "פה-2",
+        "ref": "mots/פ/פה/פה-2.json"
+      },
+      {
+        "mot": "פעם",
+        "id": "פעם",
+        "ref": "mots/פ/פע/פעם.json"
+      },
+      {
+        "mot": "ראש",
+        "id": "ראש",
+        "ref": "mots/ר/רא/ראש.json"
+      },
+      {
+        "mot": "רופא",
+        "id": "רופא",
+        "ref": "mots/ר/רו/רופא.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      },
+      {
+        "mot": "שם",
+        "id": "שם-2",
+        "ref": "mots/ש/שמ/שם-2.json"
+      },
+      {
+        "mot": "שנה",
+        "id": "שנה",
+        "ref": "mots/ש/שנ/שנה.json"
+      },
+      {
+        "mot": "שעה",
+        "id": "שעה",
+        "ref": "mots/ש/שע/שעה.json"
+      },
+      {
+        "mot": "תודה",
+        "id": "תודה",
+        "ref": "mots/ת/תו/תודה.json"
+      },
+      {
+        "mot": "תור",
+        "id": "תור",
+        "ref": "mots/ת/תו/תור.json"
+      },
+      {
+        "mot": "תינוק",
+        "id": "תינוק",
+        "ref": "mots/ת/תי/תינוק.json"
+      },
+      {
+        "mot": "תשובה",
+        "id": "תשובה",
+        "ref": "mots/ת/תש/תשובה.json"
+      }
+    ]
+  }
+}

@@ -69,6 +69,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1994,
+      "repere": "Remise en eau de la vallée de la Houla",
+      "he": "ב-1994 החזירו מים לחלק מעמק החולה, שיובש בשנות החמישים, ומאז עוצרות שם ציפורים נודדות רבות.",
+      "fr": "En 1994, on remet en eau une partie de la vallée de la Houla, asséchée dans les années 1950 ; depuis, de nombreux oiseaux migrateurs s'y arrêtent."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -141,7 +149,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

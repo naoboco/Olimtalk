@@ -45,6 +45,144 @@
       "nikud": "הֲלִיכָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "ללכת",
+      "nikud": "לָלֶכֶת"
+    },
+    "present": {
+      "ms": {
+        "he": "הולך",
+        "nikud": "הוֹלֵךְ"
+      },
+      "fs": {
+        "he": "הולכת",
+        "nikud": "הוֹלֶכֶת"
+      },
+      "mp": {
+        "he": "הולכים",
+        "nikud": "הוֹלְכִים"
+      },
+      "fp": {
+        "he": "הולכות",
+        "nikud": "הוֹלְכוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "הלכתי",
+        "nikud": "הָלַכְתִּי"
+      },
+      "2ms": {
+        "he": "הלכת",
+        "nikud": "הָלַכְתָּ"
+      },
+      "2fs": {
+        "he": "הלכת",
+        "nikud": "הָלַכְתְּ"
+      },
+      "3ms": {
+        "he": "הלך",
+        "nikud": "הָלַךְ"
+      },
+      "3fs": {
+        "he": "הלכה",
+        "nikud": "הָלְכָה"
+      },
+      "1p": {
+        "he": "הלכנו",
+        "nikud": "הָלַכְנוּ"
+      },
+      "2mp": {
+        "he": "הלכתם",
+        "nikud": "הֲלַכְתֶּם"
+      },
+      "2fp": {
+        "he": "הלכתן",
+        "nikud": "הֲלַכְתֶּן"
+      },
+      "3p": {
+        "he": "הלכו",
+        "nikud": "הָלְכוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אלך",
+        "nikud": "אֵלֵךְ"
+      },
+      "2ms": {
+        "he": "תלך",
+        "nikud": "תֵּלֵךְ"
+      },
+      "2fs": {
+        "he": "תלכי",
+        "nikud": "תֵּלְכִי"
+      },
+      "3ms": {
+        "he": "ילך",
+        "nikud": "יֵלֵךְ"
+      },
+      "3fs": {
+        "he": "תלך",
+        "nikud": "תֵּלֵךְ"
+      },
+      "1p": {
+        "he": "נלך",
+        "nikud": "נֵלֵךְ"
+      },
+      "2p": {
+        "he": "תלכו",
+        "nikud": "תֵּלְכוּ"
+      },
+      "3p": {
+        "he": "ילכו",
+        "nikud": "יֵלְכוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "לך",
+        "nikud": "לֵךְ"
+      },
+      "fs": {
+        "he": "לכי",
+        "nikud": "לְכִי"
+      },
+      "p": {
+        "he": "לכו",
+        "nikud": "לְכוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "הלכנו ברגל עד הים.",
+        "fr": "Nous sommes allés à pied jusqu'à la mer."
+      },
+      {
+        "temps": "present",
+        "he": "לאן אתה הולך?",
+        "fr": "Où vas-tu ?"
+      },
+      {
+        "temps": "futur",
+        "he": "מחר אלך לרופא.",
+        "fr": "Demain, j'irai chez le médecin."
+      },
+      {
+        "temps": "imperatif",
+        "he": "לך ישר ואז ימינה.",
+        "fr": "Va tout droit, puis à droite."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני חייבת ללכת, כבר מאוחר.",
+        "fr": "Je dois y aller, il est déjà tard."
+      }
+    ],
+    "note": "Verbe irrégulier : au futur, à l'impératif et à l'infinitif, le ה de la racine disparaît et le verbe se conjugue comme une racine en י (comme ישב : יֵשֵׁב, שֵׁב, לָשֶׁבֶת). Sans nikud, le futur ne prend pas de י ajouté : אלך, תלך, ילך (on rencontre aussi יילך). Au passé, אתם et אתן : הֲלַכְתֶּם, הֲלַכְתֶּן en langue soignée, הָלַכְתֶּם à l'oral. Le présent suivi d'un infinitif dit le futur proche : אני הולך לישון, je vais dormir."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -164,6 +302,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1973,
+      "repere": "Début de la guerre de Kippour",
+      "he": "ב-6 באוקטובר 1973, ביום כיפור, הלכו ישראלים רבים לבית הכנסת. בשעה שתיים בצהריים נשמעה אזעקה: מלחמת יום הכיפורים התחילה.",
+      "fr": "Le 6 octobre 1973, jour de Kippour, beaucoup d'Israéliens sont allés à la synagogue. À deux heures de l'après-midi, la sirène a retenti : la guerre de Kippour commençait."
+    }
+  ],
   "synonymes": [
     {
       "mot": "צעד",
@@ -260,13 +406,101 @@
       "ref": "mots/ה/המ/הם.json"
     },
     "racine": "racines/ה-ל-כ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הוליך",
+        "nikud": "הוֹלִיךְ",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "conduire, mener",
+        "ref": null
+      },
+      {
+        "mot": "התהלך",
+        "nikud": "הִתְהַלֵּךְ",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se promener, déambuler",
+        "ref": null
+      },
+      {
+        "mot": "הליכה",
+        "nikud": "הֲלִיכָה",
+        "nature": "nom",
+        "fr": "marche",
+        "ref": null
+      },
+      {
+        "mot": "הלכה",
+        "nikud": "הֲלָכָה",
+        "nature": "nom",
+        "fr": "halakha, loi juive",
+        "ref": null
+      },
+      {
+        "mot": "מהלך",
+        "nikud": "מַהֲלָךְ",
+        "nature": "nom",
+        "fr": "démarche, étape ; cours (des événements) ; vitesse (d'une boîte)",
+        "ref": null
+      },
+      {
+        "mot": "תהליך",
+        "nikud": "תַּהֲלִיךְ",
+        "nature": "nom",
+        "fr": "processus",
+        "ref": null
+      },
+      {
+        "mot": "הליך",
+        "nikud": "הֲלִיךְ",
+        "nature": "nom",
+        "fr": "procédure",
+        "ref": null
+      },
+      {
+        "mot": "תהלוכה",
+        "nikud": "תַּהֲלוּכָה",
+        "nature": "nom",
+        "fr": "défilé, procession",
+        "ref": null
+      },
+      {
+        "mot": "הליכון",
+        "nikud": "הֲלִיכוֹן",
+        "nature": "nom",
+        "fr": "tapis de course ; déambulateur",
+        "ref": null
+      },
+      {
+        "mot": "הולך רגל",
+        "nikud": "הוֹלֵךְ רֶגֶל",
+        "nature": "nom",
+        "fr": "piéton",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

@@ -1,13 +1,52 @@
 {
   "racine": "א-פ-ש-ר",
-  "sens": null,
+  "sens": "être possible",
+  "note": "Racine de quatre lettres, tirée du mot אפשר lui-même.",
   "mots": [
+    {
+      "mot": "אפשר",
+      "id": "אפשר-2",
+      "nikud": "אִפְשֵׁר",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "permettre, rendre possible",
+      "ref": null
+    },
+    {
+      "mot": "התאפשר",
+      "nikud": "הִתְאַפְשֵׁר",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "devenir possible",
+      "ref": null
+    },
+    {
+      "mot": "אפשרות",
+      "nikud": "אֶפְשָׁרוּת",
+      "nature": "nom",
+      "fr": "possibilité, option",
+      "ref": null
+    },
+    {
+      "mot": "אפשרי",
+      "nikud": "אֶפְשָׁרִי",
+      "nature": "adjectif",
+      "fr": "possible",
+      "ref": null
+    },
     {
       "mot": "אפשר",
       "nikud": "אֶפְשָׁר",
       "nature": "adverbe",
       "fr": "il est possible (de), on peut",
       "ref": "mots/א/אפ/אפשר.json"
+    },
+    {
+      "mot": "אי אפשר",
+      "nikud": "אִי אֶפְשָׁר",
+      "nature": "adverbe",
+      "fr": "il est impossible (de), on ne peut pas",
+      "ref": null
     }
   ]
 }

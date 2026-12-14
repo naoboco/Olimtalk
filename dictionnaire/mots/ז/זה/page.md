@@ -27,6 +27,8 @@
    - *זה לא נכון.* — Ce n'est pas vrai.
    - *זה קשה, אבל אפשרי.* — C'est difficile, mais possible.
 
+**Histoire, 1979** (L'Eurovision à Jérusalem, « Hallelujah ») : ב-1979 נערך האירוויזיון בירושלים. גלי עטרי ולהקת חלב ודבש שרו את "הללויה" וניצחו. זה היה הניצחון השני של ישראל בתוך שנתיים. — En 1979, l'Eurovision a lieu à Jérusalem. Gali Atari et le groupe Milk and Honey chantent « Hallelujah » et gagnent. C'est la deuxième victoire d'Israël en deux ans.
+
 **Formes** : féminin זֹאת (féminin singulier ; on dit aussi זו) · féminin זוֹ · pluriel אֵלֶּה (pluriel des deux genres ; on dit aussi אלו)
 
 **Voir aussi** : [הוא](../../ה/הו/page.md#הוא) · [מה](../../מ/מה/page.md#מה) · ככה (comme ça)
@@ -45,6 +47,8 @@
 **Pour sourire** : "זה לא אני, זה הוא": המשפט הראשון שכל ילד לומד. — « C'est pas moi, c'est lui » : la première phrase que tout enfant apprend.
 
 **À savoir** : Adjectif, זה suit le nom et prend l'article comme lui : הילד הזה (cet enfant), הילדה הזאת, הילדים האלה. Pronom, il se place en tête et sans article : זה ילד (c'est un enfant).
+
+**Grammaire** : [L'article défini ה](../../../grammaire/article-defini.md) · [Les démonstratifs : זה, זאת, אלה](../../../grammaire/demonstratifs.md) · [La phrase sans verbe « être »](../../../grammaire/phrase-sans-verbe-etre.md)
 
 **Origine** : biblique
 

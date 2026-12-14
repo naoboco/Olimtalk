@@ -1,6 +1,6 @@
 {
   "racine": "א-מ-ר",
-  "sens": null,
+  "sens": "dire",
   "mots": [
     {
       "mot": "אמר",
@@ -9,6 +9,49 @@
       "binyan": "paal",
       "fr": "dire",
       "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "mot": "נאמר",
+      "nikud": "נֶאֱמַר",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être dit",
+      "ref": null
+    },
+    {
+      "mot": "אמירה",
+      "nikud": "אֲמִירָה",
+      "nature": "nom",
+      "fr": "parole, propos, déclaration",
+      "ref": null
+    },
+    {
+      "mot": "אמרה",
+      "nikud": "אִמְרָה",
+      "nature": "nom",
+      "fr": "dicton, maxime",
+      "ref": null
+    },
+    {
+      "mot": "מאמר",
+      "nikud": "מַאֲמָר",
+      "nature": "nom",
+      "fr": "article (de journal, de revue)",
+      "ref": null
+    },
+    {
+      "mot": "אמור",
+      "nikud": "אָמוּר",
+      "nature": "adjectif",
+      "fr": "censé, supposé ; susmentionné",
+      "ref": null
+    },
+    {
+      "mot": "כלומר",
+      "nikud": "כְּלוֹמַר",
+      "nature": "adverbe",
+      "fr": "c'est-à-dire",
+      "ref": null
     }
   ]
 }

@@ -21,11 +21,15 @@
    - *אפשר כוס מים, בבקשה?* — Je peux avoir un verre d'eau, s'il vous plaît ?
    - *אפשר לשבת כאן?* — Je peux m'asseoir ici ?
 
+**Histoire, 1957** (Ouverture du Heikhal HaTarbout à Tel-Aviv) : מאז 1957 אפשר לשמוע את התזמורת הפילהרמונית הישראלית בהיכל התרבות בתל אביב. — Depuis 1957, on peut écouter l'Orchestre philharmonique d'Israël au Heikhal HaTarbout, à Tel-Aviv.
+
 **Synonymes** : ניתן (il est possible, plus soutenu) · מותר (il est permis)
 
 **Contraires** : אי אפשר (impossible) · אסור (interdit)
 
 **Voir aussi** : [יכול](../../י/יכ/page.md#יכול) · [אולי](../../א/או/page.md#אולי) · אפשרות (possibilité)
+
+**Même racine א-פ-ש-ר** : אפשר (pi'el, permettre, rendre possible) · התאפשר (hitpa'el, devenir possible) · אפשרות (possibilité, option) · אפשרי (possible) · אי אפשר (il est impossible (de), on ne peut pas)
 
 **Expressions**
 
@@ -39,6 +43,8 @@
 **Pour sourire** : הכול אפשר, רק לא מחר לפני עשר. — Tout est possible, sauf demain avant dix heures.
 
 **À savoir** : אפשר ne se conjugue pas et se construit sans sujet : אפשר לבוא? « on peut venir ? ». Avec une personne, on emploie יכול : אני יכול לבוא.
+
+**Grammaire** : [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [La négation : לא, אין, אל](../../../grammaire/negation.md)
 
 **Origine** : mishnaique
 

@@ -1,13 +1,64 @@
 {
   "racine": "ק-ל-ל",
-  "sens": null,
+  "sens": "être léger ; d'où « facile » et, à l'inverse, traiter à la légère, maudire",
   "mots": [
+    {
+      "mot": "קילל",
+      "nikud": "קִלֵּל",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "maudire, injurier",
+      "ref": null
+    },
+    {
+      "mot": "הקל",
+      "nikud": "הֵקֵל",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "alléger, soulager, faciliter",
+      "ref": null
+    },
     {
       "mot": "קל",
       "nikud": "קַל",
       "nature": "adjectif",
-      "fr": "facile, simple",
+      "fr": "léger ; facile",
       "ref": "mots/ק/קל/קל.json"
+    },
+    {
+      "mot": "קלות",
+      "nikud": "קַלּוּת",
+      "nature": "nom",
+      "fr": "légèreté, facilité",
+      "ref": null
+    },
+    {
+      "mot": "בקלות",
+      "nikud": "בְּקַלּוּת",
+      "nature": "adverbe",
+      "fr": "facilement",
+      "ref": null
+    },
+    {
+      "mot": "קליל",
+      "nikud": "קָלִיל",
+      "nature": "adjectif",
+      "fr": "léger, aérien",
+      "ref": null
+    },
+    {
+      "mot": "הקלה",
+      "nikud": "הֲקָלָה",
+      "nature": "nom",
+      "fr": "soulagement, allègement",
+      "ref": null
+    },
+    {
+      "mot": "קללה",
+      "nikud": "קְלָלָה",
+      "nature": "nom",
+      "fr": "malédiction ; juron",
+      "ref": null
     }
   ]
 }

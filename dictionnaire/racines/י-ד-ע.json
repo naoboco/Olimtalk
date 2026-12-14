@@ -1,6 +1,6 @@
 {
   "racine": "י-ד-ע",
-  "sens": null,
+  "sens": "savoir, connaître",
   "mots": [
     {
       "mot": "ידע",
@@ -9,6 +9,109 @@
       "binyan": "paal",
       "fr": "savoir",
       "ref": "mots/י/יד/ידע.json"
+    },
+    {
+      "mot": "נודע",
+      "nikud": "נוֹדַע",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se savoir, être connu ; devenir célèbre",
+      "ref": null
+    },
+    {
+      "mot": "יידע",
+      "nikud": "יִדֵּעַ",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "informer, mettre au courant",
+      "ref": null
+    },
+    {
+      "mot": "הודיע",
+      "nikud": "הוֹדִיעַ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "annoncer, informer",
+      "ref": null
+    },
+    {
+      "mot": "התוודע",
+      "nikud": "הִתְוַדֵּעַ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "faire la connaissance (de), découvrir",
+      "ref": null
+    },
+    {
+      "mot": "ידע",
+      "id": "ידע-2",
+      "nikud": "יֶדַע",
+      "nature": "nom",
+      "fr": "savoir, connaissances",
+      "ref": null
+    },
+    {
+      "mot": "ידיעה",
+      "nikud": "יְדִיעָה",
+      "nature": "nom",
+      "fr": "connaissance ; nouvelle, information",
+      "ref": null
+    },
+    {
+      "mot": "מידע",
+      "nikud": "מֵידָע",
+      "nature": "nom",
+      "fr": "information, renseignements",
+      "ref": null
+    },
+    {
+      "mot": "הודעה",
+      "nikud": "הוֹדָעָה",
+      "nature": "nom",
+      "fr": "message, annonce, avis",
+      "ref": null
+    },
+    {
+      "mot": "דעה",
+      "nikud": "דֵּעָה",
+      "nature": "nom",
+      "fr": "opinion, avis",
+      "ref": null
+    },
+    {
+      "mot": "מדע",
+      "nikud": "מַדָּע",
+      "nature": "nom",
+      "fr": "science",
+      "ref": null
+    },
+    {
+      "mot": "מדען",
+      "nikud": "מַדְּעָן",
+      "nature": "nom",
+      "fr": "scientifique, savant",
+      "ref": null
+    },
+    {
+      "mot": "ידוע",
+      "nikud": "יָדוּעַ",
+      "nature": "adjectif",
+      "fr": "connu",
+      "ref": null
+    },
+    {
+      "mot": "מודע",
+      "nikud": "מוּדָע",
+      "nature": "adjectif",
+      "fr": "conscient (de)",
+      "ref": null
+    },
+    {
+      "mot": "מדעי",
+      "nikud": "מַדָּעִי",
+      "nature": "adjectif",
+      "fr": "scientifique",
+      "ref": null
     }
   ]
 }

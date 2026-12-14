@@ -143,6 +143,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1953,
+      "repere": "Loi créant Yad Vashem",
+      "he": "ב-1953 הקימה הכנסת בחוק את \"יד ושם\" בירושלים, לזכר קורבנות השואה. השם לקוח מספר ישעיהו: \"יד\" היא כאן מצבת זיכרון.",
+      "fr": "En 1953, la Knesset crée par une loi « Yad Vashem », à Jérusalem, à la mémoire des victimes de la Shoah. Le nom vient du livre d'Isaïe : « yad » y désigne un monument commémoratif."
+    }
+  ],
   "synonymes": [
     {
       "mot": "זרוע",
@@ -235,7 +243,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

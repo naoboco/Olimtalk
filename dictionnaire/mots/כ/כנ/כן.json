@@ -131,6 +131,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1978,
+      "repere": "La Knesset approuve les accords de Camp David",
+      "he": "בסוף ספטמבר 1978 הצביעה הכנסת על הסכמי קמפ דייוויד. רוב גדול של חברי הכנסת אמר כן.",
+      "fr": "Fin septembre 1978, la Knesset vote sur les accords de Camp David. Une large majorité des députés dit oui."
+    }
+  ],
   "synonymes": [
     {
       "mot": "בטח",
@@ -230,7 +238,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

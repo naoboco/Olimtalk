@@ -110,6 +110,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1967,
+      "repere": "Guerre des Six Jours",
+      "he": "מלחמת ששת הימים התחילה ב-5 ביוני 1967 ונגמרה אחרי שישה ימים, ב-10 ביוני.",
+      "fr": "La guerre des Six Jours commence le 5 juin 1967 et se termine six jours plus tard, le 10 juin."
+    }
+  ],
   "synonymes": [
     {
       "mot": "יממה",
@@ -207,15 +215,97 @@
     "racine": "racines/י-ו-מ.json",
     "famille": [
       {
+        "mot": "יומיים",
+        "nikud": "יוֹמַיִם",
+        "nature": "nom",
+        "fr": "deux jours",
+        "ref": null
+      },
+      {
+        "mot": "יממה",
+        "nikud": "יְמָמָה",
+        "nature": "nom",
+        "fr": "vingt-quatre heures (un jour et une nuit)",
+        "ref": null
+      },
+      {
+        "mot": "יומן",
+        "nikud": "יוֹמָן",
+        "nature": "nom",
+        "fr": "journal intime ; agenda",
+        "ref": null
+      },
+      {
+        "mot": "יומון",
+        "nikud": "יוֹמוֹן",
+        "nature": "nom",
+        "fr": "quotidien (journal)",
+        "ref": null
+      },
+      {
+        "mot": "יום הולדת",
+        "nikud": "יוֹם הֻלֶּדֶת",
+        "nature": "nom",
+        "fr": "anniversaire",
+        "ref": null
+      },
+      {
+        "mot": "יומי",
+        "nikud": "יוֹמִי",
+        "nature": "adjectif",
+        "fr": "quotidien, journalier",
+        "ref": null
+      },
+      {
+        "mot": "יומיומי",
+        "nikud": "יוֹמְיוֹמִי",
+        "nature": "adjectif",
+        "fr": "de tous les jours, ordinaire",
+        "ref": null
+      },
+      {
         "mot": "היום",
         "nikud": "הַיּוֹם",
         "nature": "adverbe",
         "fr": "aujourd'hui",
         "ref": "mots/ה/הי/היום.json"
+      },
+      {
+        "mot": "כיום",
+        "nikud": "כַּיּוֹם",
+        "nature": "adverbe",
+        "fr": "de nos jours, actuellement",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "nombres",
+        "titre": "Les nombres",
+        "ref": "grammaire/regles/nombres.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

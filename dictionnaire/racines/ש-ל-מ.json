@@ -1,13 +1,102 @@
 {
   "racine": "ש-ל-מ",
-  "sens": null,
+  "sens": "être entier, complet ; d'où la paix et le paiement",
   "mots": [
+    {
+      "mot": "שילם",
+      "nikud": "שִׁלֵּם",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "payer",
+      "ref": null
+    },
+    {
+      "mot": "שולם",
+      "nikud": "שֻׁלַּם",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être payé",
+      "ref": null
+    },
+    {
+      "mot": "השלים",
+      "nikud": "הִשְׁלִים",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "compléter, achever ; se réconcilier ; se résigner",
+      "ref": null
+    },
+    {
+      "mot": "הושלם",
+      "nikud": "הֻשְׁלַם",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être achevé",
+      "ref": null
+    },
+    {
+      "mot": "השתלם",
+      "nikud": "הִשְׁתַּלֵּם",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se perfectionner ; valoir la peine",
+      "ref": null
+    },
     {
       "mot": "שלום",
       "nikud": "שָׁלוֹם",
       "nature": "nom",
-      "fr": "paix",
+      "fr": "paix ; bonjour",
       "ref": "mots/ש/של/שלום.json"
+    },
+    {
+      "mot": "שלם",
+      "nikud": "שָׁלֵם",
+      "nature": "adjectif",
+      "fr": "entier, complet",
+      "ref": null
+    },
+    {
+      "mot": "שלמות",
+      "nikud": "שְׁלֵמוּת",
+      "nature": "nom",
+      "fr": "perfection, intégrité",
+      "ref": null
+    },
+    {
+      "mot": "תשלום",
+      "nikud": "תַּשְׁלוּם",
+      "nature": "nom",
+      "fr": "paiement",
+      "ref": null
+    },
+    {
+      "mot": "השלמה",
+      "nikud": "הַשְׁלָמָה",
+      "nature": "nom",
+      "fr": "achèvement ; complément ; résignation",
+      "ref": null
+    },
+    {
+      "mot": "השתלמות",
+      "nikud": "הִשְׁתַּלְּמוּת",
+      "nature": "nom",
+      "fr": "formation continue, stage",
+      "ref": null
+    },
+    {
+      "mot": "מושלם",
+      "nikud": "מֻשְׁלָם",
+      "nature": "adjectif",
+      "fr": "parfait",
+      "ref": null
+    },
+    {
+      "mot": "משתלם",
+      "nikud": "מִשְׁתַּלֵּם",
+      "nature": "adjectif",
+      "fr": "rentable, avantageux",
+      "ref": null
     }
   ]
 }

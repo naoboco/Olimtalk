@@ -115,7 +115,23 @@
         "ref": "mots/א/את/את.json"
       }
     ],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

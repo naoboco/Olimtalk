@@ -1,0 +1,366 @@
+{
+  "id": "orthographe-pleine-et-nikud",
+  "titre": "Orthographe pleine et nikud",
+  "titre_he": "כְּתִיב מָלֵא וְנִקּוּד",
+  "categorie": "ecriture",
+  "niveau": 1,
+  "resume": "Le nikud est l'ensemble des points qui notent les voyelles. Les textes de tous les jours s'écrivent sans lui ; pour aider la lecture, on y ajoute des ו et des י : c'est l'orthographe pleine.",
+  "explication": [
+    "Les lettres hébraïques sont des consonnes. Les voyelles se notent avec des points et des traits placés sous les lettres, dedans ou au-dessus : le nikud. Un texte avec nikud se lit sans hésiter, comme un texte français.",
+    "Mais on ne l'écrit presque jamais : journaux, courriels, panneaux, formulaires et messages sont sans nikud. On le trouve dans les livres pour enfants, les manuels pour débutants, la poésie, la Bible et les livres de prières, les dictionnaires ; ailleurs, on ne le met que sur un mot qui prêterait à confusion.",
+    "Pour compenser, l'écriture sans nikud ajoute des lettres : un ו là où l'on entend o ou ou, un י là où l'on entend i. C'est l'orthographe pleine (כתיב מלא), dont l'Académie de la langue hébraïque fixe les règles. Avec le nikud, ces lettres d'appui ne sont plus nécessaires : on écrit alors en orthographe dite grammaticale, plus courte.",
+    "C'est pourquoi un même mot peut avoir deux graphies : דיבר sans nikud, דִּבֵּר avec. Dans ce dictionnaire, chaque fiche donne les deux : l'entrée en orthographe pleine, telle qu'on la rencontre partout, et la forme vocalisée en orthographe grammaticale, telle que l'écrivent les dictionnaires."
+  ],
+  "points": [
+    {
+      "titre": "Les signes de a, è, é et i",
+      "texte": "Deux signes pour a : le patah, un trait sous la lettre, et le kamatz, un petit T. Deux pour e : le segol, trois points (è), et le tsere, deux points côte à côte (é). Un point seul sous la lettre, le hiriq, note i.",
+      "exemples": [
+        {
+          "he": "בת",
+          "nikud": "בַּת",
+          "fr": "fille : patah, son a"
+        },
+        {
+          "he": "שם",
+          "nikud": "שָׁם",
+          "fr": "là : kamatz, son a"
+        },
+        {
+          "he": "ילד",
+          "nikud": "יֶלֶד",
+          "fr": "enfant : deux segol, son è"
+        },
+        {
+          "he": "כן",
+          "nikud": "כֵּן",
+          "fr": "oui : tsere, son é"
+        },
+        {
+          "he": "מי",
+          "nikud": "מִי",
+          "fr": "qui : hiriq, son i"
+        }
+      ]
+    },
+    {
+      "titre": "Les signes de o et de ou, et le shva",
+      "texte": "Le holam, un point en haut à gauche de la lettre, note o ; il est souvent posé sur un ו. Le son ou s'écrit avec un ו portant un point au milieu (shuruk) ou avec trois points en biais sous la lettre (kubuts). Le shva, deux points l'un sur l'autre, marque une consonne sans voyelle, ou suivie d'un e très bref.",
+      "exemples": [
+        {
+          "he": "יום",
+          "nikud": "יוֹם",
+          "fr": "jour : holam sur le ו, son o"
+        },
+        {
+          "he": "הוא",
+          "nikud": "הוּא",
+          "fr": "il : shuruk, son ou"
+        },
+        {
+          "he": "שולחן",
+          "nikud": "שֻׁלְחָן",
+          "fr": "table : kubuts sous le ש (ou), shva sous le ל (pas de voyelle)"
+        },
+        {
+          "he": "זמן",
+          "nikud": "זְמַן",
+          "fr": "temps : shva sous le ז, un e à peine prononcé"
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'orthographe pleine ajoute",
+      "texte": "Sans nikud, on écrit un ו pour presque tout o et tout ou, un י pour beaucoup de i, et l'on double le ו ou le י quand ils sont consonnes au milieu du mot. Avec le nikud, ces lettres disparaissent.",
+      "exemples": [
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "il a parlé"
+        },
+        {
+          "he": "בוקר",
+          "nikud": "בֹּקֶר",
+          "fr": "matin"
+        },
+        {
+          "he": "אישה",
+          "nikud": "אִשָּׁה",
+          "fr": "femme"
+        },
+        {
+          "he": "מילה",
+          "nikud": "מִלָּה",
+          "fr": "mot"
+        },
+        {
+          "he": "תקווה",
+          "nikud": "תִּקְוָה",
+          "fr": "espoir"
+        },
+        {
+          "he": "בניין",
+          "nikud": "בִּנְיָן",
+          "fr": "bâtiment"
+        }
+      ]
+    },
+    {
+      "titre": "Ce qui ne change pas",
+      "texte": "Quand le ו ou le י appartient au mot lui-même, il s'écrit dans les deux orthographes. Et quelques petits mots très courants gardent leur graphie courte même sans nikud.",
+      "exemples": [
+        {
+          "he": "שלום",
+          "nikud": "שָׁלוֹם",
+          "fr": "paix"
+        },
+        {
+          "he": "גדול",
+          "nikud": "גָּדוֹל",
+          "fr": "grand"
+        },
+        {
+          "he": "עיר",
+          "nikud": "עִיר",
+          "fr": "ville"
+        },
+        {
+          "he": "לא",
+          "nikud": "לֹא",
+          "fr": "non (sans ו)"
+        },
+        {
+          "he": "כל",
+          "nikud": "כָּל",
+          "fr": "tout, chaque (sans ו devant un nom ; se lit kol)"
+        },
+        {
+          "he": "עם",
+          "nikud": "עִם",
+          "fr": "avec (sans י)"
+        }
+      ]
+    },
+    {
+      "titre": "Lire sans nikud : la phrase et la forme du mot",
+      "texte": "Un lecteur ne déchiffre pas lettre à lettre : il reconnaît le mot, aidé par la phrase et par la forme du mot. Trois lettres après הוא : sans doute un verbe au passé. Un מ devant trois consonnes : souvent un nom de lieu, un outil ou un verbe au présent. Plus on connaît de mots et de schèmes, moins le nikud manque.",
+      "exemples": [
+        {
+          "he": "הוא כתב מכתב",
+          "nikud": "הוּא כָּתַב מִכְתָּב",
+          "fr": "Il a écrit une lettre."
+        },
+        {
+          "he": "יש לי ספר חדש",
+          "nikud": "יֵשׁ לִי סֵפֶר חָדָשׁ",
+          "fr": "J'ai un nouveau livre."
+        },
+        {
+          "he": "הוא סיפר לי סיפור",
+          "nikud": "הוּא סִפֵּר לִי סִפּוּר",
+          "fr": "Il m'a raconté une histoire."
+        }
+      ]
+    },
+    {
+      "titre": "Les homographes",
+      "texte": "Sans nikud, des mots différents s'écrivent avec les mêmes lettres. La phrase tranche presque toujours. Le dictionnaire leur donne des fiches séparées, numérotées (את et את-2). L'orthographe pleine en sépare déjà beaucoup : « il a raconté » s'écrit סיפר, avec un י, et ne se confond plus avec ספר.",
+      "exemples": [
+        {
+          "he": "ספר",
+          "nikud": "סֵפֶר",
+          "fr": "livre"
+        },
+        {
+          "he": "ספר",
+          "nikud": "סַפָּר",
+          "fr": "coiffeur"
+        },
+        {
+          "he": "ספר",
+          "nikud": "סָפַר",
+          "fr": "il a compté"
+        },
+        {
+          "he": "את",
+          "nikud": "אֶת",
+          "fr": "(marque du complément d'objet direct défini)"
+        },
+        {
+          "he": "את",
+          "nikud": "אַתְּ",
+          "fr": "tu, toi (à une femme)"
+        }
+      ]
+    },
+    {
+      "titre": "Chercher un mot dans le dictionnaire",
+      "texte": "L'entrée est en orthographe pleine, sans nikud. Un mot rencontré avec nikud, ou dans une graphie plus courte, se retrouve par l'index des formes, qui connaît les deux graphies.",
+      "exemples": [
+        {
+          "he": "צוהריים",
+          "nikud": "צָהֳרַיִם",
+          "fr": "midi : on cherche צוהריים"
+        },
+        {
+          "he": "חודש",
+          "nikud": "חֹדֶשׁ",
+          "fr": "mois : on cherche חודש"
+        },
+        {
+          "he": "אימא",
+          "nikud": "אִמָּא",
+          "fr": "maman : on cherche אימא, même si beaucoup écrivent אמא"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Croire que la graphie change le mot : דיבר et דִּבֵּר sont le même mot, écrit sans nikud puis avec.",
+    "Garder les ו et les י de l'orthographe pleine dans un texte vocalisé, ou les oublier dans un texte sans nikud.",
+    "Lire tout ו comme o ou ou, et tout י comme i : ce sont aussi des consonnes (ותיק, ילד).",
+    "Attendre le nikud pour lire : les textes de la vie courante n'en ont pas. Mieux vaut apprendre chaque mot nouveau avec son nikud et sa prononciation, puis s'habituer à le reconnaître sans."
+  ],
+  "voir_aussi": [
+    "alphabet-et-lettres-finales",
+    "racine-et-scheme",
+    "lettres-prefixes"
+  ],
+  "mots": [
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "בוקר",
+      "ref": "mots/ב/בו/בוקר.json"
+    },
+    {
+      "mot": "אישה",
+      "ref": "mots/א/אי/אישה.json"
+    },
+    {
+      "mot": "מילה",
+      "ref": "mots/מ/מי/מילה.json"
+    },
+    {
+      "mot": "אימא",
+      "ref": "mots/א/אי/אימא.json"
+    },
+    {
+      "mot": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    {
+      "mot": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "mot": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    {
+      "mot": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    },
+    {
+      "mot": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    {
+      "mot": "כל",
+      "ref": "mots/כ/כל/כל.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/orthographe-pleine-et-nikud.json",
+    "lisible": "grammaire/orthographe-pleine-et-nikud.md",
+    "fiches": [
+      {
+        "mot": "אוכל",
+        "id": "אוכל",
+        "ref": "mots/א/או/אוכל.json"
+      },
+      {
+        "mot": "אימא",
+        "id": "אימא",
+        "ref": "mots/א/אי/אימא.json"
+      },
+      {
+        "mot": "אישה",
+        "id": "אישה",
+        "ref": "mots/א/אי/אישה.json"
+      },
+      {
+        "mot": "את",
+        "id": "את",
+        "ref": "mots/א/את/את.json"
+      },
+      {
+        "mot": "את",
+        "id": "את-2",
+        "ref": "mots/א/את/את-2.json"
+      },
+      {
+        "mot": "בוקר",
+        "id": "בוקר",
+        "ref": "mots/ב/בו/בוקר.json"
+      },
+      {
+        "mot": "גדול",
+        "id": "גדול",
+        "ref": "mots/ג/גד/גדול.json"
+      },
+      {
+        "mot": "דיבר",
+        "id": "דיבר",
+        "ref": "mots/ד/די/דיבר.json"
+      },
+      {
+        "mot": "יכול",
+        "id": "יכול",
+        "ref": "mots/י/יכ/יכול.json"
+      },
+      {
+        "mot": "כל",
+        "id": "כל",
+        "ref": "mots/כ/כל/כל.json"
+      },
+      {
+        "mot": "לא",
+        "id": "לא",
+        "ref": "mots/ל/לא/לא.json"
+      },
+      {
+        "mot": "מאוד",
+        "id": "מאוד",
+        "ref": "mots/מ/מא/מאוד.json"
+      },
+      {
+        "mot": "מילה",
+        "id": "מילה",
+        "ref": "mots/מ/מי/מילה.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "עכשיו",
+        "id": "עכשיו",
+        "ref": "mots/ע/עכ/עכשיו.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      }
+    ]
+  }
+}

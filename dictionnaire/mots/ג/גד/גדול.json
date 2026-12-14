@@ -214,9 +214,117 @@
       "ref": "mots/ג/גמ/גם.json"
     },
     "racine": "racines/ג-ד-ל.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "גדל",
+        "nikud": "גָּדַל",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "grandir, croître, pousser",
+        "ref": null
+      },
+      {
+        "mot": "גידל",
+        "nikud": "גִּדֵּל",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "élever (un enfant, un animal), cultiver",
+        "ref": null
+      },
+      {
+        "mot": "הגדיל",
+        "nikud": "הִגְדִּיל",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "agrandir, augmenter",
+        "ref": null
+      },
+      {
+        "mot": "הוגדל",
+        "nikud": "הֻגְדַּל",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être agrandi, être augmenté",
+        "ref": null
+      },
+      {
+        "mot": "גודל",
+        "nikud": "גֹּדֶל",
+        "nature": "nom",
+        "fr": "taille, grandeur",
+        "ref": null
+      },
+      {
+        "mot": "גדולה",
+        "nikud": "גְּדֻלָּה",
+        "nature": "nom",
+        "fr": "grandeur (d'âme, de rang)",
+        "ref": null
+      },
+      {
+        "mot": "גידול",
+        "nikud": "גִּדּוּל",
+        "nature": "nom",
+        "fr": "croissance ; culture, élevage ; tumeur",
+        "ref": null
+      },
+      {
+        "mot": "גדילה",
+        "nikud": "גְּדִילָה",
+        "nature": "nom",
+        "fr": "croissance",
+        "ref": null
+      },
+      {
+        "mot": "הגדלה",
+        "nikud": "הַגְדָּלָה",
+        "nature": "nom",
+        "fr": "agrandissement, augmentation",
+        "ref": null
+      },
+      {
+        "mot": "מגדל",
+        "nikud": "מִגְדָּל",
+        "nature": "nom",
+        "fr": "tour",
+        "ref": null
+      },
+      {
+        "mot": "מגדלור",
+        "nikud": "מִגְדַּלּוֹר",
+        "nature": "nom",
+        "fr": "phare",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -124,6 +124,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1959,
+      "repere": "La Carmelit de Haïfa, premier métro d'Israël",
+      "he": "\"כרטיס אחד לכרמלית, בבקשה\": ב-1959 נפתחה בחיפה הכרמלית, הרכבת התחתית הראשונה בישראל.",
+      "fr": "« Un billet pour la Carmelit, s'il vous plaît » : en 1959 ouvre à Haïfa la Carmelit, le premier métro d'Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "נא",
@@ -191,9 +199,53 @@
       "ref": "mots/ב/בו/בוקר.json"
     },
     "racine": "racines/ב-ק-ש.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ביקש",
+        "nikud": "בִּקֵּשׁ",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "demander, prier ; chercher à",
+        "ref": null
+      },
+      {
+        "mot": "התבקש",
+        "nikud": "הִתְבַּקֵּשׁ",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "être prié de ; s'imposer",
+        "ref": null
+      },
+      {
+        "mot": "בקשה",
+        "nikud": "בַּקָּשָׁה",
+        "nature": "nom",
+        "fr": "demande, requête",
+        "ref": null
+      },
+      {
+        "mot": "מבקש",
+        "nikud": "מְבַקֵּשׁ",
+        "nature": "nom",
+        "fr": "demandeur, requérant",
+        "ref": null
+      },
+      {
+        "mot": "מבוקש",
+        "nikud": "מְבֻקָּשׁ",
+        "nature": "adjectif",
+        "fr": "demandé, recherché",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

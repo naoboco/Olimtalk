@@ -1,13 +1,65 @@
 {
   "racine": "ר-ע-ע",
-  "sens": null,
+  "sens": "être mauvais",
+  "note": "רֵעַ (le compagnon, le prochain) vient d'une autre racine.",
   "mots": [
+    {
+      "mot": "הרע",
+      "nikud": "הֵרַע",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire du mal ; empirer",
+      "ref": null
+    },
+    {
+      "mot": "הורע",
+      "nikud": "הוּרַע",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "s'aggraver, se détériorer",
+      "ref": null
+    },
     {
       "mot": "רע",
       "nikud": "רַע",
       "nature": "adjectif",
-      "fr": "mauvais",
+      "fr": "mauvais ; méchant",
       "ref": "mots/ר/רע/רע.json"
+    },
+    {
+      "mot": "רוע",
+      "nikud": "רֹעַ",
+      "nature": "nom",
+      "fr": "méchanceté, mal",
+      "ref": null
+    },
+    {
+      "mot": "רעה",
+      "nikud": "רָעָה",
+      "nature": "nom",
+      "fr": "mal, malheur",
+      "ref": null
+    },
+    {
+      "mot": "הרעה",
+      "nikud": "הֲרָעָה",
+      "nature": "nom",
+      "fr": "aggravation, détérioration",
+      "ref": null
+    },
+    {
+      "mot": "רעוע",
+      "nikud": "רָעוּעַ",
+      "nature": "adjectif",
+      "fr": "délabré, branlant",
+      "ref": null
+    },
+    {
+      "mot": "לרוע המזל",
+      "nikud": "לְרֹעַ הַמַּזָּל",
+      "nature": "locution",
+      "fr": "par malchance, malheureusement",
+      "ref": null
     }
   ]
 }

@@ -93,6 +93,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1966,
+      "repere": "Shmuel Yosef Agnon, prix Nobel de littérature",
+      "he": "ב-1966 קיבל הסופר ש״י עגנון את פרס נובל לספרות. הוא הסופר הראשון שקיבל את הפרס על ספרים בעברית.",
+      "fr": "En 1966, l'écrivain Shmuel Yosef Agnon reçoit le prix Nobel de littérature. Il est le premier écrivain à recevoir ce prix pour des livres en hébreu."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -154,7 +162,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      },
+      {
+        "regle": "demonstratifs",
+        "titre": "Les démonstratifs : זה, זאת, אלה",
+        "ref": "grammaire/regles/demonstratifs.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

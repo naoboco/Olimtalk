@@ -1,0 +1,364 @@
+{
+  "id": "alphabet-et-lettres-finales",
+  "titre": "L'alphabet et les lettres finales",
+  "titre_he": "הָאָלֶף־בֵּית וְהָאוֹתִיּוֹת הַסּוֹפִיּוֹת",
+  "categorie": "ecriture",
+  "niveau": 0,
+  "resume": "L'hébreu s'écrit de droite à gauche avec 22 lettres, toutes des consonnes, sans majuscules. Cinq lettres changent de forme à la fin d'un mot.",
+  "explication": [
+    "L'alphabet hébreu compte 22 lettres. Elles notent des consonnes ; les voyelles se devinent, ou se notent par de petits signes placés autour des lettres, le nikud. On écrit et on lit de droite à gauche, et il n'y a pas de majuscules : ni au début de la phrase, ni pour les noms propres.",
+    "Cinq lettres ont une seconde forme, réservée à la fin du mot : כ devient ך, מ devient ם, נ devient ן, פ devient ף et צ devient ץ. Le son ne change pas. Dans un dictionnaire, la forme finale se range avec la forme ordinaire.",
+    "Il existe deux tracés : les caractères d'imprimerie (דפוס), ceux des livres, des écrans et des panneaux, et l'écriture cursive (כתב), celle qu'on trace à la main. Ce sont les mêmes lettres ; il faut savoir lire les deux, et écrire au moins la cursive."
+  ],
+  "points": [
+    {
+      "titre": "Les cinq lettres finales",
+      "texte": "La forme finale ne s'emploie qu'en dernière position. Dès qu'on ajoute une terminaison, la lettre reprend sa forme ordinaire.",
+      "exemples": [
+        {
+          "he": "מלך",
+          "nikud": "מֶלֶךְ",
+          "fr": "roi (ך)"
+        },
+        {
+          "he": "שלום",
+          "nikud": "שָׁלוֹם",
+          "fr": "paix, bonjour (ם)"
+        },
+        {
+          "he": "זמן",
+          "nikud": "זְמַן",
+          "fr": "temps (ן)"
+        },
+        {
+          "he": "כסף",
+          "nikud": "כֶּסֶף",
+          "fr": "argent (ף)"
+        },
+        {
+          "he": "ארץ",
+          "nikud": "אֶרֶץ",
+          "fr": "pays, terre (ץ)"
+        },
+        {
+          "he": "זמנים",
+          "nikud": "זְמַנִּים",
+          "fr": "des temps, des horaires : le נ n'est plus à la fin, il reprend sa forme ordinaire"
+        }
+      ]
+    },
+    {
+      "titre": "Trois lettres à deux sons : ב, כ, פ",
+      "texte": "Avec un point à l'intérieur (le dagesh), elles se prononcent b, k, p ; sans point, v, kh, f. Au début d'un mot, c'est en général b, k, p ; à la fin d'un mot hébreu, v, kh, f. Sans nikud, le point n'est pas écrit : c'est le mot qu'il faut connaître.",
+      "exemples": [
+        {
+          "he": "בית",
+          "nikud": "בַּיִת",
+          "fr": "maison (b)"
+        },
+        {
+          "he": "טוב",
+          "nikud": "טוֹב",
+          "fr": "bon (v)"
+        },
+        {
+          "he": "כן",
+          "nikud": "כֵּן",
+          "fr": "oui (k)"
+        },
+        {
+          "he": "אוכל",
+          "nikud": "אֹכֶל",
+          "fr": "nourriture (kh)"
+        },
+        {
+          "he": "פה",
+          "nikud": "פֹּה",
+          "fr": "ici (p)"
+        },
+        {
+          "he": "ספר",
+          "nikud": "סֵפֶר",
+          "fr": "livre (f)"
+        }
+      ]
+    },
+    {
+      "titre": "ש : sh ou s",
+      "texte": "Un point en haut à droite donne sh (שׁ), un point en haut à gauche donne s (שׂ). Le plus souvent, c'est sh. Sans nikud, les deux s'écrivent pareil.",
+      "exemples": [
+        {
+          "he": "שלום",
+          "nikud": "שָׁלוֹם",
+          "fr": "paix (sh)"
+        },
+        {
+          "he": "שנה",
+          "nikud": "שָׁנָה",
+          "fr": "année (sh)"
+        },
+        {
+          "he": "עשה",
+          "nikud": "עָשָׂה",
+          "fr": "il a fait (s)"
+        },
+        {
+          "he": "שמח",
+          "nikud": "שָׂמֵחַ",
+          "fr": "content (s)"
+        },
+        {
+          "he": "ישראל",
+          "nikud": "יִשְׂרָאֵל",
+          "fr": "Israël (s)"
+        }
+      ]
+    },
+    {
+      "titre": "Les lettres de la gorge : א, ע, ה, ח",
+      "texte": "Dans la prononciation courante, א et ע ne s'entendent pratiquement pas : elles portent seulement la voyelle. ה est un h léger, et ne se prononce pas à la fin d'un mot, où il signale en général la voyelle a ou é. ח se prononce comme כ sans point : un son raclé au fond de la gorge, noté kh.",
+      "exemples": [
+        {
+          "he": "אבא",
+          "nikud": "אַבָּא",
+          "fr": "papa"
+        },
+        {
+          "he": "עיר",
+          "nikud": "עִיר",
+          "fr": "ville"
+        },
+        {
+          "he": "הרבה",
+          "nikud": "הַרְבֵּה",
+          "fr": "beaucoup : le ה du début s'entend, celui de la fin non"
+        },
+        {
+          "he": "ילדה",
+          "nikud": "יַלְדָּה",
+          "fr": "fille : le ה final marque la voyelle a"
+        },
+        {
+          "he": "חבר",
+          "nikud": "חָבֵר",
+          "fr": "ami (kh)"
+        }
+      ]
+    },
+    {
+      "titre": "Des lettres qui s'entendent pareil",
+      "texte": "Plusieurs lettres ont aujourd'hui le même son : ט et ת (t), ק et כ avec point (k), ח et כ sans point (kh), ס et ש avec le point à gauche (s), ו et ב sans point (v), א et ע. L'orthographe se retient donc mot par mot, et la racine aide.",
+      "exemples": [
+        {
+          "he": "טעות",
+          "nikud": "טָעוּת",
+          "fr": "erreur : deux t, le premier écrit ט, le second ת"
+        },
+        {
+          "he": "קל",
+          "nikud": "קַל",
+          "fr": "facile (k écrit ק)"
+        },
+        {
+          "he": "כל",
+          "nikud": "כָּל",
+          "fr": "tout (k écrit כ)"
+        },
+        {
+          "he": "חדש",
+          "nikud": "חָדָשׁ",
+          "fr": "nouveau (kh écrit ח)"
+        },
+        {
+          "he": "לך",
+          "nikud": "לְךָ",
+          "fr": "à toi (kh écrit ך)"
+        }
+      ]
+    },
+    {
+      "titre": "ו et י : consonnes ou voyelles",
+      "texte": "ו se lit v, o ou ou ; י se lit y, i ou é. Dans un texte sans nikud, ce sont elles qui aident le plus à deviner les voyelles.",
+      "exemples": [
+        {
+          "he": "ילד",
+          "nikud": "יֶלֶד",
+          "fr": "enfant (y)"
+        },
+        {
+          "he": "מי",
+          "nikud": "מִי",
+          "fr": "qui (i)"
+        },
+        {
+          "he": "ותיק",
+          "nikud": "וָתִיק",
+          "fr": "ancien (v, puis i)"
+        },
+        {
+          "he": "יום",
+          "nikud": "יוֹם",
+          "fr": "jour (y, puis o)"
+        },
+        {
+          "he": "הוא",
+          "nikud": "הוּא",
+          "fr": "il (ou)"
+        }
+      ]
+    },
+    {
+      "titre": "Les lettres servent aussi de chiffres",
+      "texte": "Chaque lettre a une valeur : de א à ט, 1 à 9 ; de י à צ, 10 à 90 ; puis ק 100, ר 200, ש 300, ת 400. On s'en sert pour les jours de la semaine, les classes à l'école, les dates du calendrier hébraïque et les numéros de chapitre. Une apostrophe (geresh) après une lettre seule, ou des guillemets (gershayim) avant la dernière lettre, signalent que ce sont des chiffres. Pour 15 et 16, on écrit ט״ו et ט״ז.",
+      "exemples": [
+        {
+          "he": "יום א'",
+          "nikud": "יוֹם א'",
+          "fr": "dimanche (le « jour 1 »)"
+        },
+        {
+          "he": "כיתה ו'",
+          "nikud": "כִּתָּה ו'",
+          "fr": "la sixième année d'école (ו = 6)"
+        },
+        {
+          "he": "ט״ו בשבט",
+          "nikud": "ט״ו בִּשְׁבָט",
+          "fr": "le 15 du mois de shevat, nouvel an des arbres"
+        },
+        {
+          "he": "תשפ״ה",
+          "fr": "l'année 5785 du calendrier hébraïque (2024-2025) : 400 + 300 + 80 + 5, les milliers ne s'écrivent pas"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Écrire une lettre finale au milieu du mot, ou l'oublier à la fin : מלך (roi), mais מלכה (reine).",
+    "Chercher des majuscules : ישראל, דוד, תל אביב s'écrivent comme les autres mots.",
+    "Lire toutes les lettres comme des consonnes : ו et י sont très souvent des voyelles.",
+    "Confondre les lettres qui se ressemblent en caractères d'imprimerie : ב et כ, ד et ר, ה et ח, ו et ז, ם et ס."
+  ],
+  "voir_aussi": [
+    "orthographe-pleine-et-nikud",
+    "lettres-prefixes",
+    "racine-et-scheme",
+    "nombres"
+  ],
+  "mots": [
+    {
+      "mot": "שלום",
+      "ref": "mots/ש/של/שלום.json"
+    },
+    {
+      "mot": "כסף",
+      "ref": "mots/כ/כס/כסף.json"
+    },
+    {
+      "mot": "זמן",
+      "ref": "mots/ז/זמ/זמן.json"
+    },
+    {
+      "mot": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    {
+      "mot": "טוב",
+      "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    },
+    {
+      "mot": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    {
+      "mot": "עשה",
+      "ref": "mots/ע/עש/עשה.json"
+    },
+    {
+      "mot": "עיר",
+      "ref": "mots/ע/עי/עיר.json"
+    },
+    {
+      "mot": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    },
+    {
+      "mot": "טעות",
+      "ref": "mots/ט/טע/טעות.json"
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/alphabet-et-lettres-finales.json",
+    "lisible": "grammaire/alphabet-et-lettres-finales.md",
+    "fiches": [
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "זמן",
+        "id": "זמן",
+        "ref": "mots/ז/זמ/זמן.json"
+      },
+      {
+        "mot": "חבר",
+        "id": "חבר",
+        "ref": "mots/ח/חב/חבר.json"
+      },
+      {
+        "mot": "טוב",
+        "id": "טוב",
+        "ref": "mots/ט/טו/טוב.json"
+      },
+      {
+        "mot": "טעות",
+        "id": "טעות",
+        "ref": "mots/ט/טע/טעות.json"
+      },
+      {
+        "mot": "יום",
+        "id": "יום",
+        "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "כן",
+        "id": "כן",
+        "ref": "mots/כ/כנ/כן.json"
+      },
+      {
+        "mot": "כסף",
+        "id": "כסף",
+        "ref": "mots/כ/כס/כסף.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "עיר",
+        "id": "עיר",
+        "ref": "mots/ע/עי/עיר.json"
+      },
+      {
+        "mot": "עשה",
+        "id": "עשה",
+        "ref": "mots/ע/עש/עשה.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      }
+    ]
+  }
+}

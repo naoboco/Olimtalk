@@ -1,0 +1,435 @@
+{
+  "id": "racines-faibles",
+  "titre": "Les racines faibles (gzarot)",
+  "titre_he": "הַגְּזָרוֹת",
+  "categorie": "verbe",
+  "niveau": 2,
+  "resume": "Une racine est faible quand l'une de ses lettres tombe, change ou ne se prononce plus dans une partie de la conjugaison. Ces verbes, parmi les plus courants de la langue, se rangent en quelques familles appelées gzarot.",
+  "explication": [
+    "Un verbe régulier garde ses trois lettres partout : כָּתַב, כּוֹתֵב, יִכְתֹּב. Mais certaines lettres sont fragiles : א, ה, ו, י, נ et les gutturales. Quand la racine en contient une, la conjugaison change à cet endroit, et elle change de la même façon pour toutes les racines du même type. Ce type s'appelle une gizra (גִּזְרָה, au pluriel גְּזָרוֹת).",
+    "Le nom de chaque gizra dit où se trouve la lettre faible. On désigne les trois places de la racine par les lettres du mot פעל : פ pour la première, ע pour la deuxième, ל pour la troisième. Une racine ל״ה a donc un ה en troisième place (קנה) ; une racine פ״נ, un נ en première place (נפל).",
+    "Il n'y a pas à apprendre chaque verbe à part : un verbe modèle par gizra suffit. Dans ce dictionnaire, la fiche d'un verbe à racine faible indique sa gizra et donne son tableau complet."
+  ],
+  "points": [
+    {
+      "titre": "ל״ה : קנה, רצה, היה",
+      "texte": "Le ה final n'est qu'une voyelle. Il devient י devant les terminaisons du passé (קָנִיתִי), ת au féminin du passé (קָנְתָה), et tombe devant une terminaison qui commence par une voyelle (קָנוּ, קוֹנִים). Le présent finit en è au masculin et en a au féminin (רוֹצֶה, רוֹצָה), le futur en è, l'infinitif en ־וֹת. De même הָיָה : הָיִיתִי, הָיְתָה, יִהְיֶה, לִהְיוֹת.",
+      "exemples": [
+        {
+          "he": "קנה",
+          "nikud": "קָנָה",
+          "fr": "il a acheté"
+        },
+        {
+          "he": "קניתי",
+          "nikud": "קָנִיתִי",
+          "fr": "j'ai acheté"
+        },
+        {
+          "he": "קנתה",
+          "nikud": "קָנְתָה",
+          "fr": "elle a acheté"
+        },
+        {
+          "he": "יקנה",
+          "nikud": "יִקְנֶה",
+          "fr": "il achètera"
+        },
+        {
+          "he": "לקנות",
+          "nikud": "לִקְנוֹת",
+          "fr": "acheter"
+        }
+      ]
+    },
+    {
+      "titre": "ע״ו et ע״י : קם, בא, שם",
+      "texte": "La lettre du milieu, ו ou י, n'est pas une consonne. Au passé et au présent il ne reste que deux lettres, et la 3e personne du masculin du passé a la même forme que le présent (קָם). Au futur, à l'impératif et à l'infinitif, la voyelle longue revient : יָקוּם, קוּם, לָקוּם.",
+      "exemples": [
+        {
+          "he": "קם",
+          "nikud": "קָם",
+          "fr": "il s'est levé ; il se lève"
+        },
+        {
+          "he": "קמתי",
+          "nikud": "קַמְתִּי",
+          "fr": "je me suis levé"
+        },
+        {
+          "he": "יקום",
+          "nikud": "יָקוּם",
+          "fr": "il se lèvera"
+        },
+        {
+          "he": "לבוא",
+          "nikud": "לָבוֹא",
+          "fr": "venir"
+        },
+        {
+          "he": "ישים",
+          "nikud": "יָשִׂים",
+          "fr": "il mettra"
+        }
+      ]
+    },
+    {
+      "titre": "פ״י : ישב, ידע, et הלך",
+      "texte": "Au futur, à l'impératif et à l'infinitif, le י initial tombe : יֵשֵׁב, שֵׁב, לָשֶׁבֶת ; יֵדַע, דַּע, לָדַעַת. Le verbe הלך se conjugue de la même façon, bien que sa racine commence par ה : יֵלֵךְ, לֵךְ, לָלֶכֶת.",
+      "exemples": [
+        {
+          "he": "ישב",
+          "nikud": "יָשַׁב",
+          "fr": "il s'est assis"
+        },
+        {
+          "he": "ישב",
+          "nikud": "יֵשֵׁב",
+          "fr": "il s'assiéra"
+        },
+        {
+          "he": "לשבת",
+          "nikud": "לָשֶׁבֶת",
+          "fr": "s'asseoir"
+        },
+        {
+          "he": "ילך",
+          "nikud": "יֵלֵךְ",
+          "fr": "il ira"
+        },
+        {
+          "he": "לדעת",
+          "nikud": "לָדַעַת",
+          "fr": "savoir"
+        }
+      ]
+    },
+    {
+      "titre": "פ״נ : נפל, נסע, נתן, et לקח",
+      "texte": "Au futur, le נ initial se fond dans la lettre suivante, qui prend un dagesh : יִפֹּל, יִסַּע, יִתֵּן. Le verbe לקח fait de même avec son ל : יִקַּח. À l'infinitif, les uns gardent leur première lettre (לִפֹּל, לִנְסֹעַ), les autres la perdent (לָתֵת, לָקַחַת). Au passé de נתן, le נ final se fond aussi dans la terminaison : נָתַתִּי.",
+      "exemples": [
+        {
+          "he": "נפל",
+          "nikud": "נָפַל",
+          "fr": "il est tombé"
+        },
+        {
+          "he": "ייפול",
+          "nikud": "יִפֹּל",
+          "fr": "il tombera"
+        },
+        {
+          "he": "ייסע",
+          "nikud": "יִסַּע",
+          "fr": "il partira, il voyagera"
+        },
+        {
+          "he": "ייתן",
+          "nikud": "יִתֵּן",
+          "fr": "il donnera"
+        },
+        {
+          "he": "ייקח",
+          "nikud": "יִקַּח",
+          "fr": "il prendra"
+        }
+      ]
+    },
+    {
+      "titre": "פ״א : אכל, אמר, אהב",
+      "texte": "Au futur de quelques verbes très courants, le א ne se prononce plus et le préfixe prend la voyelle o : יֹאכַל, יֹאמַר, יֹאהַב. À la 1re personne, on n'écrit qu'un א : אֹכַל (je mangerai), qui s'écrit אוכל sans nikud. L'infinitif est לֶאֱכֹל, לֶאֱהֹב ; celui de אמר est לוֹמַר.",
+      "exemples": [
+        {
+          "he": "אכל",
+          "nikud": "אָכַל",
+          "fr": "il a mangé"
+        },
+        {
+          "he": "יאכל",
+          "nikud": "יֹאכַל",
+          "fr": "il mangera"
+        },
+        {
+          "he": "אוכל",
+          "nikud": "אֹכַל",
+          "fr": "je mangerai"
+        },
+        {
+          "he": "לאכול",
+          "nikud": "לֶאֱכֹל",
+          "fr": "manger"
+        },
+        {
+          "he": "לומר",
+          "nikud": "לוֹמַר",
+          "fr": "dire"
+        }
+      ]
+    },
+    {
+      "titre": "ל״א : קרא, מצא",
+      "texte": "Le א final ne se prononce pas, et la voyelle qui le précède reste longue : קָרָא, קָרָאתִי. Au présent, le féminin est קוֹרֵאת. Le reste suit le modèle régulier : קוֹרֵא, יִקְרָא, לִקְרֹא.",
+      "exemples": [
+        {
+          "he": "קרא",
+          "nikud": "קָרָא",
+          "fr": "il a lu ; il a appelé"
+        },
+        {
+          "he": "קראתי",
+          "nikud": "קָרָאתִי",
+          "fr": "j'ai lu"
+        },
+        {
+          "he": "קוראת",
+          "nikud": "קוֹרֵאת",
+          "fr": "elle lit"
+        },
+        {
+          "he": "ימצא",
+          "nikud": "יִמְצָא",
+          "fr": "il trouvera"
+        },
+        {
+          "he": "למצוא",
+          "nikud": "לִמְצֹא",
+          "fr": "trouver"
+        }
+      ]
+    },
+    {
+      "titre": "Gutturales : עבד, שמע, שאל",
+      "texte": "א, ה, ח et ע ne prennent ni dagesh ni shva simple, et elles attirent la voyelle a. Les trois lettres de la racine restent, mais les voyelles changent : un hataf à la place du shva (שָׁאֲלָה), un futur en a (יִשְׁמַע, יִשְׁאַל), un a furtif en fin de mot (שׁוֹמֵעַ, לִשְׁמֹעַ), un préfixe en a devant ע (יַעֲבֹד, לַעֲבֹד).",
+      "exemples": [
+        {
+          "he": "יעבוד",
+          "nikud": "יַעֲבֹד",
+          "fr": "il travaillera"
+        },
+        {
+          "he": "לעבוד",
+          "nikud": "לַעֲבֹד",
+          "fr": "travailler"
+        },
+        {
+          "he": "שומע",
+          "nikud": "שׁוֹמֵעַ",
+          "fr": "il entend"
+        },
+        {
+          "he": "שומעת",
+          "nikud": "שׁוֹמַעַת",
+          "fr": "elle entend"
+        },
+        {
+          "he": "שאלה",
+          "nikud": "שָׁאֲלָה",
+          "fr": "elle a demandé"
+        }
+      ]
+    },
+    {
+      "titre": "ע״ע : la même lettre deux fois",
+      "texte": "Quand la deuxième et la troisième lettre de la racine sont identiques, elles se réduisent parfois à une seule. On le voit surtout au hif'il : הֵגֵן (protéger, racine ג-נ-נ), הֵקֵל (alléger, faciliter, racine ק-ל-ל). Au pa'al, beaucoup de ces verbes se conjuguent aujourd'hui comme des verbes réguliers : חָגַג, חוֹגֵג.",
+      "exemples": [
+        {
+          "he": "הגן",
+          "nikud": "הֵגֵן",
+          "fr": "il a protégé"
+        },
+        {
+          "he": "מגן",
+          "nikud": "מֵגֵן",
+          "fr": "il protège"
+        },
+        {
+          "he": "יגן",
+          "nikud": "יָגֵן",
+          "fr": "il protégera"
+        },
+        {
+          "he": "להגן",
+          "nikud": "לְהָגֵן",
+          "fr": "protéger"
+        },
+        {
+          "he": "חגג",
+          "nikud": "חָגַג",
+          "fr": "il a fêté"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Au passé des ל״ה, ne pas oublier le י : קָנִיתִי, רָצִיתִי, הָיִיתִי.",
+    "Le futur des פ״א courants se prononce avec o (yokhal, yomar), et non sur le modèle régulier.",
+    "Sans nikud, plusieurs formes se confondent : קם et בא sont à la fois un passé et un présent ; ישב se lit יָשַׁב (il s'est assis) ou יֵשֵׁב (il s'assiéra). Un mot de temps (אתמול, עכשיו, מחר) ou le contexte tranche.",
+    "Un verbe peut cumuler deux faiblesses : רָאָה et עָשָׂה (gutturale et ל״ה), נָסַע (פ״נ et gutturale), בָּא (ע״ו et ל״א)."
+  ],
+  "voir_aussi": [
+    "racine-et-scheme",
+    "temps-du-verbe",
+    "binyan-paal",
+    "binyan-hifil",
+    "binyanim-vue-d-ensemble",
+    "orthographe-pleine-et-nikud"
+  ],
+  "mots": [
+    {
+      "mot": "קנה",
+      "note": "ל״ה",
+      "ref": "mots/ק/קנ/קנה.json"
+    },
+    {
+      "mot": "רצה",
+      "note": "ל״ה",
+      "ref": "mots/ר/רצ/רצה.json"
+    },
+    {
+      "mot": "היה",
+      "note": "ל״ה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "בא",
+      "note": "ע״ו",
+      "ref": "mots/ב/בא/בא.json"
+    },
+    {
+      "mot": "ידע",
+      "note": "פ״י",
+      "ref": "mots/י/יד/ידע.json"
+    },
+    {
+      "mot": "הלך",
+      "note": "se conjugue comme une racine פ״י",
+      "ref": "mots/ה/הל/הלך.json"
+    },
+    {
+      "mot": "נסע",
+      "note": "פ״נ",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    {
+      "mot": "נתן",
+      "note": "פ״נ",
+      "ref": "mots/נ/נת/נתן.json"
+    },
+    {
+      "mot": "לקח",
+      "note": "se conjugue comme une racine פ״נ",
+      "ref": "mots/ל/לק/לקח.json"
+    },
+    {
+      "mot": "אכל",
+      "note": "פ״א",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    {
+      "mot": "אמר",
+      "note": "פ״א",
+      "ref": "mots/א/אמ/אמר.json"
+    },
+    {
+      "mot": "מצא",
+      "note": "ל״א",
+      "ref": "mots/מ/מצ/מצא.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/racines-faibles.json",
+    "lisible": "grammaire/racines-faibles.md",
+    "fiches": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "ref": "mots/א/אה/אהב.json"
+      },
+      {
+        "mot": "אכל",
+        "id": "אכל",
+        "ref": "mots/א/אכ/אכל.json"
+      },
+      {
+        "mot": "אמר",
+        "id": "אמר",
+        "ref": "mots/א/אמ/אמר.json"
+      },
+      {
+        "mot": "בא",
+        "id": "בא",
+        "ref": "mots/ב/בא/בא.json"
+      },
+      {
+        "mot": "הבין",
+        "id": "הבין",
+        "ref": "mots/ה/הב/הבין.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "הלך",
+        "id": "הלך",
+        "ref": "mots/ה/הל/הלך.json"
+      },
+      {
+        "mot": "ידע",
+        "id": "ידע",
+        "ref": "mots/י/יד/ידע.json"
+      },
+      {
+        "mot": "יכול",
+        "id": "יכול",
+        "ref": "mots/י/יכ/יכול.json"
+      },
+      {
+        "mot": "לקח",
+        "id": "לקח",
+        "ref": "mots/ל/לק/לקח.json"
+      },
+      {
+        "mot": "מצא",
+        "id": "מצא",
+        "ref": "mots/מ/מצ/מצא.json"
+      },
+      {
+        "mot": "נסע",
+        "id": "נסע",
+        "ref": "mots/נ/נס/נסע.json"
+      },
+      {
+        "mot": "נתן",
+        "id": "נתן",
+        "ref": "mots/נ/נת/נתן.json"
+      },
+      {
+        "mot": "עשה",
+        "id": "עשה",
+        "ref": "mots/ע/עש/עשה.json"
+      },
+      {
+        "mot": "קנה",
+        "id": "קנה",
+        "ref": "mots/ק/קנ/קנה.json"
+      },
+      {
+        "mot": "קרה",
+        "id": "קרה",
+        "ref": "mots/ק/קר/קרה.json"
+      },
+      {
+        "mot": "ראה",
+        "id": "ראה",
+        "ref": "mots/ר/רא/ראה.json"
+      },
+      {
+        "mot": "רצה",
+        "id": "רצה",
+        "ref": "mots/ר/רצ/רצה.json"
+      }
+    ]
+  }
+}

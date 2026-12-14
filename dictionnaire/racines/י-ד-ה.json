@@ -1,13 +1,64 @@
 {
   "racine": "י-ד-ה",
-  "sens": null,
+  "sens": "reconnaître : remercier, avouer",
   "mots": [
+    {
+      "mot": "הודה",
+      "nikud": "הוֹדָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "remercier ; avouer, reconnaître",
+      "ref": null
+    },
+    {
+      "mot": "התוודה",
+      "nikud": "הִתְוַדָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se confesser, avouer",
+      "ref": null
+    },
     {
       "mot": "תודה",
       "nikud": "תּוֹדָה",
       "nature": "nom",
-      "fr": "merci",
+      "fr": "merci ; remerciement",
       "ref": "mots/ת/תו/תודה.json"
+    },
+    {
+      "mot": "הודאה",
+      "nikud": "הוֹדָאָה",
+      "nature": "nom",
+      "fr": "aveu",
+      "ref": null
+    },
+    {
+      "mot": "הודיה",
+      "nikud": "הוֹדָיָה",
+      "nature": "nom",
+      "fr": "action de grâce, remerciement",
+      "ref": null
+    },
+    {
+      "mot": "וידוי",
+      "nikud": "וִדּוּי",
+      "nature": "nom",
+      "fr": "confession",
+      "ref": null
+    },
+    {
+      "mot": "הודות",
+      "nikud": "הוֹדוֹת",
+      "nature": "preposition",
+      "fr": "grâce à (suivi de ל)",
+      "ref": null
+    },
+    {
+      "mot": "אסיר תודה",
+      "nikud": "אֲסִיר תּוֹדָה",
+      "nature": "locution",
+      "fr": "reconnaissant",
+      "ref": null
     }
   ]
 }

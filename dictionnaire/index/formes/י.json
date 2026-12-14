@@ -19,24 +19,64 @@
     {
       "id": "אכל",
       "type": "futur"
+    },
+    {
+      "id": "אכל",
+      "type": "futur 3ms"
+    }
+  ],
+  "יאכלו": [
+    {
+      "id": "אכל",
+      "type": "futur 3p"
     }
   ],
   "יאמר": [
     {
       "id": "אמר",
       "type": "futur"
+    },
+    {
+      "id": "אמר",
+      "type": "futur 3ms"
+    }
+  ],
+  "יאמרו": [
+    {
+      "id": "אמר",
+      "type": "futur 3p"
     }
   ],
   "יבוא": [
     {
       "id": "בא",
       "type": "futur"
+    },
+    {
+      "id": "בא",
+      "type": "futur 3ms"
+    }
+  ],
+  "יבואו": [
+    {
+      "id": "בא",
+      "type": "futur 3p"
     }
   ],
   "יבין": [
     {
       "id": "הבין",
       "type": "futur"
+    },
+    {
+      "id": "הבין",
+      "type": "futur 3ms"
+    }
+  ],
+  "יבינו": [
+    {
+      "id": "הבין",
+      "type": "futur 3p"
     }
   ],
   "יד": [
@@ -109,30 +149,128 @@
     {
       "id": "ידע",
       "type": "futur"
+    },
+    {
+      "id": "ידע",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "ידע",
+      "type": "futur 3ms"
+    }
+  ],
+  "ידעה": [
+    {
+      "id": "ידע",
+      "type": "passe 3fs"
+    }
+  ],
+  "ידעו": [
+    {
+      "id": "ידע",
+      "type": "passe 3p"
+    },
+    {
+      "id": "ידע",
+      "type": "futur 3p"
+    }
+  ],
+  "ידענו": [
+    {
+      "id": "ידע",
+      "type": "passe 1p"
+    }
+  ],
+  "ידעת": [
+    {
+      "id": "ידע",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "ידע",
+      "type": "passe 2fs"
+    }
+  ],
+  "ידעתי": [
+    {
+      "id": "ידע",
+      "type": "passe 1s"
+    }
+  ],
+  "ידעתם": [
+    {
+      "id": "ידע",
+      "type": "passe 2mp"
+    }
+  ],
+  "ידעתן": [
+    {
+      "id": "ידע",
+      "type": "passe 2fp"
     }
   ],
   "יהיה": [
     {
       "id": "היה",
       "type": "futur"
+    },
+    {
+      "id": "היה",
+      "type": "futur 3ms"
+    }
+  ],
+  "יהיו": [
+    {
+      "id": "היה",
+      "type": "futur 3p"
     }
   ],
   "יודע": [
     {
       "id": "ידע",
       "type": "present"
+    },
+    {
+      "id": "ידע",
+      "type": "present ms"
+    }
+  ],
+  "יודעות": [
+    {
+      "id": "ידע",
+      "type": "present fp"
+    }
+  ],
+  "יודעים": [
+    {
+      "id": "ידע",
+      "type": "present mp"
     }
   ],
   "יודעת": [
     {
       "id": "ידע",
       "type": "present_feminin"
+    },
+    {
+      "id": "ידע",
+      "type": "present fs"
     }
   ],
   "יוכל": [
     {
       "id": "יכול",
       "type": "futur"
+    },
+    {
+      "id": "יכול",
+      "type": "futur 3ms"
+    }
+  ],
+  "יוכלו": [
+    {
+      "id": "יכול",
+      "type": "futur 3p"
     }
   ],
   "יום": [
@@ -157,48 +295,100 @@
     {
       "id": "זכר",
       "type": "futur"
+    },
+    {
+      "id": "זכר",
+      "type": "futur 3ms"
     }
   ],
   "יזכר": [
     {
       "id": "זכר",
       "type": "futur"
+    },
+    {
+      "id": "זכר",
+      "type": "futur 3ms"
+    }
+  ],
+  "יזכרו": [
+    {
+      "id": "זכר",
+      "type": "futur 3p"
     }
   ],
   "יחשב": [
     {
       "id": "חשב",
       "type": "futur"
+    },
+    {
+      "id": "חשב",
+      "type": "futur 3ms"
+    }
+  ],
+  "יחשבו": [
+    {
+      "id": "חשב",
+      "type": "futur 3p"
     }
   ],
   "יחשוב": [
     {
       "id": "חשב",
       "type": "futur"
-    }
-  ],
-  "יידע": [
+    },
     {
-      "id": "ידע",
-      "type": "futur"
+      "id": "חשב",
+      "type": "futur 3ms"
     }
   ],
   "ייסע": [
     {
       "id": "נסע",
       "type": "futur"
+    },
+    {
+      "id": "נסע",
+      "type": "futur 3ms"
+    }
+  ],
+  "ייסעו": [
+    {
+      "id": "נסע",
+      "type": "futur 3p"
     }
   ],
   "ייקח": [
     {
       "id": "לקח",
       "type": "futur"
+    },
+    {
+      "id": "לקח",
+      "type": "futur 3ms"
+    }
+  ],
+  "ייקחו": [
+    {
+      "id": "לקח",
+      "type": "futur 3p"
     }
   ],
   "ייתן": [
     {
       "id": "נתן",
       "type": "futur"
+    },
+    {
+      "id": "נתן",
+      "type": "futur 3ms"
+    }
+  ],
+  "ייתנו": [
+    {
+      "id": "נתן",
+      "type": "futur 3p"
     }
   ],
   "יכול": [
@@ -209,30 +399,134 @@
     {
       "id": "יכול",
       "type": "present"
+    },
+    {
+      "id": "יכול",
+      "type": "present ms"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 3ms"
     }
   ],
   "יכולה": [
     {
       "id": "יכול",
       "type": "present_feminin"
+    },
+    {
+      "id": "יכול",
+      "type": "present fs"
+    }
+  ],
+  "יכולות": [
+    {
+      "id": "יכול",
+      "type": "present fp"
+    }
+  ],
+  "יכולים": [
+    {
+      "id": "יכול",
+      "type": "present mp"
+    }
+  ],
+  "יכולנו": [
+    {
+      "id": "יכול",
+      "type": "passe 1p"
+    }
+  ],
+  "יכולת": [
+    {
+      "id": "יכול",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 2fs"
     }
   ],
   "יכולתי": [
     {
       "id": "יכול",
       "type": "autre"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 1s"
+    }
+  ],
+  "יכולתם": [
+    {
+      "id": "יכול",
+      "type": "passe 2mp"
+    }
+  ],
+  "יכולתן": [
+    {
+      "id": "יכול",
+      "type": "passe 2fp"
     }
   ],
   "יכל": [
     {
       "id": "יכול",
       "type": "orthographe_grammaticale"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 3ms"
+    }
+  ],
+  "יכלה": [
+    {
+      "id": "יכול",
+      "type": "passe 3fs"
+    }
+  ],
+  "יכלו": [
+    {
+      "id": "יכול",
+      "type": "passe 3p"
+    }
+  ],
+  "יכלנו": [
+    {
+      "id": "יכול",
+      "type": "passe 1p"
+    }
+  ],
+  "יכלת": [
+    {
+      "id": "יכול",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 2fs"
     }
   ],
   "יכלתי": [
     {
       "id": "יכול",
       "type": "autre"
+    },
+    {
+      "id": "יכול",
+      "type": "passe 1s"
+    }
+  ],
+  "יכלתם": [
+    {
+      "id": "יכול",
+      "type": "passe 2mp"
+    }
+  ],
+  "יכלתן": [
+    {
+      "id": "יכול",
+      "type": "passe 2fp"
     }
   ],
   "ילד": [
@@ -269,12 +563,32 @@
     {
       "id": "הלך",
       "type": "futur"
+    },
+    {
+      "id": "הלך",
+      "type": "futur 3ms"
+    }
+  ],
+  "ילכו": [
+    {
+      "id": "הלך",
+      "type": "futur 3p"
     }
   ],
   "ילמד": [
     {
       "id": "למד",
       "type": "futur"
+    },
+    {
+      "id": "למד",
+      "type": "futur 3ms"
+    }
+  ],
+  "ילמדו": [
+    {
+      "id": "למד",
+      "type": "futur 3p"
     }
   ],
   "ימי": [
@@ -293,30 +607,74 @@
     {
       "id": "מצא",
       "type": "futur"
+    },
+    {
+      "id": "מצא",
+      "type": "futur 3ms"
+    }
+  ],
+  "ימצאו": [
+    {
+      "id": "מצא",
+      "type": "futur 3p"
     }
   ],
   "יסע": [
     {
       "id": "נסע",
       "type": "futur"
+    },
+    {
+      "id": "נסע",
+      "type": "futur 3ms"
+    }
+  ],
+  "יסעו": [
+    {
+      "id": "נסע",
+      "type": "futur 3p"
     }
   ],
   "יעזור": [
     {
       "id": "עזר",
       "type": "futur"
+    },
+    {
+      "id": "עזר",
+      "type": "futur 3ms"
     }
   ],
   "יעזר": [
     {
       "id": "עזר",
       "type": "futur"
+    },
+    {
+      "id": "עזר",
+      "type": "futur 3ms"
+    }
+  ],
+  "יעזרו": [
+    {
+      "id": "עזר",
+      "type": "futur 3p"
     }
   ],
   "יעשה": [
     {
       "id": "עשה",
       "type": "futur"
+    },
+    {
+      "id": "עשה",
+      "type": "futur 3ms"
+    }
+  ],
+  "יעשו": [
+    {
+      "id": "עשה",
+      "type": "futur 3p"
     }
   ],
   "יפה": [
@@ -345,30 +703,80 @@
     {
       "id": "לקח",
       "type": "futur"
+    },
+    {
+      "id": "לקח",
+      "type": "futur 3ms"
+    }
+  ],
+  "יקחו": [
+    {
+      "id": "לקח",
+      "type": "futur 3p"
     }
   ],
   "יקנה": [
     {
       "id": "קנה",
       "type": "futur"
+    },
+    {
+      "id": "קנה",
+      "type": "futur 3ms"
+    }
+  ],
+  "יקנו": [
+    {
+      "id": "קנה",
+      "type": "futur 3p"
     }
   ],
   "יקרה": [
     {
       "id": "קרה",
       "type": "futur"
+    },
+    {
+      "id": "קרה",
+      "type": "futur 3ms"
+    }
+  ],
+  "יקרו": [
+    {
+      "id": "קרה",
+      "type": "futur 3p"
     }
   ],
   "יראה": [
     {
       "id": "ראה",
       "type": "futur"
+    },
+    {
+      "id": "ראה",
+      "type": "futur 3ms"
+    }
+  ],
+  "יראו": [
+    {
+      "id": "ראה",
+      "type": "futur 3p"
     }
   ],
   "ירצה": [
     {
       "id": "רצה",
       "type": "futur"
+    },
+    {
+      "id": "רצה",
+      "type": "futur 3ms"
+    }
+  ],
+  "ירצו": [
+    {
+      "id": "רצה",
+      "type": "futur 3p"
     }
   ],
   "יש": [
@@ -381,12 +789,32 @@
     {
       "id": "שאל",
       "type": "futur"
+    },
+    {
+      "id": "שאל",
+      "type": "futur 3ms"
+    }
+  ],
+  "ישאלו": [
+    {
+      "id": "שאל",
+      "type": "futur 3p"
     }
   ],
   "ישמע": [
     {
       "id": "שמע",
       "type": "futur"
+    },
+    {
+      "id": "שמע",
+      "type": "futur 3ms"
+    }
+  ],
+  "ישמעו": [
+    {
+      "id": "שמע",
+      "type": "futur 3p"
     }
   ],
   "ישנו": [
@@ -399,6 +827,16 @@
     {
       "id": "נתן",
       "type": "futur"
+    },
+    {
+      "id": "נתן",
+      "type": "futur 3ms"
+    }
+  ],
+  "יתנו": [
+    {
+      "id": "נתן",
+      "type": "futur 3p"
     }
   ]
 }

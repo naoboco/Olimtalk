@@ -59,6 +59,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1952,
+      "repere": "Yitzhak Ben-Zvi, deuxième président",
+      "he": "אתה יודע מי היה הנשיא השני של ישראל? יצחק בן-צבי, שנבחר ב-1952 אחרי מות חיים ויצמן.",
+      "fr": "Sais-tu qui fut le deuxième président d'Israël ? Yitzhak Ben-Zvi, élu en 1952 après la mort de Haïm Weizmann."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -118,7 +126,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

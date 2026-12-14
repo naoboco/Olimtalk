@@ -82,6 +82,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2004,
+      "repere": "Aaron Ciechanover et Avram Hershko, prix Nobel de chimie",
+      "he": "אהרן צ'חנובר, שזכה ב-2004 בפרס נובל לכימיה עם אברהם הרשקו, הוא רופא: הוא למד רפואה בירושלים.",
+      "fr": "Aaron Ciechanover, lauréat du prix Nobel de chimie en 2004 avec Avram Hershko, est médecin : il a étudié la médecine à Jérusalem."
+    }
+  ],
   "synonymes": [
     {
       "mot": "דוקטור",
@@ -170,9 +178,87 @@
       "ref": "mots/ר/רע/רע.json"
     },
     "racine": "racines/ר-פ-א.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נרפא",
+        "nikud": "נִרְפָּא",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "guérir, se rétablir",
+        "ref": null
+      },
+      {
+        "mot": "ריפא",
+        "nikud": "רִפֵּא",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "guérir, soigner",
+        "ref": null
+      },
+      {
+        "mot": "התרפא",
+        "nikud": "הִתְרַפֵּא",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se soigner, guérir",
+        "ref": null
+      },
+      {
+        "mot": "רפואה",
+        "nikud": "רְפוּאָה",
+        "nature": "nom",
+        "fr": "médecine ; guérison",
+        "ref": null
+      },
+      {
+        "mot": "רפואי",
+        "nikud": "רְפוּאִי",
+        "nature": "adjectif",
+        "fr": "médical",
+        "ref": null
+      },
+      {
+        "mot": "תרופה",
+        "nikud": "תְּרוּפָה",
+        "nature": "nom",
+        "fr": "médicament",
+        "ref": null
+      },
+      {
+        "mot": "מרפאה",
+        "nikud": "מִרְפָּאָה",
+        "nature": "nom",
+        "fr": "dispensaire, cabinet médical",
+        "ref": null
+      },
+      {
+        "mot": "ריפוי",
+        "nikud": "רִפּוּי",
+        "nature": "nom",
+        "fr": "guérison, thérapie",
+        "ref": null
+      },
+      {
+        "mot": "מרפא",
+        "nikud": "מַרְפֵּא",
+        "nature": "nom",
+        "fr": "remède, guérison",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

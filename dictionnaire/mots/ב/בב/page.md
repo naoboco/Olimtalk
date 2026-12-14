@@ -25,9 +25,13 @@
    - *בבקשה, הקפה שלך.* — Tenez, votre café.
    - *בבקשה, שבו.* — Je vous en prie, asseyez-vous.
 
+**Histoire, 1959** (La Carmelit de Haïfa, premier métro d'Israël) : "כרטיס אחד לכרמלית, בבקשה": ב-1959 נפתחה בחיפה הכרמלית, הרכבת התחתית הראשונה בישראל. — « Un billet pour la Carmelit, s'il vous plaît » : en 1959 ouvre à Haïfa la Carmelit, le premier métro d'Israël.
+
 **Synonymes** : נא (je vous prie, soutenu, surtout à l'écrit) · אנא (de grâce, soutenu)
 
 **Voir aussi** : [תודה](../../ת/תו/page.md#תודה) · [סליחה](../../ס/סל/page.md#סליחה) · ביקש (demander) · בקשה (demande)
+
+**Même racine ב-ק-ש** : ביקש (pi'el, demander, prier ; chercher à) · התבקש (hitpa'el, être prié de ; s'imposer) · בקשה (demande, requête) · מבקש (demandeur, requérant) · מבוקש (demandé, recherché)
 
 **Expressions**
 
@@ -38,5 +42,7 @@
 **Pour sourire** : בבקשה ותודה: שתי מילים שלא עולות כסף, ולכן קשה כל כך למצוא אותן. — « S'il vous plaît » et « merci » : deux mots qui ne coûtent rien, et c'est pourquoi on les trouve si difficilement.
 
 **À savoir** : Le même mot sert à demander (s'il vous plaît), à répondre à un merci (de rien) et à tendre quelque chose (tenez). Formé de ב et de בקשה (demande) : le second ב se prononce v.
+
+**Grammaire** : [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 Fiche : [בבקשה.json](בבקשה.json) · non relue

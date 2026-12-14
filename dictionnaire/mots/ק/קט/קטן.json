@@ -209,9 +209,72 @@
       "ref": "mots/ק/קל/קל.json"
     },
     "racine": "racines/ק-ט-נ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הקטין",
+        "nikud": "הִקְטִין",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "réduire, rapetisser",
+        "ref": null
+      },
+      {
+        "mot": "הוקטן",
+        "nikud": "הֻקְטַן",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être réduit",
+        "ref": null
+      },
+      {
+        "mot": "קטנטן",
+        "nikud": "קְטַנְטַן",
+        "nature": "adjectif",
+        "fr": "tout petit, minuscule",
+        "ref": null
+      },
+      {
+        "mot": "קטין",
+        "nikud": "קָטִין",
+        "nature": "nom",
+        "fr": "mineur (moins de dix-huit ans)",
+        "ref": null
+      },
+      {
+        "mot": "קוטן",
+        "nikud": "קֹטֶן",
+        "nature": "nom",
+        "fr": "petitesse",
+        "ref": null
+      },
+      {
+        "mot": "קטנוני",
+        "nikud": "קַטְנוּנִי",
+        "nature": "adjectif",
+        "fr": "mesquin",
+        "ref": null
+      },
+      {
+        "mot": "הקטנה",
+        "nikud": "הַקְטָנָה",
+        "nature": "nom",
+        "fr": "réduction, diminution",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -33,6 +33,8 @@
 
 **Voir aussi** : [קצת](../../ק/קצ/page.md#קצת) · [צעיר](../../צ/צע/page.md#צעיר)
 
+**Même racine ק-ט-נ** : הקטין (hif'il, réduire, rapetisser) · הוקטן (houf'al, être réduit) · קטנטן (tout petit, minuscule) · קטין (mineur (moins de dix-huit ans)) · קוטן (petitesse) · קטנוני (mesquin) · הקטנה (réduction, diminution)
+
 **Expressions**
 
 - ראש קטן — quelqu'un qui s'en tient au strict minimum et ne prend aucune initiative (mot à mot : petite tête)
@@ -40,6 +42,8 @@
 - כסף קטן — petite monnaie
 
 **Pour sourire** : ילדים קטנים, צרות קטנות; ילדים גדולים, צרות גדולות. — Petits enfants, petits soucis ; grands enfants, grands soucis.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

@@ -26,6 +26,8 @@
    - *היא שרה יפה.* — Elle chante bien.
    - *יפה מאוד, עשית עבודה טובה!* — Très bien, tu as fait du bon travail !
 
+**Histoire, 1976** (Rina Mor, Miss Univers) : ב-1976 נבחרה רינה מור הישראלית למיס יוניברס, כלומר לאישה היפה ביותר בעולם באותה שנה. — En 1976, l'Israélienne Rina Mor est élue Miss Univers, c'est-à-dire la plus belle femme du monde cette année-là.
+
 **Formes** : féminin יָפָה · pluriel יָפִים · féminin pluriel יָפוֹת
 
 **Synonymes** : נאה (beau, de belle apparence ; soutenu) · יפהפה (magnifique) · חמוד (mignon)
@@ -33,6 +35,8 @@
 **Contraires** : מכוער (laid)
 
 **Voir aussi** : יופי (beauté ; super !) · [טוב](../../ט/טו/page.md#טוב) · נחמד (sympathique)
+
+**Même racine י-פ-ה** : ייפה (pi'el, embellir) · התייפה (hitpa'el, se faire beau, se faire belle) · יופי (beauté ; super !) · ייפוי (embellissement ; (ייפוי כוח) procuration) · יפהפה (très beau, magnifique)
 
 **Expressions**
 
@@ -46,6 +50,8 @@
 **Pour sourire** : יפה מבחוץ, מבולגן מבפנים: זה גם התיאור של הדירה שלי. — Beau dehors, en désordre dedans : c'est aussi la description de mon appartement.
 
 **À savoir** : Le masculin יָפֶה (ya-FE) et le féminin יָפָה (ya-FA) s'écrivent tous deux יפה : c'est le nom qui dit comment lire. « Il fait beau » : מזג האוויר יפה, ou simplement יפה בחוץ.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

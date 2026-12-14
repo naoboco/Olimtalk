@@ -1,0 +1,346 @@
+{
+  "id": "nombres",
+  "titre": "Les nombres",
+  "titre_he": "שֵׁם הַמִּסְפָּר",
+  "categorie": "nombre",
+  "niveau": 0,
+  "resume": "Les nombres ont un masculin et un féminin et s'accordent avec le nom compté. De 3 à 10, la forme terminée par ־ה est celle du masculin.",
+  "explication": [
+    "Chaque nombre de 1 à 19 a deux formes. On choisit d'après le genre du nom compté : שְׁלוֹשָׁה יְלָדִים (trois garçons), שָׁלוֹשׁ יְלָדוֹת (trois filles). De 3 à 10, la forme en ־ה, qui ressemble à un féminin, va avec les noms masculins.",
+    "Quand on compte sans nom, on emploie le féminin : numéros de téléphone, d'autobus, de maison, heures, calcul. C'est la série qu'on apprend en premier : אַחַת, שְׁתַּיִם, שָׁלוֹשׁ.",
+    "Le nombre se place devant le nom, sauf « un » : יֶלֶד אֶחָד, « un garçon ». Les dizaines, מֵאָה (cent) et אֶלֶף (mille) n'ont qu'une forme.",
+    "Dans la conversation, beaucoup d'Israéliens emploient le féminin partout (« שלוש שקלים »). On le comprend, mais la forme accordée reste attendue à l'écrit et aux examens."
+  ],
+  "points": [
+    {
+      "titre": "De 1 à 5",
+      "texte": "D'abord le féminin, qui sert aussi à compter, puis le masculin.",
+      "exemples": [
+        {
+          "he": "אחת, אחד",
+          "nikud": "אַחַת, אֶחָד",
+          "fr": "un (féminin, masculin)"
+        },
+        {
+          "he": "שתיים, שניים",
+          "nikud": "שְׁתַּיִם, שְׁנַיִם",
+          "fr": "deux"
+        },
+        {
+          "he": "שלוש, שלושה",
+          "nikud": "שָׁלוֹשׁ, שְׁלוֹשָׁה",
+          "fr": "trois"
+        },
+        {
+          "he": "ארבע, ארבעה",
+          "nikud": "אַרְבַּע, אַרְבָּעָה",
+          "fr": "quatre"
+        },
+        {
+          "he": "חמש, חמישה",
+          "nikud": "חָמֵשׁ, חֲמִשָּׁה",
+          "fr": "cinq"
+        }
+      ]
+    },
+    {
+      "titre": "De 6 à 10",
+      "texte": "Même ordre : féminin, puis masculin. « Huit » s'écrit de la même façon aux deux genres sans nikud : shmoné au féminin, shmona au masculin.",
+      "exemples": [
+        {
+          "he": "שש, שישה",
+          "nikud": "שֵׁשׁ, שִׁשָּׁה",
+          "fr": "six"
+        },
+        {
+          "he": "שבע, שבעה",
+          "nikud": "שֶׁבַע, שִׁבְעָה",
+          "fr": "sept"
+        },
+        {
+          "he": "שמונה, שמונה",
+          "nikud": "שְׁמוֹנֶה, שְׁמוֹנָה",
+          "fr": "huit"
+        },
+        {
+          "he": "תשע, תשעה",
+          "nikud": "תֵּשַׁע, תִּשְׁעָה",
+          "fr": "neuf"
+        },
+        {
+          "he": "עשר, עשרה",
+          "nikud": "עֶשֶׂר, עֲשָׂרָה",
+          "fr": "dix"
+        }
+      ]
+    },
+    {
+      "titre": "L'accord avec le nom",
+      "texte": "Le nombre prend le genre du nom. « Un » suit le nom. « Deux » se raccourcit devant un nom : שני, שתי.",
+      "exemples": [
+        {
+          "he": "שלושה ילדים",
+          "nikud": "שְׁלוֹשָׁה יְלָדִים",
+          "fr": "trois garçons, trois enfants"
+        },
+        {
+          "he": "שלוש ילדות",
+          "nikud": "שָׁלוֹשׁ יְלָדוֹת",
+          "fr": "trois filles"
+        },
+        {
+          "he": "עשר שנים",
+          "nikud": "עֶשֶׂר שָׁנִים",
+          "fr": "dix ans"
+        },
+        {
+          "he": "ילד אחד",
+          "nikud": "יֶלֶד אֶחָד",
+          "fr": "un garçon, un seul enfant"
+        },
+        {
+          "he": "שני ילדים",
+          "nikud": "שְׁנֵי יְלָדִים",
+          "fr": "deux garçons, deux enfants"
+        },
+        {
+          "he": "שתי בנות",
+          "nikud": "שְׁתֵּי בָּנוֹת",
+          "fr": "deux filles"
+        }
+      ]
+    },
+    {
+      "titre": "De 11 à 19",
+      "texte": "L'unité, puis « dix » : עשרה pour le féminin, עשר pour le masculin, à l'inverse de 3 à 10.",
+      "exemples": [
+        {
+          "he": "אחת עשרה, אחד עשר",
+          "nikud": "אַחַת עֶשְׂרֵה, אַחַד עָשָׂר",
+          "fr": "onze (féminin, masculin)"
+        },
+        {
+          "he": "שתים עשרה, שנים עשר",
+          "nikud": "שְׁתֵּים עֶשְׂרֵה, שְׁנֵים עָשָׂר",
+          "fr": "douze"
+        },
+        {
+          "he": "שלוש עשרה, שלושה עשר",
+          "nikud": "שְׁלוֹשׁ עֶשְׂרֵה, שְׁלוֹשָׁה עָשָׂר",
+          "fr": "treize"
+        },
+        {
+          "he": "חמש עשרה שנים",
+          "nikud": "חֲמֵשׁ עֶשְׂרֵה שָׁנִים",
+          "fr": "quinze ans"
+        }
+      ]
+    },
+    {
+      "titre": "Dizaines, cent, mille",
+      "texte": "Une seule forme pour les deux genres : עשרים, שלושים, ארבעים, חמישים, שישים, שבעים, שמונים, תשעים. L'unité suit, reliée par ו, et c'est elle qui s'accorde. Après un nombre à partir de 11, quelques noms très courants restent souvent au singulier : עשרים שנה, מאה שקל.",
+      "exemples": [
+        {
+          "he": "עשרים",
+          "nikud": "עֶשְׂרִים",
+          "fr": "vingt"
+        },
+        {
+          "he": "שלושים",
+          "nikud": "שְׁלוֹשִׁים",
+          "fr": "trente"
+        },
+        {
+          "he": "עשרים ושלוש",
+          "nikud": "עֶשְׂרִים וְשָׁלוֹשׁ",
+          "fr": "vingt-trois (féminin)"
+        },
+        {
+          "he": "מאה",
+          "nikud": "מֵאָה",
+          "fr": "cent"
+        },
+        {
+          "he": "מאתיים",
+          "nikud": "מָאתַיִם",
+          "fr": "deux cents"
+        },
+        {
+          "he": "אלף",
+          "nikud": "אֶלֶף",
+          "fr": "mille"
+        }
+      ]
+    },
+    {
+      "titre": "Les ordinaux",
+      "texte": "De « premier » à « dixième », ce sont des adjectifs : ils suivent le nom et s'accordent avec lui.",
+      "exemples": [
+        {
+          "he": "ראשון, ראשונה",
+          "nikud": "רִאשׁוֹן, רִאשׁוֹנָה",
+          "fr": "premier, première"
+        },
+        {
+          "he": "שני, שנייה",
+          "nikud": "שֵׁנִי, שְׁנִיָּה",
+          "fr": "deuxième"
+        },
+        {
+          "he": "שלישי, שלישית",
+          "nikud": "שְׁלִישִׁי, שְׁלִישִׁית",
+          "fr": "troisième"
+        },
+        {
+          "he": "רביעי, חמישי, שישי",
+          "nikud": "רְבִיעִי, חֲמִישִׁי, שִׁשִּׁי",
+          "fr": "quatrième, cinquième, sixième"
+        },
+        {
+          "he": "הפעם הראשונה",
+          "nikud": "הַפַּעַם הָרִאשׁוֹנָה",
+          "fr": "la première fois"
+        },
+        {
+          "he": "הקומה השלישית",
+          "nikud": "הַקּוֹמָה הַשְּׁלִישִׁית",
+          "fr": "le troisième étage"
+        }
+      ]
+    },
+    {
+      "titre": "L'heure, les jours, la date",
+      "texte": "L'heure se dit au féminin, comme שעה. Les jours de la semaine se nomment par leur rang, de יום ראשון (dimanche) à יום שישי (vendredi), puis שבת. Le jour du mois se dit au masculin.",
+      "exemples": [
+        {
+          "he": "מה השעה?",
+          "nikud": "מָה הַשָּׁעָה?",
+          "fr": "Quelle heure est-il ?"
+        },
+        {
+          "he": "שתיים וחצי",
+          "nikud": "שְׁתַּיִם וָחֵצִי",
+          "fr": "deux heures et demie"
+        },
+        {
+          "he": "שמונה ורבע",
+          "nikud": "שְׁמוֹנֶה וָרֶבַע",
+          "fr": "huit heures et quart"
+        },
+        {
+          "he": "רבע לשלוש",
+          "nikud": "רֶבַע לְשָׁלוֹשׁ",
+          "fr": "trois heures moins le quart"
+        },
+        {
+          "he": "יום ראשון, יום שני",
+          "nikud": "יוֹם רִאשׁוֹן, יוֹם שֵׁנִי",
+          "fr": "dimanche, lundi"
+        },
+        {
+          "he": "בשלושה ביולי",
+          "nikud": "בִּשְׁלוֹשָׁה בְּיוּלִי",
+          "fr": "le trois juillet"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Croire que la forme en ־ה est féminine : שלושה va avec un nom masculin, שלוש avec un nom féminin.",
+    "Se fier à la terminaison du nom : שנה est féminin malgré son pluriel שנים (עשר שנים) ; שולחן est masculin malgré שולחנות (שלושה שולחנות).",
+    "Dire « שניים ילדים » : devant un nom, on dit שני ילדים, שתי בנות.",
+    "Placer « un » devant le nom : on dit ילד אחד, pas « אחד ילד »."
+  ],
+  "voir_aussi": [
+    "genre-et-pluriel-des-noms",
+    "accord-de-l-adjectif",
+    "etat-construit",
+    "questions"
+  ],
+  "mots": [
+    {
+      "mot": "אחד",
+      "ref": "mots/א/אח/אחד.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    {
+      "mot": "שעה",
+      "ref": "mots/ש/שע/שעה.json"
+    },
+    {
+      "mot": "יום",
+      "ref": "mots/י/יו/יום.json"
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    {
+      "mot": "פעם",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    {
+      "mot": "שניים",
+      "ref": null
+    },
+    {
+      "mot": "שלוש",
+      "ref": null
+    },
+    {
+      "mot": "עשר",
+      "ref": null
+    },
+    {
+      "mot": "מאה",
+      "ref": null
+    },
+    {
+      "mot": "אלף",
+      "ref": null
+    },
+    {
+      "mot": "ראשון",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/nombres.json",
+    "lisible": "grammaire/nombres.md",
+    "fiches": [
+      {
+        "mot": "אחד",
+        "id": "אחד",
+        "ref": "mots/א/אח/אחד.json"
+      },
+      {
+        "mot": "יום",
+        "id": "יום",
+        "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "כמה",
+        "id": "כמה",
+        "ref": "mots/כ/כמ/כמה.json"
+      },
+      {
+        "mot": "פעם",
+        "id": "פעם",
+        "ref": "mots/פ/פע/פעם.json"
+      },
+      {
+        "mot": "שנה",
+        "id": "שנה",
+        "ref": "mots/ש/שנ/שנה.json"
+      },
+      {
+        "mot": "שעה",
+        "id": "שעה",
+        "ref": "mots/ש/שע/שעה.json"
+      }
+    ]
+  }
+}

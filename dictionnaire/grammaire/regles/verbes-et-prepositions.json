@@ -1,0 +1,308 @@
+{
+  "id": "verbes-et-prepositions",
+  "titre": "Les verbes et leurs prépositions",
+  "titre_he": "פְּעָלִים וּמִלּוֹת יַחַס",
+  "categorie": "verbe",
+  "niveau": 2,
+  "resume": "Chaque verbe hébreu impose sa préposition, et ce n'est pas celle du français : on aide « à » quelqu'un (עזר ל), on utilise « dans » quelque chose (השתמש ב). La préposition s'apprend avec le verbe.",
+  "explication": [
+    "En français on dit aider quelqu'un, attendre le bus, téléphoner à sa mère. L'hébreu connaît lui aussi le complément direct et le complément introduit par une préposition, mais le partage n'est pas le même. Traduire la préposition française mot à mot donne presque toujours une faute.",
+    "Six prépositions font l'essentiel du travail : את pour le complément direct défini, puis ב, ל, על, מ et עם. Dans ce dictionnaire, la fiche de chaque verbe donne la ou les prépositions qu'il régit.",
+    "Quand le complément est un pronom, la préposition prend un suffixe : עזרתי לו (je l'ai aidé), חיכינו לך (nous t'avons attendu), השתמשתי בו (je l'ai utilisé). Les pronoms français le, la, les ne disent donc rien de la préposition hébraïque."
+  ],
+  "points": [
+    {
+      "titre": "את : le complément direct",
+      "texte": "Beaucoup de verbes se construisent sans préposition ; leur complément, s'il est défini, est précédé de את. C'est le cas de ראה, אהב, לקח, קנה, מצא, שמע, הבין, זכר. Attention à שאל : on demande « quelqu'un », sans préposition.",
+      "exemples": [
+        {
+          "he": "ראיתי את הסרט.",
+          "nikud": "רָאִיתִי אֶת הַסֶּרֶט.",
+          "fr": "J'ai vu le film."
+        },
+        {
+          "he": "היא אוהבת את העבודה שלה.",
+          "nikud": "הִיא אוֹהֶבֶת אֶת הָעֲבוֹדָה שֶׁלָּהּ.",
+          "fr": "Elle aime son travail."
+        },
+        {
+          "he": "שאלתי את המורה.",
+          "nikud": "שָׁאַלְתִּי אֶת הַמּוֹרֶה.",
+          "fr": "J'ai demandé au professeur."
+        }
+      ]
+    },
+    {
+      "titre": "ב",
+      "texte": "Verbes courants qui demandent ב : השתמש ב (utiliser), בחר ב (choisir), טיפל ב (s'occuper de, soigner), נגע ב (toucher), תמך ב (soutenir), התאהב ב (tomber amoureux de).",
+      "exemples": [
+        {
+          "he": "אני משתמש במחשב.",
+          "nikud": "אֲנִי מִשְׁתַּמֵּשׁ בַּמַּחְשֵׁב.",
+          "fr": "J'utilise l'ordinateur."
+        },
+        {
+          "he": "בחרנו בדירה הזאת.",
+          "nikud": "בָּחַרְנוּ בַּדִּירָה הַזֹּאת.",
+          "fr": "Nous avons choisi cet appartement."
+        },
+        {
+          "he": "האחות מטפלת בחולים.",
+          "nikud": "הָאָחוֹת מְטַפֶּלֶת בַּחוֹלִים.",
+          "fr": "L'infirmière s'occupe des malades."
+        },
+        {
+          "he": "אל תיגע בזה!",
+          "nikud": "אַל תִּגַּע בָּזֶה!",
+          "fr": "N'y touche pas !"
+        }
+      ]
+    },
+    {
+      "titre": "ל",
+      "texte": "Verbes courants qui demandent ל : עזר ל (aider), חיכה ל (attendre), התקשר ל (téléphoner à), הקשיב ל (écouter), האמין ל (croire quelqu'un), הפריע ל (déranger). Et, comme en français, les verbes du don et de la parole : נתן ל, אמר ל, הסביר ל, כתב ל.",
+      "exemples": [
+        {
+          "he": "עזרתי לשכנה.",
+          "nikud": "עָזַרְתִּי לַשְּׁכֵנָה.",
+          "fr": "J'ai aidé la voisine."
+        },
+        {
+          "he": "חיכינו לאוטובוס חצי שעה.",
+          "nikud": "חִכִּינוּ לָאוֹטוֹבּוּס חֲצִי שָׁעָה.",
+          "fr": "Nous avons attendu le bus une demi-heure."
+        },
+        {
+          "he": "תתקשר לאימא.",
+          "nikud": "תִּתְקַשֵּׁר לְאִמָּא.",
+          "fr": "Téléphone à maman."
+        },
+        {
+          "he": "הילדים לא מקשיבים למורה.",
+          "nikud": "הַיְּלָדִים לֹא מַקְשִׁיבִים לַמּוֹרָה.",
+          "fr": "Les enfants n'écoutent pas la maîtresse."
+        }
+      ]
+    },
+    {
+      "titre": "על",
+      "texte": "Verbes courants qui demandent על : חשב על (penser à), דיבר על (parler de), שמר על (garder, veiller sur), כעס על (se fâcher contre), הסתכל על (regarder), סמך על (compter sur), ענה על (répondre à une question).",
+      "exemples": [
+        {
+          "he": "אני חושבת עליך.",
+          "nikud": "אֲנִי חוֹשֶׁבֶת עָלֶיךָ.",
+          "fr": "Je pense à toi."
+        },
+        {
+          "he": "דיברנו על המצב.",
+          "nikud": "דִּבַּרְנוּ עַל הַמַּצָּב.",
+          "fr": "Nous avons parlé de la situation."
+        },
+        {
+          "he": "מי שומר על הילדים?",
+          "nikud": "מִי שׁוֹמֵר עַל הַיְּלָדִים?",
+          "fr": "Qui garde les enfants ?"
+        },
+        {
+          "he": "אל תכעס עליי.",
+          "nikud": "אַל תִּכְעַס עָלַי.",
+          "fr": "Ne te fâche pas contre moi."
+        }
+      ]
+    },
+    {
+      "titre": "מ",
+      "texte": "Verbes courants qui demandent מ : פחד מ (avoir peur de), ביקש מ (demander quelque chose à quelqu'un), נהנה מ (profiter de, prendre plaisir à), סבל מ (souffrir de), התעלם מ (ignorer).",
+      "exemples": [
+        {
+          "he": "הוא מפחד מכלבים.",
+          "nikud": "הוּא מְפַחֵד מִכְּלָבִים.",
+          "fr": "Il a peur des chiens."
+        },
+        {
+          "he": "ביקשתי ממנו עזרה.",
+          "nikud": "בִּקַּשְׁתִּי מִמֶּנּוּ עֶזְרָה.",
+          "fr": "Je lui ai demandé de l'aide."
+        },
+        {
+          "he": "נהנינו מהטיול.",
+          "nikud": "נֶהֱנֵינוּ מֵהַטִּיּוּל.",
+          "fr": "Nous avons bien profité de l'excursion."
+        }
+      ]
+    },
+    {
+      "titre": "עם",
+      "texte": "Verbes courants qui demandent עם : דיבר עם (parler avec), נפגש עם (rencontrer, retrouver), התחתן עם (se marier avec, épouser), התייעץ עם (consulter, demander conseil à).",
+      "exemples": [
+        {
+          "he": "דיברתי עם הרופא.",
+          "nikud": "דִּבַּרְתִּי עִם הָרוֹפֵא.",
+          "fr": "J'ai parlé avec le médecin."
+        },
+        {
+          "he": "נפגשנו עם חברים.",
+          "nikud": "נִפְגַּשְׁנוּ עִם חֲבֵרִים.",
+          "fr": "Nous avons retrouvé des amis."
+        },
+        {
+          "he": "הוא התחתן עם רופאה.",
+          "nikud": "הוּא הִתְחַתֵּן עִם רוֹפְאָה.",
+          "fr": "Il a épousé une médecin."
+        }
+      ]
+    },
+    {
+      "titre": "אל",
+      "texte": "אל marque la direction, vers quelqu'un ou vers un lieu : פנה אל (s'adresser à), התגעגע אל (regretter l'absence de), התקרב אל (s'approcher de). Devant un nom, ל le remplace souvent (התקשר אל ou התקשר ל) ; avec un pronom, on dit volontiers אליי, אליך, אליה.",
+      "exemples": [
+        {
+          "he": "פניתי אל המנהל.",
+          "nikud": "פָּנִיתִי אֶל הַמְּנַהֵל.",
+          "fr": "Je me suis adressé au directeur."
+        },
+        {
+          "he": "התקשרתי אליה אתמול.",
+          "nikud": "הִתְקַשַּׁרְתִּי אֵלֶיהָ אֶתְמוֹל.",
+          "fr": "Je lui ai téléphoné hier."
+        },
+        {
+          "he": "אני מתגעגע אליכם.",
+          "nikud": "אֲנִי מִתְגַּעְגֵּעַ אֲלֵיכֶם.",
+          "fr": "Vous me manquez."
+        }
+      ]
+    },
+    {
+      "titre": "Un verbe, deux prépositions, deux sens",
+      "texte": "Changer de préposition peut changer le sens : האמין ל (croire quelqu'un) et האמין ב (croire en) ; קרא את (lire) et קרא ל (appeler) ; דיבר עם (parler avec) et דיבר על (parler de).",
+      "exemples": [
+        {
+          "he": "אני מאמין לך.",
+          "nikud": "אֲנִי מַאֲמִין לְךָ.",
+          "fr": "Je te crois."
+        },
+        {
+          "he": "אני מאמין בך.",
+          "nikud": "אֲנִי מַאֲמִין בְּךָ.",
+          "fr": "Je crois en toi."
+        },
+        {
+          "he": "קראתי את הספר.",
+          "nikud": "קָרָאתִי אֶת הַסֵּפֶר.",
+          "fr": "J'ai lu le livre."
+        },
+        {
+          "he": "קראתי לילדים.",
+          "nikud": "קָרָאתִי לַיְּלָדִים.",
+          "fr": "J'ai appelé les enfants."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Aider quelqu'un se dit עזר ל, attendre quelqu'un חיכה ל : עזרתי לו, חיכיתי לך. On ne met jamais את après ces deux verbes.",
+    "Utiliser quelque chose se dit השתמש ב ; téléphoner à quelqu'un, התקשר ל ou התקשר אל.",
+    "« Demander » se partage en deux verbes : שאל את pour poser une question à quelqu'un, ביקש מ pour demander quelque chose à quelqu'un.",
+    "« Tu me manques » se retourne : c'est la personne qui ressent le manque qui est le sujet, אני מתגעגע אליך."
+  ],
+  "voir_aussi": [
+    "complement-d-objet-direct",
+    "prepositions-avec-suffixes",
+    "lettres-prefixes",
+    "binyan-hitpael"
+  ],
+  "mots": [
+    {
+      "mot": "עזר",
+      "note": "עזר ל",
+      "ref": "mots/ע/עז/עזר.json"
+    },
+    {
+      "mot": "חשב",
+      "note": "חשב על",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "דיבר",
+      "note": "דיבר עם, דיבר על",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "שאל",
+      "note": "שאל את",
+      "ref": "mots/ש/שא/שאל.json"
+    },
+    {
+      "mot": "ראה",
+      "note": "ראה את",
+      "ref": "mots/ר/רא/ראה.json"
+    },
+    {
+      "mot": "השתמש",
+      "note": "השתמש ב",
+      "ref": null
+    },
+    {
+      "mot": "חיכה",
+      "note": "חיכה ל",
+      "ref": null
+    },
+    {
+      "mot": "התקשר",
+      "note": "התקשר ל, התקשר אל",
+      "ref": null
+    },
+    {
+      "mot": "הקשיב",
+      "note": "הקשיב ל",
+      "ref": null
+    },
+    {
+      "mot": "האמין",
+      "note": "האמין ל, האמין ב",
+      "ref": null
+    },
+    {
+      "mot": "ביקש",
+      "note": "ביקש מ",
+      "ref": null
+    },
+    {
+      "mot": "פחד",
+      "note": "פחד מ",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/verbes-et-prepositions.json",
+    "lisible": "grammaire/verbes-et-prepositions.md",
+    "fiches": [
+      {
+        "mot": "דיבר",
+        "id": "דיבר",
+        "ref": "mots/ד/די/דיבר.json"
+      },
+      {
+        "mot": "חשב",
+        "id": "חשב",
+        "ref": "mots/ח/חש/חשב.json"
+      },
+      {
+        "mot": "עזר",
+        "id": "עזר",
+        "ref": "mots/ע/עז/עזר.json"
+      },
+      {
+        "mot": "ראה",
+        "id": "ראה",
+        "ref": "mots/ר/רא/ראה.json"
+      },
+      {
+        "mot": "שאל",
+        "id": "שאל",
+        "ref": "mots/ש/שא/שאל.json"
+      }
+    ]
+  }
+}

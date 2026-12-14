@@ -27,6 +27,8 @@
    - *אחד מהילדים חולה.* — L'un des enfants est malade.
    - *הוא רועד מקור.* — Il tremble de froid.
 
+**Histoire, 2000** (Retrait de Tsahal du Sud-Liban) : במאי 2000 יצא צה"ל מדרום לבנון, אחרי 18 שנים. — En mai 2000, Tsahal se retire du Sud-Liban, après dix-huit ans.
+
 **Formes** : variante מִן (forme pleine, écrite détachée) · avec suffixe מִמֶּנִּי (de moi) · avec suffixe מִמְּךָ (de toi (à un homme) ; à une femme : מִמֵּךְ) · avec suffixe מִמֶּנּוּ (de lui) · avec suffixe מִמֶּנָּה (d'elle) · avec suffixe מֵאִתָּנוּ (de nous) · avec suffixe מֵהֶם (d'eux)
 
 **Contraires** : [ל](../../ל/ל/page.md#ל) (vers, à) · עד (jusqu'à)
@@ -45,6 +47,8 @@
 **Pour sourire** : 'מאיפה אתה?' היא השאלה הראשונה בכל שיחה בישראל, עוד לפני 'מה שלומך'. — « D'où viens-tu ? » est la première question de toute conversation en Israël, avant même « comment vas-tu ».
 
 **À savoir** : S'écrit collé au mot, avec un dagesh dans la lettre qui suit (מִתֵּל אָבִיב) ; devant א ה ח ע ר, מִ devient מֵ (מֵאֵיפֹה, מֵהַבַּיִת). La forme pleine מִן s'écrit détachée, surtout devant l'article et dans la langue soignée : מן הבית. Le comparatif se construit avec מ : יותר טוב מ…
+
+**Grammaire** : [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [Le comparatif et le superlatif](../../../grammaire/comparatif-et-superlatif.md)
 
 **Origine** : biblique
 

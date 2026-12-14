@@ -118,6 +118,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1966,
+      "repere": "Débuts de la télévision éducative",
+      "he": "ב-1966 התחילה הטלוויזיה הלימודית לשדר שיעורים לילדים בבתי הספר, שנתיים לפני הטלוויזיה הכללית.",
+      "fr": "En 1966, la télévision éducative commence à diffuser des leçons pour les enfants dans les écoles, deux ans avant la télévision générale."
+    }
+  ],
   "synonymes": [
     {
       "mot": "בן",
@@ -223,9 +231,139 @@
       "ref": "mots/י/יפ/יפה.json"
     },
     "racine": "racines/י-ל-ד.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ילד",
+        "id": "ילד-2",
+        "nikud": "יָלַד",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "enfanter, accoucher (surtout au féminin : ילדה)",
+        "ref": null
+      },
+      {
+        "mot": "נולד",
+        "nikud": "נוֹלַד",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "naître",
+        "ref": null
+      },
+      {
+        "mot": "יילד",
+        "nikud": "יִלֵּד",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "accoucher (une femme), aider à naître",
+        "ref": null
+      },
+      {
+        "mot": "הוליד",
+        "nikud": "הוֹלִיד",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "engendrer ; donner naissance à",
+        "ref": null
+      },
+      {
+        "mot": "ילדה",
+        "nikud": "יַלְדָּה",
+        "nature": "nom",
+        "fr": "fille, fillette",
+        "ref": null
+      },
+      {
+        "mot": "ילדות",
+        "nikud": "יַלְדוּת",
+        "nature": "nom",
+        "fr": "enfance",
+        "ref": null
+      },
+      {
+        "mot": "לידה",
+        "nikud": "לֵדָה",
+        "nature": "nom",
+        "fr": "accouchement, naissance",
+        "ref": null
+      },
+      {
+        "mot": "יולדת",
+        "nikud": "יוֹלֶדֶת",
+        "nature": "nom",
+        "fr": "femme qui accouche, accouchée",
+        "ref": null
+      },
+      {
+        "mot": "מיילדת",
+        "nikud": "מְיַלֶּדֶת",
+        "nature": "nom",
+        "fr": "sage-femme",
+        "ref": null
+      },
+      {
+        "mot": "ילודה",
+        "nikud": "יְלוּדָה",
+        "nature": "nom",
+        "fr": "natalité",
+        "ref": null
+      },
+      {
+        "mot": "יליד",
+        "nikud": "יְלִיד",
+        "nature": "nom",
+        "fr": "natif (de), né à",
+        "ref": null
+      },
+      {
+        "mot": "מולדת",
+        "nikud": "מוֹלֶדֶת",
+        "nature": "nom",
+        "fr": "patrie",
+        "ref": null
+      },
+      {
+        "mot": "תולדות",
+        "nikud": "תּוֹלָדוֹת",
+        "nature": "nom",
+        "fr": "histoire (de), généalogie",
+        "ref": null
+      },
+      {
+        "mot": "ילדותי",
+        "nikud": "יַלְדוּתִי",
+        "nature": "adjectif",
+        "fr": "enfantin, puéril",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

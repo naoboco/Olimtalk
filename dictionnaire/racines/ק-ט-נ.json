@@ -1,13 +1,65 @@
 {
   "racine": "ק-ט-נ",
-  "sens": null,
+  "sens": "être petit",
+  "note": "Le verbe קָטַן (rapetisser) existe au pa'al et s'écrit comme l'adjectif ; on le rencontre surtout dans הולך וקטן (de plus en plus petit).",
   "mots": [
+    {
+      "mot": "הקטין",
+      "nikud": "הִקְטִין",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "réduire, rapetisser",
+      "ref": null
+    },
+    {
+      "mot": "הוקטן",
+      "nikud": "הֻקְטַן",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être réduit",
+      "ref": null
+    },
     {
       "mot": "קטן",
       "nikud": "קָטָן",
       "nature": "adjectif",
       "fr": "petit",
       "ref": "mots/ק/קט/קטן.json"
+    },
+    {
+      "mot": "קטנטן",
+      "nikud": "קְטַנְטַן",
+      "nature": "adjectif",
+      "fr": "tout petit, minuscule",
+      "ref": null
+    },
+    {
+      "mot": "קטין",
+      "nikud": "קָטִין",
+      "nature": "nom",
+      "fr": "mineur (moins de dix-huit ans)",
+      "ref": null
+    },
+    {
+      "mot": "קוטן",
+      "nikud": "קֹטֶן",
+      "nature": "nom",
+      "fr": "petitesse",
+      "ref": null
+    },
+    {
+      "mot": "קטנוני",
+      "nikud": "קַטְנוּנִי",
+      "nature": "adjectif",
+      "fr": "mesquin",
+      "ref": null
+    },
+    {
+      "mot": "הקטנה",
+      "nikud": "הַקְטָנָה",
+      "nature": "nom",
+      "fr": "réduction, diminution",
+      "ref": null
     }
   ]
 }

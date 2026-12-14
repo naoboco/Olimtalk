@@ -134,6 +134,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2011,
+      "repere": "Dan Shechtman, prix Nobel de chimie",
+      "he": "דן שכטמן, שזכה ב-2011 בפרס נובל לכימיה, גילה סוג חדש של גבישים, שמדענים רבים אמרו שהוא בלתי אפשרי.",
+      "fr": "Dan Shechtman, qui a reçu le prix Nobel de chimie en 2011, a découvert un nouveau type de cristaux, que beaucoup de scientifiques disaient impossible."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אשר",
@@ -218,7 +226,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

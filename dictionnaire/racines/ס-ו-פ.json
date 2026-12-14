@@ -1,6 +1,6 @@
 {
   "racine": "ס-ו-פ",
-  "sens": null,
+  "sens": "la fin",
   "mots": [
     {
       "mot": "סוף",
@@ -8,6 +8,62 @@
       "nature": "nom",
       "fr": "fin, bout",
       "ref": "mots/ס/סו/סוף.json"
+    },
+    {
+      "mot": "אינסוף",
+      "nikud": "אֵינְסוֹף",
+      "nature": "nom",
+      "fr": "infini",
+      "ref": null
+    },
+    {
+      "mot": "סופית",
+      "nikud": "סוֹפִית",
+      "nature": "nom",
+      "fr": "suffixe (grammaire) ; comme adverbe : définitivement",
+      "ref": null
+    },
+    {
+      "mot": "סוף שבוע",
+      "nikud": "סוֹף שָׁבוּעַ",
+      "nature": "locution",
+      "fr": "week-end",
+      "ref": null
+    },
+    {
+      "mot": "סוף סוף",
+      "nikud": "סוֹף סוֹף",
+      "nature": "locution",
+      "fr": "enfin",
+      "ref": null
+    },
+    {
+      "mot": "סופי",
+      "nikud": "סוֹפִי",
+      "nature": "adjectif",
+      "fr": "final, définitif",
+      "ref": null
+    },
+    {
+      "mot": "אינסופי",
+      "nikud": "אֵינְסוֹפִי",
+      "nature": "adjectif",
+      "fr": "infini, interminable",
+      "ref": null
+    },
+    {
+      "mot": "בסוף",
+      "nikud": "בַּסּוֹף",
+      "nature": "adverbe",
+      "fr": "à la fin, finalement",
+      "ref": null
+    },
+    {
+      "mot": "לבסוף",
+      "nikud": "לְבַסּוֹף",
+      "nature": "adverbe",
+      "fr": "finalement, pour finir",
+      "ref": null
     }
   ]
 }

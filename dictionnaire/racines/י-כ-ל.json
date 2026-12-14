@@ -1,6 +1,6 @@
 {
   "racine": "י-כ-ל",
-  "sens": null,
+  "sens": "pouvoir, être capable",
   "mots": [
     {
       "mot": "יכול",
@@ -9,6 +9,20 @@
       "binyan": "paal",
       "fr": "pouvoir",
       "ref": "mots/י/יכ/יכול.json"
+    },
+    {
+      "mot": "יכולת",
+      "nikud": "יְכֹלֶת",
+      "nature": "nom",
+      "fr": "capacité, aptitude",
+      "ref": null
+    },
+    {
+      "mot": "כביכול",
+      "nikud": "כִּבְיָכוֹל",
+      "nature": "adverbe",
+      "fr": "soi-disant, pour ainsi dire",
+      "ref": null
     }
   ]
 }

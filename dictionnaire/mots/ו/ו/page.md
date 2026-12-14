@@ -20,6 +20,8 @@
    - en : while, but · es : mientras que, pero · ru : а · ar : و, أما
    - *אני עובד והוא ישן.* — Moi je travaille, et lui il dort.
 
+**Histoire, 1978** (Prix Nobel de la paix à Begin et Sadate) : ב-1978 קיבלו מנחם בגין ואנואר סאדאת את פרס נובל לשלום. — En 1978, Menahem Begin et Anouar el-Sadate reçoivent le prix Nobel de la paix.
+
 **Formes** : variante וּ (se lit « ou » devant ב, ו, מ, פ et devant un shva : וּמָה, וּשְׁמוֹ)
 
 **Synonymes** : וכן (ainsi que, soutenu)
@@ -37,6 +39,8 @@
 **Pour sourire** : הוא מדבר בלי נקודות, רק עם וי״ו החיבור: ו... ו... ו..., עד שכולם נרדמים. — Il parle sans points, seulement avec des « et » : et… et… et…, jusqu'à ce que tout le monde s'endorme.
 
 **À savoir** : S'écrit collé au mot. Se prononce « vé » en général, « ou » devant ב, ו, מ, פ et devant un shva ; à l'oral, beaucoup disent « vé » partout.
+
+**Grammaire** : [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md)
 
 **Origine** : biblique
 

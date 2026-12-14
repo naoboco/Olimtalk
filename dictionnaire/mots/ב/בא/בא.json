@@ -47,6 +47,144 @@
       "note": "le prochain, le suivant"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לבוא",
+      "nikud": "לָבוֹא"
+    },
+    "present": {
+      "ms": {
+        "he": "בא",
+        "nikud": "בָּא"
+      },
+      "fs": {
+        "he": "באה",
+        "nikud": "בָּאָה"
+      },
+      "mp": {
+        "he": "באים",
+        "nikud": "בָּאִים"
+      },
+      "fp": {
+        "he": "באות",
+        "nikud": "בָּאוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "באתי",
+        "nikud": "בָּאתִי"
+      },
+      "2ms": {
+        "he": "באת",
+        "nikud": "בָּאתָ"
+      },
+      "2fs": {
+        "he": "באת",
+        "nikud": "בָּאת"
+      },
+      "3ms": {
+        "he": "בא",
+        "nikud": "בָּא"
+      },
+      "3fs": {
+        "he": "באה",
+        "nikud": "בָּאָה"
+      },
+      "1p": {
+        "he": "באנו",
+        "nikud": "בָּאנוּ"
+      },
+      "2mp": {
+        "he": "באתם",
+        "nikud": "בָּאתֶם"
+      },
+      "2fp": {
+        "he": "באתן",
+        "nikud": "בָּאתֶן"
+      },
+      "3p": {
+        "he": "באו",
+        "nikud": "בָּאוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אבוא",
+        "nikud": "אָבוֹא"
+      },
+      "2ms": {
+        "he": "תבוא",
+        "nikud": "תָּבוֹא"
+      },
+      "2fs": {
+        "he": "תבואי",
+        "nikud": "תָּבוֹאִי"
+      },
+      "3ms": {
+        "he": "יבוא",
+        "nikud": "יָבוֹא"
+      },
+      "3fs": {
+        "he": "תבוא",
+        "nikud": "תָּבוֹא"
+      },
+      "1p": {
+        "he": "נבוא",
+        "nikud": "נָבוֹא"
+      },
+      "2p": {
+        "he": "תבואו",
+        "nikud": "תָּבוֹאוּ"
+      },
+      "3p": {
+        "he": "יבואו",
+        "nikud": "יָבוֹאוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "בוא",
+        "nikud": "בּוֹא"
+      },
+      "fs": {
+        "he": "בואי",
+        "nikud": "בּוֹאִי"
+      },
+      "p": {
+        "he": "בואו",
+        "nikud": "בּוֹאוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "באנו לארץ לפני שלוש שנים.",
+        "fr": "Nous sommes venus en Israël il y a trois ans."
+      },
+      {
+        "temps": "present",
+        "he": "האוטובוס בא עוד חמש דקות.",
+        "fr": "Le bus arrive dans cinq minutes."
+      },
+      {
+        "temps": "futur",
+        "he": "אתם תבואו לחתונה?",
+        "fr": "Vous viendrez au mariage ?"
+      },
+      {
+        "temps": "imperatif",
+        "he": "בואו לאכול, האוכל מוכן!",
+        "fr": "Venez manger, c'est prêt !"
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני לא יכולה לבוא היום.",
+        "fr": "Je ne peux pas venir aujourd'hui. (une femme)"
+      }
+    ],
+    "note": "Racine creuse terminée par א. Le א ne se prononce pas devant les terminaisons du passé, et le kamatz se maintient partout : בָּאתִי, בָּאתֶם. Le passé בָּא, בָּאָה s'écrit comme le présent ; à l'oral, seul l'accent distingue היא בָּאָה « elle est venue » (BA-a) de « elle vient » (ba-A). L'impératif בוא, בואי, בואו est courant et sert aussi à proposer : בוא נלך (allons-y)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -177,6 +315,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1961,
+      "repere": "Opération Yakhin, les Juifs du Maroc",
+      "he": "בין 1961 ל-1964 באו לישראל עשרות אלפי יהודים ממרוקו במבצע יכין.",
+      "fr": "Entre 1961 et 1964, des dizaines de milliers de Juifs du Maroc viennent en Israël par l'opération Yakhin."
+    }
+  ],
   "synonymes": [
     {
       "mot": "הגיע",
@@ -272,13 +418,66 @@
       "ref": "mots/ב/בב/בבקשה.json"
     },
     "racine": "racines/ב-ו-א.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הביא",
+        "nikud": "הֵבִיא",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "apporter, amener",
+        "ref": null
+      },
+      {
+        "mot": "הובא",
+        "nikud": "הוּבָא",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être apporté, être amené",
+        "ref": null
+      },
+      {
+        "mot": "מבוא",
+        "nikud": "מָבוֹא",
+        "nature": "nom",
+        "fr": "introduction ; entrée",
+        "ref": null
+      },
+      {
+        "mot": "תבואה",
+        "nikud": "תְּבוּאָה",
+        "nature": "nom",
+        "fr": "récolte, céréales",
+        "ref": null
+      },
+      {
+        "mot": "הבא",
+        "nikud": "הַבָּא",
+        "nature": "adjectif",
+        "fr": "prochain, suivant",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

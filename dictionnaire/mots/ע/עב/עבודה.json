@@ -141,6 +141,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1988,
+      "repere": "Ofek 1, premier satellite israélien",
+      "he": "אחרי שנים של עבודה, שיגרה ישראל ב-19 בספטמבר 1988 את \"אופק 1\", הלוויין הראשון שלה.",
+      "fr": "Après des années de travail, Israël lance le 19 septembre 1988 Ofek 1, son premier satellite."
+    }
+  ],
   "synonymes": [
     {
       "mot": "משרה",
@@ -254,9 +262,107 @@
       "ref": "mots/ע/עו/עוד.json"
     },
     "racine": "racines/ע-ב-ד.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "עבד",
+        "nikud": "עָבַד",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "travailler",
+        "ref": null
+      },
+      {
+        "mot": "עיבד",
+        "nikud": "עִבֵּד",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "traiter (des données), adapter (une œuvre), travailler (la terre)",
+        "ref": null
+      },
+      {
+        "mot": "העביד",
+        "nikud": "הֶעֱבִיד",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire travailler, employer",
+        "ref": null
+      },
+      {
+        "mot": "עובד",
+        "nikud": "עוֹבֵד",
+        "nature": "nom",
+        "fr": "travailleur, employé",
+        "ref": null
+      },
+      {
+        "mot": "מעביד",
+        "nikud": "מַעֲבִיד",
+        "nature": "nom",
+        "fr": "employeur",
+        "ref": null
+      },
+      {
+        "mot": "מעבדה",
+        "nikud": "מַעְבָּדָה",
+        "nature": "nom",
+        "fr": "laboratoire",
+        "ref": null
+      },
+      {
+        "mot": "עיבוד",
+        "nikud": "עִבּוּד",
+        "nature": "nom",
+        "fr": "traitement (de données) ; adaptation",
+        "ref": null
+      },
+      {
+        "mot": "מעבד",
+        "nikud": "מְעַבֵּד",
+        "nature": "nom",
+        "fr": "processeur",
+        "ref": null
+      },
+      {
+        "mot": "עבד",
+        "id": "עבד-2",
+        "nikud": "עֶבֶד",
+        "nature": "nom",
+        "fr": "esclave, serviteur",
+        "ref": null
+      },
+      {
+        "mot": "עבדות",
+        "nikud": "עַבְדוּת",
+        "nature": "nom",
+        "fr": "esclavage",
+        "ref": null
+      },
+      {
+        "mot": "עובדה",
+        "nikud": "עֻבְדָּה",
+        "nature": "nom",
+        "fr": "fait (ce qui est réel)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

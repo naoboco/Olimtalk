@@ -119,6 +119,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2018,
+      "repere": "Train rapide Jérusalem – aéroport Ben Gourion",
+      "he": "מאז 2018 הרכבת המהירה מגיעה מירושלים לנמל התעופה בן גוריון בפחות מחצי שעה.",
+      "fr": "Depuis 2018, le train rapide relie Jérusalem à l'aéroport Ben Gourion en moins d'une demi-heure."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -202,7 +210,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "nombres",
+        "titre": "Les nombres",
+        "ref": "grammaire/regles/nombres.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -10,533 +10,533 @@
     },
     {
       "racine": "א-ח-ד",
-      "sens": null,
-      "mots": 1,
+      "sens": "un ; unir",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/א-ח-ד.json"
     },
     {
       "racine": "א-ח-ר",
-      "sens": null,
-      "mots": 2,
+      "sens": "ce qui vient après ou derrière ; autre",
+      "mots": 15,
       "fiches": 2,
       "ref": "racines/א-ח-ר.json"
     },
     {
       "racine": "א-כ-ל",
-      "sens": null,
-      "mots": 2,
+      "sens": "manger",
+      "mots": 7,
       "fiches": 2,
       "ref": "racines/א-כ-ל.json"
     },
     {
       "racine": "א-מ-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "être sûr, solide : croire, se fier ; d'où entraîner",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/א-מ-נ.json"
     },
     {
       "racine": "א-מ-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "dire",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/א-מ-ר.json"
     },
     {
       "racine": "א-פ-ש-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "être possible",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/א-פ-ש-ר.json"
     },
     {
       "racine": "ב-ו-א",
-      "sens": null,
-      "mots": 1,
+      "sens": "venir, arriver",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/ב-ו-א.json"
     },
     {
       "racine": "ב-י-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "comprendre, discerner",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ב-י-נ.json"
     },
     {
       "racine": "ב-י-ת",
-      "sens": null,
-      "mots": 1,
+      "sens": "maison",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ב-י-ת.json"
     },
     {
       "racine": "ב-ע-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "demander, poser une question",
+      "mots": 3,
       "fiches": 1,
       "ref": "racines/ב-ע-ה.json"
     },
     {
       "racine": "ב-ק-ר",
       "sens": null,
-      "mots": 1,
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ב-ק-ר.json"
     },
     {
       "racine": "ב-ק-ש",
-      "sens": null,
-      "mots": 1,
+      "sens": "demander, chercher",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/ב-ק-ש.json"
     },
     {
       "racine": "ג-ד-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "être grand, grandir",
+      "mots": 12,
       "fiches": 1,
       "ref": "racines/ג-ד-ל.json"
     },
     {
       "racine": "ד-ב-ר",
-      "sens": null,
-      "mots": 2,
+      "sens": "parler ; parole, chose",
+      "mots": 11,
       "fiches": 2,
       "ref": "racines/ד-ב-ר.json"
     },
     {
       "racine": "ד-ר-כ",
-      "sens": null,
-      "mots": 1,
+      "sens": "marcher, fouler ; d'où le chemin et le guide",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/ד-ר-כ.json"
     },
     {
       "racine": "ה-י-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "être, exister",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/ה-י-ה.json"
     },
     {
       "racine": "ה-ל-כ",
-      "sens": null,
-      "mots": 1,
+      "sens": "aller, marcher",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/ה-ל-כ.json"
     },
     {
       "racine": "ו-ת-ק",
-      "sens": null,
-      "mots": 1,
+      "sens": "ancienneté",
+      "mots": 2,
       "fiches": 1,
       "ref": "racines/ו-ת-ק.json"
     },
     {
       "racine": "ז-כ-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "se souvenir",
+      "mots": 14,
       "fiches": 1,
       "ref": "racines/ז-כ-ר.json"
     },
     {
       "racine": "ז-מ-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "temps ; inviter, convoquer",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ז-מ-נ.json"
     },
     {
       "racine": "ח-ב-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "joindre, relier ; compagnon",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ח-ב-ר.json"
     },
     {
       "racine": "ח-ד-ש",
-      "sens": null,
-      "mots": 1,
+      "sens": "nouveau, renouveler",
+      "mots": 13,
       "fiches": 1,
       "ref": "racines/ח-ד-ש.json"
     },
     {
       "racine": "ח-י-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "vivre",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ח-י-ה.json"
     },
     {
       "racine": "ח-ש-ב",
-      "sens": null,
-      "mots": 1,
+      "sens": "penser, calculer",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ח-ש-ב.json"
     },
     {
       "racine": "ט-ו-ב",
-      "sens": null,
-      "mots": 1,
+      "sens": "bon, bien",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ט-ו-ב.json"
     },
     {
       "racine": "ט-ע-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "se tromper",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ט-ע-ה.json"
     },
     {
       "racine": "י-ד-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "reconnaître : remercier, avouer",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/י-ד-ה.json"
     },
     {
       "racine": "י-ד-ע",
-      "sens": null,
-      "mots": 1,
+      "sens": "savoir, connaître",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/י-ד-ע.json"
     },
     {
       "racine": "י-ו-מ",
-      "sens": null,
-      "mots": 2,
+      "sens": "jour",
+      "mots": 10,
       "fiches": 2,
       "ref": "racines/י-ו-מ.json"
     },
     {
       "racine": "י-כ-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "pouvoir, être capable",
+      "mots": 3,
       "fiches": 1,
       "ref": "racines/י-כ-ל.json"
     },
     {
       "racine": "י-ל-ד",
-      "sens": null,
-      "mots": 1,
+      "sens": "enfanter, naître",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/י-ל-ד.json"
     },
     {
       "racine": "י-נ-ק",
-      "sens": null,
-      "mots": 1,
+      "sens": "téter",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/י-נ-ק.json"
     },
     {
       "racine": "י-פ-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "beauté",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/י-פ-ה.json"
     },
     {
       "racine": "כ-ו-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "être ferme, prêt, juste ; diriger",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/כ-ו-נ.json"
     },
     {
       "racine": "כ-ל-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "tout, totalité ; inclure",
+      "mots": 12,
       "fiches": 1,
       "ref": "racines/כ-ל-ל.json"
     },
     {
       "racine": "כ-ס-פ",
-      "sens": null,
-      "mots": 1,
+      "sens": "argent",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/כ-ס-פ.json"
     },
     {
       "racine": "ל-ב-ב",
-      "sens": null,
-      "mots": 1,
+      "sens": "le cœur",
+      "mots": 6,
       "fiches": 1,
       "ref": "racines/ל-ב-ב.json"
     },
     {
       "racine": "ל-י-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "la nuit",
+      "mots": 5,
       "fiches": 1,
       "ref": "racines/ל-י-ל.json"
     },
     {
       "racine": "ל-מ-ד",
-      "sens": null,
-      "mots": 1,
+      "sens": "apprendre, enseigner",
+      "mots": 13,
       "fiches": 1,
       "ref": "racines/ל-מ-ד.json"
     },
     {
       "racine": "ל-ק-ח",
-      "sens": null,
-      "mots": 1,
+      "sens": "prendre",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ל-ק-ח.json"
     },
     {
       "racine": "מ-ל-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "le mot, la parole",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/מ-ל-ל.json"
     },
     {
       "racine": "מ-צ-א",
-      "sens": null,
-      "mots": 1,
+      "sens": "trouver ; se trouver, exister",
+      "mots": 13,
       "fiches": 1,
       "ref": "racines/מ-צ-א.json"
     },
     {
       "racine": "נ-ס-ע",
-      "sens": null,
-      "mots": 1,
+      "sens": "se déplacer, voyager",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/נ-ס-ע.json"
     },
     {
       "racine": "נ-ת-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "donner",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/נ-ת-נ.json"
     },
     {
       "racine": "ס-ד-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "mettre en ordre",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ס-ד-ר.json"
     },
     {
       "racine": "ס-ו-פ",
-      "sens": null,
-      "mots": 1,
+      "sens": "la fin",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/ס-ו-פ.json"
     },
     {
       "racine": "ס-ל-ח",
-      "sens": null,
-      "mots": 1,
+      "sens": "pardonner",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ס-ל-ח.json"
     },
     {
       "racine": "ס-פ-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "compter ; raconter, écrire",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ס-פ-ר.json"
     },
     {
       "racine": "ע-ב-ד",
-      "sens": null,
-      "mots": 1,
+      "sens": "travailler, servir",
+      "mots": 12,
       "fiches": 1,
       "ref": "racines/ע-ב-ד.json"
     },
     {
       "racine": "ע-ו-ד",
-      "sens": null,
-      "mots": 1,
+      "sens": "encore, de nouveau ; témoigner",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/ע-ו-ד.json"
     },
     {
       "racine": "ע-ז-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "aider",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ע-ז-ר.json"
     },
     {
       "racine": "ע-ל-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "monter",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ע-ל-ה.json"
     },
     {
       "racine": "ע-ש-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "faire",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/ע-ש-ה.json"
     },
     {
       "racine": "פ-ע-מ",
-      "sens": null,
-      "mots": 1,
+      "sens": "le coup, le battement ; d'où « une fois »",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/פ-ע-מ.json"
     },
     {
       "racine": "פ-ש-ט",
-      "sens": null,
-      "mots": 1,
+      "sens": "étendre, déployer ; ôter ; d'où « simple », sans rien d'ajouté",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/פ-ש-ט.json"
     },
     {
       "racine": "צ-ע-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "être petit, jeune ; et, par ailleurs, la peine",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/צ-ע-ר.json"
     },
     {
       "racine": "צ-ר-כ",
-      "sens": null,
-      "mots": 1,
+      "sens": "le besoin",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/צ-ר-כ.json"
     },
     {
       "racine": "ק-ו-מ",
-      "sens": null,
-      "mots": 1,
+      "sens": "se lever, se tenir debout ; exister",
+      "mots": 15,
       "fiches": 1,
       "ref": "racines/ק-ו-מ.json"
     },
     {
       "racine": "ק-ט-נ",
-      "sens": null,
-      "mots": 1,
+      "sens": "être petit",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ק-ט-נ.json"
     },
     {
       "racine": "ק-ל-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "être léger ; d'où « facile » et, à l'inverse, traiter à la légère, maudire",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ק-ל-ל.json"
     },
     {
       "racine": "ק-נ-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "acquérir, acheter",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ק-נ-ה.json"
     },
     {
       "racine": "ק-ר-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "arriver, se produire, survenir par hasard",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ק-ר-ה.json"
     },
     {
       "racine": "ק-ש-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "être dur, difficile",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ק-ש-ה.json"
     },
     {
       "racine": "ר-א-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "voir",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/ר-א-ה.json"
     },
     {
       "racine": "ר-א-ש",
-      "sens": null,
-      "mots": 1,
+      "sens": "la tête ; ce qui vient en premier",
+      "mots": 9,
       "fiches": 1,
       "ref": "racines/ר-א-ש.json"
     },
     {
       "racine": "ר-ב-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "être nombreux, multiplier",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ר-ב-ה.json"
     },
     {
       "racine": "ר-ע-ע",
-      "sens": null,
-      "mots": 1,
+      "sens": "être mauvais",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ר-ע-ע.json"
     },
     {
       "racine": "ר-פ-א",
-      "sens": null,
-      "mots": 1,
+      "sens": "guérir, soigner",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ר-פ-א.json"
     },
     {
       "racine": "ר-צ-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "vouloir, agréer",
+      "mots": 8,
       "fiches": 1,
       "ref": "racines/ר-צ-ה.json"
     },
     {
       "racine": "ש-א-ל",
-      "sens": null,
-      "mots": 1,
+      "sens": "demander ; emprunter",
+      "mots": 11,
       "fiches": 1,
       "ref": "racines/ש-א-ל.json"
     },
     {
       "racine": "ש-ו-ב",
-      "sens": null,
-      "mots": 1,
+      "sens": "revenir, retourner",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ש-ו-ב.json"
     },
     {
       "racine": "ש-ל-מ",
-      "sens": null,
-      "mots": 1,
+      "sens": "être entier, complet ; d'où la paix et le paiement",
+      "mots": 13,
       "fiches": 1,
       "ref": "racines/ש-ל-מ.json"
     },
     {
       "racine": "ש-מ-ע",
-      "sens": null,
-      "mots": 1,
+      "sens": "entendre",
+      "mots": 10,
       "fiches": 1,
       "ref": "racines/ש-מ-ע.json"
     },
     {
       "racine": "ש-נ-ה",
-      "sens": null,
-      "mots": 1,
+      "sens": "répéter, faire une seconde fois ; changer",
+      "mots": 12,
       "fiches": 1,
       "ref": "racines/ש-נ-ה.json"
     },
     {
       "racine": "ש-פ-ח",
-      "sens": null,
-      "mots": 1,
+      "sens": "la famille, la maisonnée",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ש-פ-ח.json"
     },
     {
       "racine": "ת-ו-ר",
-      "sens": null,
-      "mots": 1,
+      "sens": "parcourir, faire le tour",
+      "mots": 7,
       "fiches": 1,
       "ref": "racines/ת-ו-ר.json"
     }

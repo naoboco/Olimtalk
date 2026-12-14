@@ -70,6 +70,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1953,
+      "repere": "Moshé Dayan chef d'état-major",
+      "he": "ב-1953 התמנה משה דיין לרמטכ״ל; אבא שלו, שמואל דיין, היה אז חבר כנסת.",
+      "fr": "En 1953, Moshé Dayan est nommé chef d'état-major ; son père, Shmuel Dayan, est alors député à la Knesset."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אב",
@@ -133,7 +141,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

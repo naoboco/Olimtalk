@@ -26,6 +26,8 @@
    - *הקפה עליי!* — Le café est pour moi !
    - *עליך להביא תעודת זהות.* — Vous devez apporter votre carte d'identité.
 
+**Histoire, 1983** (Démission de Menahem Begin) : ב-1983 הודיע ראש הממשלה מנחם בגין על התפטרותו, ויצחק שמיר בא במקומו. — En 1983, le Premier ministre Menahem Begin annonce sa démission, et Yitzhak Shamir lui succède.
+
 **Formes** : avec suffixe עָלַי (sur moi) · avec suffixe עָלֶיךָ (sur toi (à un homme) ; à une femme : עָלַיִךְ) · avec suffixe עָלָיו (sur lui) · avec suffixe עָלֶיהָ (sur elle) · avec suffixe עָלֵינוּ (sur nous) · avec suffixe עֲלֵיהֶם (sur eux)
 
 **Synonymes** : מעל (au-dessus de) · אודות (au sujet de, soutenu)
@@ -47,6 +49,8 @@
 **Pour sourire** : שאלו אותו מה שלומו; הוא ענה 'על הפנים', וכולם הבינו שהכול כרגיל. — On lui a demandé comment il allait ; il a répondu « al hapanim », et tout le monde a compris que tout était comme d'habitude.
 
 **À savoir** : Beaucoup de verbes régissent על là où le français met autre chose : לחשוב על (penser à), להסתכל על (regarder), לשמור על (veiller sur), לכעוס על (être en colère contre). Avec un suffixe, על prend des formes de pluriel : עליי, עליך, עליו.
+
+**Grammaire** : [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md)
 
 **Origine** : biblique
 

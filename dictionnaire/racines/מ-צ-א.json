@@ -1,6 +1,6 @@
 {
   "racine": "מ-צ-א",
-  "sens": null,
+  "sens": "trouver ; se trouver, exister",
   "mots": [
     {
       "mot": "מצא",
@@ -9,6 +9,94 @@
       "binyan": "paal",
       "fr": "trouver",
       "ref": "mots/מ/מצ/מצא.json"
+    },
+    {
+      "mot": "נמצא",
+      "nikud": "נִמְצָא",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se trouver ; être trouvé",
+      "ref": null
+    },
+    {
+      "mot": "המציא",
+      "nikud": "הִמְצִיא",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "inventer ; fournir (un document)",
+      "ref": null
+    },
+    {
+      "mot": "הומצא",
+      "nikud": "הֻמְצָא",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être inventé",
+      "ref": null
+    },
+    {
+      "mot": "התמצא",
+      "nikud": "הִתְמַצֵּא",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'y connaître, s'orienter",
+      "ref": null
+    },
+    {
+      "mot": "מציאה",
+      "nikud": "מְצִיאָה",
+      "nature": "nom",
+      "fr": "trouvaille ; bonne affaire",
+      "ref": null
+    },
+    {
+      "mot": "מציאות",
+      "nikud": "מְצִיאוּת",
+      "nature": "nom",
+      "fr": "réalité",
+      "ref": null
+    },
+    {
+      "mot": "המצאה",
+      "nikud": "הַמְצָאָה",
+      "nature": "nom",
+      "fr": "invention",
+      "ref": null
+    },
+    {
+      "mot": "ממציא",
+      "nikud": "מַמְצִיא",
+      "nature": "nom",
+      "fr": "inventeur",
+      "ref": null
+    },
+    {
+      "mot": "ממצא",
+      "nikud": "מִמְצָא",
+      "nature": "nom",
+      "fr": "constatation, résultat (d'une enquête, d'un examen)",
+      "ref": null
+    },
+    {
+      "mot": "התמצאות",
+      "nikud": "הִתְמַצְּאוּת",
+      "nature": "nom",
+      "fr": "sens de l'orientation ; connaissance d'un domaine",
+      "ref": null
+    },
+    {
+      "mot": "מצוי",
+      "nikud": "מָצוּי",
+      "nature": "adjectif",
+      "fr": "courant, répandu ; qui se trouve",
+      "ref": null
+    },
+    {
+      "mot": "מציאותי",
+      "nikud": "מְצִיאוּתִי",
+      "nature": "adjectif",
+      "fr": "réaliste",
+      "ref": null
     }
   ]
 }

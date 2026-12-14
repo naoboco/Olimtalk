@@ -154,6 +154,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1979,
+      "repere": "L'Eurovision à Jérusalem, « Hallelujah »",
+      "he": "ב-1979 נערך האירוויזיון בירושלים. גלי עטרי ולהקת חלב ודבש שרו את \"הללויה\" וניצחו. זה היה הניצחון השני של ישראל בתוך שנתיים.",
+      "fr": "En 1979, l'Eurovision a lieu à Jérusalem. Gali Atari et le groupe Milk and Honey chantent « Hallelujah » et gagnent. C'est la deuxième victoire d'Israël en deux ans."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -227,7 +235,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "demonstratifs",
+        "titre": "Les démonstratifs : זה, זאת, אלה",
+        "ref": "grammaire/regles/demonstratifs.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

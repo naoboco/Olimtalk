@@ -66,6 +66,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1965,
+      "repere": "Teddy Kollek, maire de Jérusalem",
+      "he": "טדי קולק היה ראש עיריית ירושלים הרבה שנים: מ-1965 עד 1993.",
+      "fr": "Teddy Kollek a été maire de Jérusalem pendant beaucoup d'années : de 1965 à 1993."
+    }
+  ],
   "synonymes": [
     {
       "mot": "המון",
@@ -151,9 +159,93 @@
       "ref": "mots/ו/ו/ו.json"
     },
     "racine": "racines/ר-ב-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "רבה",
+        "nikud": "רָבָה",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "se multiplier, croître (soutenu)",
+        "ref": null
+      },
+      {
+        "mot": "הרבה",
+        "id": "הרבה-2",
+        "nikud": "הִרְבָּה",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire beaucoup, multiplier",
+        "ref": null
+      },
+      {
+        "mot": "התרבה",
+        "nikud": "הִתְרַבָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se multiplier, se reproduire",
+        "ref": null
+      },
+      {
+        "mot": "ריבוי",
+        "nikud": "רִבּוּי",
+        "nature": "nom",
+        "fr": "grand nombre, multiplication ; pluriel (grammaire)",
+        "ref": null
+      },
+      {
+        "mot": "רבייה",
+        "nikud": "רְבִיָּה",
+        "nature": "nom",
+        "fr": "reproduction",
+        "ref": null
+      },
+      {
+        "mot": "ריבית",
+        "nikud": "רִבִּית",
+        "nature": "nom",
+        "fr": "intérêt (bancaire)",
+        "ref": null
+      },
+      {
+        "mot": "מרבית",
+        "nikud": "מַרְבִּית",
+        "nature": "nom",
+        "fr": "la plupart, la majeure partie",
+        "ref": null
+      },
+      {
+        "mot": "תרבות",
+        "nikud": "תַּרְבּוּת",
+        "nature": "nom",
+        "fr": "culture",
+        "ref": null
+      },
+      {
+        "mot": "מרובה",
+        "nikud": "מְרֻבֶּה",
+        "nature": "adjectif",
+        "fr": "nombreux, multiple",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

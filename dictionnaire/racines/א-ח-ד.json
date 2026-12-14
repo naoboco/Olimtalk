@@ -1,7 +1,67 @@
 {
   "racine": "א-ח-ד",
-  "sens": null,
+  "sens": "un ; unir",
+  "note": "Racine sœur de י-ח-ד (יחד, ensemble ; יחיד, unique ; מיוחד, spécial).",
   "mots": [
+    {
+      "mot": "איחד",
+      "nikud": "אִחֵד",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "unir, unifier",
+      "ref": null
+    },
+    {
+      "mot": "אוחד",
+      "nikud": "אֻחַד",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être unifié, être réuni",
+      "ref": null
+    },
+    {
+      "mot": "התאחד",
+      "nikud": "הִתְאַחֵד",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'unir",
+      "ref": null
+    },
+    {
+      "mot": "אחדות",
+      "nikud": "אַחְדוּת",
+      "nature": "nom",
+      "fr": "unité",
+      "ref": null
+    },
+    {
+      "mot": "איחוד",
+      "nikud": "אִחוּד",
+      "nature": "nom",
+      "fr": "union, unification",
+      "ref": null
+    },
+    {
+      "mot": "התאחדות",
+      "nikud": "הִתְאַחֲדוּת",
+      "nature": "nom",
+      "fr": "union, fédération, association",
+      "ref": null
+    },
+    {
+      "mot": "אחיד",
+      "nikud": "אָחִיד",
+      "nature": "adjectif",
+      "fr": "uniforme",
+      "ref": null
+    },
+    {
+      "mot": "מאוחד",
+      "nikud": "מְאֻחָד",
+      "nature": "adjectif",
+      "fr": "uni, unifié",
+      "ref": null
+    },
     {
       "mot": "אחד",
       "nikud": "אֶחָד",

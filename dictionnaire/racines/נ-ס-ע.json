@@ -1,6 +1,6 @@
 {
   "racine": "נ-ס-ע",
-  "sens": null,
+  "sens": "se déplacer, voyager",
   "mots": [
     {
       "mot": "נסע",
@@ -9,6 +9,50 @@
       "binyan": "paal",
       "fr": "aller (en véhicule), voyager, rouler",
       "ref": "mots/נ/נס/נסע.json"
+    },
+    {
+      "mot": "הסיע",
+      "nikud": "הִסִּיעַ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "transporter, conduire (quelqu'un)",
+      "ref": null
+    },
+    {
+      "mot": "הוסע",
+      "nikud": "הֻסַּע",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être transporté",
+      "ref": null
+    },
+    {
+      "mot": "נסיעה",
+      "nikud": "נְסִיעָה",
+      "nature": "nom",
+      "fr": "trajet, voyage",
+      "ref": null
+    },
+    {
+      "mot": "נוסע",
+      "nikud": "נוֹסֵעַ",
+      "nature": "nom",
+      "fr": "passager, voyageur",
+      "ref": null
+    },
+    {
+      "mot": "הסעה",
+      "nikud": "הַסָּעָה",
+      "nature": "nom",
+      "fr": "transport organisé, navette",
+      "ref": null
+    },
+    {
+      "mot": "מסע",
+      "nikud": "מַסָּע",
+      "nature": "nom",
+      "fr": "voyage, périple, expédition",
+      "ref": null
     }
   ]
 }

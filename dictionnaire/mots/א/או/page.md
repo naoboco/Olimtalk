@@ -17,6 +17,8 @@
    - *אפשר לשלם במזומן או בכרטיס.* — On peut payer en espèces ou par carte.
    - *נבוא היום או מחר.* — Nous viendrons aujourd'hui ou demain.
 
+**Histoire, 1952** (Débat sur les réparations allemandes) : ב-1952 היה בישראל ויכוח גדול: לקבל כסף מגרמניה או לא? בסוף נחתם הסכם השילומים. — En 1952, un grand débat divise Israël : accepter ou non l'argent de l'Allemagne ? L'accord des réparations est finalement signé.
+
 **Voir aussi** : [ו](../../ו/ו/page.md#ו) · [אם](../../א/אמ/page.md#אם) · [גם](../../ג/גמ/page.md#גם)
 
 **Expressions**
@@ -47,11 +49,13 @@ Fiche : [או.json](או.json) · non relue
    - *אני אוהב אוכל חריף.* — J'aime la nourriture épicée.
    - *קנינו אוכל לשבת.* — Nous avons acheté à manger pour le shabbat.
 
+**Histoire, 1949** (Début de la période d'austérité (tsena)) : ב-1949 התחילה תקופת הצנע: הממשלה חילקה את האוכל בתלושים, לכל משפחה לפי מספר הנפשות. — En 1949 commence la période d'austérité : le gouvernement distribue la nourriture contre des tickets, à chaque famille selon le nombre de personnes.
+
 **Synonymes** : מזון (aliments, plus soutenu ou technique) · ארוחה (repas)
 
 **Voir aussi** : [אכל](../../א/אכ/page.md#אכל) · [מים](../../מ/מי/page.md#מים) · מסעדה (restaurant)
 
-**Même racine א-כ-ל** : [אכל](../../א/אכ/page.md#אכל) (pa'al, manger)
+**Même racine א-כ-ל** : [אכל](../../א/אכ/page.md#אכל) (pa'al, manger) · נאכל (nif'al, être mangé) · האכיל (hif'il, nourrir, donner à manger) · אכילה (fait de manger, alimentation) · מאכל (mets, plat, aliment) · אכיל (comestible)
 
 **Expressions**
 
@@ -64,6 +68,8 @@ Fiche : [או.json](או.json) · non relue
 **Pour sourire** : אין דבר כזה יותר מדי אוכל; יש רק מעט מדי אורחים. — Il n'y a jamais trop à manger ; il n'y a que trop peu d'invités.
 
 **À savoir** : Accent sur la première syllabe : O-khel. S'écrit comme אוֹכֵל (o-KHEL), « je mange, il mange », présent du verbe אכל.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [Orthographe pleine et nikud](../../../grammaire/orthographe-pleine-et-nikud.md)
 
 **Origine** : biblique
 
@@ -80,13 +86,15 @@ Fiche : [אוכל.json](אוכל.json) · non relue
 1. **peut-être** — Exprime le doute ou la possibilité : il se peut que.
    - מילה המביעה ספק או אפשרות: ייתכן.
    - en : maybe, perhaps · es : quizás, tal vez · ru : может быть, возможно · ar : ربما, لعل
-   - *אולי יירד גשם מחר.* — Il pleuvra peut-être demain.
+   - *אולי ירד גשם מחר.* — Il pleuvra peut-être demain.
    - *אולי הוא שכח.* — Il a peut-être oublié.
 2. **et si…, pourquoi ne pas** — Introduit une proposition, une suggestion polie.
    - פותחת הצעה מנומסת.
    - en : how about, why not · es : y si, qué tal si · ru : может, а что если · ar : ما رأيك أن
    - *אולי נלך לים?* — Et si on allait à la mer ?
    - *אולי תשב?* — Tu ne veux pas t'asseoir ?
+
+**Histoire, 1961** (Procès Eichmann à Jérusalem) : משפט אייכמן, שנפתח בירושלים ב-1961, הוא אולי המשפט המפורסם ביותר בתולדות המדינה. — Le procès Eichmann, ouvert à Jérusalem en 1961, est peut-être le procès le plus célèbre de l'histoire du pays.
 
 **Synonymes** : ייתכן (il se peut, plus soutenu) · כנראה (apparemment, sans doute)
 

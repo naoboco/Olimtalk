@@ -1,13 +1,15 @@
 {
   "racine": "ד-ב-ר",
-  "sens": null,
+  "sens": "parler ; parole, chose",
+  "note": "Le désert (מדבר) et la lutte contre les nuisibles (הדביר, הדברה) s'écrivent avec les mêmes lettres, sans lien de sens avec la parole.",
   "mots": [
     {
-      "mot": "דבר",
-      "nikud": "דָּבָר",
-      "nature": "nom",
-      "fr": "chose",
-      "ref": "mots/ד/דב/דבר.json"
+      "mot": "נדבר",
+      "nikud": "נִדְבַּר",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se parler, se concerter",
+      "ref": null
     },
     {
       "mot": "דיבר",
@@ -16,6 +18,70 @@
       "binyan": "piel",
       "fr": "parler",
       "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "הדביר",
+      "nikud": "הִדְבִּיר",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "éliminer (des nuisibles), venir à bout de",
+      "ref": null
+    },
+    {
+      "mot": "דבר",
+      "nikud": "דָּבָר",
+      "nature": "nom",
+      "fr": "chose ; parole",
+      "ref": "mots/ד/דב/דבר.json"
+    },
+    {
+      "mot": "דיבור",
+      "nikud": "דִּבּוּר",
+      "nature": "nom",
+      "fr": "parole, fait de parler",
+      "ref": null
+    },
+    {
+      "mot": "דובר",
+      "nikud": "דּוֹבֵר",
+      "nature": "nom",
+      "fr": "porte-parole ; locuteur (d'une langue)",
+      "ref": null
+    },
+    {
+      "mot": "דברן",
+      "nikud": "דַּבְּרָן",
+      "nature": "nom",
+      "fr": "bavard",
+      "ref": null
+    },
+    {
+      "mot": "הידברות",
+      "nikud": "הִדָּבְרוּת",
+      "nature": "nom",
+      "fr": "dialogue, pourparlers",
+      "ref": null
+    },
+    {
+      "mot": "מדבר",
+      "nikud": "מִדְבָּר",
+      "nature": "nom",
+      "fr": "désert",
+      "ref": null
+    },
+    {
+      "mot": "הדברה",
+      "nikud": "הַדְבָּרָה",
+      "nature": "nom",
+      "fr": "désinsectisation, lutte contre les nuisibles",
+      "ref": null
+    },
+    {
+      "mot": "מדובר",
+      "nikud": "מְדֻבָּר",
+      "nature": "adjectif",
+      "fr": "parlé ; dont il est question",
+      "ref": null
     }
   ]
 }

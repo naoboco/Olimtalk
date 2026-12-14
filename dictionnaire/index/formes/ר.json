@@ -7,6 +7,30 @@
     {
       "id": "ראה",
       "type": "imperatif"
+    },
+    {
+      "id": "ראה",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "ראה",
+      "type": "imperatif ms"
+    }
+  ],
+  "ראו": [
+    {
+      "id": "ראה",
+      "type": "passe 3p"
+    },
+    {
+      "id": "ראה",
+      "type": "imperatif p"
+    }
+  ],
+  "ראי": [
+    {
+      "id": "ראה",
+      "type": "imperatif fs"
     }
   ],
   "ראיה": [
@@ -19,6 +43,40 @@
     {
       "id": "ראה",
       "type": "nom_action"
+    }
+  ],
+  "ראינו": [
+    {
+      "id": "ראה",
+      "type": "passe 1p"
+    }
+  ],
+  "ראית": [
+    {
+      "id": "ראה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "ראה",
+      "type": "passe 2fs"
+    }
+  ],
+  "ראיתי": [
+    {
+      "id": "ראה",
+      "type": "passe 1s"
+    }
+  ],
+  "ראיתם": [
+    {
+      "id": "ראה",
+      "type": "passe 2mp"
+    }
+  ],
+  "ראיתן": [
+    {
+      "id": "ראה",
+      "type": "passe 2fp"
     }
   ],
   "ראש": [
@@ -39,6 +97,12 @@
       "type": "pluriel"
     }
   ],
+  "ראתה": [
+    {
+      "id": "ראה",
+      "type": "passe 3fs"
+    }
+  ],
   "רואה": [
     {
       "id": "ראה",
@@ -47,6 +111,26 @@
     {
       "id": "ראה",
       "type": "present_feminin"
+    },
+    {
+      "id": "ראה",
+      "type": "present ms"
+    },
+    {
+      "id": "ראה",
+      "type": "present fs"
+    }
+  ],
+  "רואות": [
+    {
+      "id": "ראה",
+      "type": "present fp"
+    }
+  ],
+  "רואים": [
+    {
+      "id": "ראה",
+      "type": "present mp"
     }
   ],
   "רופא": [
@@ -81,6 +165,26 @@
     {
       "id": "רצה",
       "type": "present_feminin"
+    },
+    {
+      "id": "רצה",
+      "type": "present ms"
+    },
+    {
+      "id": "רצה",
+      "type": "present fs"
+    }
+  ],
+  "רוצות": [
+    {
+      "id": "רצה",
+      "type": "present fp"
+    }
+  ],
+  "רוצים": [
+    {
+      "id": "רצה",
+      "type": "present mp"
     }
   ],
   "רע": [
@@ -111,6 +215,56 @@
     {
       "id": "רצה",
       "type": "lemme"
+    },
+    {
+      "id": "רצה",
+      "type": "passe 3ms"
+    }
+  ],
+  "רצו": [
+    {
+      "id": "רצה",
+      "type": "passe 3p"
+    }
+  ],
+  "רצינו": [
+    {
+      "id": "רצה",
+      "type": "passe 1p"
+    }
+  ],
+  "רצית": [
+    {
+      "id": "רצה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "רצה",
+      "type": "passe 2fs"
+    }
+  ],
+  "רציתי": [
+    {
+      "id": "רצה",
+      "type": "passe 1s"
+    }
+  ],
+  "רציתם": [
+    {
+      "id": "רצה",
+      "type": "passe 2mp"
+    }
+  ],
+  "רציתן": [
+    {
+      "id": "רצה",
+      "type": "passe 2fp"
+    }
+  ],
+  "רצתה": [
+    {
+      "id": "רצה",
+      "type": "passe 3fs"
     }
   ],
   "רק": [

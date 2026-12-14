@@ -17,6 +17,8 @@
    - *מה יש שם?* — Qu'est-ce qu'il y a là-bas ?
    - *שים את זה שם, בבקשה.* — Mets ça là, s'il te plaît.
 
+**Histoire, 2020** (Accords d'Abraham) : ב-15 בספטמבר 2020 נחתמו הסכמי אברהם בבית הלבן בוושינגטון: שם חתמה ישראל על הסכמים עם איחוד האמירויות ועם בחריין. — Le 15 septembre 2020, les accords d'Abraham sont signés à la Maison-Blanche, à Washington : c'est là qu'Israël signe des accords avec les Émirats arabes unis et Bahreïn.
+
 **Contraires** : [פה](../../פ/פה/page.md#פה) (ici) · כאן (ici)
 
 **Voir aussi** : [שם](../../ש/שמ/page.md#שם-2) (שֵׁם, le nom) · לשם (vers là-bas) · משם (de là-bas) · [איפה](../../א/אי/page.md#איפה)
@@ -62,6 +64,8 @@ Fiche : [שם.json](שם.json) · non relue
    - en : noun · es : sustantivo, nombre · ru : имя существительное · ar : اسم
    - *המילה "בית" היא שם עצם.* — Le mot בית est un nom.
 
+**Histoire, 2007** (Shimon Peres, président de l'État) : שמעון פרס, שנבחר ב-2007 לנשיא המדינה, נולד בפולין בשם שמעון פרסקי. — Shimon Peres, élu président de l'État en 2007, est né en Pologne sous le nom de Szymon Perski.
+
 **Formes** : pluriel שֵׁמוֹת · état construit pluriel שְׁמוֹת · avec suffixe שְׁמִי (mon nom) · avec suffixe שִׁמְךָ (ton nom (à un homme) ; à une femme : שְׁמֵךְ)
 
 **Synonymes** : כינוי (surnom, appellation) · מוניטין (réputation (sens 2))
@@ -84,6 +88,8 @@ Fiche : [שם.json](שם.json) · non relue
 **Pour sourire** : יש לי זיכרון מצוין לפנים; רק השמות מתעקשים להישאר אנונימיים. — J'ai une excellente mémoire des visages ; ce sont les noms qui tiennent à rester anonymes.
 
 **À savoir** : Trois mots s'écrivent שם : שֵׁם (shem, le nom), שָׁם (sham, là-bas) et שָׂם (sam, « il a mis », du verbe לשים). Pour demander son nom à quelqu'un, איך קוראים לך ? (comment t'appelle-t-on ?) est plus courant que מה שמך ?, plus formel.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [La possession](../../../grammaire/possession.md)
 
 **Origine** : biblique
 
@@ -113,11 +119,43 @@ Fiche : [שם-2.json](שם-2.json) · non relue
    - *שמעת מה קרה אתמול?* — Tu as appris ce qui s'est passé hier ?
    - *שמעתי שעברתם דירה.* — J'ai entendu dire que vous aviez déménagé.
 
+**Histoire, 2011** (Retour de Gilad Shalit) : ב-18 באוקטובר 2011 שמעה כל המדינה את החדשות: גלעד שליט חזר הביתה אחרי יותר מחמש שנים בשבי. — Le 18 octobre 2011, tout le pays apprend la nouvelle : Gilad Shalit est rentré chez lui après plus de cinq ans de captivité.
+
 **Formes** : infinitif לִשְׁמֹעַ · présent שׁוֹמֵעַ · présent féminin שׁוֹמַעַת · futur יִשְׁמַע · impératif שְׁמַע · nom d'action שְׁמִיעָה
+
+**Conjugaison**
+
+Infinitif : לִשְׁמֹעַ
+
+| | passé | futur |
+|---|---|---|
+| אני | שָׁמַעְתִּי | אֶשְׁמַע |
+| אתה | שָׁמַעְתָּ | תִּשְׁמַע |
+| את | שָׁמַעַתְּ | תִּשְׁמְעִי |
+| הוא | שָׁמַע | יִשְׁמַע |
+| היא | שָׁמְעָה | תִּשְׁמַע |
+| אנחנו | שָׁמַעְנוּ | נִשְׁמַע |
+| אתם | שְׁמַעְתֶּם | תִּשְׁמְעוּ |
+| אתן | שְׁמַעְתֶּן | תִּשְׁמְעוּ |
+| הם, הן | שָׁמְעוּ | יִשְׁמְעוּ |
+
+Présent : שׁוֹמֵעַ (m.) · שׁוֹמַעַת (f.) · שׁוֹמְעִים (m. pl.) · שׁוֹמְעוֹת (f. pl.)
+
+Impératif : שְׁמַע (à un homme) · שִׁמְעִי (à une femme) · שִׁמְעוּ (à plusieurs)
+
+- *passé* — שמעת את החדשות הבוקר? — Tu as entendu les nouvelles ce matin ?
+- *présent* — אני לא שומעת אותך, יש פה רעש. — Je ne t'entends pas, il y a du bruit ici. (une femme parle)
+- *futur* — נשמע מה היא חושבת. — Nous écouterons ce qu'elle en pense.
+- *impératif* — שמע, יש לי רעיון. — Écoute, j'ai une idée.
+- *infinitif* — אני אוהב לשמוע מוזיקה בדרך לעבודה. — J'aime écouter de la musique sur le chemin du travail.
+
+À noter : Le ע final attire la voyelle a : שׁוֹמֵעַ (patah furtif), שׁוֹמַעַת, יִשְׁמַע, et au passé שָׁמַעַתְּ (tu as entendu, à une femme). À l'oral, on dit plutôt תשמע, תשמעי (écoute) que l'impératif.
 
 **Synonymes** : הקשיב (écouter attentivement) · האזין (écouter (radio, concert), soutenu)
 
 **Voir aussi** : אוזן (oreille) · קול (voix, son) · נשמע (sembler ; être entendu) · [ראה](../../ר/רא/page.md#ראה) · [דיבר](../../ד/די/page.md#דיבר)
+
+**Même racine ש-מ-ע** : נשמע (nif'al, s'entendre ; sembler ; obéir (à)) · השמיע (hif'il, faire entendre, diffuser) · הושמע (houf'al, être diffusé, se faire entendre) · השתמע (hitpa'el, se comprendre, ressortir (de)) · שמיעה (ouïe, audition) · שמועה (rumeur) · משמעות (sens, signification) · משמעותי (significatif, important) · משמעת (discipline)
 
 **Expressions**
 
@@ -132,7 +170,7 @@ Fiche : [שם-2.json](שם-2.json) · non relue
 
 **À savoir** : Un seul verbe pour « entendre » et « écouter ». La salutation מה נשמע ? vient de ce verbe. Au présent, le ע final appelle un a furtif : sho-MÉ-a (שׁוֹמֵעַ), au féminin sho-MA-at (שׁוֹמַעַת).
 
-**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md)
+**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

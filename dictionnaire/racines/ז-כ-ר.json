@@ -1,14 +1,111 @@
 {
   "racine": "ז-כ-ר",
-  "sens": null,
+  "sens": "se souvenir",
+  "note": "Deux familles sous les mêmes lettres : le souvenir (זכר, זיכרון, הזכיר) et le mâle, le masculin (זָכָר, זכרי).",
   "mots": [
     {
       "mot": "זכר",
       "nikud": "זָכַר",
       "nature": "verbe",
       "binyan": "paal",
-      "fr": "se souvenir, se rappeler",
+      "fr": "se souvenir",
       "ref": "mots/ז/זכ/זכר.json"
+    },
+    {
+      "mot": "נזכר",
+      "nikud": "נִזְכַּר",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se rappeler (soudain) ; être mentionné",
+      "ref": null
+    },
+    {
+      "mot": "הזכיר",
+      "nikud": "הִזְכִּיר",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "rappeler, mentionner",
+      "ref": null
+    },
+    {
+      "mot": "הוזכר",
+      "nikud": "הֻזְכַּר",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être mentionné",
+      "ref": null
+    },
+    {
+      "mot": "זיכרון",
+      "nikud": "זִכָּרוֹן",
+      "nature": "nom",
+      "fr": "mémoire ; souvenir",
+      "ref": null
+    },
+    {
+      "mot": "זכר",
+      "id": "זכר-3",
+      "nikud": "זֵכֶר",
+      "nature": "nom",
+      "fr": "souvenir, trace",
+      "ref": null
+    },
+    {
+      "mot": "מזכרת",
+      "nikud": "מַזְכֶּרֶת",
+      "nature": "nom",
+      "fr": "souvenir (objet)",
+      "ref": null
+    },
+    {
+      "mot": "תזכורת",
+      "nikud": "תִּזְכֹּרֶת",
+      "nature": "nom",
+      "fr": "rappel, pense-bête",
+      "ref": null
+    },
+    {
+      "mot": "אזכרה",
+      "nikud": "אַזְכָּרָה",
+      "nature": "nom",
+      "fr": "cérémonie à la mémoire d'un défunt",
+      "ref": null
+    },
+    {
+      "mot": "מזכיר",
+      "nikud": "מַזְכִּיר",
+      "nature": "nom",
+      "fr": "secrétaire",
+      "ref": null
+    },
+    {
+      "mot": "מזכירות",
+      "nikud": "מַזְכִּירוּת",
+      "nature": "nom",
+      "fr": "secrétariat",
+      "ref": null
+    },
+    {
+      "mot": "זכר",
+      "id": "זכר-2",
+      "nikud": "זָכָר",
+      "nature": "nom",
+      "fr": "mâle ; masculin (grammaire)",
+      "ref": null
+    },
+    {
+      "mot": "זכור",
+      "nikud": "זָכוּר",
+      "nature": "adjectif",
+      "fr": "dont on se souvient, mémorable",
+      "ref": null
+    },
+    {
+      "mot": "זכרי",
+      "nikud": "זִכְרִי",
+      "nature": "adjectif",
+      "fr": "masculin, mâle",
+      "ref": null
     }
   ]
 }

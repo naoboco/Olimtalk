@@ -101,6 +101,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1986,
+      "repere": "Pelephone, premier opérateur de téléphonie mobile",
+      "he": "ב-1986 קמה חברת פלאפון, חברת הטלפונים הניידים הראשונה בישראל. מאז ישראלים רבים קוראים לטלפון נייד \"פלאפון\".",
+      "fr": "En 1986 naît la société Pelephone, première compagnie de téléphonie mobile d'Israël. Depuis, beaucoup d'Israéliens appellent un téléphone portable « pelephone »."
+    }
+  ],
   "synonymes": [
     {
       "mot": "נייד",
@@ -194,7 +202,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

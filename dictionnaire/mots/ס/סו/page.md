@@ -17,6 +17,8 @@
    - *קראתי את הספר עד הסוף.* — J'ai lu le livre jusqu'à la fin.
    - *השירותים בסוף המסדרון.* — Les toilettes sont au bout du couloir.
 
+**Histoire, 1982** (Fin du retrait du Sinaï) : בסוף אפריל 1982 השלימה ישראל את הנסיגה מסיני, לפי הסכם השלום עם מצרים. — Fin avril 1982, Israël achève son retrait du Sinaï, conformément au traité de paix avec l'Égypte.
+
 **Formes** : avec suffixe סוֹפוֹ (sa fin)
 
 **Synonymes** : סיום (achèvement, clôture) · קץ (fin, soutenu)
@@ -24,6 +26,8 @@
 **Contraires** : התחלה (début) · ראשית (commencement, soutenu)
 
 **Voir aussi** : אחרון (dernier) · סופי (final, définitif)
+
+**Même racine ס-ו-פ** : אינסוף (infini) · סופית (suffixe (grammaire) ; comme adverbe : définitivement) · סוף שבוע (week-end) · סוף סוף (enfin) · סופי (final, définitif) · אינסופי (infini, interminable) · בסוף (à la fin, finalement) · לבסוף (finalement, pour finir)
 
 **Expressions**
 
@@ -39,6 +43,8 @@
 **Pour sourire** : סוף סוף הגיע סוף השבוע; מחר שוב יום ראשון. — Enfin le week-end est arrivé ; demain, c'est de nouveau dimanche.
 
 **À savoir** : סוף שבוע désigne le vendredi et le samedi : en Israël, la semaine de travail reprend le dimanche (יום ראשון). סוף סוף (« enfin ») exprime le soulagement ; « finalement » se dit בסוף.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

@@ -1,0 +1,346 @@
+{
+  "id": "binyan-hufal",
+  "titre": "Le binyan huf'al",
+  "titre_he": "בִּנְיַן הֻפְעַל",
+  "categorie": "binyan",
+  "niveau": 3,
+  "resume": "Le huf'al est le passif du hif'il : « être invité », « être décidé ». Sa marque est la voyelle ou après le préfixe, à tous les temps ; il n'a ni infinitif ni impératif.",
+  "explication": [
+    "Le huf'al n'a pas de sens à lui : il retourne un verbe hif'il. הִזְמִין veut dire « il a invité », הֻזְמַן « il a été invité ». Celui qui fait l'action n'est pas nommé, ou bien il est introduit par עַל יְדֵי (par).",
+    "Sa marque est la voyelle ou après le préfixe, à tous les temps : הֻזְמַן, מֻזְמָן, יֻזְמַן. Sans nikud, cette voyelle s'écrit avec un ו : הוזמן, מוזמן, יוזמן.",
+    "C'est surtout un binyan de l'écrit : on le lit dans les journaux, les lettres officielles, les annonces. À l'oral, on préfère une tournure active sans sujet : הזמינו אותי (on m'a invité). Son participe, lui, s'entend partout, parce qu'il sert d'adjectif : מֻזְמָן (invité), מוּכָן (prêt)."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "L'action subie : le sujet ne fait rien, il reçoit l'action d'un verbe hif'il. On l'emploie quand on ne veut pas, ou ne peut pas, dire qui agit.",
+      "exemples": [
+        {
+          "he": "הוזמן",
+          "nikud": "הֻזְמַן",
+          "fr": "il a été invité ; il a été commandé"
+        },
+        {
+          "he": "הוחלט",
+          "nikud": "הֻחְלַט",
+          "fr": "il a été décidé"
+        },
+        {
+          "he": "הופסק",
+          "nikud": "הֻפְסַק",
+          "fr": "il a été interrompu, arrêté"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "La voyelle ou sous le préfixe : הֻ au passé, מֻ au présent, יֻ (תֻּ, אֻ, נֻ) au futur ; ensuite la voyelle a. Dans un texte sans nikud, c'est le ו placé juste après le préfixe qui le signale.",
+      "exemples": [
+        {
+          "he": "הוסבר",
+          "nikud": "הֻסְבַּר",
+          "fr": "il a été expliqué"
+        },
+        {
+          "he": "מוסבר",
+          "nikud": "מֻסְבָּר",
+          "fr": "il est expliqué"
+        },
+        {
+          "he": "יוסבר",
+          "nikud": "יֻסְבַּר",
+          "fr": "il sera expliqué"
+        }
+      ]
+    },
+    {
+      "titre": "Les trois formes à retenir",
+      "texte": "Présent, passé, futur. Il n'y a ni infinitif ni impératif : on ne donne pas d'ordre au passif, et « être invité » se dit avec le verbe être suivi du participe (לִהְיוֹת מֻזְמָן).",
+      "exemples": [
+        {
+          "he": "מוזמן",
+          "nikud": "מֻזְמָן",
+          "fr": "il est invité"
+        },
+        {
+          "he": "הוזמן",
+          "nikud": "הֻזְמַן",
+          "fr": "il a été invité"
+        },
+        {
+          "he": "יוזמן",
+          "nikud": "יֻזְמַן",
+          "fr": "il sera invité"
+        }
+      ]
+    },
+    {
+      "titre": "Son actif : le hif'il",
+      "texte": "Pour retrouver le sens d'un verbe huf'al, on remonte au hif'il de la même racine : הִזְמִין / הֻזְמַן, הִסְבִּיר / הֻסְבַּר, הֶחְלִיט / הֻחְלַט, הִפְסִיק / הֻפְסַק.",
+      "exemples": [
+        {
+          "he": "הזמין",
+          "nikud": "הִזְמִין",
+          "fr": "il a invité"
+        },
+        {
+          "he": "הוזמן",
+          "nikud": "הֻזְמַן",
+          "fr": "il a été invité"
+        },
+        {
+          "he": "הפסיק",
+          "nikud": "הִפְסִיק",
+          "fr": "il a arrêté, interrompu"
+        },
+        {
+          "he": "הופסק",
+          "nikud": "הֻפְסַק",
+          "fr": "il a été arrêté, interrompu"
+        }
+      ]
+    },
+    {
+      "titre": "Le participe sert d'adjectif",
+      "texte": "Le présent du huf'al est la forme la plus employée du binyan : il s'accorde comme un adjectif et beaucoup de ces participes sont devenus des adjectifs à part entière.",
+      "exemples": [
+        {
+          "he": "מוזמן",
+          "nikud": "מֻזְמָן",
+          "fr": "invité"
+        },
+        {
+          "he": "מוכר",
+          "nikud": "מֻכָּר",
+          "fr": "connu"
+        },
+        {
+          "he": "מוכן",
+          "nikud": "מוּכָן",
+          "fr": "prêt"
+        },
+        {
+          "he": "מומלץ",
+          "nikud": "מֻמְלָץ",
+          "fr": "recommandé"
+        },
+        {
+          "he": "מוגבל",
+          "nikud": "מֻגְבָּל",
+          "fr": "limité"
+        }
+      ]
+    },
+    {
+      "titre": "Racines faibles",
+      "texte": "Racine qui commence par נ : le נ se fond dans la lettre suivante, comme au hif'il (הִכִּיר / הֻכַּר). Racine qui commence par י ou racine creuse : le ou est long et s'écrit avec ו même dans un texte vocalisé (הוֹרִיד / הוּרַד, הֵכִין / הוּכַן).",
+      "exemples": [
+        {
+          "he": "הוכר",
+          "nikud": "הֻכַּר",
+          "fr": "il a été reconnu"
+        },
+        {
+          "he": "הוגש",
+          "nikud": "הֻגַּשׁ",
+          "fr": "il a été servi, présenté"
+        },
+        {
+          "he": "הורד",
+          "nikud": "הוּרַד",
+          "fr": "il a été descendu, baissé"
+        },
+        {
+          "he": "הוקם",
+          "nikud": "הוּקַם",
+          "fr": "il a été fondé, érigé"
+        },
+        {
+          "he": "הובא",
+          "nikud": "הוּבָא",
+          "fr": "il a été apporté"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "הוזמן",
+    "nikud": "הֻזְמַן",
+    "fr": "être invité ; être commandé",
+    "ref": null
+  },
+  "conjugaison": {
+    "present": {
+      "ms": {
+        "he": "מוזמן",
+        "nikud": "מֻזְמָן"
+      },
+      "fs": {
+        "he": "מוזמנת",
+        "nikud": "מֻזְמֶנֶת"
+      },
+      "mp": {
+        "he": "מוזמנים",
+        "nikud": "מֻזְמָנִים"
+      },
+      "fp": {
+        "he": "מוזמנות",
+        "nikud": "מֻזְמָנוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "הוזמנתי",
+        "nikud": "הֻזְמַנְתִּי"
+      },
+      "2ms": {
+        "he": "הוזמנת",
+        "nikud": "הֻזְמַנְתָּ"
+      },
+      "2fs": {
+        "he": "הוזמנת",
+        "nikud": "הֻזְמַנְתְּ"
+      },
+      "3ms": {
+        "he": "הוזמן",
+        "nikud": "הֻזְמַן"
+      },
+      "3fs": {
+        "he": "הוזמנה",
+        "nikud": "הֻזְמְנָה"
+      },
+      "1p": {
+        "he": "הוזמנו",
+        "nikud": "הֻזְמַנּוּ"
+      },
+      "2mp": {
+        "he": "הוזמנתם",
+        "nikud": "הֻזְמַנְתֶּם"
+      },
+      "2fp": {
+        "he": "הוזמנתן",
+        "nikud": "הֻזְמַנְתֶּן"
+      },
+      "3p": {
+        "he": "הוזמנו",
+        "nikud": "הֻזְמְנוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אוזמן",
+        "nikud": "אֻזְמַן"
+      },
+      "2ms": {
+        "he": "תוזמן",
+        "nikud": "תֻּזְמַן"
+      },
+      "2fs": {
+        "he": "תוזמני",
+        "nikud": "תֻּזְמְנִי"
+      },
+      "3ms": {
+        "he": "יוזמן",
+        "nikud": "יֻזְמַן"
+      },
+      "3fs": {
+        "he": "תוזמן",
+        "nikud": "תֻּזְמַן"
+      },
+      "1p": {
+        "he": "נוזמן",
+        "nikud": "נֻזְמַן"
+      },
+      "2p": {
+        "he": "תוזמנו",
+        "nikud": "תֻּזְמְנוּ"
+      },
+      "3p": {
+        "he": "יוזמנו",
+        "nikud": "יֻזְמְנוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "הוזמנו לחתונה של השכנים.",
+        "fr": "Nous avons été invités au mariage des voisins."
+      },
+      {
+        "temps": "passe",
+        "he": "המונית הוזמנה לשש בבוקר.",
+        "fr": "Le taxi a été commandé pour six heures du matin."
+      },
+      {
+        "temps": "present",
+        "he": "כולם מוזמנים!",
+        "fr": "Tout le monde est invité !"
+      },
+      {
+        "temps": "futur",
+        "he": "הכרטיסים יוזמנו מחר.",
+        "fr": "Les billets seront commandés demain."
+      }
+    ],
+    "note": "Sans nikud, הוזמנו se lit הֻזְמַנּוּ (nous avons été invités) ou הֻזְמְנוּ (ils ont été invités) : le contexte tranche. Il n'y a ni infinitif ni impératif."
+  },
+  "pieges": [
+    "Pas d'infinitif : « être invité » se dit לִהְיוֹת מֻזְמָן, et « je veux être invité », אני רוצה שיזמינו אותי (je veux qu'on m'invite).",
+    "Sans nikud, מוכר se lit מֻכָּר (connu) ou מוֹכֵר (vendeur ; il vend) : seul le contexte le dit.",
+    "מוזמן (מֻזְמָן, invité) et מזומן (מְזֻמָּן, en espèces) ont les mêmes lettres dans un autre ordre : כסף מזומן, c'est de l'argent liquide.",
+    "Le passif s'emploie moins qu'en français. Pour « on m'a dit », « on m'a invité », l'hébreu parlé met le verbe actif au pluriel sans sujet : אמרו לי, הזמינו אותי."
+  ],
+  "voir_aussi": [
+    "binyan-hifil",
+    "binyan-pual",
+    "binyan-nifal",
+    "binyanim-vue-d-ensemble",
+    "racines-faibles"
+  ],
+  "mots": [
+    {
+      "mot": "הוזמן",
+      "ref": null
+    },
+    {
+      "mot": "הבין",
+      "note": "son passif הובן donne l'adjectif מוּבָן (compris, compréhensible)",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "הוחלט",
+      "ref": null
+    },
+    {
+      "mot": "הוסבר",
+      "ref": null
+    },
+    {
+      "mot": "הוקם",
+      "ref": null
+    },
+    {
+      "mot": "הוכן",
+      "ref": null
+    },
+    {
+      "mot": "מוכן",
+      "ref": null
+    },
+    {
+      "mot": "מוכר",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-hufal.json",
+    "lisible": "grammaire/binyan-hufal.md",
+    "fiches": [
+      {
+        "mot": "הבין",
+        "id": "הבין",
+        "ref": "mots/ה/הב/הבין.json"
+      }
+    ]
+  }
+}

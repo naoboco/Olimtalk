@@ -45,6 +45,144 @@
       "nikud": "נְתִינָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לתת",
+      "nikud": "לָתֵת"
+    },
+    "present": {
+      "ms": {
+        "he": "נותן",
+        "nikud": "נוֹתֵן"
+      },
+      "fs": {
+        "he": "נותנת",
+        "nikud": "נוֹתֶנֶת"
+      },
+      "mp": {
+        "he": "נותנים",
+        "nikud": "נוֹתְנִים"
+      },
+      "fp": {
+        "he": "נותנות",
+        "nikud": "נוֹתְנוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "נתתי",
+        "nikud": "נָתַתִּי"
+      },
+      "2ms": {
+        "he": "נתת",
+        "nikud": "נָתַתָּ"
+      },
+      "2fs": {
+        "he": "נתת",
+        "nikud": "נָתַתְּ"
+      },
+      "3ms": {
+        "he": "נתן",
+        "nikud": "נָתַן"
+      },
+      "3fs": {
+        "he": "נתנה",
+        "nikud": "נָתְנָה"
+      },
+      "1p": {
+        "he": "נתנו",
+        "nikud": "נָתַנּוּ"
+      },
+      "2mp": {
+        "he": "נתתם",
+        "nikud": "נְתַתֶּם"
+      },
+      "2fp": {
+        "he": "נתתן",
+        "nikud": "נְתַתֶּן"
+      },
+      "3p": {
+        "he": "נתנו",
+        "nikud": "נָתְנוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אתן",
+        "nikud": "אֶתֵּן"
+      },
+      "2ms": {
+        "he": "תיתן",
+        "nikud": "תִּתֵּן"
+      },
+      "2fs": {
+        "he": "תיתני",
+        "nikud": "תִּתְּנִי"
+      },
+      "3ms": {
+        "he": "ייתן",
+        "nikud": "יִתֵּן"
+      },
+      "3fs": {
+        "he": "תיתן",
+        "nikud": "תִּתֵּן"
+      },
+      "1p": {
+        "he": "ניתן",
+        "nikud": "נִתֵּן"
+      },
+      "2p": {
+        "he": "תיתנו",
+        "nikud": "תִּתְּנוּ"
+      },
+      "3p": {
+        "he": "ייתנו",
+        "nikud": "יִתְּנוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "תן",
+        "nikud": "תֵּן"
+      },
+      "fs": {
+        "he": "תני",
+        "nikud": "תְּנִי"
+      },
+      "p": {
+        "he": "תנו",
+        "nikud": "תְּנוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "נתתי לו את מספר הטלפון שלי.",
+        "fr": "Je lui ai donné mon numéro de téléphone."
+      },
+      {
+        "temps": "present",
+        "he": "המורה נותנת הרבה שיעורי בית.",
+        "fr": "La professeure donne beaucoup de devoirs."
+      },
+      {
+        "temps": "futur",
+        "he": "הרופא ייתן לך מרשם.",
+        "fr": "Le médecin te donnera une ordonnance."
+      },
+      {
+        "temps": "imperatif",
+        "he": "תן לי רגע, בבקשה.",
+        "fr": "Donne-moi un instant, s'il te plaît."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אפשר לתת לך עצה?",
+        "fr": "Je peux te donner un conseil ?"
+      }
+    ],
+    "note": "Le נ de la racine s'efface deux fois : le premier au futur et à l'impératif (יִתֵּן, תֵּן), le dernier devant les terminaisons du passé (נָתַתִּי, נָתַנּוּ). Infinitif : לָתֵת. Sans nikud, le futur prend un י (ייתן, תיתן, ניתן), sauf à la première personne (אתן). נתנו se lit נָתַנּוּ (nous avons donné) ou נָתְנוּ (ils ont donné)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -129,6 +267,14 @@
           "fr": "Ses parents ne le laissent pas sortir le soir."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 1994,
+      "repere": "Prix Nobel de la paix à Rabin, Peres et Arafat",
+      "he": "ב-1994 נתנו את פרס נובל לשלום ליצחק רבין, לשמעון פרס וליאסר ערפאת.",
+      "fr": "En 1994, on donne le prix Nobel de la paix à Yitzhak Rabin, Shimon Peres et Yasser Arafat."
     }
   ],
   "synonymes": [
@@ -221,13 +367,81 @@
       "ref": "mots/ס/סו/סוף.json"
     },
     "racine": "racines/נ-ת-נ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ניתן",
+        "nikud": "נִתַּן",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être donné ; être possible (ניתן ל…)",
+        "ref": null
+      },
+      {
+        "mot": "נתינה",
+        "nikud": "נְתִינָה",
+        "nature": "nom",
+        "fr": "don, fait de donner",
+        "ref": null
+      },
+      {
+        "mot": "מתנה",
+        "nikud": "מַתָּנָה",
+        "nature": "nom",
+        "fr": "cadeau",
+        "ref": null
+      },
+      {
+        "mot": "מתן",
+        "nikud": "מַתָּן",
+        "nature": "nom",
+        "fr": "don, remise (מתן תורה : le don de la Torah)",
+        "ref": null
+      },
+      {
+        "mot": "נתון",
+        "nikud": "נָתוּן",
+        "nature": "nom",
+        "fr": "donnée (au pluriel נתונים : données)",
+        "ref": null
+      },
+      {
+        "mot": "נתין",
+        "nikud": "נָתִין",
+        "nature": "nom",
+        "fr": "sujet, ressortissant (d'un État)",
+        "ref": null
+      },
+      {
+        "mot": "נתינות",
+        "nikud": "נְתִינוּת",
+        "nature": "nom",
+        "fr": "nationalité, sujétion",
+        "ref": null
+      },
+      {
+        "mot": "משא ומתן",
+        "nikud": "מַשָּׂא וּמַתָּן",
+        "nature": "locution",
+        "fr": "négociation",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

@@ -99,6 +99,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1984,
+      "repere": "Opération Moïse",
+      "he": "לפני מבצע משה, ב-1984, הלכו משפחות יהודיות מאתיופיה ברגל עד סודן, ומשם טסו לישראל.",
+      "fr": "Avant l'opération Moïse, en 1984, des familles juives d'Éthiopie marchent jusqu'au Soudan, d'où elles s'envolent pour Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "חמולה",
@@ -177,9 +185,68 @@
       "ref": "mots/נ/נכ/נכון.json"
     },
     "racine": "racines/ש-פ-ח.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "משפחתון",
+        "nikud": "מִשְׁפַּחְתּוֹן",
+        "nature": "nom",
+        "fr": "crèche familiale (garde d'enfants à domicile)",
+        "ref": null
+      },
+      {
+        "mot": "משפחתיות",
+        "nikud": "מִשְׁפַּחְתִּיּוּת",
+        "nature": "nom",
+        "fr": "esprit de famille",
+        "ref": null
+      },
+      {
+        "mot": "שפחה",
+        "nikud": "שִׁפְחָה",
+        "nature": "nom",
+        "fr": "servante (langue biblique)",
+        "ref": null
+      },
+      {
+        "mot": "שם משפחה",
+        "nikud": "שֵׁם מִשְׁפָּחָה",
+        "nature": "locution",
+        "fr": "nom de famille",
+        "ref": null
+      },
+      {
+        "mot": "בן משפחה",
+        "nikud": "בֶּן מִשְׁפָּחָה",
+        "nature": "locution",
+        "fr": "membre de la famille, proche",
+        "ref": null
+      },
+      {
+        "mot": "משפחתי",
+        "nikud": "מִשְׁפַּחְתִּי",
+        "nature": "adjectif",
+        "fr": "familial",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

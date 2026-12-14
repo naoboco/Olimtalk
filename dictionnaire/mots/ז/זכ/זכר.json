@@ -45,6 +45,144 @@
       "note": "dont on se souvient : זכור לי ש…, je me souviens que…"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לזכור",
+      "nikud": "לִזְכֹּר"
+    },
+    "present": {
+      "ms": {
+        "he": "זוכר",
+        "nikud": "זוֹכֵר"
+      },
+      "fs": {
+        "he": "זוכרת",
+        "nikud": "זוֹכֶרֶת"
+      },
+      "mp": {
+        "he": "זוכרים",
+        "nikud": "זוֹכְרִים"
+      },
+      "fp": {
+        "he": "זוכרות",
+        "nikud": "זוֹכְרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "זכרתי",
+        "nikud": "זָכַרְתִּי"
+      },
+      "2ms": {
+        "he": "זכרת",
+        "nikud": "זָכַרְתָּ"
+      },
+      "2fs": {
+        "he": "זכרת",
+        "nikud": "זָכַרְתְּ"
+      },
+      "3ms": {
+        "he": "זכר",
+        "nikud": "זָכַר"
+      },
+      "3fs": {
+        "he": "זכרה",
+        "nikud": "זָכְרָה"
+      },
+      "1p": {
+        "he": "זכרנו",
+        "nikud": "זָכַרְנוּ"
+      },
+      "2mp": {
+        "he": "זכרתם",
+        "nikud": "זְכַרְתֶּם"
+      },
+      "2fp": {
+        "he": "זכרתן",
+        "nikud": "זְכַרְתֶּן"
+      },
+      "3p": {
+        "he": "זכרו",
+        "nikud": "זָכְרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אזכור",
+        "nikud": "אֶזְכֹּר"
+      },
+      "2ms": {
+        "he": "תזכור",
+        "nikud": "תִּזְכֹּר"
+      },
+      "2fs": {
+        "he": "תזכרי",
+        "nikud": "תִּזְכְּרִי"
+      },
+      "3ms": {
+        "he": "יזכור",
+        "nikud": "יִזְכֹּר"
+      },
+      "3fs": {
+        "he": "תזכור",
+        "nikud": "תִּזְכֹּר"
+      },
+      "1p": {
+        "he": "נזכור",
+        "nikud": "נִזְכֹּר"
+      },
+      "2p": {
+        "he": "תזכרו",
+        "nikud": "תִּזְכְּרוּ"
+      },
+      "3p": {
+        "he": "יזכרו",
+        "nikud": "יִזְכְּרוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "זכור",
+        "nikud": "זְכֹר"
+      },
+      "fs": {
+        "he": "זכרי",
+        "nikud": "זִכְרִי"
+      },
+      "p": {
+        "he": "זכרו",
+        "nikud": "זִכְרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "לא זכרתי איפה שמתי את המפתחות.",
+        "fr": "Je ne me souvenais plus où j'avais mis les clés."
+      },
+      {
+        "temps": "present",
+        "he": "את זוכרת את הקוד של הדלת?",
+        "fr": "Tu te souviens du code de la porte ?"
+      },
+      {
+        "temps": "futur",
+        "he": "תמיד נזכור את היום הזה.",
+        "fr": "Nous nous souviendrons toujours de ce jour."
+      },
+      {
+        "temps": "imperatif",
+        "he": "זכרו לקחת את הדרכון!",
+        "fr": "N'oubliez pas de prendre le passeport !"
+      },
+      {
+        "temps": "infinitif",
+        "he": "קשה לי לזכור שמות.",
+        "fr": "J'ai du mal à retenir les noms."
+      }
+    ],
+    "note": "Verbe régulier, futur en o. « Se souvenir de » se construit sans préposition, avec את : אני זוכר את השיר. À l'oral, l'ordre se donne au futur : תזכור! Ne pas confondre avec נזכר (nif'al), « se rappeler soudain », ni avec הזכיר (hif'il), « rappeler quelque chose à quelqu'un »."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -96,6 +234,14 @@
           "fr": "Pense à acheter du lait."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 1972,
+      "repere": "Attentat des Jeux olympiques de Munich",
+      "he": "ישראל זוכרת עד היום את אחד-עשר הספורטאים הישראלים שנרצחו באולימפיאדת מינכן, בספטמבר 1972.",
+      "fr": "Israël se souvient encore aujourd'hui des onze sportifs israéliens assassinés aux Jeux olympiques de Munich, en septembre 1972."
     }
   ],
   "synonymes": [
@@ -170,13 +316,115 @@
       "ref": "mots/ז/זמ/זמן.json"
     },
     "racine": "racines/ז-כ-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נזכר",
+        "nikud": "נִזְכַּר",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "se rappeler (soudain) ; être mentionné",
+        "ref": null
+      },
+      {
+        "mot": "הזכיר",
+        "nikud": "הִזְכִּיר",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "rappeler, mentionner",
+        "ref": null
+      },
+      {
+        "mot": "הוזכר",
+        "nikud": "הֻזְכַּר",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être mentionné",
+        "ref": null
+      },
+      {
+        "mot": "זיכרון",
+        "nikud": "זִכָּרוֹן",
+        "nature": "nom",
+        "fr": "mémoire ; souvenir",
+        "ref": null
+      },
+      {
+        "mot": "זכר",
+        "id": "זכר-3",
+        "nikud": "זֵכֶר",
+        "nature": "nom",
+        "fr": "souvenir, trace",
+        "ref": null
+      },
+      {
+        "mot": "מזכרת",
+        "nikud": "מַזְכֶּרֶת",
+        "nature": "nom",
+        "fr": "souvenir (objet)",
+        "ref": null
+      },
+      {
+        "mot": "תזכורת",
+        "nikud": "תִּזְכֹּרֶת",
+        "nature": "nom",
+        "fr": "rappel, pense-bête",
+        "ref": null
+      },
+      {
+        "mot": "אזכרה",
+        "nikud": "אַזְכָּרָה",
+        "nature": "nom",
+        "fr": "cérémonie à la mémoire d'un défunt",
+        "ref": null
+      },
+      {
+        "mot": "מזכיר",
+        "nikud": "מַזְכִּיר",
+        "nature": "nom",
+        "fr": "secrétaire",
+        "ref": null
+      },
+      {
+        "mot": "מזכירות",
+        "nikud": "מַזְכִּירוּת",
+        "nature": "nom",
+        "fr": "secrétariat",
+        "ref": null
+      },
+      {
+        "mot": "זכר",
+        "id": "זכר-2",
+        "nikud": "זָכָר",
+        "nature": "nom",
+        "fr": "mâle ; masculin (grammaire)",
+        "ref": null
+      },
+      {
+        "mot": "זכור",
+        "nikud": "זָכוּר",
+        "nature": "adjectif",
+        "fr": "dont on se souvient, mémorable",
+        "ref": null
+      },
+      {
+        "mot": "זכרי",
+        "nikud": "זִכְרִי",
+        "nature": "adjectif",
+        "fr": "masculin, mâle",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
       }
     ]
   },

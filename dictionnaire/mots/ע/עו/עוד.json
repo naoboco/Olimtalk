@@ -131,6 +131,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1993,
+      "repere": "Début de la deuxième chaîne de télévision",
+      "he": "בנובמבר 1993 התחיל ערוץ 2 לשדר, ולצופים בישראל היה עוד ערוץ טלוויזיה.",
+      "fr": "En novembre 1993, la deuxième chaîne commence à émettre : les téléspectateurs israéliens ont une chaîne de télévision de plus."
+    }
+  ],
   "synonymes": [
     {
       "mot": "עדיין",
@@ -226,9 +234,90 @@
       "ref": "mots/ע/עו/עולה.json"
     },
     "racine": "racines/ע-ו-ד.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "עודד",
+        "nikud": "עוֹדֵד",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "encourager",
+        "ref": null
+      },
+      {
+        "mot": "העיד",
+        "nikud": "הֵעִיד",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "témoigner",
+        "ref": null
+      },
+      {
+        "mot": "התעודד",
+        "nikud": "הִתְעוֹדֵד",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "reprendre courage",
+        "ref": null
+      },
+      {
+        "mot": "עד",
+        "id": "עד-2",
+        "nikud": "עֵד",
+        "nature": "nom",
+        "fr": "témoin",
+        "ref": null
+      },
+      {
+        "mot": "עדות",
+        "nikud": "עֵדוּת",
+        "nature": "nom",
+        "fr": "témoignage",
+        "ref": null
+      },
+      {
+        "mot": "תעודה",
+        "nikud": "תְּעוּדָה",
+        "nature": "nom",
+        "fr": "certificat, attestation, pièce (תעודת זהות : carte d'identité)",
+        "ref": null
+      },
+      {
+        "mot": "עידוד",
+        "nikud": "עִדּוּד",
+        "nature": "nom",
+        "fr": "encouragement",
+        "ref": null
+      },
+      {
+        "mot": "מעודד",
+        "nikud": "מְעוֹדֵד",
+        "nature": "adjectif",
+        "fr": "encourageant",
+        "ref": null
+      },
+      {
+        "mot": "עוד מעט",
+        "nikud": "עוֹד מְעַט",
+        "nature": "locution",
+        "fr": "bientôt, dans un instant",
+        "ref": null
+      },
+      {
+        "mot": "בעוד",
+        "nikud": "בְּעוֹד",
+        "nature": "preposition",
+        "fr": "dans (un délai) ; tandis que",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

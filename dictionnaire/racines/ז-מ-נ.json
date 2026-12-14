@@ -1,13 +1,116 @@
 {
   "racine": "ז-מ-נ",
-  "sens": null,
+  "sens": "temps ; inviter, convoquer",
   "mots": [
+    {
+      "mot": "זימן",
+      "nikud": "זִמֵּן",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "convoquer ; fournir (une occasion)",
+      "ref": null
+    },
+    {
+      "mot": "זומן",
+      "nikud": "זֻמַּן",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être convoqué",
+      "ref": null
+    },
+    {
+      "mot": "הזמין",
+      "nikud": "הִזְמִין",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "inviter ; commander, réserver",
+      "ref": null
+    },
+    {
+      "mot": "הוזמן",
+      "nikud": "הֻזְמַן",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être invité ; être commandé",
+      "ref": null
+    },
+    {
+      "mot": "הזדמן",
+      "nikud": "הִזְדַּמֵּן",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se présenter (occasion), se trouver par hasard",
+      "ref": null
+    },
     {
       "mot": "זמן",
       "nikud": "זְמַן",
       "nature": "nom",
       "fr": "temps",
       "ref": "mots/ז/זמ/זמן.json"
+    },
+    {
+      "mot": "הזמנה",
+      "nikud": "הַזְמָנָה",
+      "nature": "nom",
+      "fr": "invitation ; commande, réservation",
+      "ref": null
+    },
+    {
+      "mot": "הזדמנות",
+      "nikud": "הִזְדַּמְּנוּת",
+      "nature": "nom",
+      "fr": "occasion, opportunité",
+      "ref": null
+    },
+    {
+      "mot": "זימון",
+      "nikud": "זִמּוּן",
+      "nature": "nom",
+      "fr": "convocation",
+      "ref": null
+    },
+    {
+      "mot": "זמינות",
+      "nikud": "זְמִינוּת",
+      "nature": "nom",
+      "fr": "disponibilité",
+      "ref": null
+    },
+    {
+      "mot": "מזומן",
+      "nikud": "מְזֻמָּן",
+      "nature": "nom",
+      "fr": "argent liquide, espèces",
+      "ref": null
+    },
+    {
+      "mot": "זמני",
+      "nikud": "זְמַנִּי",
+      "nature": "adjectif",
+      "fr": "temporaire, provisoire",
+      "ref": null
+    },
+    {
+      "mot": "זמין",
+      "nikud": "זָמִין",
+      "nature": "adjectif",
+      "fr": "disponible",
+      "ref": null
+    },
+    {
+      "mot": "בזמן",
+      "nikud": "בַּזְּמַן",
+      "nature": "adverbe",
+      "fr": "à l'heure, à temps",
+      "ref": null
+    },
+    {
+      "mot": "מזמן",
+      "nikud": "מִזְּמַן",
+      "nature": "adverbe",
+      "fr": "depuis longtemps, il y a longtemps",
+      "ref": null
     }
   ]
 }

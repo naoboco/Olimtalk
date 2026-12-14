@@ -1,0 +1,456 @@
+{
+  "id": "binyan-hifil",
+  "titre": "Le binyan hif'il",
+  "titre_he": "בִּנְיַן הִפְעִיל",
+  "categorie": "binyan",
+  "niveau": 2,
+  "resume": "Le hif'il est le binyan du « faire faire » : il dit que quelqu'un provoque l'action. On le reconnaît à son ה au passé et au י placé avant la dernière lettre de la racine.",
+  "explication": [
+    "Le hif'il prend une racine et dit que quelqu'un provoque l'action ou l'état qu'elle décrit. De אָכַל (manger) on tire הֶאֱכִיל (faire manger, nourrir) ; de נִכְנַס (entrer), הִכְנִיס (faire entrer). C'est ce qu'on appelle le causatif.",
+    "On le reconnaît à son ה initial au passé et à l'infinitif (הִזְמִין, לְהַזְמִין), à la voyelle a du préfixe au présent et au futur (מַזְמִין, יַזְמִין), et au י glissé avant la dernière lettre de la racine.",
+    "Tous les verbes hif'il ne sont pas des causatifs. Beaucoup de verbes très courants (commencer, réussir, se sentir, écouter) sont au hif'il sans qu'on puisse dire ce qu'ils « font faire » : leur sens s'apprend avec le mot."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "Faire faire l'action, ou mettre dans l'état, que décrit la racine. Le hif'il répond alors à un verbe simple, au pa'al ou au nif'al : אכל / האכיל, לבש / הלביש, נכנס / הכניס, ראה / הראה, זכר / הזכיר.",
+      "exemples": [
+        {
+          "he": "האכיל",
+          "nikud": "הֶאֱכִיל",
+          "fr": "nourrir, faire manger"
+        },
+        {
+          "he": "הלביש",
+          "nikud": "הִלְבִּישׁ",
+          "fr": "habiller quelqu'un"
+        },
+        {
+          "he": "הכניס",
+          "nikud": "הִכְנִיס",
+          "fr": "faire entrer"
+        },
+        {
+          "he": "הראה",
+          "nikud": "הֶרְאָה",
+          "fr": "montrer (« faire voir »)"
+        },
+        {
+          "he": "הזכיר",
+          "nikud": "הִזְכִּיר",
+          "fr": "rappeler (« faire se souvenir »)"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "Au passé, un ה vocalisé i devant la racine et un י avant sa dernière lettre. Au présent le préfixe est מַ, au futur יַ (תַּ, אַ, נַ), à l'infinitif לְהַ. Le ה ne se voit donc qu'au passé, à l'impératif et à l'infinitif.",
+      "exemples": [
+        {
+          "he": "הסביר",
+          "nikud": "הִסְבִּיר",
+          "fr": "il a expliqué"
+        },
+        {
+          "he": "מסביר",
+          "nikud": "מַסְבִּיר",
+          "fr": "il explique"
+        },
+        {
+          "he": "יסביר",
+          "nikud": "יַסְבִּיר",
+          "fr": "il expliquera"
+        },
+        {
+          "he": "להסביר",
+          "nikud": "לְהַסְבִּיר",
+          "fr": "expliquer"
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre formes à retenir",
+      "texte": "Infinitif, présent, passé, futur : avec ces quatre formes, on reconstruit tout le tableau.",
+      "exemples": [
+        {
+          "he": "להזמין",
+          "nikud": "לְהַזְמִין",
+          "fr": "inviter ; commander"
+        },
+        {
+          "he": "מזמין",
+          "nikud": "מַזְמִין",
+          "fr": "il invite"
+        },
+        {
+          "he": "הזמין",
+          "nikud": "הִזְמִין",
+          "fr": "il a invité"
+        },
+        {
+          "he": "יזמין",
+          "nikud": "יַזְמִין",
+          "fr": "il invitera"
+        }
+      ]
+    },
+    {
+      "titre": "Au passé, le i devient a devant une terminaison",
+      "texte": "À la 3e personne, on garde le י : הִזְמִין, הִזְמִינָה, הִזְמִינוּ. À la 1re et à la 2e personne, le י disparaît et la voyelle devient a : הִזְמַנְתִּי, הִזְמַנְתָּ.",
+      "exemples": [
+        {
+          "he": "הסברתי",
+          "nikud": "הִסְבַּרְתִּי",
+          "fr": "j'ai expliqué"
+        },
+        {
+          "he": "הסבירה",
+          "nikud": "הִסְבִּירָה",
+          "fr": "elle a expliqué"
+        },
+        {
+          "he": "התחלנו",
+          "nikud": "הִתְחַלְנוּ",
+          "fr": "nous avons commencé"
+        },
+        {
+          "he": "התחילו",
+          "nikud": "הִתְחִילוּ",
+          "fr": "ils ont commencé"
+        }
+      ]
+    },
+    {
+      "titre": "Des verbes hif'il qui ne sont pas des causatifs",
+      "texte": "Parmi les verbes les plus fréquents de la langue, plusieurs sont au hif'il sans idée de « faire faire ». Ils se conjuguent exactement comme le modèle.",
+      "exemples": [
+        {
+          "he": "התחיל",
+          "nikud": "הִתְחִיל",
+          "fr": "commencer"
+        },
+        {
+          "he": "הסכים",
+          "nikud": "הִסְכִּים",
+          "fr": "être d'accord, accepter"
+        },
+        {
+          "he": "הקשיב",
+          "nikud": "הִקְשִׁיב",
+          "fr": "écouter"
+        },
+        {
+          "he": "הצליח",
+          "nikud": "הִצְלִיחַ",
+          "fr": "réussir"
+        },
+        {
+          "he": "הרגיש",
+          "nikud": "הִרְגִּישׁ",
+          "fr": "sentir, se sentir"
+        }
+      ]
+    },
+    {
+      "titre": "Son passif : le huf'al",
+      "texte": "Chaque verbe hif'il peut se retourner au huf'al : la voyelle i du préfixe devient ou, et le י disparaît.",
+      "exemples": [
+        {
+          "he": "הוזמן",
+          "nikud": "הֻזְמַן",
+          "fr": "il a été invité"
+        },
+        {
+          "he": "הוסבר",
+          "nikud": "הֻסְבַּר",
+          "fr": "il a été expliqué"
+        },
+        {
+          "he": "הוחלט",
+          "nikud": "הֻחְלַט",
+          "fr": "il a été décidé"
+        }
+      ]
+    },
+    {
+      "titre": "Racines qui commencent par נ ou par י",
+      "texte": "Quand la racine commence par נ, ce נ se fond dans la lettre suivante, qui prend un dagesh : il ne reste que deux lettres visibles (הִגִּיעַ, racine נ-ג-ע). Quand elle commence par י, le préfixe se lit ho au passé et mo, yo au présent et au futur : הוֹרִיד, מוֹרִיד, יוֹרִיד.",
+      "exemples": [
+        {
+          "he": "הגיע",
+          "nikud": "הִגִּיעַ",
+          "fr": "arriver"
+        },
+        {
+          "he": "הכיר",
+          "nikud": "הִכִּיר",
+          "fr": "connaître, faire la connaissance de"
+        },
+        {
+          "he": "הוריד",
+          "nikud": "הוֹרִיד",
+          "fr": "descendre quelque chose, baisser"
+        },
+        {
+          "he": "הודיע",
+          "nikud": "הוֹדִיעַ",
+          "fr": "annoncer, faire savoir"
+        },
+        {
+          "he": "הוציא",
+          "nikud": "הוֹצִיא",
+          "fr": "sortir quelque chose"
+        }
+      ]
+    },
+    {
+      "titre": "Racines creuses et gutturales",
+      "texte": "Avec une racine dont la lettre du milieu est ו ou י, le verbe n'a que deux consonnes et le préfixe change de voyelle : הֵבִין, מֵבִין, יָבִין, לְהָבִין ; au passé, הֵבַנְתִּי. Quand la racine commence par une gutturale, le préfixe du passé prend la voyelle è : הֶאֱמִין, הֶחְלִיט ; le présent et le futur restent en a (מַאֲמִין, יַחְלִיט).",
+      "exemples": [
+        {
+          "he": "הבין",
+          "nikud": "הֵבִין",
+          "fr": "comprendre"
+        },
+        {
+          "he": "הכין",
+          "nikud": "הֵכִין",
+          "fr": "préparer"
+        },
+        {
+          "he": "הביא",
+          "nikud": "הֵבִיא",
+          "fr": "apporter (« faire venir »)"
+        },
+        {
+          "he": "האמין",
+          "nikud": "הֶאֱמִין",
+          "fr": "croire"
+        },
+        {
+          "he": "החליט",
+          "nikud": "הֶחְלִיט",
+          "fr": "décider"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "הזמין",
+    "nikud": "הִזְמִין",
+    "fr": "inviter ; commander, réserver",
+    "ref": null
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "להזמין",
+      "nikud": "לְהַזְמִין"
+    },
+    "present": {
+      "ms": {
+        "he": "מזמין",
+        "nikud": "מַזְמִין"
+      },
+      "fs": {
+        "he": "מזמינה",
+        "nikud": "מַזְמִינָה"
+      },
+      "mp": {
+        "he": "מזמינים",
+        "nikud": "מַזְמִינִים"
+      },
+      "fp": {
+        "he": "מזמינות",
+        "nikud": "מַזְמִינוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "הזמנתי",
+        "nikud": "הִזְמַנְתִּי"
+      },
+      "2ms": {
+        "he": "הזמנת",
+        "nikud": "הִזְמַנְתָּ"
+      },
+      "2fs": {
+        "he": "הזמנת",
+        "nikud": "הִזְמַנְתְּ"
+      },
+      "3ms": {
+        "he": "הזמין",
+        "nikud": "הִזְמִין"
+      },
+      "3fs": {
+        "he": "הזמינה",
+        "nikud": "הִזְמִינָה"
+      },
+      "1p": {
+        "he": "הזמנו",
+        "nikud": "הִזְמַנּוּ"
+      },
+      "2mp": {
+        "he": "הזמנתם",
+        "nikud": "הִזְמַנְתֶּם"
+      },
+      "2fp": {
+        "he": "הזמנתן",
+        "nikud": "הִזְמַנְתֶּן"
+      },
+      "3p": {
+        "he": "הזמינו",
+        "nikud": "הִזְמִינוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אזמין",
+        "nikud": "אַזְמִין"
+      },
+      "2ms": {
+        "he": "תזמין",
+        "nikud": "תַּזְמִין"
+      },
+      "2fs": {
+        "he": "תזמיני",
+        "nikud": "תַּזְמִינִי"
+      },
+      "3ms": {
+        "he": "יזמין",
+        "nikud": "יַזְמִין"
+      },
+      "3fs": {
+        "he": "תזמין",
+        "nikud": "תַּזְמִין"
+      },
+      "1p": {
+        "he": "נזמין",
+        "nikud": "נַזְמִין"
+      },
+      "2p": {
+        "he": "תזמינו",
+        "nikud": "תַּזְמִינוּ"
+      },
+      "3p": {
+        "he": "יזמינו",
+        "nikud": "יַזְמִינוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "הזמן",
+        "nikud": "הַזְמֵן"
+      },
+      "fs": {
+        "he": "הזמיני",
+        "nikud": "הַזְמִינִי"
+      },
+      "p": {
+        "he": "הזמינו",
+        "nikud": "הַזְמִינוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "הזמנו את כל המשפחה לארוחת שבת.",
+        "fr": "Nous avons invité toute la famille au repas de shabbat."
+      },
+      {
+        "temps": "present",
+        "he": "אני מזמינה תור לרופא דרך האפליקציה.",
+        "fr": "Je prends rendez-vous chez le médecin par l'application."
+      },
+      {
+        "temps": "futur",
+        "he": "נזמין שולחן לשמונה בערב.",
+        "fr": "Nous réserverons une table pour huit heures du soir."
+      },
+      {
+        "temps": "imperatif",
+        "he": "הזמיני מונית, בבקשה.",
+        "fr": "Commande un taxi, s'il te plaît."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אפשר להזמין פיצה?",
+        "fr": "On peut commander une pizza ?"
+      }
+    ],
+    "note": "La racine de הזמין finit par נ : à la 1re personne du pluriel du passé, ce נ et celui de la terminaison n'en font qu'un (הִזְמַנּוּ, écrit הזמנו). À l'oral, le futur sert souvent d'impératif : תזמין לי קפה (commande-moi un café)."
+  },
+  "pieges": [
+    "Le ה du passé et de l'infinitif n'existe ni au présent ni au futur : הִזְמִין, mais מַזְמִין et יַזְמִין.",
+    "Au passé, le י tombe à la 1re et à la 2e personne, et la voyelle devient a : הִזְמַנְתִּי, הִסְבַּרְתָּ.",
+    "הִתְחִיל (commencer) ressemble à un hitpa'el, mais son ת appartient à la racine ת-ח-ל : c'est un hif'il, qui se conjugue מַתְחִיל, יַתְחִיל.",
+    "הזמין veut dire inviter une personne, mais aussi commander ou réserver une chose (un taxi, une table, un rendez-vous) : c'est le complément qui donne le sens."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "binyan-hufal",
+    "binyan-paal",
+    "racines-faibles",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "הבין",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "הזמין",
+      "ref": null
+    },
+    {
+      "mot": "התחיל",
+      "ref": null
+    },
+    {
+      "mot": "הרגיש",
+      "ref": null
+    },
+    {
+      "mot": "הסביר",
+      "ref": null
+    },
+    {
+      "mot": "הגיע",
+      "ref": null
+    },
+    {
+      "mot": "הכיר",
+      "ref": null
+    },
+    {
+      "mot": "הצליח",
+      "ref": null
+    },
+    {
+      "mot": "החליט",
+      "ref": null
+    },
+    {
+      "mot": "האמין",
+      "ref": null
+    },
+    {
+      "mot": "הכין",
+      "ref": null
+    },
+    {
+      "mot": "הסכים",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-hifil.json",
+    "lisible": "grammaire/binyan-hifil.md",
+    "fiches": [
+      {
+        "mot": "הבין",
+        "id": "הבין",
+        "ref": "mots/ה/הב/הבין.json"
+      }
+    ]
+  }
+}

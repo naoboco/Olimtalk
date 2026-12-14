@@ -103,6 +103,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1980,
+      "repere": "Le shekel remplace la lire",
+      "he": "ב-1980 החליף השקל את הלירה, והישראלים התחילו לשלם בכסף חדש.",
+      "fr": "En 1980, le shekel remplace la lire, et les Israéliens commencent à payer avec une nouvelle monnaie."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ממון",
@@ -192,9 +200,82 @@
       "ref": "mots/ל/ל/ל.json"
     },
     "racine": "racines/כ-ס-פ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נכסף",
+        "nikud": "נִכְסַף",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "aspirer à, languir (soutenu)",
+        "ref": null
+      },
+      {
+        "mot": "הכסיף",
+        "nikud": "הִכְסִיף",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "devenir argenté, grisonner (soutenu)",
+        "ref": null
+      },
+      {
+        "mot": "כספת",
+        "nikud": "כַּסֶּפֶת",
+        "nature": "nom",
+        "fr": "coffre-fort",
+        "ref": null
+      },
+      {
+        "mot": "כספומט",
+        "nikud": "כַּסְפּוֹמָט",
+        "nature": "nom",
+        "fr": "distributeur de billets",
+        "ref": null
+      },
+      {
+        "mot": "כיסופים",
+        "nikud": "כִּסּוּפִים",
+        "nature": "nom",
+        "fr": "nostalgie, désir ardent",
+        "ref": null
+      },
+      {
+        "mot": "כספי",
+        "nikud": "כַּסְפִּי",
+        "nature": "adjectif",
+        "fr": "financier",
+        "ref": null
+      },
+      {
+        "mot": "כסוף",
+        "nikud": "כָּסוּף",
+        "nature": "adjectif",
+        "fr": "argenté",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

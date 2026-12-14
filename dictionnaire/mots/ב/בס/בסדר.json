@@ -103,6 +103,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1961,
+      "repere": "Lancement de la fusée Shavit 2",
+      "he": "ב-5 ביולי 1961 שיגרה ישראל את \"שביט 2\", טיל המחקר הראשון שלה, והכול עבר בסדר.",
+      "fr": "Le 5 juillet 1961, Israël lance « Shavit 2 », sa première fusée de recherche, et tout se passe bien."
+    }
+  ],
   "synonymes": [
     {
       "mot": "טוב",
@@ -189,9 +197,119 @@
       "ref": "mots/ב/בע/בעיה.json"
     },
     "racine": "racines/ס-ד-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "סידר",
+        "nikud": "סִדֵּר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "ranger, arranger, organiser",
+        "ref": null
+      },
+      {
+        "mot": "סודר",
+        "nikud": "סֻדַּר",
+        "nature": "verbe",
+        "binyan": "pual",
+        "fr": "être rangé, être arrangé",
+        "ref": null
+      },
+      {
+        "mot": "הסדיר",
+        "nikud": "הִסְדִּיר",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "régler, régulariser",
+        "ref": null
+      },
+      {
+        "mot": "הוסדר",
+        "nikud": "הֻסְדַּר",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être réglé, être régularisé",
+        "ref": null
+      },
+      {
+        "mot": "הסתדר",
+        "nikud": "הִסְתַּדֵּר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "s'arranger, se débrouiller ; s'entendre",
+        "ref": null
+      },
+      {
+        "mot": "סדר",
+        "nikud": "סֵדֶר",
+        "nature": "nom",
+        "fr": "ordre ; Séder (repas de Pessah)",
+        "ref": null
+      },
+      {
+        "mot": "סידור",
+        "nikud": "סִדּוּר",
+        "nature": "nom",
+        "fr": "arrangement, rangement ; livre de prières",
+        "ref": null
+      },
+      {
+        "mot": "סדרה",
+        "nikud": "סִדְרָה",
+        "nature": "nom",
+        "fr": "série",
+        "ref": null
+      },
+      {
+        "mot": "הסדר",
+        "nikud": "הֶסְדֵּר",
+        "nature": "nom",
+        "fr": "arrangement, accord",
+        "ref": null
+      },
+      {
+        "mot": "הסתדרות",
+        "nikud": "הִסְתַּדְּרוּת",
+        "nature": "nom",
+        "fr": "organisation ; la Histadrout (confédération syndicale)",
+        "ref": null
+      },
+      {
+        "mot": "מסדר",
+        "nikud": "מִסְדָּר",
+        "nature": "nom",
+        "fr": "rassemblement, revue (armée) ; ordre (religieux)",
+        "ref": null
+      },
+      {
+        "mot": "סדרן",
+        "nikud": "סַדְרָן",
+        "nature": "nom",
+        "fr": "placeur, ouvreur ; régulateur",
+        "ref": null
+      },
+      {
+        "mot": "מסודר",
+        "nikud": "מְסֻדָּר",
+        "nature": "adjectif",
+        "fr": "rangé, organisé ; en règle",
+        "ref": null
+      },
+      {
+        "mot": "סדיר",
+        "nikud": "סָדִיר",
+        "nature": "adjectif",
+        "fr": "régulier",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

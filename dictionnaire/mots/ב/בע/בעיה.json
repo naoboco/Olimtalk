@@ -100,6 +100,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1953,
+      "repere": "Fondation de l'Académie de la langue hébraïque",
+      "he": "ב-1953 הוקמה האקדמיה ללשון העברית; אחת הבעיות שהיא פותרת: איך קוראים בעברית לדברים חדשים.",
+      "fr": "En 1953 est fondée l'Académie de la langue hébraïque ; l'un des problèmes qu'elle résout : comment nommer en hébreu les choses nouvelles."
+    }
+  ],
   "synonymes": [
     {
       "mot": "קושי",
@@ -188,9 +196,40 @@
       "ref": "mots/ג/גד/גדול.json"
     },
     "racine": "racines/ב-ע-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "בעייתיות",
+        "nikud": "בְּעָיָתִיּוּת",
+        "nature": "nom",
+        "fr": "caractère problématique",
+        "ref": null
+      },
+      {
+        "mot": "בעייתי",
+        "nikud": "בְּעָיָתִי",
+        "nature": "adjectif",
+        "fr": "problématique",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

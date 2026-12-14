@@ -101,6 +101,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1988,
+      "repere": "Meir Shalev, « Roman roussi »",
+      "he": "ב-1988 יצא הספר \"רומן רוסי\", הרומן הראשון של מאיר שלו, על חלוצים בעמק יזרעאל.",
+      "fr": "En 1988 paraît le livre « Roman roussi » (« roman russe »), premier roman de Meir Shalev, sur des pionniers de la vallée de Jezréel."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כרך",
@@ -199,9 +207,144 @@
       "ref": "mots/ע/עב/עבודה.json"
     },
     "racine": "racines/ס-פ-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ספר",
+        "id": "ספר-2",
+        "nikud": "סָפַר",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "compter",
+        "ref": null
+      },
+      {
+        "mot": "סיפר",
+        "nikud": "סִפֵּר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "raconter",
+        "ref": null
+      },
+      {
+        "mot": "הסתפר",
+        "nikud": "הִסְתַּפֵּר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se faire couper les cheveux",
+        "ref": null
+      },
+      {
+        "mot": "סיפור",
+        "nikud": "סִפּוּר",
+        "nature": "nom",
+        "fr": "histoire, récit",
+        "ref": null
+      },
+      {
+        "mot": "ספרות",
+        "nikud": "סִפְרוּת",
+        "nature": "nom",
+        "fr": "littérature",
+        "ref": null
+      },
+      {
+        "mot": "ספרייה",
+        "nikud": "סִפְרִיָּה",
+        "nature": "nom",
+        "fr": "bibliothèque",
+        "ref": null
+      },
+      {
+        "mot": "סופר",
+        "nikud": "סוֹפֵר",
+        "nature": "nom",
+        "fr": "écrivain ; scribe",
+        "ref": null
+      },
+      {
+        "mot": "בית ספר",
+        "nikud": "בֵּית סֵפֶר",
+        "nature": "locution",
+        "fr": "école",
+        "ref": null
+      },
+      {
+        "mot": "מספר",
+        "nikud": "מִסְפָּר",
+        "nature": "nom",
+        "fr": "nombre, numéro",
+        "ref": null
+      },
+      {
+        "mot": "ספירה",
+        "nikud": "סְפִירָה",
+        "nature": "nom",
+        "fr": "comptage, décompte",
+        "ref": null
+      },
+      {
+        "mot": "ספרה",
+        "nikud": "סִפְרָה",
+        "nature": "nom",
+        "fr": "chiffre",
+        "ref": null
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר-3",
+        "nikud": "סַפָּר",
+        "nature": "nom",
+        "fr": "coiffeur",
+        "ref": null
+      },
+      {
+        "mot": "מספרה",
+        "nikud": "מִסְפָּרָה",
+        "nature": "nom",
+        "fr": "salon de coiffure",
+        "ref": null
+      },
+      {
+        "mot": "מספריים",
+        "nikud": "מִסְפָּרַיִם",
+        "nature": "nom",
+        "fr": "ciseaux",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

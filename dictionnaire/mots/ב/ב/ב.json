@@ -249,7 +249,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

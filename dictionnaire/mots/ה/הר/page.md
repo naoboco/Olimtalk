@@ -17,11 +17,15 @@
    - *הרבה אנשים לומדים עברית באולפן.* — Beaucoup de gens apprennent l'hébreu à l'oulpan.
    - *תודה, עזרת לי הרבה.* — Merci, tu m'as beaucoup aidé.
 
+**Histoire, 1965** (Teddy Kollek, maire de Jérusalem) : טדי קולק היה ראש עיריית ירושלים הרבה שנים: מ-1965 עד 1993. — Teddy Kollek a été maire de Jérusalem pendant beaucoup d'années : de 1965 à 1993.
+
 **Synonymes** : המון (énormément, des tas de ; familier) · רב (nombreux, abondant ; adjectif, plus soutenu)
 
 **Contraires** : [קצת](../../ק/קצ/page.md#קצת) (un peu) · מעט (peu)
 
 **Voir aussi** : [מאוד](../../מ/מא/page.md#מאוד) (très) · [כמה](../../כ/כמ/page.md#כמה) · יותר
+
+**Même racine ר-ב-ה** : רבה (pa'al, se multiplier, croître (soutenu)) · הרבה (hif'il, faire beaucoup, multiplier) · התרבה (hitpa'el, se multiplier, se reproduire) · ריבוי (grand nombre, multiplication ; pluriel (grammaire)) · רבייה (reproduction) · ריבית (intérêt (bancaire)) · מרבית (la plupart, la majeure partie) · תרבות (culture) · מרובה (nombreux, multiple)
 
 **Expressions**
 
@@ -34,6 +38,8 @@
 **Pour sourire** : יש לי הרבה סבלנות. פשוט אין לי הרבה זמן להשתמש בה. — J'ai beaucoup de patience. Je n'ai simplement pas beaucoup de temps pour m'en servir.
 
 **À savoir** : Invariable, et placé devant le nom sans préposition : הרבה ספרים (beaucoup de livres). Ne pas le confondre avec מאוד (« très »), qui suit un adjectif : טוב מאוד, mais הרבה כסף.
+
+**Grammaire** : [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [Le comparatif et le superlatif](../../../grammaire/comparatif-et-superlatif.md)
 
 **Origine** : biblique
 

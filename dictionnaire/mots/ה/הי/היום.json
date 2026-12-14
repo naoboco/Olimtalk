@@ -88,6 +88,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1966,
+      "repere": "Inauguration du bâtiment de la Knesset",
+      "he": "ב-1966 נחנך משכן הכנסת בירושלים, והכנסת יושבת בו עד היום.",
+      "fr": "En 1966, le bâtiment de la Knesset est inauguré à Jérusalem ; la Knesset y siège encore aujourd'hui."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כיום",
@@ -168,10 +176,77 @@
         "nature": "nom",
         "fr": "jour, journée",
         "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "יומיים",
+        "nikud": "יוֹמַיִם",
+        "nature": "nom",
+        "fr": "deux jours",
+        "ref": null
+      },
+      {
+        "mot": "יממה",
+        "nikud": "יְמָמָה",
+        "nature": "nom",
+        "fr": "vingt-quatre heures (un jour et une nuit)",
+        "ref": null
+      },
+      {
+        "mot": "יומן",
+        "nikud": "יוֹמָן",
+        "nature": "nom",
+        "fr": "journal intime ; agenda",
+        "ref": null
+      },
+      {
+        "mot": "יומון",
+        "nikud": "יוֹמוֹן",
+        "nature": "nom",
+        "fr": "quotidien (journal)",
+        "ref": null
+      },
+      {
+        "mot": "יום הולדת",
+        "nikud": "יוֹם הֻלֶּדֶת",
+        "nature": "nom",
+        "fr": "anniversaire",
+        "ref": null
+      },
+      {
+        "mot": "יומי",
+        "nikud": "יוֹמִי",
+        "nature": "adjectif",
+        "fr": "quotidien, journalier",
+        "ref": null
+      },
+      {
+        "mot": "יומיומי",
+        "nikud": "יוֹמְיוֹמִי",
+        "nature": "adjectif",
+        "fr": "de tous les jours, ordinaire",
+        "ref": null
+      },
+      {
+        "mot": "כיום",
+        "nikud": "כַּיּוֹם",
+        "nature": "adverbe",
+        "fr": "de nos jours, actuellement",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

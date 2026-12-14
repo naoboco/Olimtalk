@@ -1,13 +1,117 @@
 {
   "racine": "ח-ב-ר",
-  "sens": null,
+  "sens": "joindre, relier ; compagnon",
   "mots": [
+    {
+      "mot": "חבר",
+      "id": "חבר-2",
+      "nikud": "חָבַר",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "se joindre (à), s'associer",
+      "ref": null
+    },
+    {
+      "mot": "חיבר",
+      "nikud": "חִבֵּר",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "relier, joindre ; composer, rédiger ; additionner",
+      "ref": null
+    },
+    {
+      "mot": "חובר",
+      "nikud": "חֻבַּר",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être relié ; être composé",
+      "ref": null
+    },
+    {
+      "mot": "התחבר",
+      "nikud": "הִתְחַבֵּר",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se connecter, se joindre",
+      "ref": null
+    },
     {
       "mot": "חבר",
       "nikud": "חָבֵר",
       "nature": "nom",
-      "fr": "ami, copain",
+      "fr": "ami ; membre",
       "ref": "mots/ח/חב/חבר.json"
+    },
+    {
+      "mot": "חברה",
+      "id": "חברה-2",
+      "nikud": "חֲבֵרָה",
+      "nature": "nom",
+      "fr": "amie ; petite amie",
+      "ref": null
+    },
+    {
+      "mot": "חברה",
+      "nikud": "חֶבְרָה",
+      "nature": "nom",
+      "fr": "société ; entreprise, compagnie",
+      "ref": null
+    },
+    {
+      "mot": "חברות",
+      "nikud": "חֲבֵרוּת",
+      "nature": "nom",
+      "fr": "amitié ; adhésion",
+      "ref": null
+    },
+    {
+      "mot": "חבורה",
+      "nikud": "חֲבוּרָה",
+      "nature": "nom",
+      "fr": "bande, groupe (d'amis)",
+      "ref": null
+    },
+    {
+      "mot": "חיבור",
+      "nikud": "חִבּוּר",
+      "nature": "nom",
+      "fr": "liaison, connexion ; rédaction ; addition",
+      "ref": null
+    },
+    {
+      "mot": "חוברת",
+      "nikud": "חוֹבֶרֶת",
+      "nature": "nom",
+      "fr": "brochure, fascicule, cahier d'exercices",
+      "ref": null
+    },
+    {
+      "mot": "מחברת",
+      "nikud": "מַחְבֶּרֶת",
+      "nature": "nom",
+      "fr": "cahier",
+      "ref": null
+    },
+    {
+      "mot": "מחבר",
+      "nikud": "מְחַבֵּר",
+      "nature": "nom",
+      "fr": "auteur",
+      "ref": null
+    },
+    {
+      "mot": "חברתי",
+      "nikud": "חֶבְרָתִי",
+      "nature": "adjectif",
+      "fr": "social",
+      "ref": null
+    },
+    {
+      "mot": "חברותי",
+      "nikud": "חַבְרוּתִי",
+      "nature": "adjectif",
+      "fr": "sociable",
+      "ref": null
     }
   ]
 }

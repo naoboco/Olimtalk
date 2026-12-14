@@ -26,6 +26,8 @@
    - en : how, what a · es : qué (exclamación) · ru : как, какой · ar : ما (للتعجب), كم
    - *מה טוב שבאת!* — Comme c'est bien que tu sois venu !
 
+**Histoire, 1993** (Accords d'Oslo) : מה קרה ב-13 בספטמבר 1993? בוושינגטון נחתמו הסכמי אוסלו, ויצחק רבין ויאסר ערפאת לחצו ידיים. — Que s'est-il passé le 13 septembre 1993 ? Les accords d'Oslo sont signés à Washington, et Yitzhak Rabin et Yasser Arafat se serrent la main.
+
 **Voir aussi** : [מי](../../מ/מי/page.md#מי) · [למה](../../ל/למ/page.md#למה) · [איך](../../א/אי/page.md#איך) · [כמה](../../כ/כמ/page.md#כמה) · איזה (quel)
 
 **Expressions**
@@ -42,6 +44,8 @@
 **Pour sourire** : 'מה נשמע?' זו לא שאלה, זו ברכה. מי שעונה באמת מעכב את התור. — « Ma nishma ? » n'est pas une question, c'est un salut. Celui qui répond pour de bon retarde la file.
 
 **À savoir** : « Quelle heure est-il ? » se dit מה השעה ?, mais « quel livre ? » se dit איזה ספר ? : devant un nom, le français « quel » correspond à איזה, pas à מה.
+
+**Grammaire** : [את, la marque du complément d'objet direct](../../../grammaire/complement-d-objet-direct.md) · [Poser une question](../../../grammaire/questions.md)
 
 **Origine** : biblique
 

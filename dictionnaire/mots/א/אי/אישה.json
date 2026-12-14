@@ -118,6 +118,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1951,
+      "repere": "Loi sur l'égalité des droits de la femme",
+      "he": "ב-1951 קיבלה הכנסת את חוק שיווי זכויות האישה: לאישה ולאיש אותן זכויות.",
+      "fr": "En 1951, la Knesset adopte la loi sur l'égalité des droits de la femme : la femme et l'homme ont les mêmes droits."
+    }
+  ],
   "synonymes": [
     {
       "mot": "רעיה",
@@ -194,7 +202,33 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

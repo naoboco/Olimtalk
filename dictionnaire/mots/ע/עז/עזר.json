@@ -43,6 +43,144 @@
       "nikud": "עֶזְרָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לעזור",
+      "nikud": "לַעֲזֹר"
+    },
+    "present": {
+      "ms": {
+        "he": "עוזר",
+        "nikud": "עוֹזֵר"
+      },
+      "fs": {
+        "he": "עוזרת",
+        "nikud": "עוֹזֶרֶת"
+      },
+      "mp": {
+        "he": "עוזרים",
+        "nikud": "עוֹזְרִים"
+      },
+      "fp": {
+        "he": "עוזרות",
+        "nikud": "עוֹזְרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "עזרתי",
+        "nikud": "עָזַרְתִּי"
+      },
+      "2ms": {
+        "he": "עזרת",
+        "nikud": "עָזַרְתָּ"
+      },
+      "2fs": {
+        "he": "עזרת",
+        "nikud": "עָזַרְתְּ"
+      },
+      "3ms": {
+        "he": "עזר",
+        "nikud": "עָזַר"
+      },
+      "3fs": {
+        "he": "עזרה",
+        "nikud": "עָזְרָה"
+      },
+      "1p": {
+        "he": "עזרנו",
+        "nikud": "עָזַרְנוּ"
+      },
+      "2mp": {
+        "he": "עזרתם",
+        "nikud": "עֲזַרְתֶּם"
+      },
+      "2fp": {
+        "he": "עזרתן",
+        "nikud": "עֲזַרְתֶּן"
+      },
+      "3p": {
+        "he": "עזרו",
+        "nikud": "עָזְרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אעזור",
+        "nikud": "אֶעֱזֹר"
+      },
+      "2ms": {
+        "he": "תעזור",
+        "nikud": "תַּעֲזֹר"
+      },
+      "2fs": {
+        "he": "תעזרי",
+        "nikud": "תַּעַזְרִי"
+      },
+      "3ms": {
+        "he": "יעזור",
+        "nikud": "יַעֲזֹר"
+      },
+      "3fs": {
+        "he": "תעזור",
+        "nikud": "תַּעֲזֹר"
+      },
+      "1p": {
+        "he": "נעזור",
+        "nikud": "נַעֲזֹר"
+      },
+      "2p": {
+        "he": "תעזרו",
+        "nikud": "תַּעַזְרוּ"
+      },
+      "3p": {
+        "he": "יעזרו",
+        "nikud": "יַעַזְרוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "עזור",
+        "nikud": "עֲזֹר"
+      },
+      "fs": {
+        "he": "עזרי",
+        "nikud": "עִזְרִי"
+      },
+      "p": {
+        "he": "עזרו",
+        "nikud": "עִזְרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "השכנים עזרו לנו לעבור דירה.",
+        "fr": "Les voisins nous ont aidés à déménager."
+      },
+      {
+        "temps": "present",
+        "he": "התרופה הזאת עוזרת נגד כאב ראש.",
+        "fr": "Ce médicament est efficace contre le mal de tête."
+      },
+      {
+        "temps": "futur",
+        "he": "אני אעזור לך עם הטפסים.",
+        "fr": "Je t'aiderai avec les formulaires."
+      },
+      {
+        "temps": "imperatif",
+        "he": "עזור לי רגע עם השקיות.",
+        "fr": "Aide-moi un instant avec les sacs."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אפשר לעזור לך?",
+        "fr": "Je peux vous aider ?"
+      }
+    ],
+    "note": "Se construit avec ל, jamais avec את : עזרתי לו (je l'ai aidé). La première lettre est une gutturale : hataf à la place du shva (לַעֲזֹר, יַעֲזֹר, עֲזַרְתֶּם), et voyelle pleine devant un shva (תַּעַזְרִי, יַעַזְרוּ). À l'oral, le futur remplace l'impératif : תעזור לי, תעזרי לי."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -134,6 +272,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1999,
+      "repere": "Séisme en Turquie, l'aide israélienne",
+      "he": "באוגוסט 1999, אחרי רעידת האדמה בטורקיה, נסעה לשם משלחת של צה\"ל כדי לעזור בחיפוש ובהצלה.",
+      "fr": "En août 1999, après le tremblement de terre en Turquie, une délégation de Tsahal s'y rend pour aider aux recherches et au sauvetage."
+    }
+  ],
   "synonymes": [
     {
       "mot": "סייע",
@@ -220,13 +366,80 @@
       "ref": "mots/ע/עי/עיר.json"
     },
     "racine": "racines/ע-ז-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נעזר",
+        "nikud": "נֶעֱזַר",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "se faire aider (par), avoir recours à",
+        "ref": null
+      },
+      {
+        "mot": "עזרה",
+        "nikud": "עֶזְרָה",
+        "nature": "nom",
+        "fr": "aide",
+        "ref": null
+      },
+      {
+        "mot": "עוזר",
+        "nikud": "עוֹזֵר",
+        "nature": "nom",
+        "fr": "assistant, adjoint",
+        "ref": null
+      },
+      {
+        "mot": "עוזרת",
+        "nikud": "עוֹזֶרֶת",
+        "nature": "nom",
+        "fr": "assistante ; aide ménagère (עוזרת בית)",
+        "ref": null
+      },
+      {
+        "mot": "עזר",
+        "id": "עזר-2",
+        "nikud": "עֵזֶר",
+        "nature": "nom",
+        "fr": "aide, auxiliaire (ספר עזר : ouvrage de référence)",
+        "ref": null
+      },
+      {
+        "mot": "עזרה ראשונה",
+        "nikud": "עֶזְרָה רִאשׁוֹנָה",
+        "nature": "locution",
+        "fr": "premiers secours",
+        "ref": null
+      },
+      {
+        "mot": "בעזרת",
+        "nikud": "בְּעֶזְרַת",
+        "nature": "preposition",
+        "fr": "à l'aide de, avec l'aide de",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "verbes-et-prepositions",
+        "titre": "Les verbes et leurs prépositions",
+        "ref": "grammaire/regles/verbes-et-prepositions.json"
       }
     ]
   },

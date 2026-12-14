@@ -1,13 +1,72 @@
 {
   "racine": "ד-ר-כ",
-  "sens": null,
+  "sens": "marcher, fouler ; d'où le chemin et le guide",
   "mots": [
+    {
+      "mot": "דרך",
+      "id": "דרך-2",
+      "nikud": "דָּרַךְ",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "marcher sur, fouler ; armer (une arme)",
+      "ref": null
+    },
+    {
+      "mot": "הדריך",
+      "nikud": "הִדְרִיךְ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "guider, encadrer, former",
+      "ref": null
+    },
     {
       "mot": "דרך",
       "nikud": "דֶּרֶךְ",
       "nature": "nom",
-      "fr": "chemin, route, voie",
+      "fr": "chemin, route ; manière",
       "ref": "mots/ד/דר/דרך.json"
+    },
+    {
+      "mot": "מדריך",
+      "nikud": "מַדְרִיךְ",
+      "nature": "nom",
+      "fr": "guide, moniteur ; manuel",
+      "ref": null
+    },
+    {
+      "mot": "הדרכה",
+      "nikud": "הַדְרָכָה",
+      "nature": "nom",
+      "fr": "encadrement, formation ; visite guidée",
+      "ref": null
+    },
+    {
+      "mot": "תדריך",
+      "nikud": "תַּדְרִיךְ",
+      "nature": "nom",
+      "fr": "briefing, consignes",
+      "ref": null
+    },
+    {
+      "mot": "מדרכה",
+      "nikud": "מִדְרָכָה",
+      "nature": "nom",
+      "fr": "trottoir",
+      "ref": null
+    },
+    {
+      "mot": "דרכון",
+      "nikud": "דַּרְכּוֹן",
+      "nature": "nom",
+      "fr": "passeport",
+      "ref": null
+    },
+    {
+      "mot": "דרוך",
+      "nikud": "דָּרוּךְ",
+      "nature": "adjectif",
+      "fr": "tendu, en alerte ; armé (arme)",
+      "ref": null
     }
   ]
 }

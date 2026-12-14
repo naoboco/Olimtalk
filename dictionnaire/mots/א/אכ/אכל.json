@@ -44,6 +44,144 @@
       "nikud": "אֲכִילָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לאכול",
+      "nikud": "לֶאֱכֹל"
+    },
+    "present": {
+      "ms": {
+        "he": "אוכל",
+        "nikud": "אוֹכֵל"
+      },
+      "fs": {
+        "he": "אוכלת",
+        "nikud": "אוֹכֶלֶת"
+      },
+      "mp": {
+        "he": "אוכלים",
+        "nikud": "אוֹכְלִים"
+      },
+      "fp": {
+        "he": "אוכלות",
+        "nikud": "אוֹכְלוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "אכלתי",
+        "nikud": "אָכַלְתִּי"
+      },
+      "2ms": {
+        "he": "אכלת",
+        "nikud": "אָכַלְתָּ"
+      },
+      "2fs": {
+        "he": "אכלת",
+        "nikud": "אָכַלְתְּ"
+      },
+      "3ms": {
+        "he": "אכל",
+        "nikud": "אָכַל"
+      },
+      "3fs": {
+        "he": "אכלה",
+        "nikud": "אָכְלָה"
+      },
+      "1p": {
+        "he": "אכלנו",
+        "nikud": "אָכַלְנוּ"
+      },
+      "2mp": {
+        "he": "אכלתם",
+        "nikud": "אֲכַלְתֶּם"
+      },
+      "2fp": {
+        "he": "אכלתן",
+        "nikud": "אֲכַלְתֶּן"
+      },
+      "3p": {
+        "he": "אכלו",
+        "nikud": "אָכְלוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אוכל",
+        "nikud": "אֹכַל"
+      },
+      "2ms": {
+        "he": "תאכל",
+        "nikud": "תֹּאכַל"
+      },
+      "2fs": {
+        "he": "תאכלי",
+        "nikud": "תֹּאכְלִי"
+      },
+      "3ms": {
+        "he": "יאכל",
+        "nikud": "יֹאכַל"
+      },
+      "3fs": {
+        "he": "תאכל",
+        "nikud": "תֹּאכַל"
+      },
+      "1p": {
+        "he": "נאכל",
+        "nikud": "נֹאכַל"
+      },
+      "2p": {
+        "he": "תאכלו",
+        "nikud": "תֹּאכְלוּ"
+      },
+      "3p": {
+        "he": "יאכלו",
+        "nikud": "יֹאכְלוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "אכול",
+        "nikud": "אֱכֹל"
+      },
+      "fs": {
+        "he": "אכלי",
+        "nikud": "אִכְלִי"
+      },
+      "p": {
+        "he": "אכלו",
+        "nikud": "אִכְלוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "אכלנו ארוחת ערב אצל סבתא.",
+        "fr": "Nous avons dîné chez grand-mère."
+      },
+      {
+        "temps": "present",
+        "he": "הילדים אוכלים ארוחת בוקר לפני בית הספר.",
+        "fr": "Les enfants prennent leur petit déjeuner avant l'école."
+      },
+      {
+        "temps": "futur",
+        "he": "מה תאכלו היום בערב?",
+        "fr": "Qu'est-ce que vous mangerez ce soir ?"
+      },
+      {
+        "temps": "imperatif",
+        "he": "אכלי משהו לפני שאת יוצאת.",
+        "fr": "Mange quelque chose avant de sortir. (à une femme)"
+      },
+      {
+        "temps": "infinitif",
+        "he": "אסור לאכול באוטובוס.",
+        "fr": "Il est interdit de manger dans le bus."
+      }
+    ],
+    "note": "Racine en א : au futur, le א ne se prononce plus (yo-KHAL) et, à la première personne, les deux א n'en font qu'un : אֹכַל, écrit אוכל comme le présent. Dans la langue parlée, le futur remplace le plus souvent l'impératif : תאכל משהו (mange quelque chose)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -131,6 +269,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1953,
+      "repere": "Les ptitim, « le riz de Ben Gourion »",
+      "he": "בשנות הצנע לא היה מספיק אורז, והישראלים אכלו פתיתים, שנקראו \"האורז של בן-גוריון\".",
+      "fr": "Pendant les années d'austérité, le riz manque et les Israéliens mangent des ptitim, qu'on appelle « le riz de Ben Gourion »."
+    }
+  ],
   "synonymes": [
     {
       "mot": "סעד",
@@ -211,11 +357,48 @@
     "racine": "racines/א-כ-ל.json",
     "famille": [
       {
+        "mot": "נאכל",
+        "nikud": "נֶאֱכַל",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être mangé",
+        "ref": null
+      },
+      {
+        "mot": "האכיל",
+        "nikud": "הֶאֱכִיל",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "nourrir, donner à manger",
+        "ref": null
+      },
+      {
         "mot": "אוכל",
         "nikud": "אֹכֶל",
         "nature": "nom",
-        "fr": "nourriture, à manger",
+        "fr": "nourriture",
         "ref": "mots/א/או/אוכל.json"
+      },
+      {
+        "mot": "אכילה",
+        "nikud": "אֲכִילָה",
+        "nature": "nom",
+        "fr": "fait de manger, alimentation",
+        "ref": null
+      },
+      {
+        "mot": "מאכל",
+        "nikud": "מַאֲכָל",
+        "nature": "nom",
+        "fr": "mets, plat, aliment",
+        "ref": null
+      },
+      {
+        "mot": "אכיל",
+        "nikud": "אָכִיל",
+        "nature": "adjectif",
+        "fr": "comestible",
+        "ref": null
       }
     ],
     "homographes": [],
@@ -224,6 +407,21 @@
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
       }
     ]
   },

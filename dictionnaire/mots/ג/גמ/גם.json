@@ -91,6 +91,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "Ben Gourion, Premier ministre et ministre de la Défense",
+      "he": "ב-1948 היה דוד בן-גוריון לראש הממשלה הראשון של ישראל, וגם לשר הביטחון הראשון.",
+      "fr": "En 1948, David Ben Gourion devient le premier Premier ministre d'Israël, et aussi le premier ministre de la Défense."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אף",

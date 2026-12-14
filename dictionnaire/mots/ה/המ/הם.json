@@ -90,6 +90,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1977,
+      "repere": "Le Maccabi Tel-Aviv champion d'Europe de basket",
+      "he": "בפברואר 1977 ניצחו שחקני מכבי תל אביב את צסק״א מוסקבה, ובאפריל הם זכו בגביע אירופה בכדורסל.",
+      "fr": "En février 1977, les joueurs du Maccabi Tel-Aviv battent le CSKA Moscou, et en avril ils remportent la Coupe d'Europe de basket."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -148,7 +156,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

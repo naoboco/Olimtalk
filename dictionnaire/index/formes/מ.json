@@ -33,12 +33,32 @@
     {
       "id": "הבין",
       "type": "present"
+    },
+    {
+      "id": "הבין",
+      "type": "present ms"
     }
   ],
   "מבינה": [
     {
       "id": "הבין",
       "type": "present_feminin"
+    },
+    {
+      "id": "הבין",
+      "type": "present fs"
+    }
+  ],
+  "מבינות": [
+    {
+      "id": "הבין",
+      "type": "present fp"
+    }
+  ],
+  "מבינים": [
+    {
+      "id": "הבין",
+      "type": "present mp"
     }
   ],
   "מדבר": [
@@ -89,12 +109,32 @@
     {
       "id": "מצא",
       "type": "present"
+    },
+    {
+      "id": "מצא",
+      "type": "present ms"
+    }
+  ],
+  "מוצאות": [
+    {
+      "id": "מצא",
+      "type": "present fp"
+    }
+  ],
+  "מוצאים": [
+    {
+      "id": "מצא",
+      "type": "present mp"
     }
   ],
   "מוצאת": [
     {
       "id": "מצא",
       "type": "present_feminin"
+    },
+    {
+      "id": "מצא",
+      "type": "present fs"
     }
   ],
   "מי": [
@@ -199,6 +239,70 @@
     {
       "id": "מצא",
       "type": "imperatif"
+    },
+    {
+      "id": "מצא",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "מצא",
+      "type": "imperatif ms"
+    }
+  ],
+  "מצאה": [
+    {
+      "id": "מצא",
+      "type": "passe 3fs"
+    }
+  ],
+  "מצאו": [
+    {
+      "id": "מצא",
+      "type": "passe 3p"
+    },
+    {
+      "id": "מצא",
+      "type": "imperatif p"
+    }
+  ],
+  "מצאי": [
+    {
+      "id": "מצא",
+      "type": "imperatif fs"
+    }
+  ],
+  "מצאנו": [
+    {
+      "id": "מצא",
+      "type": "passe 1p"
+    }
+  ],
+  "מצאת": [
+    {
+      "id": "מצא",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "מצא",
+      "type": "passe 2fs"
+    }
+  ],
+  "מצאתי": [
+    {
+      "id": "מצא",
+      "type": "passe 1s"
+    }
+  ],
+  "מצאתם": [
+    {
+      "id": "מצא",
+      "type": "passe 2mp"
+    }
+  ],
+  "מצאתן": [
+    {
+      "id": "מצא",
+      "type": "passe 2fp"
     }
   ],
   "מציאה": [

@@ -1,7 +1,44 @@
 {
   "racine": "א-ח-ר",
-  "sens": null,
+  "sens": "ce qui vient après ou derrière ; autre",
   "mots": [
+    {
+      "mot": "איחר",
+      "nikud": "אֵחֵר",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "être en retard",
+      "ref": null
+    },
+    {
+      "mot": "התאחר",
+      "nikud": "הִתְאַחֵר",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'attarder, prendre du retard",
+      "ref": null
+    },
+    {
+      "mot": "איחור",
+      "nikud": "אִחוּר",
+      "nature": "nom",
+      "fr": "retard",
+      "ref": null
+    },
+    {
+      "mot": "אחריות",
+      "nikud": "אַחְרָיוּת",
+      "nature": "nom",
+      "fr": "responsabilité ; garantie",
+      "ref": null
+    },
+    {
+      "mot": "אחור",
+      "nikud": "אָחוֹר",
+      "nature": "nom",
+      "fr": "arrière",
+      "ref": null
+    },
     {
       "mot": "אחר",
       "nikud": "אַחֵר",
@@ -10,11 +47,67 @@
       "ref": "mots/א/אח/אחר.json"
     },
     {
+      "mot": "אחרון",
+      "nikud": "אַחֲרוֹן",
+      "nature": "adjectif",
+      "fr": "dernier",
+      "ref": null
+    },
+    {
+      "mot": "אחראי",
+      "nikud": "אַחְרַאי",
+      "nature": "adjectif",
+      "fr": "responsable",
+      "ref": null
+    },
+    {
+      "mot": "מאוחר",
+      "nikud": "מְאֻחָר",
+      "nature": "adjectif",
+      "fr": "tardif ; tard",
+      "ref": null
+    },
+    {
       "mot": "אחרי",
       "nikud": "אַחֲרֵי",
       "nature": "preposition",
       "fr": "après",
       "ref": "mots/א/אח/אחרי.json"
+    },
+    {
+      "mot": "מאחורי",
+      "nikud": "מֵאֲחוֹרֵי",
+      "nature": "preposition",
+      "fr": "derrière",
+      "ref": null
+    },
+    {
+      "mot": "אחר כך",
+      "nikud": "אַחַר כָּךְ",
+      "nature": "adverbe",
+      "fr": "ensuite, après",
+      "ref": null
+    },
+    {
+      "mot": "אחרת",
+      "nikud": "אַחֶרֶת",
+      "nature": "adverbe",
+      "fr": "autrement, sinon",
+      "ref": null
+    },
+    {
+      "mot": "אחורה",
+      "nikud": "אֲחוֹרָה",
+      "nature": "adverbe",
+      "fr": "en arrière",
+      "ref": null
+    },
+    {
+      "mot": "לאחרונה",
+      "nikud": "לָאַחֲרוֹנָה",
+      "nature": "adverbe",
+      "fr": "récemment, ces derniers temps",
+      "ref": null
     }
   ]
 }

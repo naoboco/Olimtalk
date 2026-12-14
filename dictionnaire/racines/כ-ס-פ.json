@@ -1,13 +1,65 @@
 {
   "racine": "כ-ס-פ",
-  "sens": null,
+  "sens": "argent",
+  "note": "La même racine porte, en langue soutenue, l'idée du désir ardent : נכסף, כיסופים.",
   "mots": [
+    {
+      "mot": "נכסף",
+      "nikud": "נִכְסַף",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "aspirer à, languir (soutenu)",
+      "ref": null
+    },
+    {
+      "mot": "הכסיף",
+      "nikud": "הִכְסִיף",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "devenir argenté, grisonner (soutenu)",
+      "ref": null
+    },
     {
       "mot": "כסף",
       "nikud": "כֶּסֶף",
       "nature": "nom",
       "fr": "argent",
       "ref": "mots/כ/כס/כסף.json"
+    },
+    {
+      "mot": "כספת",
+      "nikud": "כַּסֶּפֶת",
+      "nature": "nom",
+      "fr": "coffre-fort",
+      "ref": null
+    },
+    {
+      "mot": "כספומט",
+      "nikud": "כַּסְפּוֹמָט",
+      "nature": "nom",
+      "fr": "distributeur de billets",
+      "ref": null
+    },
+    {
+      "mot": "כיסופים",
+      "nikud": "כִּסּוּפִים",
+      "nature": "nom",
+      "fr": "nostalgie, désir ardent",
+      "ref": null
+    },
+    {
+      "mot": "כספי",
+      "nikud": "כַּסְפִּי",
+      "nature": "adjectif",
+      "fr": "financier",
+      "ref": null
+    },
+    {
+      "mot": "כסוף",
+      "nikud": "כָּסוּף",
+      "nature": "adjectif",
+      "fr": "argenté",
+      "ref": null
     }
   ]
 }

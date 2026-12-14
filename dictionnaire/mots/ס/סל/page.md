@@ -25,11 +25,15 @@
    - en : Selichot (penitential prayers) · es : Selijot (oraciones penitenciales) · ru : слихот (покаянные молитвы) · ar : صلوات الغفران
    - *בחודש אלול הולכים לסליחות בכותל.* — Au mois d'Éloul, on va aux Selihot au Kotel.
 
+**Histoire, 1997** (Le roi Hussein à Beit Shemesh) : במרץ 1997, אחרי הפיגוע בנהריים, בא חוסיין מלך ירדן לבית שמש וביקש סליחה מהמשפחות. — En mars 1997, après l'attentat de Naharayim, le roi Hussein de Jordanie vient à Beit Shemesh et demande pardon aux familles.
+
 **Formes** : pluriel סְלִיחוֹת · état construit סְלִיחַת
 
 **Synonymes** : מחילה (pardon, plus soutenu)
 
 **Voir aussi** : סלח (pardonner) · הצטער (être désolé : אני מצטער) · [בבקשה](../../ב/בב/page.md#בבקשה) · [תודה](../../ת/תו/page.md#תודה)
+
+**Même racine ס-ל-ח** : סלח (pa'al, pardonner) · נסלח (nif'al, être pardonné) · סליחות (Selihot (prières de pénitence)) · סלחנות (indulgence) · סלחן (indulgent, qui pardonne facilement) · סלחני (indulgent, clément) · בלתי נסלח (impardonnable)
 
 **Expressions**
 
@@ -42,6 +46,8 @@
 **Pour sourire** : 'סליחה' בישראל פירושה לפעמים: זוז, אני עובר. — En Israël, « sliha » veut parfois dire : pousse-toi, je passe.
 
 **À savoir** : סליחה sert à la fois à s'excuser et à interpeller (« excusez-moi, monsieur »). Pour dire « je suis désolé », on emploie plutôt אני מצטער (un homme) ou אני מצטערת (une femme).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

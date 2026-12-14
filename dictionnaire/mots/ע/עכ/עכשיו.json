@@ -61,6 +61,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1985,
+      "repere": "Le nouveau shekel",
+      "he": "ב-1985 בא השקל החדש במקום השקל הישן, והוא הכסף של ישראל עד עכשיו.",
+      "fr": "En 1985, le nouveau shekel remplace l'ancien ; c'est la monnaie d'Israël jusqu'à maintenant."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כעת",
@@ -149,7 +157,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

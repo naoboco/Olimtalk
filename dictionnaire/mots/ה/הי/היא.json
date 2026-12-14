@@ -89,6 +89,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1973,
+      "repere": "Première participation d'Israël à l'Eurovision, avec Ilanit",
+      "he": "ב-1973 השתתפה ישראל באירוויזיון בפעם הראשונה. הזמרת אילנית שרה את \"אי שם\", והיא הגיעה למקום הרביעי.",
+      "fr": "En 1973, Israël participe à l'Eurovision pour la première fois. La chanteuse Ilanit chante « Ey Sham », et elle termine à la quatrième place."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -143,7 +151,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

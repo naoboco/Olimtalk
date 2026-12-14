@@ -1,14 +1,82 @@
 {
   "racine": "ש-מ-ע",
-  "sens": null,
+  "sens": "entendre",
+  "note": "Le nom שֶׁמַע (le son, l'audio) s'écrit comme le verbe.",
   "mots": [
     {
       "mot": "שמע",
       "nikud": "שָׁמַע",
       "nature": "verbe",
       "binyan": "paal",
-      "fr": "entendre",
+      "fr": "entendre, écouter",
       "ref": "mots/ש/שמ/שמע.json"
+    },
+    {
+      "mot": "נשמע",
+      "nikud": "נִשְׁמַע",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "s'entendre ; sembler ; obéir (à)",
+      "ref": null
+    },
+    {
+      "mot": "השמיע",
+      "nikud": "הִשְׁמִיעַ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire entendre, diffuser",
+      "ref": null
+    },
+    {
+      "mot": "הושמע",
+      "nikud": "הֻשְׁמַע",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être diffusé, se faire entendre",
+      "ref": null
+    },
+    {
+      "mot": "השתמע",
+      "nikud": "הִשְׁתַּמֵּעַ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se comprendre, ressortir (de)",
+      "ref": null
+    },
+    {
+      "mot": "שמיעה",
+      "nikud": "שְׁמִיעָה",
+      "nature": "nom",
+      "fr": "ouïe, audition",
+      "ref": null
+    },
+    {
+      "mot": "שמועה",
+      "nikud": "שְׁמוּעָה",
+      "nature": "nom",
+      "fr": "rumeur",
+      "ref": null
+    },
+    {
+      "mot": "משמעות",
+      "nikud": "מַשְׁמָעוּת",
+      "nature": "nom",
+      "fr": "sens, signification",
+      "ref": null
+    },
+    {
+      "mot": "משמעותי",
+      "nikud": "מַשְׁמָעוּתִי",
+      "nature": "adjectif",
+      "fr": "significatif, important",
+      "ref": null
+    },
+    {
+      "mot": "משמעת",
+      "nikud": "מִשְׁמַעַת",
+      "nature": "nom",
+      "fr": "discipline",
+      "ref": null
     }
   ]
 }

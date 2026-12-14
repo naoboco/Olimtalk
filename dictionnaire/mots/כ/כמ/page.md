@@ -27,6 +27,8 @@
    - *כמה יפה פה!* — Comme c'est beau ici !
    - *אתה לא יודע כמה התגעגעתי.* — Tu ne sais pas à quel point tu m'as manqué.
 
+**Histoire, 1967** (Moshé Dayan, ministre de la Défense) : ב-1 ביוני 1967, כמה ימים לפני מלחמת ששת הימים, התמנה משה דיין לשר הביטחון. — Le 1er juin 1967, quelques jours avant la guerre des Six Jours, Moshé Dayan est nommé ministre de la Défense.
+
 **Synonymes** : אחדים (quelques-uns ; plus soutenu)
 
 **Voir aussi** : [הרבה](../../ה/הר/page.md#הרבה) · [קצת](../../ק/קצ/page.md#קצת) · [מה](../../מ/מה/page.md#מה) · מספר (nombre, numéro)
@@ -44,6 +46,8 @@
 **Pour sourire** : "כמה זה עולה?" "בשבילך? מחיר מיוחד." זה אף פעם לא סימן טוב. — « Combien ça coûte ? — Pour toi ? Prix spécial. » Ce n'est jamais bon signe.
 
 **À savoir** : Accent sur la première syllabe : KA-ma. Après כמה, le nom est au pluriel et sans article : כמה ימים. L'âge se demande avec בן ou בת : בן כמה אתה?
+
+**Grammaire** : [Les nombres](../../../grammaire/nombres.md) · [Poser une question](../../../grammaire/questions.md)
 
 **Origine** : biblique
 

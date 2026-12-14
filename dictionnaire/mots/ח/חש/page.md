@@ -26,11 +26,43 @@
    - en : to plan, to intend · es : pensar (hacer) · ru : собираться, намереваться · ar : نوى, اعتزم
    - *אנחנו חושבים לעבור לחיפה.* — Nous pensons déménager à Haïfa.
 
+**Histoire, 1978** (Accords de Camp David) : השיחות בקמפ דייוויד, בספטמבר 1978, נמשכו שלושה-עשר ימים. רבים חשבו שהן ייכשלו, אבל בסוף חתמו בגין וסאדאת על הסכמים. — Les négociations de Camp David, en septembre 1978, ont duré treize jours. Beaucoup pensaient qu'elles échoueraient, mais Begin et Sadate ont fini par signer des accords.
+
 **Formes** : infinitif לַחְשֹׁב · présent חוֹשֵׁב · présent féminin חוֹשֶׁבֶת · futur יַחְשֹׁב · impératif חֲשֹׁב · nom d'action חֲשִׁיבָה
+
+**Conjugaison**
+
+Infinitif : לַחְשֹׁב
+
+| | passé | futur |
+|---|---|---|
+| אני | חָשַׁבְתִּי | אֶחְשֹׁב |
+| אתה | חָשַׁבְתָּ | תַּחְשֹׁב |
+| את | חָשַׁבְתְּ | תַּחְשְׁבִי |
+| הוא | חָשַׁב | יַחְשֹׁב |
+| היא | חָשְׁבָה | תַּחְשֹׁב |
+| אנחנו | חָשַׁבְנוּ | נַחְשֹׁב |
+| אתם | חֲשַׁבְתֶּם | תַּחְשְׁבוּ |
+| אתן | חֲשַׁבְתֶּן | תַּחְשְׁבוּ |
+| הם, הן | חָשְׁבוּ | יַחְשְׁבוּ |
+
+Présent : חוֹשֵׁב (m.) · חוֹשֶׁבֶת (f.) · חוֹשְׁבִים (m. pl.) · חוֹשְׁבוֹת (f. pl.)
+
+Impératif : חֲשֹׁב (à un homme) · חִשְׁבִי (à une femme) · חִשְׁבוּ (à plusieurs)
+
+- *passé* — חשבתי שהחנות פתוחה בשבת. — Je pensais que le magasin était ouvert le samedi.
+- *présent* — על מה אתה חושב? — À quoi penses-tu ?
+- *futur* — אחשוב על זה ואחזיר לך תשובה מחר. — Je vais y réfléchir et je te répondrai demain.
+- *impératif* — חשבו טוב לפני שאתם חותמים. — Réfléchissez bien avant de signer.
+- *infinitif* — אני צריך זמן לחשוב. — J'ai besoin de temps pour réfléchir.
+
+À noter : La première lettre est une gutturale (ח) : le préfixe du futur et de l'infinitif prend la voyelle a (יַחְשֹׁב, לַחְשֹׁב), sauf à la première personne (אֶחְשֹׁב) ; au passé, אתם et אתן commencent par un hataf : חֲשַׁבְתֶּם. « Penser à » se dit חשב על.
 
 **Synonymes** : הרהר (méditer, songer ; soutenu) · סבר (être d'avis ; soutenu) · האמין (croire)
 
 **Voir aussi** : מחשבה (pensée) · חישב (calculer ; même racine) · חשבון (compte, addition ; même racine) · [הבין](../../ה/הב/page.md#הבין) · [ידע](../../י/יד/page.md#ידע)
+
+**Même racine ח-ש-ב** : נחשב (nif'al, être considéré (comme)) · חישב (pi'el, calculer) · חושב (pou'al, être calculé) · החשיב (hif'il, considérer, tenir pour) · התחשב (hitpa'el, tenir compte (de), avoir des égards) · מחשבה (pensée) · חשיבה (réflexion, façon de penser) · חשבון (compte ; addition, facture ; calcul) · חישוב (calcul) · מחשב (ordinateur) · מחשבון (calculatrice) · חשיבות (importance) · התחשבות (égards, prise en compte) · חשוב (important)
 
 **Expressions**
 
@@ -45,7 +77,7 @@
 
 **À savoir** : Penser à quelqu'un ou à quelque chose se dit לחשוב על (« sur »), jamais avec ל : אני חושב עליך = je pense à toi. « Calculer » se dit חישב, de la même racine.
 
-**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md)
+**Grammaire** : [Le binyan pa'al](../../../grammaire/binyan-paal.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [ש : « que », « qui » et les subordonnées](../../../grammaire/subordonnees-avec-she.md) · [Les verbes et leurs prépositions](../../../grammaire/verbes-et-prepositions.md)
 
 **Origine** : biblique
 

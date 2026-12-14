@@ -1,0 +1,747 @@
+{
+  "id": "racine-et-scheme",
+  "titre": "La racine et le schème",
+  "titre_he": "שֹׁרֶשׁ וּמִשְׁקָל",
+  "categorie": "mot",
+  "niveau": 1,
+  "resume": "Presque tout mot hébreu est fait d'une racine, en général trois consonnes qui portent l'idée, coulée dans un schème qui donne au mot sa forme et sa nature.",
+  "explication": [
+    "La racine (שורש) est une suite de consonnes, trois le plus souvent, qui porte une idée générale : כ-ת-ב, écrire ; ל-מ-ד, apprendre ; א-כ-ל, manger. Elle n'existe pas seule : elle ne se prononce qu'une fois placée dans un moule.",
+    "Ce moule est le schème : un jeu de voyelles, parfois un préfixe ou une terminaison, où les consonnes de la racine prennent place. Pour les noms et les adjectifs, on parle de mishkal (משקל) ; pour les verbes, de binyan (בניין), et il y en a sept.",
+    "Pour un francophone, c'est la clé du vocabulaire : un mot nouveau est rarement tout à fait nouveau. Qui reconnaît la racine et le schème devine souvent le sens, et sait prononcer le mot sans nikud. Dans ce dictionnaire, chaque fiche donne sa racine et renvoie à sa famille, réunie dans le dossier `racines/`."
+  ],
+  "points": [
+    {
+      "titre": "Une racine, une famille",
+      "texte": "Autour de כ-ת-ב, toute une famille parle d'écriture. Les trois consonnes restent dans le même ordre ; seuls changent les voyelles et les ajouts.",
+      "exemples": [
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit"
+        },
+        {
+          "he": "מכתב",
+          "nikud": "מִכְתָּב",
+          "fr": "lettre (courrier)"
+        },
+        {
+          "he": "כתובת",
+          "nikud": "כְּתֹבֶת",
+          "fr": "adresse"
+        },
+        {
+          "he": "כתיבה",
+          "nikud": "כְּתִיבָה",
+          "fr": "écriture, rédaction"
+        },
+        {
+          "he": "הכתבה",
+          "nikud": "הַכְתָּבָה",
+          "fr": "dictée"
+        },
+        {
+          "he": "כתב",
+          "nikud": "כַּתָּב",
+          "fr": "journaliste, reporter"
+        }
+      ]
+    },
+    {
+      "titre": "ב, כ, פ changent de son dans une même famille",
+      "texte": "Selon leur place dans le mot, ב, כ, פ se prononcent b, k, p ou v, kh, f. La racine reste la même : il faut la reconnaître sous les deux sons.",
+      "exemples": [
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit (ka-TAV : k)"
+        },
+        {
+          "he": "יכתוב",
+          "nikud": "יִכְתֹּב",
+          "fr": "il écrira (yikh-TOV : kh)"
+        },
+        {
+          "he": "ספר",
+          "nikud": "סֵפֶר",
+          "fr": "livre (SÉ-fer : f)"
+        },
+        {
+          "he": "סיפור",
+          "nikud": "סִפּוּר",
+          "fr": "histoire, récit (si-POUR : p)"
+        }
+      ]
+    },
+    {
+      "titre": "Des schèmes de métiers et de lieux",
+      "texte": "Le schème dit souvent quelle sorte de mot on a devant soi. Voyelles a-a, avec la consonne du milieu redoublée : un métier. Préfixe מ : très souvent un lieu.",
+      "exemples": [
+        {
+          "he": "נגר",
+          "nikud": "נַגָּר",
+          "fr": "menuisier"
+        },
+        {
+          "he": "טבח",
+          "nikud": "טַבָּח",
+          "fr": "cuisinier"
+        },
+        {
+          "he": "מסעדה",
+          "nikud": "מִסְעָדָה",
+          "fr": "restaurant"
+        },
+        {
+          "he": "מטבח",
+          "nikud": "מִטְבָּח",
+          "fr": "cuisine (la pièce)"
+        },
+        {
+          "he": "משרד",
+          "nikud": "מִשְׂרָד",
+          "fr": "bureau, ministère"
+        }
+      ]
+    },
+    {
+      "titre": "Des schèmes d'outils et d'appareils",
+      "texte": "Le préfixe מ, vocalisé a, forme aussi beaucoup de noms d'outils et d'appareils, dont bien des mots créés pour l'hébreu moderne.",
+      "exemples": [
+        {
+          "he": "מחשב",
+          "nikud": "מַחְשֵׁב",
+          "fr": "ordinateur (de חשב, calculer, penser)"
+        },
+        {
+          "he": "מפתח",
+          "nikud": "מַפְתֵּחַ",
+          "fr": "clé (de פתח, ouvrir)"
+        },
+        {
+          "he": "מזגן",
+          "nikud": "מַזְגָּן",
+          "fr": "climatiseur"
+        },
+        {
+          "he": "מצלמה",
+          "nikud": "מַצְלֵמָה",
+          "fr": "appareil photo, caméra (de צילם, photographier)"
+        }
+      ]
+    },
+    {
+      "titre": "Les noms d'action",
+      "texte": "Chaque binyan a son nom d'action, toujours formé de la même façon : c'est l'équivalent de « l'apprentissage », « la parole », « l'invitation ».",
+      "exemples": [
+        {
+          "he": "למידה",
+          "nikud": "לְמִידָה",
+          "fr": "apprentissage (de למד, pa'al)"
+        },
+        {
+          "he": "דיבור",
+          "nikud": "דִּבּוּר",
+          "fr": "parole, fait de parler (de דיבר, pi'el)"
+        },
+        {
+          "he": "טיול",
+          "nikud": "טִיּוּל",
+          "fr": "promenade, excursion (de טייל, pi'el)"
+        },
+        {
+          "he": "הזמנה",
+          "nikud": "הַזְמָנָה",
+          "fr": "invitation, commande (de הזמין, hif'il)"
+        },
+        {
+          "he": "התחלה",
+          "nikud": "הַתְחָלָה",
+          "fr": "début (de התחיל, hif'il)"
+        },
+        {
+          "he": "התקדמות",
+          "nikud": "הִתְקַדְּמוּת",
+          "fr": "progrès (de התקדם, hitpa'el)"
+        }
+      ]
+    },
+    {
+      "titre": "Adjectifs en ־י, noms abstraits en ־ות",
+      "texte": "La terminaison ־י fait un adjectif à partir d'un nom (pays, matière, domaine) ; la terminaison ־ות fait un nom abstrait.",
+      "exemples": [
+        {
+          "he": "ישראלי",
+          "nikud": "יִשְׂרְאֵלִי",
+          "fr": "israélien (de ישראל)"
+        },
+        {
+          "he": "צרפתי",
+          "nikud": "צָרְפָתִי",
+          "fr": "français (de צרפת, la France)"
+        },
+        {
+          "he": "חשמלי",
+          "nikud": "חַשְׁמַלִּי",
+          "fr": "électrique (de חשמל, électricité)"
+        },
+        {
+          "he": "אפשרות",
+          "nikud": "אֶפְשָׁרוּת",
+          "fr": "possibilité (de אפשר, possible)"
+        },
+        {
+          "he": "חברות",
+          "nikud": "חֲבֵרוּת",
+          "fr": "amitié (de חבר, ami)"
+        },
+        {
+          "he": "ילדות",
+          "nikud": "יַלְדוּת",
+          "fr": "enfance (de ילד, enfant)"
+        }
+      ]
+    },
+    {
+      "titre": "Racines faibles, racines de quatre lettres",
+      "texte": "Quand la racine contient י, ו, נ, ה ou א, une lettre peut disparaître ou devenir voyelle dans certaines formes : la famille reste, mais on ne voit plus que deux consonnes. Il existe aussi des racines de quatre lettres, souvent tirées d'un mot étranger ou d'un autre mot hébreu.",
+      "exemples": [
+        {
+          "he": "נסע",
+          "nikud": "נָסַע",
+          "fr": "il a voyagé, il est parti (racine נ-ס-ע)"
+        },
+        {
+          "he": "ייסע",
+          "nikud": "יִסַּע",
+          "fr": "il voyagera : le נ a disparu"
+        },
+        {
+          "he": "קנה",
+          "nikud": "קָנָה",
+          "fr": "il a acheté (racine ק-נ-ה)"
+        },
+        {
+          "he": "קניתי",
+          "nikud": "קָנִיתִי",
+          "fr": "j'ai acheté : le ה est devenu י"
+        },
+        {
+          "he": "טלפן",
+          "nikud": "טִלְפֵּן",
+          "fr": "il a téléphoné (racine ט-ל-פ-נ, de טלפון)"
+        },
+        {
+          "he": "תרגם",
+          "nikud": "תִּרְגֵּם",
+          "fr": "il a traduit (racine ת-ר-ג-מ)"
+        }
+      ]
+    },
+    {
+      "titre": "Retrouver la racine d'un mot inconnu",
+      "texte": "Retirer les lettres-préfixes (ה, ו, ב, ל, כ, מ, ש), les terminaisons (־ים, ־ות, ־ה, ־תי…) et les lettres du schème (מ, ת, ה, נ au début ; ו, י au milieu) : il reste en général les trois consonnes. Le fichier de la racine, dans le dossier `racines/`, donne alors toute la famille.",
+      "exemples": [
+        {
+          "he": "וכשהתלמידים",
+          "nikud": "וּכְשֶׁהַתַּלְמִידִים",
+          "fr": "et quand les élèves : ו, כש et ה retirés, il reste תלמיד, racine ל-מ-ד"
+        },
+        {
+          "he": "מלמדת",
+          "nikud": "מְלַמֶּדֶת",
+          "fr": "elle enseigne : racine ל-מ-ד"
+        },
+        {
+          "he": "לימודים",
+          "nikud": "לִמּוּדִים",
+          "fr": "études : racine ל-מ-ד"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Prendre une lettre du schème pour une lettre de la racine : dans מכתב, le מ n'est pas de la racine ; dans מקום, la racine est ק-ו-מ.",
+    "Croire que deux mots de même racine ont toujours un sens proche : לחם (pain) et מלחמה (guerre) s'écrivent tous deux avec ל-ח-מ.",
+    "Oublier que ב, כ, פ changent de son d'un mot à l'autre de la famille : כתב (k), mais יכתוב (kh).",
+    "Chercher un verbe à l'infinitif : les dictionnaires le rangent à la 3ᵉ personne du masculin singulier du passé (כתב pour « écrire »)."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "racines-faibles",
+    "lettres-prefixes",
+    "orthographe-pleine-et-nikud",
+    "binyan-paal"
+  ],
+  "mots": [
+    {
+      "mot": "כתב",
+      "ref": null
+    },
+    {
+      "mot": "למד",
+      "ref": "mots/ל/למ/למד.json"
+    },
+    {
+      "mot": "ספר",
+      "ref": "mots/ס/ספ/ספר.json"
+    },
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "מקום",
+      "ref": "mots/מ/מק/מקום.json"
+    },
+    {
+      "mot": "אכל",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    {
+      "mot": "אוכל",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    {
+      "mot": "חשב",
+      "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "נסע",
+      "ref": "mots/נ/נס/נסע.json"
+    },
+    {
+      "mot": "קנה",
+      "ref": "mots/ק/קנ/קנה.json"
+    },
+    {
+      "mot": "טלפון",
+      "ref": "mots/ט/טל/טלפון.json"
+    },
+    {
+      "mot": "חבר",
+      "ref": "mots/ח/חב/חבר.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/racine-et-scheme.json",
+    "lisible": "grammaire/racine-et-scheme.md",
+    "fiches": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "ref": "mots/א/אה/אהב.json"
+      },
+      {
+        "mot": "אהבה",
+        "id": "אהבה",
+        "ref": "mots/א/אה/אהבה.json"
+      },
+      {
+        "mot": "אוכל",
+        "id": "אוכל",
+        "ref": "mots/א/או/אוכל.json"
+      },
+      {
+        "mot": "אחד",
+        "id": "אחד",
+        "ref": "mots/א/אח/אחד.json"
+      },
+      {
+        "mot": "אחר",
+        "id": "אחר",
+        "ref": "mots/א/אח/אחר.json"
+      },
+      {
+        "mot": "אחרי",
+        "id": "אחרי",
+        "ref": "mots/א/אח/אחרי.json"
+      },
+      {
+        "mot": "אכל",
+        "id": "אכל",
+        "ref": "mots/א/אכ/אכל.json"
+      },
+      {
+        "mot": "אמר",
+        "id": "אמר",
+        "ref": "mots/א/אמ/אמר.json"
+      },
+      {
+        "mot": "אמת",
+        "id": "אמת",
+        "ref": "mots/א/אמ/אמת.json"
+      },
+      {
+        "mot": "אפשר",
+        "id": "אפשר",
+        "ref": "mots/א/אפ/אפשר.json"
+      },
+      {
+        "mot": "בא",
+        "id": "בא",
+        "ref": "mots/ב/בא/בא.json"
+      },
+      {
+        "mot": "בבקשה",
+        "id": "בבקשה",
+        "ref": "mots/ב/בב/בבקשה.json"
+      },
+      {
+        "mot": "בוקר",
+        "id": "בוקר",
+        "ref": "mots/ב/בו/בוקר.json"
+      },
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "בסדר",
+        "id": "בסדר",
+        "ref": "mots/ב/בס/בסדר.json"
+      },
+      {
+        "mot": "בעיה",
+        "id": "בעיה",
+        "ref": "mots/ב/בע/בעיה.json"
+      },
+      {
+        "mot": "גדול",
+        "id": "גדול",
+        "ref": "mots/ג/גד/גדול.json"
+      },
+      {
+        "mot": "דבר",
+        "id": "דבר",
+        "ref": "mots/ד/דב/דבר.json"
+      },
+      {
+        "mot": "דיבר",
+        "id": "דיבר",
+        "ref": "mots/ד/די/דיבר.json"
+      },
+      {
+        "mot": "דרך",
+        "id": "דרך",
+        "ref": "mots/ד/דר/דרך.json"
+      },
+      {
+        "mot": "הבין",
+        "id": "הבין",
+        "ref": "mots/ה/הב/הבין.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "היום",
+        "id": "היום",
+        "ref": "mots/ה/הי/היום.json"
+      },
+      {
+        "mot": "הלך",
+        "id": "הלך",
+        "ref": "mots/ה/הל/הלך.json"
+      },
+      {
+        "mot": "הרבה",
+        "id": "הרבה",
+        "ref": "mots/ה/הר/הרבה.json"
+      },
+      {
+        "mot": "ותיק",
+        "id": "ותיק",
+        "ref": "mots/ו/ות/ותיק.json"
+      },
+      {
+        "mot": "זכר",
+        "id": "זכר",
+        "ref": "mots/ז/זכ/זכר.json"
+      },
+      {
+        "mot": "זמן",
+        "id": "זמן",
+        "ref": "mots/ז/זמ/זמן.json"
+      },
+      {
+        "mot": "חבר",
+        "id": "חבר",
+        "ref": "mots/ח/חב/חבר.json"
+      },
+      {
+        "mot": "חדש",
+        "id": "חדש",
+        "ref": "mots/ח/חד/חדש.json"
+      },
+      {
+        "mot": "חיים",
+        "id": "חיים",
+        "ref": "mots/ח/חי/חיים.json"
+      },
+      {
+        "mot": "חשב",
+        "id": "חשב",
+        "ref": "mots/ח/חש/חשב.json"
+      },
+      {
+        "mot": "טוב",
+        "id": "טוב",
+        "ref": "mots/ט/טו/טוב.json"
+      },
+      {
+        "mot": "טלפון",
+        "id": "טלפון",
+        "ref": "mots/ט/טל/טלפון.json"
+      },
+      {
+        "mot": "טעות",
+        "id": "טעות",
+        "ref": "mots/ט/טע/טעות.json"
+      },
+      {
+        "mot": "ידע",
+        "id": "ידע",
+        "ref": "mots/י/יד/ידע.json"
+      },
+      {
+        "mot": "יום",
+        "id": "יום",
+        "ref": "mots/י/יו/יום.json"
+      },
+      {
+        "mot": "יכול",
+        "id": "יכול",
+        "ref": "mots/י/יכ/יכול.json"
+      },
+      {
+        "mot": "ילד",
+        "id": "ילד",
+        "ref": "mots/י/יל/ילד.json"
+      },
+      {
+        "mot": "יפה",
+        "id": "יפה",
+        "ref": "mots/י/יפ/יפה.json"
+      },
+      {
+        "mot": "כל",
+        "id": "כל",
+        "ref": "mots/כ/כל/כל.json"
+      },
+      {
+        "mot": "כסף",
+        "id": "כסף",
+        "ref": "mots/כ/כס/כסף.json"
+      },
+      {
+        "mot": "לב",
+        "id": "לב",
+        "ref": "mots/ל/לב/לב.json"
+      },
+      {
+        "mot": "לילה",
+        "id": "לילה",
+        "ref": "mots/ל/לי/לילה.json"
+      },
+      {
+        "mot": "למד",
+        "id": "למד",
+        "ref": "mots/ל/למ/למד.json"
+      },
+      {
+        "mot": "לקח",
+        "id": "לקח",
+        "ref": "mots/ל/לק/לקח.json"
+      },
+      {
+        "mot": "מילה",
+        "id": "מילה",
+        "ref": "mots/מ/מי/מילה.json"
+      },
+      {
+        "mot": "מצא",
+        "id": "מצא",
+        "ref": "mots/מ/מצ/מצא.json"
+      },
+      {
+        "mot": "מקום",
+        "id": "מקום",
+        "ref": "mots/מ/מק/מקום.json"
+      },
+      {
+        "mot": "משפחה",
+        "id": "משפחה",
+        "ref": "mots/מ/מש/משפחה.json"
+      },
+      {
+        "mot": "נכון",
+        "id": "נכון",
+        "ref": "mots/נ/נכ/נכון.json"
+      },
+      {
+        "mot": "נסע",
+        "id": "נסע",
+        "ref": "mots/נ/נס/נסע.json"
+      },
+      {
+        "mot": "נתן",
+        "id": "נתן",
+        "ref": "mots/נ/נת/נתן.json"
+      },
+      {
+        "mot": "סוף",
+        "id": "סוף",
+        "ref": "mots/ס/סו/סוף.json"
+      },
+      {
+        "mot": "סליחה",
+        "id": "סליחה",
+        "ref": "mots/ס/סל/סליחה.json"
+      },
+      {
+        "mot": "ספר",
+        "id": "ספר",
+        "ref": "mots/ס/ספ/ספר.json"
+      },
+      {
+        "mot": "עבודה",
+        "id": "עבודה",
+        "ref": "mots/ע/עב/עבודה.json"
+      },
+      {
+        "mot": "עוד",
+        "id": "עוד",
+        "ref": "mots/ע/עו/עוד.json"
+      },
+      {
+        "mot": "עולה",
+        "id": "עולה",
+        "ref": "mots/ע/עו/עולה.json"
+      },
+      {
+        "mot": "עזר",
+        "id": "עזר",
+        "ref": "mots/ע/עז/עזר.json"
+      },
+      {
+        "mot": "עשה",
+        "id": "עשה",
+        "ref": "mots/ע/עש/עשה.json"
+      },
+      {
+        "mot": "פעם",
+        "id": "פעם",
+        "ref": "mots/פ/פע/פעם.json"
+      },
+      {
+        "mot": "פשוט",
+        "id": "פשוט",
+        "ref": "mots/פ/פש/פשוט.json"
+      },
+      {
+        "mot": "צעיר",
+        "id": "צעיר",
+        "ref": "mots/צ/צע/צעיר.json"
+      },
+      {
+        "mot": "צריך",
+        "id": "צריך",
+        "ref": "mots/צ/צר/צריך.json"
+      },
+      {
+        "mot": "קטן",
+        "id": "קטן",
+        "ref": "mots/ק/קט/קטן.json"
+      },
+      {
+        "mot": "קל",
+        "id": "קל",
+        "ref": "mots/ק/קל/קל.json"
+      },
+      {
+        "mot": "קנה",
+        "id": "קנה",
+        "ref": "mots/ק/קנ/קנה.json"
+      },
+      {
+        "mot": "קרה",
+        "id": "קרה",
+        "ref": "mots/ק/קר/קרה.json"
+      },
+      {
+        "mot": "קשה",
+        "id": "קשה",
+        "ref": "mots/ק/קש/קשה.json"
+      },
+      {
+        "mot": "ראה",
+        "id": "ראה",
+        "ref": "mots/ר/רא/ראה.json"
+      },
+      {
+        "mot": "ראש",
+        "id": "ראש",
+        "ref": "mots/ר/רא/ראש.json"
+      },
+      {
+        "mot": "רופא",
+        "id": "רופא",
+        "ref": "mots/ר/רו/רופא.json"
+      },
+      {
+        "mot": "רע",
+        "id": "רע",
+        "ref": "mots/ר/רע/רע.json"
+      },
+      {
+        "mot": "רצה",
+        "id": "רצה",
+        "ref": "mots/ר/רצ/רצה.json"
+      },
+      {
+        "mot": "שאל",
+        "id": "שאל",
+        "ref": "mots/ש/שא/שאל.json"
+      },
+      {
+        "mot": "שלום",
+        "id": "שלום",
+        "ref": "mots/ש/של/שלום.json"
+      },
+      {
+        "mot": "שמע",
+        "id": "שמע",
+        "ref": "mots/ש/שמ/שמע.json"
+      },
+      {
+        "mot": "שנה",
+        "id": "שנה",
+        "ref": "mots/ש/שנ/שנה.json"
+      },
+      {
+        "mot": "תודה",
+        "id": "תודה",
+        "ref": "mots/ת/תו/תודה.json"
+      },
+      {
+        "mot": "תור",
+        "id": "תור",
+        "ref": "mots/ת/תו/תור.json"
+      },
+      {
+        "mot": "תינוק",
+        "id": "תינוק",
+        "ref": "mots/ת/תי/תינוק.json"
+      },
+      {
+        "mot": "תשובה",
+        "id": "תשובה",
+        "ref": "mots/ת/תש/תשובה.json"
+      }
+    ]
+  }
+}

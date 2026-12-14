@@ -25,6 +25,8 @@
    - *יורד גשם קל.* — Il tombe une pluie légère.
    - *אכלנו ארוחה קלה.* — Nous avons pris un repas léger.
 
+**Histoire, 2023** (La ligne rouge du tramway de Tel-Aviv) : ב-2023 נפתח הקו האדום של הרכבת הקלה, ומאז קל יותר לנסוע מפתח תקווה לתל אביב ולבת ים. — En 2023 ouvre la ligne rouge du tramway (en hébreu, le « train léger »), et il est depuis plus facile d'aller de Petah Tikva à Tel-Aviv et à Bat Yam.
+
 **Formes** : féminin קַלָּה · pluriel קַלִּים · féminin pluriel קַלּוֹת
 
 **Synonymes** : [פשוט](../../פ/פש/page.md#פשוט) (simple)
@@ -32,6 +34,8 @@
 **Contraires** : [קשה](../../ק/קש/page.md#קשה) (difficile) · כבד (lourd)
 
 **Voir aussi** : בקלות (facilement) · קלות (légèreté, facilité)
+
+**Même racine ק-ל-ל** : קילל (pi'el, maudire, injurier) · הקל (hif'il, alléger, soulager, faciliter) · קלות (légèreté, facilité) · בקלות (facilement) · קליל (léger, aérien) · הקלה (soulagement, allègement) · קללה (malédiction ; juron)
 
 **Expressions**
 
@@ -44,6 +48,8 @@
 **Pour sourire** : הכול קל כשמישהו אחר עושה את זה. — Tout est facile quand c'est quelqu'un d'autre qui le fait.
 
 **À savoir** : Un seul mot pour « facile » et « léger ». Le dagesh du ל reparaît dès qu'on ajoute une terminaison : קַל, mais קַלָּה, קַלִּים.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

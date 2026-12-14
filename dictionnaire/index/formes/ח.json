@@ -61,12 +61,32 @@
     {
       "id": "חשב",
       "type": "present"
+    },
+    {
+      "id": "חשב",
+      "type": "present ms"
+    }
+  ],
+  "חושבות": [
+    {
+      "id": "חשב",
+      "type": "present fp"
+    }
+  ],
+  "חושבים": [
+    {
+      "id": "חשב",
+      "type": "present mp"
     }
   ],
   "חושבת": [
     {
       "id": "חשב",
       "type": "present_feminin"
+    },
+    {
+      "id": "חשב",
+      "type": "present fs"
     }
   ],
   "חיי": [
@@ -93,12 +113,80 @@
     {
       "id": "חשב",
       "type": "imperatif"
+    },
+    {
+      "id": "חשב",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "חשב",
+      "type": "imperatif ms"
+    }
+  ],
+  "חשבה": [
+    {
+      "id": "חשב",
+      "type": "passe 3fs"
+    }
+  ],
+  "חשבו": [
+    {
+      "id": "חשב",
+      "type": "passe 3p"
+    },
+    {
+      "id": "חשב",
+      "type": "imperatif p"
+    }
+  ],
+  "חשבי": [
+    {
+      "id": "חשב",
+      "type": "imperatif fs"
+    }
+  ],
+  "חשבנו": [
+    {
+      "id": "חשב",
+      "type": "passe 1p"
+    }
+  ],
+  "חשבת": [
+    {
+      "id": "חשב",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "חשב",
+      "type": "passe 2fs"
+    }
+  ],
+  "חשבתי": [
+    {
+      "id": "חשב",
+      "type": "passe 1s"
+    }
+  ],
+  "חשבתם": [
+    {
+      "id": "חשב",
+      "type": "passe 2mp"
+    }
+  ],
+  "חשבתן": [
+    {
+      "id": "חשב",
+      "type": "passe 2fp"
     }
   ],
   "חשוב": [
     {
       "id": "חשב",
       "type": "imperatif"
+    },
+    {
+      "id": "חשב",
+      "type": "imperatif ms"
     }
   ],
   "חשיבה": [

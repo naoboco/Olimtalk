@@ -26,6 +26,8 @@
    - en : severe, harsh, tough · es : grave, severo · ru : тяжёлый, суровый · ar : شديد, قاس
    - *הוא נפצע קשה בתאונה.* — Il a été grièvement blessé dans l'accident.
 
+**Histoire, 2006** (Deuxième guerre du Liban) : בקיץ 2006, במלחמת לבנון השנייה, עברו על תושבי הצפון שבועות קשים: אלפי רקטות נפלו על האזור. — À l'été 2006, pendant la deuxième guerre du Liban, les habitants du Nord vivent des semaines difficiles : des milliers de roquettes tombent sur la région.
+
 **Formes** : féminin קָשָׁה · pluriel קָשִׁים · féminin pluriel קָשׁוֹת
 
 **Synonymes** : מסובך (compliqué) · קשוח (dur, inflexible (caractère))
@@ -33,6 +35,8 @@
 **Contraires** : [קל](../../ק/קל/page.md#קל) (facile, léger) · רך (mou, tendre)
 
 **Voir aussi** : [פשוט](../../פ/פש/page.md#פשוט) · [בעיה](../../ב/בע/page.md#בעיה) · קושי (difficulté)
+
+**Même racine ק-ש-ה** : הקשה (hif'il, rendre difficile ; durcir ; objecter) · התקשה (hitpa'el, avoir du mal (à) ; durcir) · קושי (difficulté) · בקושי (à peine, difficilement) · קושיה (question difficile, objection) · קשות (durement, gravement)
 
 **Expressions**
 
@@ -45,6 +49,8 @@
 **Pour sourire** : החיים קשים, אבל מה האלטרנטיבה? — La vie est dure, mais quelle est l'alternative ?
 
 **À savoir** : קשה לי + infinitif traduit « j'ai du mal à » : קשה לי לקום בבוקר. Au féminin, seule la voyelle change : קָשֶׁה (ka-SHÉ, masculin), קָשָׁה (ka-SHA, féminin), tous deux écrits קשה.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

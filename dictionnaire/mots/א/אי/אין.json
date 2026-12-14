@@ -154,6 +154,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1950,
+      "repere": "Décision Harari : des lois fondamentales",
+      "he": "ב-1950 החליטה הכנסת לכתוב חוקי יסוד, פרק אחרי פרק, ולכן עד היום אין לישראל חוקה שלמה.",
+      "fr": "En 1950, la Knesset décide de rédiger des lois fondamentales, chapitre après chapitre ; c'est pourquoi, aujourd'hui encore, Israël n'a pas de constitution complète."
+    }
+  ],
   "synonymes": [],
   "antonymes": [
     {
@@ -228,7 +236,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "avoir-yesh-et-ein",
+        "titre": "« Avoir » : יש לי, אין לי",
+        "ref": "grammaire/regles/avoir-yesh-et-ein.json"
+      },
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

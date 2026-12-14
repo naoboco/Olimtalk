@@ -43,6 +43,144 @@
       "nikud": "לְמִידָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "ללמוד",
+      "nikud": "לִלְמֹד"
+    },
+    "present": {
+      "ms": {
+        "he": "לומד",
+        "nikud": "לוֹמֵד"
+      },
+      "fs": {
+        "he": "לומדת",
+        "nikud": "לוֹמֶדֶת"
+      },
+      "mp": {
+        "he": "לומדים",
+        "nikud": "לוֹמְדִים"
+      },
+      "fp": {
+        "he": "לומדות",
+        "nikud": "לוֹמְדוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "למדתי",
+        "nikud": "לָמַדְתִּי"
+      },
+      "2ms": {
+        "he": "למדת",
+        "nikud": "לָמַדְתָּ"
+      },
+      "2fs": {
+        "he": "למדת",
+        "nikud": "לָמַדְתְּ"
+      },
+      "3ms": {
+        "he": "למד",
+        "nikud": "לָמַד"
+      },
+      "3fs": {
+        "he": "למדה",
+        "nikud": "לָמְדָה"
+      },
+      "1p": {
+        "he": "למדנו",
+        "nikud": "לָמַדְנוּ"
+      },
+      "2mp": {
+        "he": "למדתם",
+        "nikud": "לְמַדְתֶּם"
+      },
+      "2fp": {
+        "he": "למדתן",
+        "nikud": "לְמַדְתֶּן"
+      },
+      "3p": {
+        "he": "למדו",
+        "nikud": "לָמְדוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אלמד",
+        "nikud": "אֶלְמַד"
+      },
+      "2ms": {
+        "he": "תלמד",
+        "nikud": "תִּלְמַד"
+      },
+      "2fs": {
+        "he": "תלמדי",
+        "nikud": "תִּלְמְדִי"
+      },
+      "3ms": {
+        "he": "ילמד",
+        "nikud": "יִלְמַד"
+      },
+      "3fs": {
+        "he": "תלמד",
+        "nikud": "תִּלְמַד"
+      },
+      "1p": {
+        "he": "נלמד",
+        "nikud": "נִלְמַד"
+      },
+      "2p": {
+        "he": "תלמדו",
+        "nikud": "תִּלְמְדוּ"
+      },
+      "3p": {
+        "he": "ילמדו",
+        "nikud": "יִלְמְדוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "למד",
+        "nikud": "לְמַד"
+      },
+      "fs": {
+        "he": "למדי",
+        "nikud": "לִמְדִי"
+      },
+      "p": {
+        "he": "למדו",
+        "nikud": "לִמְדוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "למדתי עברית באולפן במשך חמישה חודשים.",
+        "fr": "J'ai appris l'hébreu à l'oulpan pendant cinq mois."
+      },
+      {
+        "temps": "present",
+        "he": "הילדים לומדים עכשיו לקרוא.",
+        "fr": "Les enfants apprennent à lire en ce moment."
+      },
+      {
+        "temps": "futur",
+        "he": "בשנה הבאה היא תלמד רפואה בחיפה.",
+        "fr": "L'année prochaine, elle étudiera la médecine à Haïfa."
+      },
+      {
+        "temps": "imperatif",
+        "he": "למדו את המילים האלה לפני השיעור.",
+        "fr": "Apprenez ces mots avant le cours."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני רוצה ללמוד לנהוג.",
+        "fr": "Je veux apprendre à conduire."
+      }
+    ],
+    "note": "Futur et impératif en a (יִלְמַד, לְמַד), et non en o. Ne pas confondre avec לימד (pi'el), « enseigner » : המורה מלמד, התלמיד לומד. À l'oral, le futur remplace l'impératif : תלמד, תלמדי."
+  },
   "registre": "courant",
   "niveau": 1,
   "frequence": {
@@ -99,6 +237,14 @@
           "fr": "J'ai beaucoup appris de cette erreur."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 1991,
+      "repere": "Après la guerre du Golfe, le mamad",
+      "he": "אחרי מלחמת המפרץ של 1991 למדו בישראל שצריך חדר מוגן בבית, ומאז בונים ממ\"ד בדירות חדשות.",
+      "fr": "Après la guerre du Golfe de 1991, on apprend en Israël qu'il faut une pièce protégée à la maison ; depuis, on construit un mamad dans les appartements neufs."
     }
   ],
   "synonymes": [
@@ -179,13 +325,111 @@
       "ref": "mots/ל/למ/למה.json"
     },
     "racine": "racines/ל-מ-ד.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נלמד",
+        "nikud": "נִלְמַד",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être appris, être étudié",
+        "ref": null
+      },
+      {
+        "mot": "לימד",
+        "nikud": "לִמֵּד",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "enseigner",
+        "ref": null
+      },
+      {
+        "mot": "התלמד",
+        "nikud": "הִתְלַמֵּד",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "faire son apprentissage, se former",
+        "ref": null
+      },
+      {
+        "mot": "לימוד",
+        "nikud": "לִמּוּד",
+        "nature": "nom",
+        "fr": "étude, apprentissage (au pluriel לימודים : les études)",
+        "ref": null
+      },
+      {
+        "mot": "למידה",
+        "nikud": "לְמִידָה",
+        "nature": "nom",
+        "fr": "apprentissage",
+        "ref": null
+      },
+      {
+        "mot": "תלמיד",
+        "nikud": "תַּלְמִיד",
+        "nature": "nom",
+        "fr": "élève",
+        "ref": null
+      },
+      {
+        "mot": "תלמוד",
+        "nikud": "תַּלְמוּד",
+        "nature": "nom",
+        "fr": "Talmud ; étude",
+        "ref": null
+      },
+      {
+        "mot": "מלמד",
+        "nikud": "מְלַמֵּד",
+        "nature": "nom",
+        "fr": "maître (d'école religieuse), enseignant",
+        "ref": null
+      },
+      {
+        "mot": "מתלמד",
+        "nikud": "מִתְלַמֵּד",
+        "nature": "nom",
+        "fr": "stagiaire, apprenti",
+        "ref": null
+      },
+      {
+        "mot": "למדן",
+        "nikud": "לַמְדָן",
+        "nature": "nom",
+        "fr": "érudit, personne studieuse",
+        "ref": null
+      },
+      {
+        "mot": "לומדה",
+        "nikud": "לוֹמְדָה",
+        "nature": "nom",
+        "fr": "didacticiel",
+        "ref": null
+      },
+      {
+        "mot": "מלומד",
+        "nikud": "מְלֻמָּד",
+        "nature": "adjectif",
+        "fr": "savant, érudit",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
       }
     ]
   },

@@ -112,6 +112,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1965,
+      "repere": "Ouverture du Musée d'Israël à Jérusalem",
+      "he": "ב-1965 נפתח מוזיאון ישראל בירושלים. במוזיאון נמצא היכל הספר, ובו מגילות ים המלח.",
+      "fr": "En 1965, le Musée d'Israël ouvre à Jérusalem. Le musée abrite le Sanctuaire du Livre, où sont conservés les manuscrits de la mer Morte."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -174,7 +182,28 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "demonstratifs",
+        "titre": "Les démonstratifs : זה, זאת, אלה",
+        "ref": "grammaire/regles/demonstratifs.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

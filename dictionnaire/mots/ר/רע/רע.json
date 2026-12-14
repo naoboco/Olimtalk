@@ -141,6 +141,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2002,
+      "repere": "Daniel Kahneman, prix Nobel d'économie",
+      "he": "דניאל כהנמן, שזכה ב-2002 בפרס נובל לכלכלה, חקר למה אנשים חכמים מקבלים לפעמים החלטות רעות.",
+      "fr": "Daniel Kahneman, prix Nobel d'économie en 2002, a étudié pourquoi des gens intelligents prennent parfois de mauvaises décisions."
+    }
+  ],
   "synonymes": [
     {
       "mot": "גרוע",
@@ -221,9 +229,77 @@
       "ref": "mots/ר/רצ/רצה.json"
     },
     "racine": "racines/ר-ע-ע.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הרע",
+        "nikud": "הֵרַע",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire du mal ; empirer",
+        "ref": null
+      },
+      {
+        "mot": "הורע",
+        "nikud": "הוּרַע",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "s'aggraver, se détériorer",
+        "ref": null
+      },
+      {
+        "mot": "רוע",
+        "nikud": "רֹעַ",
+        "nature": "nom",
+        "fr": "méchanceté, mal",
+        "ref": null
+      },
+      {
+        "mot": "רעה",
+        "nikud": "רָעָה",
+        "nature": "nom",
+        "fr": "mal, malheur",
+        "ref": null
+      },
+      {
+        "mot": "הרעה",
+        "nikud": "הֲרָעָה",
+        "nature": "nom",
+        "fr": "aggravation, détérioration",
+        "ref": null
+      },
+      {
+        "mot": "רעוע",
+        "nikud": "רָעוּעַ",
+        "nature": "adjectif",
+        "fr": "délabré, branlant",
+        "ref": null
+      },
+      {
+        "mot": "לרוע המזל",
+        "nikud": "לְרֹעַ הַמַּזָּל",
+        "nature": "locution",
+        "fr": "par malchance, malheureusement",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

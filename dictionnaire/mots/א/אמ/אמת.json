@@ -101,6 +101,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1952,
+      "repere": "La présidence proposée à Albert Einstein",
+      "he": "זה נשמע כמו בדיחה, אבל זו אמת: ב-1952 הציעו לאלברט איינשטיין להיות נשיא ישראל, והוא אמר לא.",
+      "fr": "Cela ressemble à une blague, mais c'est la vérité : en 1952, on propose à Albert Einstein de devenir président d'Israël, et il dit non."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כנות",
@@ -184,9 +192,122 @@
       "ref": "mots/א/אנ/אנחנו.json"
     },
     "racine": "racines/א-מ-נ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "אימן",
+        "nikud": "אִמֵּן",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "entraîner, former",
+        "ref": null
+      },
+      {
+        "mot": "האמין",
+        "nikud": "הֶאֱמִין",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "croire",
+        "ref": null
+      },
+      {
+        "mot": "התאמן",
+        "nikud": "הִתְאַמֵּן",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "s'entraîner",
+        "ref": null
+      },
+      {
+        "mot": "אמונה",
+        "nikud": "אֱמוּנָה",
+        "nature": "nom",
+        "fr": "foi, croyance",
+        "ref": null
+      },
+      {
+        "mot": "אמון",
+        "nikud": "אֵמוּן",
+        "nature": "nom",
+        "fr": "confiance",
+        "ref": null
+      },
+      {
+        "mot": "אימון",
+        "nikud": "אִמּוּן",
+        "nature": "nom",
+        "fr": "entraînement",
+        "ref": null
+      },
+      {
+        "mot": "מאמן",
+        "nikud": "מְאַמֵּן",
+        "nature": "nom",
+        "fr": "entraîneur, coach",
+        "ref": null
+      },
+      {
+        "mot": "נאמנות",
+        "nikud": "נֶאֱמָנוּת",
+        "nature": "nom",
+        "fr": "fidélité, loyauté",
+        "ref": null
+      },
+      {
+        "mot": "אמנה",
+        "nikud": "אֲמָנָה",
+        "nature": "nom",
+        "fr": "traité, convention, charte",
+        "ref": null
+      },
+      {
+        "mot": "אמיתי",
+        "nikud": "אֲמִתִּי",
+        "nature": "adjectif",
+        "fr": "vrai, véritable",
+        "ref": null
+      },
+      {
+        "mot": "אמין",
+        "nikud": "אָמִין",
+        "nature": "adjectif",
+        "fr": "fiable, crédible",
+        "ref": null
+      },
+      {
+        "mot": "נאמן",
+        "nikud": "נֶאֱמָן",
+        "nature": "adjectif",
+        "fr": "fidèle, loyal",
+        "ref": null
+      },
+      {
+        "mot": "אמנם",
+        "nikud": "אָמְנָם",
+        "nature": "adverbe",
+        "fr": "certes, il est vrai que",
+        "ref": null
+      },
+      {
+        "mot": "אמן",
+        "nikud": "אָמֵן",
+        "nature": "interjection",
+        "fr": "amen",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

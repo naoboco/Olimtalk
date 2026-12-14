@@ -1,6 +1,6 @@
 {
   "racine": "ע-ז-ר",
-  "sens": null,
+  "sens": "aider",
   "mots": [
     {
       "mot": "עזר",
@@ -9,6 +9,57 @@
       "binyan": "paal",
       "fr": "aider",
       "ref": "mots/ע/עז/עזר.json"
+    },
+    {
+      "mot": "נעזר",
+      "nikud": "נֶעֱזַר",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se faire aider (par), avoir recours à",
+      "ref": null
+    },
+    {
+      "mot": "עזרה",
+      "nikud": "עֶזְרָה",
+      "nature": "nom",
+      "fr": "aide",
+      "ref": null
+    },
+    {
+      "mot": "עוזר",
+      "nikud": "עוֹזֵר",
+      "nature": "nom",
+      "fr": "assistant, adjoint",
+      "ref": null
+    },
+    {
+      "mot": "עוזרת",
+      "nikud": "עוֹזֶרֶת",
+      "nature": "nom",
+      "fr": "assistante ; aide ménagère (עוזרת בית)",
+      "ref": null
+    },
+    {
+      "mot": "עזר",
+      "id": "עזר-2",
+      "nikud": "עֵזֶר",
+      "nature": "nom",
+      "fr": "aide, auxiliaire (ספר עזר : ouvrage de référence)",
+      "ref": null
+    },
+    {
+      "mot": "עזרה ראשונה",
+      "nikud": "עֶזְרָה רִאשׁוֹנָה",
+      "nature": "locution",
+      "fr": "premiers secours",
+      "ref": null
+    },
+    {
+      "mot": "בעזרת",
+      "nikud": "בְּעֶזְרַת",
+      "nature": "preposition",
+      "fr": "à l'aide de, avec l'aide de",
+      "ref": null
     }
   ]
 }

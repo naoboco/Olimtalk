@@ -17,6 +17,8 @@
    - *אני רק שואל.* — Je pose juste la question.
    - *רק רגע, בבקשה.* — Juste un instant, s'il vous plaît.
 
+**Histoire, 2024** (Tom Reuveny, médaille d'or aux Jeux de Paris) : עד 2024 זכתה ישראל רק בשלוש מדליות זהב אולימפיות; בפריז הוסיף טום ראובני את הרביעית, בגלישת רוח. — Jusqu'en 2024, Israël n'avait gagné que trois médailles d'or olympiques ; à Paris, Tom Reuveny ajoute la quatrième, en planche à voile.
+
 **Synonymes** : בלבד (uniquement ; se place après le mot, plus soutenu)
 
 **Contraires** : [גם](../../ג/גמ/page.md#גם) (aussi)

@@ -114,6 +114,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Premières élections à la Knesset",
+      "he": "ב-25 בינואר 1949 בחרו הישראלים בפעם הראשונה את הכנסת: לכל אזרח קול אחד.",
+      "fr": "Le 25 janvier 1949, les Israéliens élisent la Knesset pour la première fois : une voix par citoyen."
+    }
+  ],
   "synonymes": [
     {
       "mot": "יחיד",
@@ -184,9 +192,90 @@
       "ref": "mots/א/אח/אחר.json"
     },
     "racine": "racines/א-ח-ד.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "איחד",
+        "nikud": "אִחֵד",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "unir, unifier",
+        "ref": null
+      },
+      {
+        "mot": "אוחד",
+        "nikud": "אֻחַד",
+        "nature": "verbe",
+        "binyan": "pual",
+        "fr": "être unifié, être réuni",
+        "ref": null
+      },
+      {
+        "mot": "התאחד",
+        "nikud": "הִתְאַחֵד",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "s'unir",
+        "ref": null
+      },
+      {
+        "mot": "אחדות",
+        "nikud": "אַחְדוּת",
+        "nature": "nom",
+        "fr": "unité",
+        "ref": null
+      },
+      {
+        "mot": "איחוד",
+        "nikud": "אִחוּד",
+        "nature": "nom",
+        "fr": "union, unification",
+        "ref": null
+      },
+      {
+        "mot": "התאחדות",
+        "nikud": "הִתְאַחֲדוּת",
+        "nature": "nom",
+        "fr": "union, fédération, association",
+        "ref": null
+      },
+      {
+        "mot": "אחיד",
+        "nikud": "אָחִיד",
+        "nature": "adjectif",
+        "fr": "uniforme",
+        "ref": null
+      },
+      {
+        "mot": "מאוחד",
+        "nikud": "מְאֻחָד",
+        "nature": "adjectif",
+        "fr": "uni, unifié",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "nombres",
+        "titre": "Les nombres",
+        "ref": "grammaire/regles/nombres.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

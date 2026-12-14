@@ -1,6 +1,236 @@
 {
   "regles": [
     {
+      "id": "alphabet-et-lettres-finales",
+      "titre": "L'alphabet et les lettres finales",
+      "categorie": "ecriture",
+      "niveau": 0,
+      "resume": "L'hébreu s'écrit de droite à gauche avec 22 lettres, toutes des consonnes, sans majuscules. Cinq lettres changent de forme à la fin d'un mot.",
+      "fiches": 12,
+      "ref": "grammaire/regles/alphabet-et-lettres-finales.json",
+      "lisible": "grammaire/alphabet-et-lettres-finales.md"
+    },
+    {
+      "id": "orthographe-pleine-et-nikud",
+      "titre": "Orthographe pleine et nikud",
+      "categorie": "ecriture",
+      "niveau": 1,
+      "resume": "Le nikud est l'ensemble des points qui notent les voyelles. Les textes de tous les jours s'écrivent sans lui ; pour aider la lecture, on y ajoute des ו et des י : c'est l'orthographe pleine.",
+      "fiches": 16,
+      "ref": "grammaire/regles/orthographe-pleine-et-nikud.json",
+      "lisible": "grammaire/orthographe-pleine-et-nikud.md"
+    },
+    {
+      "id": "lettres-prefixes",
+      "titre": "Les lettres-préfixes",
+      "categorie": "mot",
+      "niveau": 0,
+      "resume": "Sept petits mots d'une seule lettre s'écrivent collés au mot qui suit : ה (le), ו (et), ב (dans), ל (à, pour), כ (comme), מ (de), ש (que). Pour chercher un mot dans le dictionnaire, on les retire.",
+      "fiches": 8,
+      "ref": "grammaire/regles/lettres-prefixes.json",
+      "lisible": "grammaire/lettres-prefixes.md"
+    },
+    {
+      "id": "racine-et-scheme",
+      "titre": "La racine et le schème",
+      "categorie": "mot",
+      "niveau": 1,
+      "resume": "Presque tout mot hébreu est fait d'une racine, en général trois consonnes qui portent l'idée, coulée dans un schème qui donne au mot sa forme et sa nature.",
+      "fiches": 83,
+      "ref": "grammaire/regles/racine-et-scheme.json",
+      "lisible": "grammaire/racine-et-scheme.md"
+    },
+    {
+      "id": "article-defini",
+      "titre": "L'article défini ה",
+      "categorie": "nom",
+      "niveau": 0,
+      "resume": "L'hébreu n'a qu'un article, ה, « le, la, les », invariable et collé au nom. Il n'a pas d'article indéfini : בית veut dire « maison » ou « une maison ».",
+      "fiches": 11,
+      "ref": "grammaire/regles/article-defini.json",
+      "lisible": "grammaire/article-defini.md"
+    },
+    {
+      "id": "genre-et-pluriel-des-noms",
+      "titre": "Le genre et le pluriel des noms",
+      "categorie": "nom",
+      "niveau": 0,
+      "resume": "Tout nom hébreu est masculin ou féminin. Le féminin se reconnaît souvent à sa finale ־ה ou ־ת ; le pluriel se fait en ־ים pour le masculin et en ־ות pour le féminin, avec des exceptions qu'il faut apprendre.",
+      "fiches": 46,
+      "ref": "grammaire/regles/genre-et-pluriel-des-noms.json",
+      "lisible": "grammaire/genre-et-pluriel-des-noms.md"
+    },
+    {
+      "id": "possession",
+      "titre": "La possession",
+      "categorie": "nom",
+      "niveau": 1,
+      "resume": "« Mon », « ton », « son » se disent le plus souvent avec של suivi d'un suffixe, placé après le nom : הספר שלי, « le livre de moi ». Le suffixe peut aussi se coller directement au nom, surtout pour la famille et à l'écrit.",
+      "fiches": 10,
+      "ref": "grammaire/regles/possession.json",
+      "lisible": "grammaire/possession.md"
+    },
+    {
+      "id": "etat-construit",
+      "titre": "L'état construit (smikhout)",
+      "categorie": "nom",
+      "niveau": 2,
+      "resume": "Deux noms accolés forment un seul groupe : בית ספר, « maison de livre », l'école. Le premier nom prend une forme spéciale, l'état construit ; l'article et le pluriel ont leurs règles propres.",
+      "fiches": 27,
+      "ref": "grammaire/regles/etat-construit.json",
+      "lisible": "grammaire/etat-construit.md"
+    },
+    {
+      "id": "accord-de-l-adjectif",
+      "titre": "L'accord de l'adjectif",
+      "categorie": "adjectif",
+      "niveau": 0,
+      "resume": "L'adjectif se place après le nom et s'accorde avec lui trois fois : en genre, en nombre et en article.",
+      "fiches": 16,
+      "ref": "grammaire/regles/accord-de-l-adjectif.json",
+      "lisible": "grammaire/accord-de-l-adjectif.md"
+    },
+    {
+      "id": "comparatif-et-superlatif",
+      "titre": "Le comparatif et le superlatif",
+      "categorie": "adjectif",
+      "niveau": 1,
+      "resume": "L'adjectif ne change pas de forme : on lui ajoute יותר (plus), פחות (moins) ou הכי (le plus). « Que » se dit מ, collé au mot suivant, ou מאשר.",
+      "fiches": 7,
+      "ref": "grammaire/regles/comparatif-et-superlatif.json",
+      "lisible": "grammaire/comparatif-et-superlatif.md"
+    },
+    {
+      "id": "demonstratifs",
+      "titre": "Les démonstratifs : זה, זאת, אלה",
+      "categorie": "pronom",
+      "niveau": 0,
+      "resume": "זה (masculin), זאת (féminin) et אלה (pluriel) désignent ce qui est proche. Employés comme adjectifs, ils suivent le nom et prennent l'article comme lui.",
+      "fiches": 3,
+      "ref": "grammaire/regles/demonstratifs.json",
+      "lisible": "grammaire/demonstratifs.md"
+    },
+    {
+      "id": "pronoms-personnels",
+      "titre": "Les pronoms personnels",
+      "categorie": "pronom",
+      "niveau": 0,
+      "resume": "Dix pronoms sujets : « tu », « vous », « ils » distinguent le masculin du féminin, et il n'y a pas de vouvoiement.",
+      "fiches": 7,
+      "ref": "grammaire/regles/pronoms-personnels.json",
+      "lisible": "grammaire/pronoms-personnels.md"
+    },
+    {
+      "id": "complement-d-objet-direct",
+      "titre": "את, la marque du complément d'objet direct",
+      "categorie": "preposition",
+      "niveau": 0,
+      "resume": "Devant un complément d'objet direct défini, on met le petit mot את, qui ne se traduit pas ; devant un complément indéfini, on ne met rien.",
+      "fiches": 9,
+      "ref": "grammaire/regles/complement-d-objet-direct.json",
+      "lisible": "grammaire/complement-d-objet-direct.md"
+    },
+    {
+      "id": "prepositions-avec-suffixes",
+      "titre": "Les prépositions avec un pronom",
+      "categorie": "preposition",
+      "niveau": 1,
+      "resume": "Une préposition ne se met jamais devant un pronom séparé : le pronom devient un suffixe collé à elle (לִי, « à moi » ; אִתּוֹ, « avec lui »).",
+      "fiches": 19,
+      "ref": "grammaire/regles/prepositions-avec-suffixes.json",
+      "lisible": "grammaire/prepositions-avec-suffixes.md"
+    },
+    {
+      "id": "avoir-yesh-et-ein",
+      "titre": "« Avoir » : יש לי, אין לי",
+      "categorie": "phrase",
+      "niveau": 0,
+      "resume": "L'hébreu n'a pas de verbe « avoir » : on dit יֵשׁ לִי, mot à mot « il y a à moi », et אֵין לִי pour la négation.",
+      "fiches": 5,
+      "ref": "grammaire/regles/avoir-yesh-et-ein.json",
+      "lisible": "grammaire/avoir-yesh-et-ein.md"
+    },
+    {
+      "id": "negation",
+      "titre": "La négation : לא, אין, אל",
+      "categorie": "phrase",
+      "niveau": 0,
+      "resume": "לא se place devant ce qu'on nie ; אין nie l'existence et la possession ; אל, suivi du futur, sert à interdire.",
+      "fiches": 7,
+      "ref": "grammaire/regles/negation.json",
+      "lisible": "grammaire/negation.md"
+    },
+    {
+      "id": "phrase-sans-verbe-etre",
+      "titre": "La phrase sans verbe « être »",
+      "categorie": "phrase",
+      "niveau": 0,
+      "resume": "Au présent, « être » ne se dit pas : אֲנִי עָיֵף, « je suis fatigué ». Au passé et au futur, on emploie le verbe היה.",
+      "fiches": 6,
+      "ref": "grammaire/regles/phrase-sans-verbe-etre.json",
+      "lisible": "grammaire/phrase-sans-verbe-etre.md"
+    },
+    {
+      "id": "questions",
+      "titre": "Poser une question",
+      "categorie": "phrase",
+      "niveau": 0,
+      "resume": "Une question à laquelle on répond par oui ou non garde l'ordre de la phrase : seule l'intonation change. Les autres commencent par un mot interrogatif, précédé de sa préposition s'il y en a une.",
+      "fiches": 9,
+      "ref": "grammaire/regles/questions.json",
+      "lisible": "grammaire/questions.md"
+    },
+    {
+      "id": "subordonnees-avec-she",
+      "titre": "ש : « que », « qui » et les subordonnées",
+      "categorie": "phrase",
+      "niveau": 1,
+      "resume": "La lettre ש, collée au mot qui suit, relie deux propositions : elle traduit « que » après un verbe et « qui », « que », « dont » après un nom. Elle entre aussi dans la plupart des conjonctions.",
+      "fiches": 8,
+      "ref": "grammaire/regles/subordonnees-avec-she.json",
+      "lisible": "grammaire/subordonnees-avec-she.md"
+    },
+    {
+      "id": "temps-du-verbe",
+      "titre": "Les temps du verbe",
+      "categorie": "verbe",
+      "niveau": 1,
+      "resume": "L'hébreu a trois temps, passé, présent et futur, plus l'impératif et l'infinitif. Le passé se conjugue par des terminaisons, le futur par des préfixes, et le présent s'accorde comme un adjectif : en genre et en nombre, pas en personne.",
+      "fiches": 7,
+      "ref": "grammaire/regles/temps-du-verbe.json",
+      "lisible": "grammaire/temps-du-verbe.md"
+    },
+    {
+      "id": "racines-faibles",
+      "titre": "Les racines faibles (gzarot)",
+      "categorie": "verbe",
+      "niveau": 2,
+      "resume": "Une racine est faible quand l'une de ses lettres tombe, change ou ne se prononce plus dans une partie de la conjugaison. Ces verbes, parmi les plus courants de la langue, se rangent en quelques familles appelées gzarot.",
+      "fiches": 18,
+      "ref": "grammaire/regles/racines-faibles.json",
+      "lisible": "grammaire/racines-faibles.md"
+    },
+    {
+      "id": "verbes-et-prepositions",
+      "titre": "Les verbes et leurs prépositions",
+      "categorie": "verbe",
+      "niveau": 2,
+      "resume": "Chaque verbe hébreu impose sa préposition, et ce n'est pas celle du français : on aide « à » quelqu'un (עזר ל), on utilise « dans » quelque chose (השתמש ב). La préposition s'apprend avec le verbe.",
+      "fiches": 5,
+      "ref": "grammaire/regles/verbes-et-prepositions.json",
+      "lisible": "grammaire/verbes-et-prepositions.md"
+    },
+    {
+      "id": "binyanim-vue-d-ensemble",
+      "titre": "Les sept binyanim",
+      "categorie": "binyan",
+      "niveau": 1,
+      "resume": "Tout verbe hébreu est une racine coulée dans l'un de sept moules, les binyanim. Le binyan fixe les voyelles et les préfixes du verbe, et donne souvent une indication de sens : actif, passif, causatif, réfléchi.",
+      "fiches": 6,
+      "ref": "grammaire/regles/binyanim-vue-d-ensemble.json",
+      "lisible": "grammaire/binyanim-vue-d-ensemble.md"
+    },
+    {
       "id": "binyan-paal",
       "titre": "Le binyan pa'al",
       "categorie": "binyan",
@@ -9,6 +239,76 @@
       "fiches": 23,
       "ref": "grammaire/regles/binyan-paal.json",
       "lisible": "grammaire/binyan-paal.md"
+    },
+    {
+      "id": "binyan-nifal",
+      "titre": "Le binyan nif'al",
+      "categorie": "binyan",
+      "niveau": 2,
+      "resume": "Le nif'al se reconnaît à son נ au passé et au présent (נִכְנַס). C'est le passif du pa'al, mais aussi le binyan de verbes actifs très courants : entrer, rester, se rencontrer.",
+      "fiches": 0,
+      "ref": "grammaire/regles/binyan-nifal.json",
+      "lisible": "grammaire/binyan-nifal.md"
+    },
+    {
+      "id": "binyan-piel",
+      "titre": "Le binyan pi'el",
+      "categorie": "binyan",
+      "niveau": 1,
+      "resume": "Le pi'el est le deuxième grand binyan actif. On le reconnaît au redoublement de la deuxième lettre de la racine (dagesh) et, sans nikud, au י du passé : דיבר, שילם, קיבל.",
+      "fiches": 1,
+      "ref": "grammaire/regles/binyan-piel.json",
+      "lisible": "grammaire/binyan-piel.md"
+    },
+    {
+      "id": "binyan-pual",
+      "titre": "Le binyan pu'al",
+      "categorie": "binyan",
+      "niveau": 3,
+      "resume": "Le pu'al est le passif du pi'el : voyelles u-a et, sans nikud, un ו après la première lettre (בוטל, il a été annulé). Il n'a ni infinitif ni impératif ; son participe sert d'adjectif.",
+      "fiches": 0,
+      "ref": "grammaire/regles/binyan-pual.json",
+      "lisible": "grammaire/binyan-pual.md"
+    },
+    {
+      "id": "binyan-hifil",
+      "titre": "Le binyan hif'il",
+      "categorie": "binyan",
+      "niveau": 2,
+      "resume": "Le hif'il est le binyan du « faire faire » : il dit que quelqu'un provoque l'action. On le reconnaît à son ה au passé et au י placé avant la dernière lettre de la racine.",
+      "fiches": 1,
+      "ref": "grammaire/regles/binyan-hifil.json",
+      "lisible": "grammaire/binyan-hifil.md"
+    },
+    {
+      "id": "binyan-hufal",
+      "titre": "Le binyan huf'al",
+      "categorie": "binyan",
+      "niveau": 3,
+      "resume": "Le huf'al est le passif du hif'il : « être invité », « être décidé ». Sa marque est la voyelle ou après le préfixe, à tous les temps ; il n'a ni infinitif ni impératif.",
+      "fiches": 1,
+      "ref": "grammaire/regles/binyan-hufal.json",
+      "lisible": "grammaire/binyan-hufal.md"
+    },
+    {
+      "id": "binyan-hitpael",
+      "titre": "Le binyan hitpa'el",
+      "categorie": "binyan",
+      "niveau": 2,
+      "resume": "Le hitpa'el tourne l'action vers celui qui la fait : s'habiller, se marier, s'habituer. On le reconnaît à son préfixe en ת : הִתְ au passé, מִתְ au présent, יִתְ au futur.",
+      "fiches": 0,
+      "ref": "grammaire/regles/binyan-hitpael.json",
+      "lisible": "grammaire/binyan-hitpael.md"
+    },
+    {
+      "id": "nombres",
+      "titre": "Les nombres",
+      "categorie": "nombre",
+      "niveau": 0,
+      "resume": "Les nombres ont un masculin et un féminin et s'accordent avec le nom compté. De 3 à 10, la forme terminée par ־ה est celle du masculin.",
+      "fiches": 6,
+      "ref": "grammaire/regles/nombres.json",
+      "lisible": "grammaire/nombres.md"
     }
   ]
 }

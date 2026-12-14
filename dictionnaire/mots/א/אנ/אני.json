@@ -64,6 +64,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Oulpan Etzion, le premier oulpan",
+      "he": "גם אני לומד עברית באולפן: האולפן הראשון, אולפן עציון, נפתח בירושלים ב-1949.",
+      "fr": "Moi aussi, j'apprends l'hébreu à l'oulpan : le premier, l'oulpan Etzion, a ouvert à Jérusalem en 1949."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אנוכי",
@@ -133,7 +141,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

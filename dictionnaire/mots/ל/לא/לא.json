@@ -88,6 +88,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1981,
+      "repere": "Opération Opéra, le réacteur d'Osirak",
+      "he": "ב-7 ביוני 1981 השמידו מטוסים ישראליים את הכור הגרעיני בעיראק, ואף מטוס לא נפגע.",
+      "fr": "Le 7 juin 1981, des avions israéliens détruisent le réacteur nucléaire irakien, et aucun appareil n'est touché."
+    }
+  ],
   "synonymes": [],
   "antonymes": [
     {
@@ -160,7 +168,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "negation",
+        "titre": "La négation : לא, אין, אל",
+        "ref": "grammaire/regles/negation.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

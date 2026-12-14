@@ -70,6 +70,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1982,
+      "repere": "Fin du retrait du Sinaï",
+      "he": "בסוף אפריל 1982 השלימה ישראל את הנסיגה מסיני, לפי הסכם השלום עם מצרים.",
+      "fr": "Fin avril 1982, Israël achève son retrait du Sinaï, conformément au traité de paix avec l'Égypte."
+    }
+  ],
   "synonymes": [
     {
       "mot": "סיום",
@@ -165,9 +173,82 @@
       "ref": "mots/ס/סל/סליחה.json"
     },
     "racine": "racines/ס-ו-פ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "אינסוף",
+        "nikud": "אֵינְסוֹף",
+        "nature": "nom",
+        "fr": "infini",
+        "ref": null
+      },
+      {
+        "mot": "סופית",
+        "nikud": "סוֹפִית",
+        "nature": "nom",
+        "fr": "suffixe (grammaire) ; comme adverbe : définitivement",
+        "ref": null
+      },
+      {
+        "mot": "סוף שבוע",
+        "nikud": "סוֹף שָׁבוּעַ",
+        "nature": "locution",
+        "fr": "week-end",
+        "ref": null
+      },
+      {
+        "mot": "סוף סוף",
+        "nikud": "סוֹף סוֹף",
+        "nature": "locution",
+        "fr": "enfin",
+        "ref": null
+      },
+      {
+        "mot": "סופי",
+        "nikud": "סוֹפִי",
+        "nature": "adjectif",
+        "fr": "final, définitif",
+        "ref": null
+      },
+      {
+        "mot": "אינסופי",
+        "nikud": "אֵינְסוֹפִי",
+        "nature": "adjectif",
+        "fr": "infini, interminable",
+        "ref": null
+      },
+      {
+        "mot": "בסוף",
+        "nikud": "בַּסּוֹף",
+        "nature": "adverbe",
+        "fr": "à la fin, finalement",
+        "ref": null
+      },
+      {
+        "mot": "לבסוף",
+        "nikud": "לְבַסּוֹף",
+        "nature": "adverbe",
+        "fr": "finalement, pour finir",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

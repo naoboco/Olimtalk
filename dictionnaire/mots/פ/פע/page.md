@@ -21,9 +21,13 @@
    - *פעם גרנו בפריז.* — Autrefois, nous habitions à Paris.
    - *פעם הכול היה זול יותר.* — Avant, tout était moins cher.
 
+**Histoire, 2004** (Gal Fridman, première médaille d'or olympique d'Israël) : ב-2004, במשחקים האולימפיים באתונה, זכתה ישראל בפעם הראשונה במדליית זהב: גל פרידמן ניצח בגלישת רוח. — En 2004, aux Jeux olympiques d'Athènes, Israël remporte pour la première fois une médaille d'or : Gal Fridman gagne en planche à voile.
+
 **Formes** : pluriel פְּעָמִים · duel פַּעֲמַיִם (deux fois)
 
 **Voir aussi** : שוב (de nouveau) · לפעמים (parfois) · [תמיד](../../ת/תמ/page.md#תמיד) · [עוד](../../ע/עו/page.md#עוד)
+
+**Même racine פ-ע-מ** : נפעם (nif'al, être ému, bouleversé) · פעימה (battement, pulsation) · פעמון (cloche, sonnette) · פעמיים (deux fois) · לפעמים (parfois, quelquefois) · הפעם (cette fois-ci) · אף פעם (jamais)
 
 **Expressions**
 
@@ -38,6 +42,8 @@
 **Pour sourire** : זאת הפעם האחרונה שאני אומר לך את זה בפעם האחרונה. — C'est la dernière fois que je te le dis pour la dernière fois.
 
 **À savoir** : Féminin, bien que rien dans sa forme ne l'annonce : פעם אחת, הפעם הראשונה. « Deux fois » se dit d'ordinaire פעמיים (duel).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [La négation : לא, אין, אל](../../../grammaire/negation.md) · [Les nombres](../../../grammaire/nombres.md)
 
 **Origine** : biblique
 

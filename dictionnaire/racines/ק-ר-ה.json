@@ -1,14 +1,58 @@
 {
   "racine": "ק-ר-ה",
-  "sens": null,
+  "sens": "arriver, se produire, survenir par hasard",
+  "note": "Une racine homonyme donne קורה (la poutre) et תקרה (le plafond).",
   "mots": [
     {
       "mot": "קרה",
       "nikud": "קָרָה",
       "nature": "verbe",
       "binyan": "paal",
-      "fr": "arriver, se passer, se produire",
+      "fr": "arriver, se passer",
       "ref": "mots/ק/קר/קרה.json"
+    },
+    {
+      "mot": "נקרה",
+      "nikud": "נִקְרָה",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "se trouver par hasard (sur le chemin de quelqu'un)",
+      "ref": null
+    },
+    {
+      "mot": "מקרה",
+      "nikud": "מִקְרֶה",
+      "nature": "nom",
+      "fr": "cas ; hasard",
+      "ref": null
+    },
+    {
+      "mot": "מקרי",
+      "nikud": "מִקְרִי",
+      "nature": "adjectif",
+      "fr": "fortuit, accidentel",
+      "ref": null
+    },
+    {
+      "mot": "במקרה",
+      "nikud": "בְּמִקְרֶה",
+      "nature": "adverbe",
+      "fr": "par hasard",
+      "ref": null
+    },
+    {
+      "mot": "תקרית",
+      "nikud": "תַּקְרִית",
+      "nature": "nom",
+      "fr": "incident",
+      "ref": null
+    },
+    {
+      "mot": "קורות חיים",
+      "nikud": "קוֹרוֹת חַיִּים",
+      "nature": "locution",
+      "fr": "curriculum vitae",
+      "ref": null
     }
   ]
 }

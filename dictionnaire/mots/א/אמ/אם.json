@@ -91,6 +91,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1950,
+      "repere": "Loi du retour",
+      "he": "לפי חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, אם אדם יהודי, הוא יכול לעלות לישראל.",
+      "fr": "Selon la Loi du retour, votée par la Knesset le 5 juillet 1950, si une personne est juive, elle peut immigrer en Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אילו",
@@ -171,7 +179,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

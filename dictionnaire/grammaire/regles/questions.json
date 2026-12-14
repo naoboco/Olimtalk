@@ -1,0 +1,306 @@
+{
+  "id": "questions",
+  "titre": "Poser une question",
+  "titre_he": "מִשְׁפְּטֵי שְׁאֵלָה",
+  "categorie": "phrase",
+  "niveau": 0,
+  "resume": "Une question à laquelle on répond par oui ou non garde l'ordre de la phrase : seule l'intonation change. Les autres commencent par un mot interrogatif, précédé de sa préposition s'il y en a une.",
+  "explication": [
+    "L'hébreu n'a ni inversion du sujet ni « est-ce que » obligatoire. אַתָּה בָּא, « tu viens », devient une question par la seule montée de la voix, et par le point d'interrogation à l'écrit.",
+    "Dans la langue soignée, on peut ouvrir la question par הַאִם, l'équivalent de « est-ce que ».",
+    "Les questions ouvertes commencent par un mot interrogatif. Si le verbe demande une préposition, elle se place devant ce mot, jamais à la fin : עִם מִי, « avec qui »."
+  ],
+  "points": [
+    {
+      "titre": "Oui ou non : l'intonation",
+      "texte": "Les mots restent à leur place ; la voix monte à la fin.",
+      "exemples": [
+        {
+          "he": "אתה בא?",
+          "nikud": "אַתָּה בָּא?",
+          "fr": "Tu viens ? (à un homme)"
+        },
+        {
+          "he": "יש לך זמן?",
+          "nikud": "יֵשׁ לָךְ זְמַן?",
+          "fr": "Tu as le temps ? (à une femme)"
+        },
+        {
+          "he": "האם אתה בטוח?",
+          "nikud": "הַאִם אַתָּה בָּטוּחַ?",
+          "fr": "Es-tu sûr ? (soigné)"
+        }
+      ]
+    },
+    {
+      "titre": "Qui, quoi : מי, מה",
+      "texte": "Les deux mots sont invariables.",
+      "exemples": [
+        {
+          "he": "מי זה?",
+          "nikud": "מִי זֶה?",
+          "fr": "Qui est-ce ?"
+        },
+        {
+          "he": "מה זה?",
+          "nikud": "מָה זֶה?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "he": "מה קרה?",
+          "nikud": "מָה קָרָה?",
+          "fr": "Que s'est-il passé ?"
+        },
+        {
+          "he": "מי יודע?",
+          "nikud": "מִי יוֹדֵעַ?",
+          "fr": "Qui sait ?"
+        }
+      ]
+    },
+    {
+      "titre": "Où, quand, comment, pourquoi",
+      "texte": "איפה demande où l'on est, לאן où l'on va, מאיפה d'où l'on vient.",
+      "exemples": [
+        {
+          "he": "איפה אתה גר?",
+          "nikud": "אֵיפֹה אַתָּה גָּר?",
+          "fr": "Où habites-tu ?"
+        },
+        {
+          "he": "לאן אתם נוסעים?",
+          "nikud": "לְאָן אַתֶּם נוֹסְעִים?",
+          "fr": "Où allez-vous ?"
+        },
+        {
+          "he": "מאיפה את?",
+          "nikud": "מֵאֵיפֹה אַתְּ?",
+          "fr": "D'où es-tu ? (à une femme)"
+        },
+        {
+          "he": "מתי זה מתחיל?",
+          "nikud": "מָתַי זֶה מַתְחִיל?",
+          "fr": "Quand est-ce que ça commence ?"
+        },
+        {
+          "he": "איך קוראים לך?",
+          "nikud": "אֵיךְ קוֹרְאִים לְךָ?",
+          "fr": "Comment t'appelles-tu ? (à un homme)"
+        },
+        {
+          "he": "למה לא?",
+          "nikud": "לָמָּה לֹא?",
+          "fr": "Pourquoi pas ?"
+        }
+      ]
+    },
+    {
+      "titre": "Combien : כמה",
+      "texte": "כמה est invariable et précède le nom ; un nom qui se compte se met au pluriel.",
+      "exemples": [
+        {
+          "he": "כמה זה עולה?",
+          "nikud": "כַּמָּה זֶה עוֹלֶה?",
+          "fr": "Combien ça coûte ?"
+        },
+        {
+          "he": "כמה ילדים יש לך?",
+          "nikud": "כַּמָּה יְלָדִים יֵשׁ לְךָ?",
+          "fr": "Combien d'enfants as-tu ?"
+        },
+        {
+          "he": "בן כמה אתה?",
+          "nikud": "בֶּן כַּמָּה אַתָּה?",
+          "fr": "Quel âge as-tu ? (à un homme)"
+        },
+        {
+          "he": "כמה זמן זה לוקח?",
+          "nikud": "כַּמָּה זְמַן זֶה לוֹקֵחַ?",
+          "fr": "Combien de temps ça prend ?"
+        }
+      ]
+    },
+    {
+      "titre": "Quel, quelle, quels : איזה, איזו, אילו",
+      "texte": "Le mot s'accorde avec le nom qui suit. À l'oral, איזה sert souvent pour les trois.",
+      "exemples": [
+        {
+          "he": "איזה אוטובוס?",
+          "nikud": "אֵיזֶה אוֹטוֹבּוּס?",
+          "fr": "Quel autobus ?"
+        },
+        {
+          "he": "איזו שנה?",
+          "nikud": "אֵיזוֹ שָׁנָה?",
+          "fr": "Quelle année ?"
+        },
+        {
+          "he": "אילו ספרים?",
+          "nikud": "אֵילוּ סְפָרִים?",
+          "fr": "Quels livres ?"
+        }
+      ]
+    },
+    {
+      "titre": "La préposition devant le mot interrogatif",
+      "texte": "Avec qui, de quoi, pour qui, à qui : la préposition ouvre la question.",
+      "exemples": [
+        {
+          "he": "עם מי דיברת?",
+          "nikud": "עִם מִי דִּבַּרְתָּ?",
+          "fr": "Avec qui as-tu parlé ?"
+        },
+        {
+          "he": "על מה אתם מדברים?",
+          "nikud": "עַל מָה אַתֶּם מְדַבְּרִים?",
+          "fr": "De quoi parlez-vous ?"
+        },
+        {
+          "he": "בשביל מי זה?",
+          "nikud": "בִּשְׁבִיל מִי זֶה?",
+          "fr": "C'est pour qui ?"
+        },
+        {
+          "he": "של מי התיק הזה?",
+          "nikud": "שֶׁל מִי הַתִּיק הַזֶּה?",
+          "fr": "À qui est ce sac ?"
+        },
+        {
+          "he": "את מי ראית?",
+          "nikud": "אֶת מִי רָאִיתָ?",
+          "fr": "Qui as-tu vu ?"
+        }
+      ]
+    },
+    {
+      "titre": "נכון? לא? : demander confirmation",
+      "texte": "Placés à la fin, ils correspondent à « n'est-ce pas ? », « non ? ».",
+      "exemples": [
+        {
+          "he": "אתה מצרפת, נכון?",
+          "nikud": "אַתָּה מִצָּרְפַת, נָכוֹן?",
+          "fr": "Tu es de France, n'est-ce pas ?"
+        },
+        {
+          "he": "זה יפה, לא?",
+          "nikud": "זֶה יָפֶה, לֹא?",
+          "fr": "C'est beau, non ?"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Inverser le sujet et le verbe comme en français : c'est inutile, l'ordre ne change pas.",
+    "Oublier la préposition ou la rejeter à la fin : « מי דיברת? » ne se dit pas, il faut עם מי דיברת?",
+    "Confondre איפה (où l'on est) et לאן (où l'on va) : on dit לאן אתה הולך?",
+    "Chercher un équivalent de « si » pour contredire une question négative : il n'y en a pas, on répond כן."
+  ],
+  "voir_aussi": [
+    "negation",
+    "complement-d-objet-direct",
+    "prepositions-avec-suffixes",
+    "subordonnees-avec-she",
+    "nombres"
+  ],
+  "mots": [
+    {
+      "mot": "מי",
+      "ref": "mots/מ/מי/מי.json"
+    },
+    {
+      "mot": "מה",
+      "ref": "mots/מ/מה/מה.json"
+    },
+    {
+      "mot": "איפה",
+      "ref": "mots/א/אי/איפה.json"
+    },
+    {
+      "mot": "איך",
+      "ref": "mots/א/אי/איך.json"
+    },
+    {
+      "mot": "למה",
+      "ref": "mots/ל/למ/למה.json"
+    },
+    {
+      "mot": "כמה",
+      "ref": "mots/כ/כמ/כמה.json"
+    },
+    {
+      "mot": "נכון",
+      "ref": "mots/נ/נכ/נכון.json"
+    },
+    {
+      "mot": "כן",
+      "ref": "mots/כ/כנ/כן.json"
+    },
+    {
+      "mot": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    {
+      "mot": "מתי",
+      "ref": null
+    },
+    {
+      "mot": "לאן",
+      "ref": null
+    },
+    {
+      "mot": "איזה",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/questions.json",
+    "lisible": "grammaire/questions.md",
+    "fiches": [
+      {
+        "mot": "איך",
+        "id": "איך",
+        "ref": "mots/א/אי/איך.json"
+      },
+      {
+        "mot": "איפה",
+        "id": "איפה",
+        "ref": "mots/א/אי/איפה.json"
+      },
+      {
+        "mot": "כמה",
+        "id": "כמה",
+        "ref": "mots/כ/כמ/כמה.json"
+      },
+      {
+        "mot": "כן",
+        "id": "כן",
+        "ref": "mots/כ/כנ/כן.json"
+      },
+      {
+        "mot": "לא",
+        "id": "לא",
+        "ref": "mots/ל/לא/לא.json"
+      },
+      {
+        "mot": "למה",
+        "id": "למה",
+        "ref": "mots/ל/למ/למה.json"
+      },
+      {
+        "mot": "מה",
+        "id": "מה",
+        "ref": "mots/מ/מה/מה.json"
+      },
+      {
+        "mot": "מי",
+        "id": "מי",
+        "ref": "mots/מ/מי/מי.json"
+      },
+      {
+        "mot": "נכון",
+        "id": "נכון",
+        "ref": "mots/נ/נכ/נכון.json"
+      }
+    ]
+  }
+}

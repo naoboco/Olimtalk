@@ -58,6 +58,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1977,
+      "repere": "Le Maccabi Tel-Aviv bat le CSKA Moscou, Tal Brody",
+      "he": "ב-1977 ניצחה מכבי תל אביב את צסק״א מוסקבה, וטל ברודי אמר: \"אנחנו על המפה, ואנחנו נשארים על המפה\".",
+      "fr": "En 1977, le Maccabi Tel-Aviv bat le CSKA Moscou, et Tal Brody déclare : « Nous sommes sur la carte, et nous restons sur la carte »."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אנו",
@@ -114,7 +122,13 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "pronoms-personnels",
+        "titre": "Les pronoms personnels",
+        "ref": "grammaire/regles/pronoms-personnels.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

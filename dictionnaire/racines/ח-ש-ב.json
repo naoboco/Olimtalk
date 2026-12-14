@@ -1,6 +1,6 @@
 {
   "racine": "ח-ש-ב",
-  "sens": null,
+  "sens": "penser, calculer",
   "mots": [
     {
       "mot": "חשב",
@@ -9,6 +9,109 @@
       "binyan": "paal",
       "fr": "penser, réfléchir",
       "ref": "mots/ח/חש/חשב.json"
+    },
+    {
+      "mot": "נחשב",
+      "nikud": "נֶחְשַׁב",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être considéré (comme)",
+      "ref": null
+    },
+    {
+      "mot": "חישב",
+      "nikud": "חִשֵּׁב",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "calculer",
+      "ref": null
+    },
+    {
+      "mot": "חושב",
+      "nikud": "חֻשַּׁב",
+      "nature": "verbe",
+      "binyan": "pual",
+      "fr": "être calculé",
+      "ref": null
+    },
+    {
+      "mot": "החשיב",
+      "nikud": "הֶחְשִׁיב",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "considérer, tenir pour",
+      "ref": null
+    },
+    {
+      "mot": "התחשב",
+      "nikud": "הִתְחַשֵּׁב",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "tenir compte (de), avoir des égards",
+      "ref": null
+    },
+    {
+      "mot": "מחשבה",
+      "nikud": "מַחְשָׁבָה",
+      "nature": "nom",
+      "fr": "pensée",
+      "ref": null
+    },
+    {
+      "mot": "חשיבה",
+      "nikud": "חֲשִׁיבָה",
+      "nature": "nom",
+      "fr": "réflexion, façon de penser",
+      "ref": null
+    },
+    {
+      "mot": "חשבון",
+      "nikud": "חֶשְׁבּוֹן",
+      "nature": "nom",
+      "fr": "compte ; addition, facture ; calcul",
+      "ref": null
+    },
+    {
+      "mot": "חישוב",
+      "nikud": "חִשּׁוּב",
+      "nature": "nom",
+      "fr": "calcul",
+      "ref": null
+    },
+    {
+      "mot": "מחשב",
+      "nikud": "מַחְשֵׁב",
+      "nature": "nom",
+      "fr": "ordinateur",
+      "ref": null
+    },
+    {
+      "mot": "מחשבון",
+      "nikud": "מַחְשְׁבוֹן",
+      "nature": "nom",
+      "fr": "calculatrice",
+      "ref": null
+    },
+    {
+      "mot": "חשיבות",
+      "nikud": "חֲשִׁיבוּת",
+      "nature": "nom",
+      "fr": "importance",
+      "ref": null
+    },
+    {
+      "mot": "התחשבות",
+      "nikud": "הִתְחַשְּׁבוּת",
+      "nature": "nom",
+      "fr": "égards, prise en compte",
+      "ref": null
+    },
+    {
+      "mot": "חשוב",
+      "nikud": "חָשׁוּב",
+      "nature": "adjectif",
+      "fr": "important",
+      "ref": null
     }
   ]
 }

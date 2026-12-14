@@ -19,6 +19,24 @@
   },
   {
     "annee": 1948,
+    "repere": "Ben Gourion, Premier ministre et ministre de la Défense",
+    "he": "ב-1948 היה דוד בן-גוריון לראש הממשלה הראשון של ישראל, וגם לשר הביטחון הראשון.",
+    "fr": "En 1948, David Ben Gourion devient le premier Premier ministre d'Israël, et aussi le premier ministre de la Défense.",
+    "id": "גם",
+    "mot": "גם",
+    "ref": "mots/ג/גמ/גם.json"
+  },
+  {
+    "annee": 1948,
+    "repere": "La « route de Birmanie » vers Jérusalem",
+    "he": "ב-1948, בזמן המצור על ירושלים, נסללה \"דרך בורמה\": דרך חדשה בהרים, שהביאה לעיר אוכל וציוד.",
+    "fr": "En 1948, pendant le siège de Jérusalem, on trace la « route de Birmanie » : un nouveau chemin dans les collines, qui apporte à la ville vivres et matériel.",
+    "id": "דרך",
+    "mot": "דרך",
+    "ref": "mots/ד/דר/דרך.json"
+  },
+  {
+    "annee": 1948,
     "repere": "Yom Haatsmaout, le 5 iyar",
     "he": "למה חוגגים את יום העצמאות בה' באייר? כי בתאריך הזה, ב-1948, הוכרזה המדינה.",
     "fr": "Pourquoi fête-t-on Yom Haatsmaout le 5 iyar ? Parce que c'est à cette date, en 1948, que l'État a été proclamé.",
@@ -37,12 +55,300 @@
   },
   {
     "annee": 1949,
+    "repere": "Début de la période d'austérité (tsena)",
+    "he": "ב-1949 התחילה תקופת הצנע: הממשלה חילקה את האוכל בתלושים, לכל משפחה לפי מספר הנפשות.",
+    "fr": "En 1949 commence la période d'austérité : le gouvernement distribue la nourriture contre des tickets, à chaque famille selon le nombre de personnes.",
+    "id": "אוכל",
+    "mot": "אוכל",
+    "ref": "mots/א/או/אוכל.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Premières élections à la Knesset",
+    "he": "ב-25 בינואר 1949 בחרו הישראלים בפעם הראשונה את הכנסת: לכל אזרח קול אחד.",
+    "fr": "Le 25 janvier 1949, les Israéliens élisent la Knesset pour la première fois : une voix par citoyen.",
+    "id": "אחד",
+    "mot": "אחד",
+    "ref": "mots/א/אח/אחד.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Armistice avec l'Égypte, à Rhodes",
+    "he": "בפברואר 1949, אחרי חודשים של מלחמה, חתמו ישראל ומצרים על הסכם שביתת נשק באי רודוס.",
+    "fr": "En février 1949, après des mois de guerre, Israël et l'Égypte signent un accord d'armistice sur l'île de Rhodes.",
+    "id": "אחרי",
+    "mot": "אחרי",
+    "ref": "mots/א/אח/אחרי.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Opération Tapis volant, les Juifs du Yémen",
+    "he": "איך הגיעו כ-49 אלף יהודים מתימן לישראל ב-1949 וב-1950? במטוסים, במבצע \"על כנפי נשרים\".",
+    "fr": "Comment environ 49 000 Juifs du Yémen sont-ils arrivés en Israël en 1949 et 1950 ? En avion, par l'opération « Sur les ailes des aigles », dite Tapis volant.",
+    "id": "איך",
+    "mot": "איך",
+    "ref": "mots/א/אי/איך.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Herzl inhumé au mont Herzl, à Jérusalem",
+    "he": "איפה קבור בנימין זאב הרצל? בהר הרצל בירושלים: ארונו הובא מווינה לישראל באוגוסט 1949.",
+    "fr": "Où Theodor Herzl est-il enterré ? Sur le mont Herzl, à Jérusalem : son cercueil a été transféré de Vienne en Israël en août 1949.",
+    "id": "איפה",
+    "mot": "איפה",
+    "ref": "mots/א/אי/איפה.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Oulpan Etzion, le premier oulpan",
+    "he": "גם אני לומד עברית באולפן: האולפן הראשון, אולפן עציון, נפתח בירושלים ב-1949.",
+    "fr": "Moi aussi, j'apprends l'hébreu à l'oulpan : le premier, l'oulpan Etzion, a ouvert à Jérusalem en 1949.",
+    "id": "אני",
+    "mot": "אני",
+    "ref": "mots/א/אנ/אני.json"
+  },
+  {
+    "annee": 1949,
     "repere": "Haïm Weizmann, premier président",
     "he": "ב-1949 בחרה הכנסת את חיים ויצמן לנשיא הראשון של ישראל.",
     "fr": "En 1949, la Knesset élit Haïm Weizmann premier président d'Israël.",
     "id": "את",
     "mot": "את",
     "ref": "mots/א/את/את.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Loi sur l'enseignement obligatoire",
+    "he": "ב-1949 קיבלה הכנסת את חוק לימוד חובה; מאז, כל בוקר הולכים ילדי ישראל לבית הספר בחינם.",
+    "fr": "En 1949, la Knesset adopte la loi sur l'enseignement obligatoire ; depuis, chaque matin, les enfants d'Israël vont à l'école gratuitement.",
+    "id": "בוקר",
+    "mot": "בוקר",
+    "ref": "mots/ב/בו/בוקר.json"
+  },
+  {
+    "annee": 1949,
+    "repere": "Yigaël Yadin, chef d'état-major à 32 ans",
+    "he": "ב-1949 התמנה יגאל ידין לרמטכ״ל השני של צה״ל; הוא היה רק בן 32.",
+    "fr": "En 1949, Yigaël Yadin est nommé deuxième chef d'état-major de Tsahal ; il n'a que 32 ans.",
+    "id": "בן",
+    "mot": "בן",
+    "ref": "mots/ב/בנ/בן.json"
+  },
+  {
+    "annee": 1950,
+    "repere": "Les ma'abarot, camps de transit",
+    "he": "בשנות החמישים גרו עולים רבים במעברות: אבא, אימא והילדים באוהל אחד או בצריף קטן.",
+    "fr": "Dans les années 1950, beaucoup de nouveaux immigrants vivent dans les ma'abarot : papa, maman et les enfants dans une seule tente ou une petite baraque.",
+    "id": "אימא",
+    "mot": "אימא",
+    "ref": "mots/א/אי/אימא.json"
+  },
+  {
+    "annee": 1950,
+    "repere": "Décision Harari : des lois fondamentales",
+    "he": "ב-1950 החליטה הכנסת לכתוב חוקי יסוד, פרק אחרי פרק, ולכן עד היום אין לישראל חוקה שלמה.",
+    "fr": "En 1950, la Knesset décide de rédiger des lois fondamentales, chapitre après chapitre ; c'est pourquoi, aujourd'hui encore, Israël n'a pas de constitution complète.",
+    "id": "אין",
+    "mot": "אין",
+    "ref": "mots/א/אי/אין.json"
+  },
+  {
+    "annee": 1950,
+    "repere": "Opération Ezra et Néhémie, les Juifs d'Irak",
+    "he": "ב-1950 וב-1951 עלו לישראל כ-120 אלף איש מעיראק במבצע עזרא ונחמיה.",
+    "fr": "En 1950 et 1951, environ 120 000 personnes immigrent d'Irak en Israël par l'opération Ezra et Néhémie.",
+    "id": "איש",
+    "mot": "איש",
+    "ref": "mots/א/אי/איש.json"
+  },
+  {
+    "annee": 1950,
+    "repere": "Loi du retour",
+    "he": "לפי חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, אם אדם יהודי, הוא יכול לעלות לישראל.",
+    "fr": "Selon la Loi du retour, votée par la Knesset le 5 juillet 1950, si une personne est juive, elle peut immigrer en Israël.",
+    "id": "אם",
+    "mot": "אם",
+    "ref": "mots/א/אמ/אם.json"
+  },
+  {
+    "annee": 1951,
+    "repere": "Loi sur l'égalité des droits de la femme",
+    "he": "ב-1951 קיבלה הכנסת את חוק שיווי זכויות האישה: לאישה ולאיש אותן זכויות.",
+    "fr": "En 1951, la Knesset adopte la loi sur l'égalité des droits de la femme : la femme et l'homme ont les mêmes droits.",
+    "id": "אישה",
+    "mot": "אישה",
+    "ref": "mots/א/אי/אישה.json"
+  },
+  {
+    "annee": 1952,
+    "repere": "Débat sur les réparations allemandes",
+    "he": "ב-1952 היה בישראל ויכוח גדול: לקבל כסף מגרמניה או לא? בסוף נחתם הסכם השילומים.",
+    "fr": "En 1952, un grand débat divise Israël : accepter ou non l'argent de l'Allemagne ? L'accord des réparations est finalement signé.",
+    "id": "או",
+    "mot": "או",
+    "ref": "mots/א/או/או.json"
+  },
+  {
+    "annee": 1952,
+    "repere": "La présidence proposée à Albert Einstein",
+    "he": "זה נשמע כמו בדיחה, אבל זו אמת: ב-1952 הציעו לאלברט איינשטיין להיות נשיא ישראל, והוא אמר לא.",
+    "fr": "Cela ressemble à une blague, mais c'est la vérité : en 1952, on propose à Albert Einstein de devenir président d'Israël, et il dit non.",
+    "id": "אמת",
+    "mot": "אמת",
+    "ref": "mots/א/אמ/אמת.json"
+  },
+  {
+    "annee": 1952,
+    "repere": "Yitzhak Ben-Zvi, deuxième président",
+    "he": "אתה יודע מי היה הנשיא השני של ישראל? יצחק בן-צבי, שנבחר ב-1952 אחרי מות חיים ויצמן.",
+    "fr": "Sais-tu qui fut le deuxième président d'Israël ? Yitzhak Ben-Zvi, élu en 1952 après la mort de Haïm Weizmann.",
+    "id": "אתה",
+    "mot": "אתה",
+    "ref": "mots/א/את/אתה.json"
+  },
+  {
+    "annee": 1953,
+    "repere": "Moshé Dayan chef d'état-major",
+    "he": "ב-1953 התמנה משה דיין לרמטכ״ל; אבא שלו, שמואל דיין, היה אז חבר כנסת.",
+    "fr": "En 1953, Moshé Dayan est nommé chef d'état-major ; son père, Shmuel Dayan, est alors député à la Knesset.",
+    "id": "אבא",
+    "mot": "אבא",
+    "ref": "mots/א/אב/אבא.json"
+  },
+  {
+    "annee": 1953,
+    "repere": "Ben Gourion s'installe à Sdé Boker",
+    "he": "ב-1953 עבר דוד בן-גוריון לגור בקיבוץ שדה בוקר בנגב; הוא היה אז בן 67.",
+    "fr": "En 1953, David Ben Gourion part vivre au kibboutz Sdé Boker, dans le Néguev ; il a alors 67 ans.",
+    "id": "אז",
+    "mot": "אז",
+    "ref": "mots/א/אז/אז.json"
+  },
+  {
+    "annee": 1953,
+    "repere": "Les ptitim, « le riz de Ben Gourion »",
+    "he": "בשנות הצנע לא היה מספיק אורז, והישראלים אכלו פתיתים, שנקראו \"האורז של בן-גוריון\".",
+    "fr": "Pendant les années d'austérité, le riz manque et les Israéliens mangent des ptitim, qu'on appelle « le riz de Ben Gourion ».",
+    "id": "אכל",
+    "mot": "אכל",
+    "ref": "mots/א/אכ/אכל.json"
+  },
+  {
+    "annee": 1953,
+    "repere": "Fondation de l'Académie de la langue hébraïque",
+    "he": "ב-1953 הוקמה האקדמיה ללשון העברית; אחת הבעיות שהיא פותרת: איך קוראים בעברית לדברים חדשים.",
+    "fr": "En 1953 est fondée l'Académie de la langue hébraïque ; l'un des problèmes qu'elle résout : comment nommer en hébreu les choses nouvelles.",
+    "id": "בעיה",
+    "mot": "בעיה",
+    "ref": "mots/ב/בע/בעיה.json"
+  },
+  {
+    "annee": 1953,
+    "repere": "Loi créant Yad Vashem",
+    "he": "ב-1953 הקימה הכנסת בחוק את \"יד ושם\" בירושלים, לזכר קורבנות השואה. השם לקוח מספר ישעיהו: \"יד\" היא כאן מצבת זיכרון.",
+    "fr": "En 1953, la Knesset crée par une loi « Yad Vashem », à Jérusalem, à la mémoire des victimes de la Shoah. Le nom vient du livre d'Isaïe : « yad » y désigne un monument commémoratif.",
+    "id": "יד",
+    "mot": "יד",
+    "ref": "mots/י/יד/יד.json"
+  },
+  {
+    "annee": 1954,
+    "repere": "Moshé Sharett Premier ministre",
+    "he": "ב-1954 קיבלה ישראל ראש ממשלה אחר: משה שרת בא במקום דוד בן-גוריון.",
+    "fr": "En 1954, Israël a un autre Premier ministre : Moshé Sharett remplace David Ben Gourion.",
+    "id": "אחר",
+    "mot": "אחר",
+    "ref": "mots/א/אח/אחר.json"
+  },
+  {
+    "annee": 1957,
+    "repere": "Ouverture du Heikhal HaTarbout à Tel-Aviv",
+    "he": "מאז 1957 אפשר לשמוע את התזמורת הפילהרמונית הישראלית בהיכל התרבות בתל אביב.",
+    "fr": "Depuis 1957, on peut écouter l'Orchestre philharmonique d'Israël au Heikhal HaTarbout, à Tel-Aviv.",
+    "id": "אפשר",
+    "mot": "אפשר",
+    "ref": "mots/א/אפ/אפשר.json"
+  },
+  {
+    "annee": 1958,
+    "repere": "Premier concours biblique, Amos Hakham",
+    "he": "ב-1958 היה חידון התנ״ך דבר חדש בישראל; המנצח הראשון, עמוס חכם, נעשה מפורסם בכל הארץ.",
+    "fr": "En 1958, le concours biblique est une chose nouvelle en Israël ; le premier vainqueur, Amos Hakham, devient célèbre dans tout le pays.",
+    "id": "דבר",
+    "mot": "דבר",
+    "ref": "mots/ד/דב/דבר.json"
+  },
+  {
+    "annee": 1959,
+    "repere": "La Carmelit de Haïfa, premier métro d'Israël",
+    "he": "\"כרטיס אחד לכרמלית, בבקשה\": ב-1959 נפתחה בחיפה הכרמלית, הרכבת התחתית הראשונה בישראל.",
+    "fr": "« Un billet pour la Carmelit, s'il vous plaît » : en 1959 ouvre à Haïfa la Carmelit, le premier métro d'Israël.",
+    "id": "בבקשה",
+    "mot": "בבקשה",
+    "ref": "mots/ב/בב/בבקשה.json"
+  },
+  {
+    "annee": 1960,
+    "repere": "Capture d'Adolf Eichmann",
+    "he": "ב-23 במאי 1960 אמר דוד בן-גוריון בכנסת שאדולף אייכמן נתפס ונמצא בישראל.",
+    "fr": "Le 23 mai 1960, David Ben Gourion dit à la Knesset qu'Adolf Eichmann a été capturé et se trouve en Israël.",
+    "id": "אמר",
+    "mot": "אמר",
+    "ref": "mots/א/אמ/אמר.json"
+  },
+  {
+    "annee": 1961,
+    "repere": "Procès Eichmann à Jérusalem",
+    "he": "משפט אייכמן, שנפתח בירושלים ב-1961, הוא אולי המשפט המפורסם ביותר בתולדות המדינה.",
+    "fr": "Le procès Eichmann, ouvert à Jérusalem en 1961, est peut-être le procès le plus célèbre de l'histoire du pays.",
+    "id": "אולי",
+    "mot": "אולי",
+    "ref": "mots/א/או/אולי.json"
+  },
+  {
+    "annee": 1961,
+    "repere": "Opération Yakhin, les Juifs du Maroc",
+    "he": "בין 1961 ל-1964 באו לישראל עשרות אלפי יהודים ממרוקו במבצע יכין.",
+    "fr": "Entre 1961 et 1964, des dizaines de milliers de Juifs du Maroc viennent en Israël par l'opération Yakhin.",
+    "id": "בא",
+    "mot": "בא",
+    "ref": "mots/ב/בא/בא.json"
+  },
+  {
+    "annee": 1961,
+    "repere": "Lancement de la fusée Shavit 2",
+    "he": "ב-5 ביולי 1961 שיגרה ישראל את \"שביט 2\", טיל המחקר הראשון שלה, והכול עבר בסדר.",
+    "fr": "Le 5 juillet 1961, Israël lance « Shavit 2 », sa première fusée de recherche, et tout se passe bien.",
+    "id": "בסדר",
+    "mot": "בסדר",
+    "ref": "mots/ב/בס/בסדר.json"
+  },
+  {
+    "annee": 1963,
+    "repere": "Lévi Eshkol, troisième Premier ministre",
+    "he": "לוי אשכול היה ראש הממשלה השלישי של ישראל, מ-1963 עד מותו ב-1969.",
+    "fr": "Lévi Eshkol a été le troisième Premier ministre d'Israël, de 1963 à sa mort en 1969.",
+    "id": "היה",
+    "mot": "היה",
+    "ref": "mots/ה/הי/היה.json"
+  },
+  {
+    "annee": 1963,
+    "repere": "Zalman Shazar, troisième président",
+    "he": "ב-1963 נבחר זלמן שזר, סופר ועיתונאי ותיק, לנשיא השלישי של ישראל.",
+    "fr": "En 1963, Zalman Shazar, écrivain et journaliste chevronné, est élu troisième président d'Israël.",
+    "id": "ותיק",
+    "mot": "ותיק",
+    "ref": "mots/ו/ות/ותיק.json"
+  },
+  {
+    "annee": 1963,
+    "repere": "Démission de David Ben Gourion",
+    "he": "דוד בן-גוריון היה ראש הממשלה זמן רב, כמעט מאז קום המדינה. ב-1963 הוא התפטר.",
+    "fr": "David Ben Gourion a été Premier ministre pendant longtemps, presque depuis la création de l'État. En 1963, il démissionne.",
+    "id": "זמן",
+    "mot": "זמן",
+    "ref": "mots/ז/זמ/זמן.json"
   },
   {
     "annee": 1964,
@@ -54,6 +360,87 @@
     "ref": "mots/ג/גד/גדול.json"
   },
   {
+    "annee": 1964,
+    "repere": "« Sallah Shabati », premier film israélien nommé aux Oscars",
+    "he": "ב-1964 יצא הסרט \"סאלח שבתי\" של אפרים קישון, עם חיים טופול. הסרט היה מועמד לפרס האוסקר לסרט הזר הטוב ביותר.",
+    "fr": "En 1964 sort le film « Sallah Shabati » d'Ephraïm Kishon, avec Haïm Topol. Le film est nommé à l'Oscar du meilleur film étranger.",
+    "id": "טוב",
+    "mot": "טוב",
+    "ref": "mots/ט/טו/טוב.json"
+  },
+  {
+    "annee": 1964,
+    "repere": "Visite du pape Paul VI",
+    "he": "בינואר 1964 ביקר האפיפיור פאולוס השישי בישראל. הביקור היה היסטורי, כי אף אפיפיור לא ביקר במדינה לפניו.",
+    "fr": "En janvier 1964, le pape Paul VI se rend en Israël. La visite est historique, car aucun pape n'était venu dans le pays avant lui.",
+    "id": "כי",
+    "mot": "כי",
+    "ref": "mots/כ/כי/כי.json"
+  },
+  {
+    "annee": 1965,
+    "repere": "Ouverture du Musée d'Israël à Jérusalem",
+    "he": "ב-1965 נפתח מוזיאון ישראל בירושלים. במוזיאון נמצא היכל הספר, ובו מגילות ים המלח.",
+    "fr": "En 1965, le Musée d'Israël ouvre à Jérusalem. Le musée abrite le Sanctuaire du Livre, où sont conservés les manuscrits de la mer Morte.",
+    "id": "ה",
+    "mot": "ה",
+    "ref": "mots/ה/ה/ה.json"
+  },
+  {
+    "annee": 1965,
+    "repere": "Teddy Kollek, maire de Jérusalem",
+    "he": "טדי קולק היה ראש עיריית ירושלים הרבה שנים: מ-1965 עד 1993.",
+    "fr": "Teddy Kollek a été maire de Jérusalem pendant beaucoup d'années : de 1965 à 1993.",
+    "id": "הרבה",
+    "mot": "הרבה",
+    "ref": "mots/ה/הר/הרבה.json"
+  },
+  {
+    "annee": 1965,
+    "repere": "Eli Cohen, espion israélien à Damas",
+    "he": "במשך כשלוש שנים לא ידעו בדמשק ש\"כאמל אמין ת׳אבת\" הוא המרגל הישראלי אלי כהן. הוא נתפס בינואר 1965.",
+    "fr": "Pendant environ trois ans, on n'a pas su à Damas que « Kamel Amin Thaabet » était l'espion israélien Eli Cohen. Il est arrêté en janvier 1965.",
+    "id": "ידע",
+    "mot": "ידע",
+    "ref": "mots/י/יד/ידע.json"
+  },
+  {
+    "annee": 1965,
+    "repere": "Relations diplomatiques avec l'Allemagne de l'Ouest",
+    "he": "מאז 1965 יש לישראל ולגרמניה יחסים דיפלומטיים מלאים.",
+    "fr": "Depuis 1965, Israël et l'Allemagne ont des relations diplomatiques complètes.",
+    "id": "יש",
+    "mot": "יש",
+    "ref": "mots/י/יש/יש.json"
+  },
+  {
+    "annee": 1966,
+    "repere": "Shmuel Yosef Agnon, prix Nobel de littérature",
+    "he": "ב-1966 קיבל הסופר ש״י עגנון את פרס נובל לספרות. הוא הסופר הראשון שקיבל את הפרס על ספרים בעברית.",
+    "fr": "En 1966, l'écrivain Shmuel Yosef Agnon reçoit le prix Nobel de littérature. Il est le premier écrivain à recevoir ce prix pour des livres en hébreu.",
+    "id": "הוא",
+    "mot": "הוא",
+    "ref": "mots/ה/הו/הוא.json"
+  },
+  {
+    "annee": 1966,
+    "repere": "Inauguration du bâtiment de la Knesset",
+    "he": "ב-1966 נחנך משכן הכנסת בירושלים, והכנסת יושבת בו עד היום.",
+    "fr": "En 1966, le bâtiment de la Knesset est inauguré à Jérusalem ; la Knesset y siège encore aujourd'hui.",
+    "id": "היום",
+    "mot": "היום",
+    "ref": "mots/ה/הי/היום.json"
+  },
+  {
+    "annee": 1966,
+    "repere": "Débuts de la télévision éducative",
+    "he": "ב-1966 התחילה הטלוויזיה הלימודית לשדר שיעורים לילדים בבתי הספר, שנתיים לפני הטלוויזיה הכללית.",
+    "fr": "En 1966, la télévision éducative commence à diffuser des leçons pour les enfants dans les écoles, deux ans avant la télévision générale.",
+    "id": "ילד",
+    "mot": "ילד",
+    "ref": "mots/י/יל/ילד.json"
+  },
+  {
     "annee": 1967,
     "repere": "Naomi Shemer, « Jérusalem d'or »",
     "he": "בשנת 1967 כתבה נעמי שמר את \"ירושלים של זהב\", שיר אהבה לעיר.",
@@ -61,6 +448,42 @@
     "id": "אהבה",
     "mot": "אהבה",
     "ref": "mots/א/אה/אהבה.json"
+  },
+  {
+    "annee": 1967,
+    "repere": "Guerre des Six Jours",
+    "he": "מלחמת ששת הימים התחילה ב-5 ביוני 1967 ונגמרה אחרי שישה ימים, ב-10 ביוני.",
+    "fr": "La guerre des Six Jours commence le 5 juin 1967 et se termine six jours plus tard, le 10 juin.",
+    "id": "יום",
+    "mot": "יום",
+    "ref": "mots/י/יו/יום.json"
+  },
+  {
+    "annee": 1967,
+    "repere": "Yitzhak Rabin, chef d'état-major pendant la guerre des Six Jours",
+    "he": "במלחמת ששת הימים, ב-1967, היה יצחק רבין הרמטכ״ל, כלומר המפקד של כל צה״ל.",
+    "fr": "Pendant la guerre des Six Jours, en 1967, Yitzhak Rabin est chef d'état-major, c'est-à-dire le commandant de toute l'armée israélienne.",
+    "id": "כל",
+    "mot": "כל",
+    "ref": "mots/כ/כל/כל.json"
+  },
+  {
+    "annee": 1967,
+    "repere": "Moshé Dayan, ministre de la Défense",
+    "he": "ב-1 ביוני 1967, כמה ימים לפני מלחמת ששת הימים, התמנה משה דיין לשר הביטחון.",
+    "fr": "Le 1er juin 1967, quelques jours avant la guerre des Six Jours, Moshé Dayan est nommé ministre de la Défense.",
+    "id": "כמה",
+    "mot": "כמה",
+    "ref": "mots/כ/כמ/כמה.json"
+  },
+  {
+    "annee": 1968,
+    "repere": "Première émission de la télévision israélienne",
+    "he": "ב-2 במאי 1968 התחילה הטלוויזיה הישראלית לשדר. מי שהיה לו מכשיר יכול היה לראות את מצעד צה״ל בירושלים.",
+    "fr": "Le 2 mai 1968, la télévision israélienne commence à émettre. Ceux qui avaient un poste ont pu voir le défilé de Tsahal à Jérusalem.",
+    "id": "יכול",
+    "mot": "יכול",
+    "ref": "mots/י/יכ/יכול.json"
   },
   {
     "annee": 1969,
@@ -72,6 +495,87 @@
     "ref": "mots/א/את/את-2.json"
   },
   {
+    "annee": 1972,
+    "repere": "Attentat des Jeux olympiques de Munich",
+    "he": "ישראל זוכרת עד היום את אחד-עשר הספורטאים הישראלים שנרצחו באולימפיאדת מינכן, בספטמבר 1972.",
+    "fr": "Israël se souvient encore aujourd'hui des onze sportifs israéliens assassinés aux Jeux olympiques de Munich, en septembre 1972.",
+    "id": "זכר",
+    "mot": "זכר",
+    "ref": "mots/ז/זכ/זכר.json"
+  },
+  {
+    "annee": 1973,
+    "repere": "Première participation d'Israël à l'Eurovision, avec Ilanit",
+    "he": "ב-1973 השתתפה ישראל באירוויזיון בפעם הראשונה. הזמרת אילנית שרה את \"אי שם\", והיא הגיעה למקום הרביעי.",
+    "fr": "En 1973, Israël participe à l'Eurovision pour la première fois. La chanteuse Ilanit chante « Ey Sham », et elle termine à la quatrième place.",
+    "id": "היא",
+    "mot": "היא",
+    "ref": "mots/ה/הי/היא.json"
+  },
+  {
+    "annee": 1973,
+    "repere": "Début de la guerre de Kippour",
+    "he": "ב-6 באוקטובר 1973, ביום כיפור, הלכו ישראלים רבים לבית הכנסת. בשעה שתיים בצהריים נשמעה אזעקה: מלחמת יום הכיפורים התחילה.",
+    "fr": "Le 6 octobre 1973, jour de Kippour, beaucoup d'Israéliens sont allés à la synagogue. À deux heures de l'après-midi, la sirène a retenti : la guerre de Kippour commençait.",
+    "id": "הלך",
+    "mot": "הלך",
+    "ref": "mots/ה/הל/הלך.json"
+  },
+  {
+    "annee": 1973,
+    "repere": "Mort de David Ben Gourion",
+    "he": "דוד בן-גוריון, חבר קיבוץ שדה בוקר, מת ב-1 בדצמבר 1973 ונקבר בנגב, לא רחוק מהקיבוץ.",
+    "fr": "David Ben Gourion, membre du kibboutz Sdé Boker, meurt le 1er décembre 1973 ; il est enterré dans le Néguev, non loin du kibboutz.",
+    "id": "חבר",
+    "mot": "חבר",
+    "ref": "mots/ח/חב/חבר.json"
+  },
+  {
+    "annee": 1973,
+    "repere": "Commission Agranat",
+    "he": "בנובמבר 1973 הוקמה ועדת אגרנט. הוועדה בדקה אילו טעויות נעשו לפני מלחמת יום הכיפורים.",
+    "fr": "En novembre 1973, la commission Agranat est créée. Elle examine quelles erreurs ont été commises avant la guerre de Kippour.",
+    "id": "טעות",
+    "mot": "טעות",
+    "ref": "mots/ט/טע/טעות.json"
+  },
+  {
+    "annee": 1974,
+    "repere": "Yitzhak Rabin, Premier ministre",
+    "he": "ב-1974 קמה ממשלה חדשה, ויצחק רבין היה לראש הממשלה הראשון שנולד בארץ.",
+    "fr": "En 1974, un nouveau gouvernement est formé, et Yitzhak Rabin devient le premier Premier ministre né dans le pays.",
+    "id": "חדש",
+    "mot": "חדש",
+    "ref": "mots/ח/חד/חדש.json"
+  },
+  {
+    "annee": 1976,
+    "repere": "Opération d'Entebbe, Yoni Netanyahou",
+    "he": "ב-4 ביולי 1976, במבצע אנטבה, הצילו חיילי צה״ל את חייהם של יותר ממאה חטופים. יוני נתניהו, מפקד סיירת מטכ״ל, נהרג במבצע.",
+    "fr": "Le 4 juillet 1976, lors de l'opération d'Entebbe, les soldats de Tsahal sauvent la vie de plus de cent otages. Yoni Netanyahou, commandant de l'unité Sayeret Matkal, est tué pendant l'opération.",
+    "id": "חיים",
+    "mot": "חיים",
+    "ref": "mots/ח/חי/חיים.json"
+  },
+  {
+    "annee": 1976,
+    "repere": "Rina Mor, Miss Univers",
+    "he": "ב-1976 נבחרה רינה מור הישראלית למיס יוניברס, כלומר לאישה היפה ביותר בעולם באותה שנה.",
+    "fr": "En 1976, l'Israélienne Rina Mor est élue Miss Univers, c'est-à-dire la plus belle femme du monde cette année-là.",
+    "id": "יפה",
+    "mot": "יפה",
+    "ref": "mots/י/יפ/יפה.json"
+  },
+  {
+    "annee": 1977,
+    "repere": "Le Maccabi Tel-Aviv bat le CSKA Moscou, Tal Brody",
+    "he": "ב-1977 ניצחה מכבי תל אביב את צסק״א מוסקבה, וטל ברודי אמר: \"אנחנו על המפה, ואנחנו נשארים על המפה\".",
+    "fr": "En 1977, le Maccabi Tel-Aviv bat le CSKA Moscou, et Tal Brody déclare : « Nous sommes sur la carte, et nous restons sur la carte ».",
+    "id": "אנחנו",
+    "mot": "אנחנו",
+    "ref": "mots/א/אנ/אנחנו.json"
+  },
+  {
     "annee": 1977,
     "repere": "Visite d'Anouar el-Sadate à Jérusalem",
     "he": "בנובמבר 1977 דיבר נשיא מצרים אנואר סאדאת בכנסת בירושלים.",
@@ -79,6 +583,24 @@
     "id": "דיבר",
     "mot": "דיבר",
     "ref": "mots/ד/די/דיבר.json"
+  },
+  {
+    "annee": 1977,
+    "repere": "Le « mahapakh » : victoire de Menahem Begin aux élections",
+    "he": "ב-17 במאי 1977 הודיע חיים יבין בטלוויזיה: \"מהפך!\" כל המדינה הבינה שהליכוד של מנחם בגין ניצח בבחירות.",
+    "fr": "Le 17 mai 1977, Haïm Yavin annonce à la télévision : « Mahapakh ! » (renversement). Tout le pays comprend que le Likoud de Menahem Begin a gagné les élections.",
+    "id": "הבין",
+    "mot": "הבין",
+    "ref": "mots/ה/הב/הבין.json"
+  },
+  {
+    "annee": 1977,
+    "repere": "Le Maccabi Tel-Aviv champion d'Europe de basket",
+    "he": "בפברואר 1977 ניצחו שחקני מכבי תל אביב את צסק״א מוסקבה, ובאפריל הם זכו בגביע אירופה בכדורסל.",
+    "fr": "En février 1977, les joueurs du Maccabi Tel-Aviv battent le CSKA Moscou, et en avril ils remportent la Coupe d'Europe de basket.",
+    "id": "הם",
+    "mot": "הם",
+    "ref": "mots/ה/המ/הם.json"
   },
   {
     "annee": 1978,
@@ -90,6 +612,42 @@
     "ref": "mots/א/אה/אהב.json"
   },
   {
+    "annee": 1978,
+    "repere": "Prix Nobel de la paix à Begin et Sadate",
+    "he": "ב-1978 קיבלו מנחם בגין ואנואר סאדאת את פרס נובל לשלום.",
+    "fr": "En 1978, Menahem Begin et Anouar el-Sadate reçoivent le prix Nobel de la paix.",
+    "id": "ו",
+    "mot": "ו",
+    "ref": "mots/ו/ו/ו.json"
+  },
+  {
+    "annee": 1978,
+    "repere": "Accords de Camp David",
+    "he": "השיחות בקמפ דייוויד, בספטמבר 1978, נמשכו שלושה-עשר ימים. רבים חשבו שהן ייכשלו, אבל בסוף חתמו בגין וסאדאת על הסכמים.",
+    "fr": "Les négociations de Camp David, en septembre 1978, ont duré treize jours. Beaucoup pensaient qu'elles échoueraient, mais Begin et Sadate ont fini par signer des accords.",
+    "id": "חשב",
+    "mot": "חשב",
+    "ref": "mots/ח/חש/חשב.json"
+  },
+  {
+    "annee": 1978,
+    "repere": "La Knesset approuve les accords de Camp David",
+    "he": "בסוף ספטמבר 1978 הצביעה הכנסת על הסכמי קמפ דייוויד. רוב גדול של חברי הכנסת אמר כן.",
+    "fr": "Fin septembre 1978, la Knesset vote sur les accords de Camp David. Une large majorité des députés dit oui.",
+    "id": "כן",
+    "mot": "כן",
+    "ref": "mots/כ/כנ/כן.json"
+  },
+  {
+    "annee": 1979,
+    "repere": "L'Eurovision à Jérusalem, « Hallelujah »",
+    "he": "ב-1979 נערך האירוויזיון בירושלים. גלי עטרי ולהקת חלב ודבש שרו את \"הללויה\" וניצחו. זה היה הניצחון השני של ישראל בתוך שנתיים.",
+    "fr": "En 1979, l'Eurovision a lieu à Jérusalem. Gali Atari et le groupe Milk and Honey chantent « Hallelujah » et gagnent. C'est la deuxième victoire d'Israël en deux ans.",
+    "id": "זה",
+    "mot": "זה",
+    "ref": "mots/ז/זה/זה.json"
+  },
+  {
     "annee": 1979,
     "repere": "Traité de paix avec l'Égypte, Begin et Sadate",
     "he": "בשנת 1979 חתמו מנחם בגין ואנואר סאדאת על הסכם השלום בין ישראל למצרים.",
@@ -99,6 +657,312 @@
     "ref": "mots/ש/של/שלום.json"
   },
   {
+    "annee": 1980,
+    "repere": "Le shekel remplace la lire",
+    "he": "ב-1980 החליף השקל את הלירה, והישראלים התחילו לשלם בכסף חדש.",
+    "fr": "En 1980, le shekel remplace la lire, et les Israéliens commencent à payer avec une nouvelle monnaie.",
+    "id": "כסף",
+    "mot": "כסף",
+    "ref": "mots/כ/כס/כסף.json"
+  },
+  {
+    "annee": 1981,
+    "repere": "Opération Opéra, le réacteur d'Osirak",
+    "he": "ב-7 ביוני 1981 השמידו מטוסים ישראליים את הכור הגרעיני בעיראק, ואף מטוס לא נפגע.",
+    "fr": "Le 7 juin 1981, des avions israéliens détruisent le réacteur nucléaire irakien, et aucun appareil n'est touché.",
+    "id": "לא",
+    "mot": "לא",
+    "ref": "mots/ל/לא/לא.json"
+  },
+  {
+    "annee": 1982,
+    "repere": "Fin du retrait du Sinaï",
+    "he": "בסוף אפריל 1982 השלימה ישראל את הנסיגה מסיני, לפי הסכם השלום עם מצרים.",
+    "fr": "Fin avril 1982, Israël achève son retrait du Sinaï, conformément au traité de paix avec l'Égypte.",
+    "id": "סוף",
+    "mot": "סוף",
+    "ref": "mots/ס/סו/סוף.json"
+  },
+  {
+    "annee": 1983,
+    "repere": "Démission de Menahem Begin",
+    "he": "ב-1983 הודיע ראש הממשלה מנחם בגין על התפטרותו, ויצחק שמיר בא במקומו.",
+    "fr": "En 1983, le Premier ministre Menahem Begin annonce sa démission, et Yitzhak Shamir lui succède.",
+    "id": "על",
+    "mot": "על",
+    "ref": "mots/ע/על/על.json"
+  },
+  {
+    "annee": 1984,
+    "repere": "Opération Moïse",
+    "he": "לפני מבצע משה, ב-1984, הלכו משפחות יהודיות מאתיופיה ברגל עד סודן, ומשם טסו לישראל.",
+    "fr": "Avant l'opération Moïse, en 1984, des familles juives d'Éthiopie marchent jusqu'au Soudan, d'où elles s'envolent pour Israël.",
+    "id": "משפחה",
+    "mot": "משפחה",
+    "ref": "mots/מ/מש/משפחה.json"
+  },
+  {
+    "annee": 1984,
+    "repere": "Gouvernement d'union nationale, rotation Peres-Shamir",
+    "he": "ב-1984 הקים שמעון פרס ממשלת אחדות לאומית עם יצחק שמיר, ואחרי שנתיים התחלפו השניים בתפקיד ראש הממשלה.",
+    "fr": "En 1984, Shimon Peres forme un gouvernement d'union nationale avec Yitzhak Shamir ; au bout de deux ans, les deux hommes échangent leurs places à la tête du gouvernement.",
+    "id": "עם",
+    "mot": "עם",
+    "ref": "mots/ע/עמ/עם.json"
+  },
+  {
+    "annee": 1985,
+    "repere": "Hyperinflation et plan de stabilisation",
+    "he": "ב-1984 הייתה האינפלציה בישראל גבוהה מאוד, יותר מ-400 אחוזים בשנה; תוכנית הייצוב של 1985 הורידה אותה.",
+    "fr": "En 1984, l'inflation en Israël est très élevée, plus de 400 % par an ; le plan de stabilisation de 1985 la fait baisser.",
+    "id": "מאוד",
+    "mot": "מאוד",
+    "ref": "mots/מ/מא/מאוד.json"
+  },
+  {
+    "annee": 1985,
+    "repere": "Le nouveau shekel",
+    "he": "ב-1985 בא השקל החדש במקום השקל הישן, והוא הכסף של ישראל עד עכשיו.",
+    "fr": "En 1985, le nouveau shekel remplace l'ancien ; c'est la monnaie d'Israël jusqu'à maintenant.",
+    "id": "עכשיו",
+    "mot": "עכשיו",
+    "ref": "mots/ע/עכ/עכשיו.json"
+  },
+  {
+    "annee": 1986,
+    "repere": "Pelephone, premier opérateur de téléphonie mobile",
+    "he": "ב-1986 קמה חברת פלאפון, חברת הטלפונים הניידים הראשונה בישראל. מאז ישראלים רבים קוראים לטלפון נייד \"פלאפון\".",
+    "fr": "En 1986 naît la société Pelephone, première compagnie de téléphonie mobile d'Israël. Depuis, beaucoup d'Israéliens appellent un téléphone portable « pelephone ».",
+    "id": "טלפון",
+    "mot": "טלפון",
+    "ref": "mots/ט/טל/טלפון.json"
+  },
+  {
+    "annee": 1986,
+    "repere": "Natan Sharansky arrive en Israël",
+    "he": "ב-1986 יצא נתן שרנסקי מהכלא בברית המועצות והגיע לישראל.",
+    "fr": "En 1986, Natan Sharansky sort de prison en Union soviétique et arrive en Israël.",
+    "id": "ל",
+    "mot": "ל",
+    "ref": "mots/ל/ל/ל.json"
+  },
+  {
+    "annee": 1986,
+    "repere": "La barque antique de Ginossar",
+    "he": "ב-1986, כשהמים בכינרת ירדו, מצאו שני אחים מקיבוץ גינוסר סירה עתיקה בת כאלפיים שנה.",
+    "fr": "En 1986, alors que le niveau du lac de Tibériade a baissé, deux frères du kibboutz Ginossar trouvent une barque antique vieille d'environ deux mille ans.",
+    "id": "מצא",
+    "mot": "מצא",
+    "ref": "mots/מ/מצ/מצא.json"
+  },
+  {
+    "annee": 1988,
+    "repere": "Meir Shalev, « Roman roussi »",
+    "he": "ב-1988 יצא הספר \"רומן רוסי\", הרומן הראשון של מאיר שלו, על חלוצים בעמק יזרעאל.",
+    "fr": "En 1988 paraît le livre « Roman roussi » (« roman russe »), premier roman de Meir Shalev, sur des pionniers de la vallée de Jezréel.",
+    "id": "ספר",
+    "mot": "ספר",
+    "ref": "mots/ס/ספ/ספר.json"
+  },
+  {
+    "annee": 1988,
+    "repere": "Ofek 1, premier satellite israélien",
+    "he": "אחרי שנים של עבודה, שיגרה ישראל ב-19 בספטמבר 1988 את \"אופק 1\", הלוויין הראשון שלה.",
+    "fr": "Après des années de travail, Israël lance le 19 septembre 1988 Ofek 1, son premier satellite.",
+    "id": "עבודה",
+    "mot": "עבודה",
+    "ref": "mots/ע/עב/עבודה.json"
+  },
+  {
+    "annee": 1990,
+    "repere": "La grande immigration de l'ex-URSS",
+    "he": "בשנות התשעים הגיעו לישראל כמיליון עולים מברית המועצות לשעבר.",
+    "fr": "Dans les années 1990, environ un million d'immigrants arrivent en Israël de l'ex-Union soviétique.",
+    "id": "עולה",
+    "mot": "עולה",
+    "ref": "mots/ע/עו/עולה.json"
+  },
+  {
+    "annee": 1991,
+    "repere": "Guerre du Golfe, les chambres étanches",
+    "he": "בינואר 1991, במלחמת המפרץ, נשמעו אזעקות בלילה, ואנשים נכנסו לחדר האטום עם מסכות גז.",
+    "fr": "En janvier 1991, pendant la guerre du Golfe, les sirènes retentissent la nuit et les gens entrent dans la chambre étanche avec leurs masques à gaz.",
+    "id": "לילה",
+    "mot": "לילה",
+    "ref": "mots/ל/לי/לילה.json"
+  },
+  {
+    "annee": 1991,
+    "repere": "Après la guerre du Golfe, le mamad",
+    "he": "אחרי מלחמת המפרץ של 1991 למדו בישראל שצריך חדר מוגן בבית, ומאז בונים ממ\"ד בדירות חדשות.",
+    "fr": "Après la guerre du Golfe de 1991, on apprend en Israël qu'il faut une pièce protégée à la maison ; depuis, on construit un mamad dans les appartements neufs.",
+    "id": "למד",
+    "mot": "למד",
+    "ref": "mots/ל/למ/למד.json"
+  },
+  {
+    "annee": 1991,
+    "repere": "Opération Salomon",
+    "he": "מבצע שלמה, במאי 1991, לקח רק יום וחצי: יותר מ-14 אלף יהודים מאתיופיה טסו לישראל.",
+    "fr": "L'opération Salomon, en mai 1991, ne prend qu'un jour et demi : plus de 14 000 Juifs d'Éthiopie s'envolent pour Israël.",
+    "id": "לקח",
+    "mot": "לקח",
+    "ref": "mots/ל/לק/לקח.json"
+  },
+  {
+    "annee": 1991,
+    "repere": "Conférence de Madrid",
+    "he": "באוקטובר 1991 נסע ראש הממשלה יצחק שמיר לוועידת מדריד, ועידת שלום עם שכנות ישראל.",
+    "fr": "En octobre 1991, le Premier ministre Yitzhak Shamir se rend à la conférence de Madrid, une conférence de paix avec les voisins d'Israël.",
+    "id": "נסע",
+    "mot": "נסע",
+    "ref": "mots/נ/נס/נסע.json"
+  },
+  {
+    "annee": 1992,
+    "repere": "Yael Arad, première médaille olympique",
+    "he": "מי זכתה במדליה האולימפית הראשונה של ישראל? יעל ארד, בג'ודו, בברצלונה ב-1992.",
+    "fr": "Qui a remporté la première médaille olympique d'Israël ? Yael Arad, en judo, à Barcelone en 1992.",
+    "id": "מי",
+    "mot": "מי",
+    "ref": "mots/מ/מי/מי.json"
+  },
+  {
+    "annee": 1993,
+    "repere": "Accords d'Oslo",
+    "he": "מה קרה ב-13 בספטמבר 1993? בוושינגטון נחתמו הסכמי אוסלו, ויצחק רבין ויאסר ערפאת לחצו ידיים.",
+    "fr": "Que s'est-il passé le 13 septembre 1993 ? Les accords d'Oslo sont signés à Washington, et Yitzhak Rabin et Yasser Arafat se serrent la main.",
+    "id": "מה",
+    "mot": "מה",
+    "ref": "mots/מ/מה/מה.json"
+  },
+  {
+    "annee": 1993,
+    "repere": "Début de la deuxième chaîne de télévision",
+    "he": "בנובמבר 1993 התחיל ערוץ 2 לשדר, ולצופים בישראל היה עוד ערוץ טלוויזיה.",
+    "fr": "En novembre 1993, la deuxième chaîne commence à émettre : les téléspectateurs israéliens ont une chaîne de télévision de plus.",
+    "id": "עוד",
+    "mot": "עוד",
+    "ref": "mots/ע/עו/עוד.json"
+  },
+  {
+    "annee": 1994,
+    "repere": "Remise en eau de la vallée de la Houla",
+    "he": "ב-1994 החזירו מים לחלק מעמק החולה, שיובש בשנות החמישים, ומאז עוצרות שם ציפורים נודדות רבות.",
+    "fr": "En 1994, on remet en eau une partie de la vallée de la Houla, asséchée dans les années 1950 ; depuis, de nombreux oiseaux migrateurs s'y arrêtent.",
+    "id": "מים",
+    "mot": "מים",
+    "ref": "mots/מ/מי/מים.json"
+  },
+  {
+    "annee": 1994,
+    "repere": "Prix Nobel de la paix à Rabin, Peres et Arafat",
+    "he": "ב-1994 נתנו את פרס נובל לשלום ליצחק רבין, לשמעון פרס וליאסר ערפאת.",
+    "fr": "En 1994, on donne le prix Nobel de la paix à Yitzhak Rabin, Shimon Peres et Yasser Arafat.",
+    "id": "נתן",
+    "mot": "נתן",
+    "ref": "mots/נ/נת/נתן.json"
+  },
+  {
+    "annee": 1994,
+    "repere": "Traité de paix avec la Jordanie",
+    "he": "ב-26 באוקטובר 1994 עשתה ישראל שלום עם ירדן, בטקס בערבה עם יצחק רבין והמלך חוסיין.",
+    "fr": "Le 26 octobre 1994, Israël fait la paix avec la Jordanie, lors d'une cérémonie dans la Arava en présence de Yitzhak Rabin et du roi Hussein.",
+    "id": "עשה",
+    "mot": "עשה",
+    "ref": "mots/ע/עש/עשה.json"
+  },
+  {
+    "annee": 1995,
+    "repere": "Assassinat de Yitzhak Rabin",
+    "he": "ב-4 בנובמבר 1995 נרצח ראש הממשלה יצחק רבין בלב תל אביב, בסוף עצרת למען השלום.",
+    "fr": "Le 4 novembre 1995, le Premier ministre Yitzhak Rabin est assassiné au cœur de Tel-Aviv, à la fin d'un rassemblement pour la paix.",
+    "id": "לב",
+    "mot": "לב",
+    "ref": "mots/ל/לב/לב.json"
+  },
+  {
+    "annee": 1995,
+    "repere": "« Shalom, haver », Bill Clinton",
+    "he": "אחרי רצח יצחק רבין, בנובמבר 1995, נפרד ממנו נשיא ארצות הברית ביל קלינטון בשתי מילים בעברית: \"שלום, חבר\".",
+    "fr": "Après l'assassinat de Yitzhak Rabin, en novembre 1995, le président américain Bill Clinton lui dit adieu par deux mots d'hébreu : « Shalom, haver » (adieu, ami).",
+    "id": "מילה",
+    "mot": "מילה",
+    "ref": "mots/מ/מי/מילה.json"
+  },
+  {
+    "annee": 1996,
+    "repere": "Modi'in, une ville nouvelle",
+    "he": "ב-1996 הגיעו התושבים הראשונים למודיעין, עיר חדשה בין תל אביב לירושלים, שתכנן האדריכל משה ספדיה.",
+    "fr": "En 1996, les premiers habitants s'installent à Modi'in, une ville nouvelle entre Tel-Aviv et Jérusalem, dessinée par l'architecte Moshe Safdie.",
+    "id": "עיר",
+    "mot": "עיר",
+    "ref": "mots/ע/עי/עיר.json"
+  },
+  {
+    "annee": 1997,
+    "repere": "Le roi Hussein à Beit Shemesh",
+    "he": "במרץ 1997, אחרי הפיגוע בנהריים, בא חוסיין מלך ירדן לבית שמש וביקש סליחה מהמשפחות.",
+    "fr": "En mars 1997, après l'attentat de Naharayim, le roi Hussein de Jordanie vient à Beit Shemesh et demande pardon aux familles.",
+    "id": "סליחה",
+    "mot": "סליחה",
+    "ref": "mots/ס/סל/סליחה.json"
+  },
+  {
+    "annee": 1998,
+    "repere": "Dana International gagne l'Eurovision",
+    "he": "ב-1998 זכתה דנה אינטרנשיונל במקום הראשון באירוויזיון עם השיר \"דיווה\".",
+    "fr": "En 1998, Dana International remporte la première place à l'Eurovision avec la chanson « Diva ».",
+    "id": "מקום",
+    "mot": "מקום",
+    "ref": "mots/מ/מק/מקום.json"
+  },
+  {
+    "annee": 1999,
+    "repere": "Ehud Barak Premier ministre",
+    "he": "מי ניצח בבחירות במאי 1999? התשובה הנכונה היא אהוד ברק, והוא היה לראש הממשלה.",
+    "fr": "Qui a gagné les élections de mai 1999 ? La bonne réponse est Ehud Barak, qui devient Premier ministre.",
+    "id": "נכון",
+    "mot": "נכון",
+    "ref": "mots/נ/נכ/נכון.json"
+  },
+  {
+    "annee": 1999,
+    "repere": "Séisme en Turquie, l'aide israélienne",
+    "he": "באוגוסט 1999, אחרי רעידת האדמה בטורקיה, נסעה לשם משלחת של צה\"ל כדי לעזור בחיפוש ובהצלה.",
+    "fr": "En août 1999, après le tremblement de terre en Turquie, une délégation de Tsahal s'y rend pour aider aux recherches et au sauvetage.",
+    "id": "עזר",
+    "mot": "עזר",
+    "ref": "mots/ע/עז/עזר.json"
+  },
+  {
+    "annee": 2000,
+    "repere": "Retrait de Tsahal du Sud-Liban",
+    "he": "במאי 2000 יצא צה\"ל מדרום לבנון, אחרי 18 שנים.",
+    "fr": "En mai 2000, Tsahal se retire du Sud-Liban, après dix-huit ans.",
+    "id": "מ",
+    "mot": "מ",
+    "ref": "mots/מ/מ/מ.json"
+  },
+  {
+    "annee": 2001,
+    "repere": "Ariel Sharon, Premier ministre",
+    "he": "ב-2001 נבחר אריאל שרון, אלוף לשעבר, לראש הממשלה.",
+    "fr": "En 2001, Ariel Sharon, ancien général, est élu Premier ministre (littéralement : « tête du gouvernement »).",
+    "id": "ראש",
+    "mot": "ראש",
+    "ref": "mots/ר/רא/ראש.json"
+  },
+  {
+    "annee": 2002,
+    "repere": "Daniel Kahneman, prix Nobel d'économie",
+    "he": "דניאל כהנמן, שזכה ב-2002 בפרס נובל לכלכלה, חקר למה אנשים חכמים מקבלים לפעמים החלטות רעות.",
+    "fr": "Daniel Kahneman, prix Nobel d'économie en 2002, a étudié pourquoi des gens intelligents prennent parfois de mauvaises décisions.",
+    "id": "רע",
+    "mot": "רע",
+    "ref": "mots/ר/רע/רע.json"
+  },
+  {
     "annee": 2003,
     "repere": "Ilan Ramon, premier astronaute israélien",
     "he": "אילן רמון היה הישראלי הראשון בחלל, אבל מעבורת החלל קולומביה לא חזרה מהמשימה ב-2003.",
@@ -106,5 +970,257 @@
     "id": "אבל",
     "mot": "אבל",
     "ref": "mots/א/אב/אבל.json"
+  },
+  {
+    "annee": 2004,
+    "repere": "Gal Fridman, première médaille d'or olympique d'Israël",
+    "he": "ב-2004, במשחקים האולימפיים באתונה, זכתה ישראל בפעם הראשונה במדליית זהב: גל פרידמן ניצח בגלישת רוח.",
+    "fr": "En 2004, aux Jeux olympiques d'Athènes, Israël remporte pour la première fois une médaille d'or : Gal Fridman gagne en planche à voile.",
+    "id": "פעם",
+    "mot": "פעם",
+    "ref": "mots/פ/פע/פעם.json"
+  },
+  {
+    "annee": 2004,
+    "repere": "Aaron Ciechanover et Avram Hershko, prix Nobel de chimie",
+    "he": "אהרן צ'חנובר, שזכה ב-2004 בפרס נובל לכימיה עם אברהם הרשקו, הוא רופא: הוא למד רפואה בירושלים.",
+    "fr": "Aaron Ciechanover, lauréat du prix Nobel de chimie en 2004 avec Avram Hershko, est médecin : il a étudié la médecine à Jérusalem.",
+    "id": "רופא",
+    "mot": "רופא",
+    "ref": "mots/ר/רו/רופא.json"
+  },
+  {
+    "annee": 2005,
+    "repere": "Robert Aumann, prix Nobel d'économie",
+    "he": "ישראל אומן, שזכה ב-2005 בפרס נובל לכלכלה, שאל איך אנשים ומדינות בוחרים בין סכסוך לשיתוף פעולה.",
+    "fr": "Robert (Israël) Aumann, prix Nobel d'économie en 2005, a demandé comment les personnes et les États choisissent entre le conflit et la coopération.",
+    "id": "שאל",
+    "mot": "שאל",
+    "ref": "mots/ש/שא/שאל.json"
+  },
+  {
+    "annee": 2006,
+    "repere": "Deuxième guerre du Liban",
+    "he": "בקיץ 2006, במלחמת לבנון השנייה, עברו על תושבי הצפון שבועות קשים: אלפי רקטות נפלו על האזור.",
+    "fr": "À l'été 2006, pendant la deuxième guerre du Liban, les habitants du Nord vivent des semaines difficiles : des milliers de roquettes tombent sur la région.",
+    "id": "קשה",
+    "mot": "קשה",
+    "ref": "mots/ק/קש/קשה.json"
+  },
+  {
+    "annee": 2007,
+    "repere": "Shimon Peres, président de l'État",
+    "he": "שמעון פרס, שנבחר ב-2007 לנשיא המדינה, נולד בפולין בשם שמעון פרסקי.",
+    "fr": "Shimon Peres, élu président de l'État en 2007, est né en Pologne sous le nom de Szymon Perski.",
+    "id": "שם-2",
+    "mot": "שם",
+    "ref": "mots/ש/שמ/שם-2.json"
+  },
+  {
+    "annee": 2009,
+    "repere": "Les cent ans de Tel-Aviv",
+    "he": "ב-2009 חגגה תל אביב מאה שנה: העיר נוסדה ב-1909, קצת פחות מארבעים שנה לפני קום המדינה.",
+    "fr": "En 2009, Tel-Aviv fête ses cent ans : la ville a été fondée en 1909, un peu moins de quarante ans avant la création de l'État.",
+    "id": "קצת",
+    "mot": "קצת",
+    "ref": "mots/ק/קצ/קצת.json"
+  },
+  {
+    "annee": 2009,
+    "repere": "Ada Yonath, prix Nobel de chimie",
+    "he": "עדה יונת תמיד האמינה במחקר שלה, גם כשמדענים אחרים חשבו שהוא בלתי אפשרי; ב-2009 היא קיבלה פרס נובל לכימיה.",
+    "fr": "Ada Yonath a toujours cru en sa recherche, même quand d'autres scientifiques la jugeaient impossible ; en 2009, elle a reçu le prix Nobel de chimie.",
+    "id": "תמיד",
+    "mot": "תמיד",
+    "ref": "mots/ת/תמ/תמיד.json"
+  },
+  {
+    "annee": 2010,
+    "repere": "Israël entre à l'OCDE",
+    "he": "ב-2010 הצטרפה ישראל ל-OECD, ארגון המדינות המפותחות; מכל המדינות בארגון, בישראל נולדים הכי הרבה תינוקות לכל אישה: כשלושה.",
+    "fr": "En 2010, Israël entre à l'OCDE, l'organisation des pays développés ; de tous les pays membres, c'est en Israël qu'il naît le plus de bébés par femme : environ trois.",
+    "id": "תינוק",
+    "mot": "תינוק",
+    "ref": "mots/ת/תי/תינוק.json"
+  },
+  {
+    "annee": 2011,
+    "repere": "L'été de la protestation sociale",
+    "he": "בקיץ 2011 הקימו צעירים אוהלים בשדרות רוטשילד בתל אביב ומחו על מחירי הדירות.",
+    "fr": "À l'été 2011, des jeunes montent des tentes sur le boulevard Rothschild, à Tel-Aviv, et protestent contre le prix des logements.",
+    "id": "צעיר",
+    "mot": "צעיר",
+    "ref": "mots/צ/צע/צעיר.json"
+  },
+  {
+    "annee": 2011,
+    "repere": "Le tramway de Jérusalem",
+    "he": "ב-2011 נפתחה הרכבת הקלה בירושלים, מפסגת זאב עד הר הרצל: כבר לא צריך אוטובוס כדי לחצות את העיר.",
+    "fr": "En 2011 ouvre le tramway de Jérusalem, de Pisgat Zeev au mont Herzl : on n'a plus besoin de bus pour traverser la ville.",
+    "id": "צריך",
+    "mot": "צריך",
+    "ref": "mots/צ/צר/צריך.json"
+  },
+  {
+    "annee": 2011,
+    "repere": "Dan Shechtman, prix Nobel de chimie",
+    "he": "דן שכטמן, שזכה ב-2011 בפרס נובל לכימיה, גילה סוג חדש של גבישים, שמדענים רבים אמרו שהוא בלתי אפשרי.",
+    "fr": "Dan Shechtman, qui a reçu le prix Nobel de chimie en 2011, a découvert un nouveau type de cristaux, que beaucoup de scientifiques disaient impossible.",
+    "id": "ש",
+    "mot": "ש",
+    "ref": "mots/ש/ש/ש.json"
+  },
+  {
+    "annee": 2011,
+    "repere": "Retour de Gilad Shalit",
+    "he": "ב-18 באוקטובר 2011 שמעה כל המדינה את החדשות: גלעד שליט חזר הביתה אחרי יותר מחמש שנים בשבי.",
+    "fr": "Le 18 octobre 2011, tout le pays apprend la nouvelle : Gilad Shalit est rentré chez lui après plus de cinq ans de captivité.",
+    "id": "שמע",
+    "mot": "שמע",
+    "ref": "mots/ש/שמ/שמע.json"
+  },
+  {
+    "annee": 2011,
+    "repere": "Première interception du Dôme de fer",
+    "he": "\"כיפת ברזל\" היא התשובה של ישראל לרקטות קצרות טווח; באפריל 2011 היא יירטה רקטה בפעם הראשונה.",
+    "fr": "Le « Dôme de fer » est la réponse d'Israël aux roquettes à courte portée ; en avril 2011, il intercepte une roquette pour la première fois.",
+    "id": "תשובה",
+    "mot": "תשובה",
+    "ref": "mots/ת/תש/תשובה.json"
+  },
+  {
+    "annee": 2013,
+    "repere": "Google rachète Waze",
+    "he": "ב-2013 קנתה גוגל את \"ווייז\", אפליקציה ישראלית עם רעיון פשוט: הנהגים מספרים זה לזה איפה יש פקק.",
+    "fr": "En 2013, Google rachète Waze, une application israélienne née d'une idée simple : les conducteurs se signalent les uns aux autres où il y a un bouchon.",
+    "id": "פשוט",
+    "mot": "פשוט",
+    "ref": "mots/פ/פש/פשוט.json"
+  },
+  {
+    "annee": 2017,
+    "repere": "Intel rachète Mobileye",
+    "he": "ב-2017 קנתה אינטל את מובילאיי, חברה מירושלים, בכ-15 מיליארד דולר.",
+    "fr": "En 2017, Intel achète Mobileye, une entreprise de Jérusalem, pour environ 15 milliards de dollars.",
+    "id": "קנה",
+    "mot": "קנה",
+    "ref": "mots/ק/קנ/קנה.json"
+  },
+  {
+    "annee": 2018,
+    "repere": "Train rapide Jérusalem – aéroport Ben Gourion",
+    "he": "מאז 2018 הרכבת המהירה מגיעה מירושלים לנמל התעופה בן גוריון בפחות מחצי שעה.",
+    "fr": "Depuis 2018, le train rapide relie Jérusalem à l'aéroport Ben Gourion en moins d'une demi-heure.",
+    "id": "שעה",
+    "mot": "שעה",
+    "ref": "mots/ש/שע/שעה.json"
+  },
+  {
+    "annee": 2018,
+    "repere": "Netta Barzilai gagne l'Eurovision",
+    "he": "כשנטע ברזילי ניצחה באירוויזיון ב-2018 עם השיר \"טוי\", היא אמרה לקהל: תודה שבחרתם בשונה.",
+    "fr": "Quand Netta Barzilai gagne l'Eurovision en 2018 avec la chanson « Toy », elle dit au public : merci d'avoir choisi la différence.",
+    "id": "תודה",
+    "mot": "תודה",
+    "ref": "mots/ת/תו/תודה.json"
+  },
+  {
+    "annee": 2019,
+    "repere": "L'Eurovision à Tel-Aviv",
+    "he": "במאי 2019 נערך האירוויזיון פה, בישראל: אלפי אורחים מכל אירופה הגיעו לתל אביב.",
+    "fr": "En mai 2019, l'Eurovision a lieu ici, en Israël : des milliers de visiteurs venus de toute l'Europe arrivent à Tel-Aviv.",
+    "id": "פה",
+    "mot": "פה",
+    "ref": "mots/פ/פה/פה.json"
+  },
+  {
+    "annee": 2019,
+    "repere": "La sonde Bereshit atteint la Lune",
+    "he": "שלושה מהנדסים צעירים רצו להנחית חללית ישראלית על הירח; ב-11 באפריל 2019 החללית שלהם, \"בראשית\", הגיעה לירח אבל התרסקה בנחיתה.",
+    "fr": "Trois jeunes ingénieurs voulaient poser une sonde israélienne sur la Lune ; le 11 avril 2019, leur sonde, « Bereshit », atteint la Lune mais s'écrase à l'alunissage.",
+    "id": "רצה",
+    "mot": "רצה",
+    "ref": "mots/ר/רצ/רצה.json"
+  },
+  {
+    "annee": 2020,
+    "repere": "Pandémie de Covid-19 : le masque obligatoire",
+    "he": "באפריל 2020, בזמן מגפת הקורונה, כל מי שיצא מהבית היה חייב לכסות את הפה ואת האף במסכה.",
+    "fr": "En avril 2020, pendant l'épidémie de Covid-19, quiconque sortait de chez lui devait se couvrir la bouche et le nez avec un masque.",
+    "id": "פה-2",
+    "mot": "פה",
+    "ref": "mots/פ/פה/פה-2.json"
+  },
+  {
+    "annee": 2020,
+    "repere": "Accords d'Abraham",
+    "he": "ב-15 בספטמבר 2020 נחתמו הסכמי אברהם בבית הלבן בוושינגטון: שם חתמה ישראל על הסכמים עם איחוד האמירויות ועם בחריין.",
+    "fr": "Le 15 septembre 2020, les accords d'Abraham sont signés à la Maison-Blanche, à Washington : c'est là qu'Israël signe des accords avec les Émirats arabes unis et Bahreïn.",
+    "id": "שם",
+    "mot": "שם",
+    "ref": "mots/ש/שמ/שם.json"
+  },
+  {
+    "annee": 2021,
+    "repere": "Artem Dolgopyat, médaille d'or aux Jeux de Tokyo",
+    "he": "ב-2021 קרה בטוקיו דבר שלא קרה מאז 2004: ספורטאי ישראלי, ארטיום דולגופיאט, זכה במדליית זהב אולימפית.",
+    "fr": "En 2021, il se produit à Tokyo ce qui n'était plus arrivé depuis 2004 : un sportif israélien, Artem Dolgopyat, remporte une médaille d'or olympique.",
+    "id": "קרה",
+    "mot": "קרה",
+    "ref": "mots/ק/קר/קרה.json"
+  },
+  {
+    "annee": 2021,
+    "repere": "Linoy Ashram, médaille d'or aux Jeux de Tokyo",
+    "he": "מדליית הזהב של לינוי אשרם בטוקיו, ב-2021, הייתה מדליית הזהב האולימפית הראשונה של ספורטאית ישראלית.",
+    "fr": "La médaille d'or de Linoy Ashram à Tokyo, en 2021, est la première médaille d'or olympique d'une sportive israélienne.",
+    "id": "של",
+    "mot": "של",
+    "ref": "mots/ש/של/של.json"
+  },
+  {
+    "annee": 2021,
+    "repere": "Isaac Herzog, président de l'État",
+    "he": "ב-2021 הגיע תורו של יצחק הרצוג: הוא נבחר לנשיא המדינה, כמו אביו, חיים הרצוג, לפניו.",
+    "fr": "En 2021 vient le tour d'Isaac Herzog : il est élu président de l'État, comme son père, Haïm Herzog, avant lui.",
+    "id": "תור",
+    "mot": "תור",
+    "ref": "mots/ת/תו/תור.json"
+  },
+  {
+    "annee": 2022,
+    "repere": "Eytan Stibbe, deuxième Israélien dans l'espace",
+    "he": "ב-2022 טס איתן סטיבה לתחנת החלל הבין-לאומית וראה את כדור הארץ מלמעלה.",
+    "fr": "En 2022, Eytan Stibbe s'envole pour la Station spatiale internationale et voit la Terre d'en haut.",
+    "id": "ראה",
+    "mot": "ראה",
+    "ref": "mots/ר/רא/ראה.json"
+  },
+  {
+    "annee": 2023,
+    "repere": "La ligne rouge du tramway de Tel-Aviv",
+    "he": "ב-2023 נפתח הקו האדום של הרכבת הקלה, ומאז קל יותר לנסוע מפתח תקווה לתל אביב ולבת ים.",
+    "fr": "En 2023 ouvre la ligne rouge du tramway (en hébreu, le « train léger »), et il est depuis plus facile d'aller de Petah Tikva à Tel-Aviv et à Bat Yam.",
+    "id": "קל",
+    "mot": "קל",
+    "ref": "mots/ק/קל/קל.json"
+  },
+  {
+    "annee": 2024,
+    "repere": "Tom Reuveny, médaille d'or aux Jeux de Paris",
+    "he": "עד 2024 זכתה ישראל רק בשלוש מדליות זהב אולימפיות; בפריז הוסיף טום ראובני את הרביעית, בגלישת רוח.",
+    "fr": "Jusqu'en 2024, Israël n'avait gagné que trois médailles d'or olympiques ; à Paris, Tom Reuveny ajoute la quatrième, en planche à voile.",
+    "id": "רק",
+    "mot": "רק",
+    "ref": "mots/ר/רק/רק.json"
+  },
+  {
+    "annee": 2024,
+    "repere": "Jeux olympiques de Paris : sept médailles",
+    "he": "שנת 2024 הייתה שנה של שיא לספורט הישראלי: במשחקים האולימפיים בפריז זכתה ישראל בשבע מדליות.",
+    "fr": "L'année 2024 est une année record pour le sport israélien : aux Jeux olympiques de Paris, Israël remporte sept médailles.",
+    "id": "שנה",
+    "mot": "שנה",
+    "ref": "mots/ש/שנ/שנה.json"
   }
 ]

@@ -21,12 +21,32 @@
     {
       "id": "זכר",
       "type": "present"
+    },
+    {
+      "id": "זכר",
+      "type": "present ms"
+    }
+  ],
+  "זוכרות": [
+    {
+      "id": "זכר",
+      "type": "present fp"
+    }
+  ],
+  "זוכרים": [
+    {
+      "id": "זכר",
+      "type": "present mp"
     }
   ],
   "זוכרת": [
     {
       "id": "זכר",
       "type": "present_feminin"
+    },
+    {
+      "id": "זכר",
+      "type": "present fs"
     }
   ],
   "זכור": [
@@ -37,6 +57,10 @@
     {
       "id": "זכר",
       "type": "participe_passif"
+    },
+    {
+      "id": "זכר",
+      "type": "imperatif ms"
     }
   ],
   "זכר": [
@@ -47,6 +71,70 @@
     {
       "id": "זכר",
       "type": "imperatif"
+    },
+    {
+      "id": "זכר",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "זכר",
+      "type": "imperatif ms"
+    }
+  ],
+  "זכרה": [
+    {
+      "id": "זכר",
+      "type": "passe 3fs"
+    }
+  ],
+  "זכרו": [
+    {
+      "id": "זכר",
+      "type": "passe 3p"
+    },
+    {
+      "id": "זכר",
+      "type": "imperatif p"
+    }
+  ],
+  "זכרי": [
+    {
+      "id": "זכר",
+      "type": "imperatif fs"
+    }
+  ],
+  "זכרנו": [
+    {
+      "id": "זכר",
+      "type": "passe 1p"
+    }
+  ],
+  "זכרת": [
+    {
+      "id": "זכר",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "זכר",
+      "type": "passe 2fs"
+    }
+  ],
+  "זכרתי": [
+    {
+      "id": "זכר",
+      "type": "passe 1s"
+    }
+  ],
+  "זכרתם": [
+    {
+      "id": "זכר",
+      "type": "passe 2mp"
+    }
+  ],
+  "זכרתן": [
+    {
+      "id": "זכר",
+      "type": "passe 2fp"
     }
   ],
   "זמן": [

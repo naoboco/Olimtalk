@@ -62,6 +62,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Début de la période d'austérité (tsena)",
+      "he": "ב-1949 התחילה תקופת הצנע: הממשלה חילקה את האוכל בתלושים, לכל משפחה לפי מספר הנפשות.",
+      "fr": "En 1949 commence la période d'austérité : le gouvernement distribue la nourriture contre des tickets, à chaque famille selon le nombre de personnes."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מזון",
@@ -143,10 +151,63 @@
         "binyan": "paal",
         "fr": "manger",
         "ref": "mots/א/אכ/אכל.json"
+      },
+      {
+        "mot": "נאכל",
+        "nikud": "נֶאֱכַל",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être mangé",
+        "ref": null
+      },
+      {
+        "mot": "האכיל",
+        "nikud": "הֶאֱכִיל",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "nourrir, donner à manger",
+        "ref": null
+      },
+      {
+        "mot": "אכילה",
+        "nikud": "אֲכִילָה",
+        "nature": "nom",
+        "fr": "fait de manger, alimentation",
+        "ref": null
+      },
+      {
+        "mot": "מאכל",
+        "nikud": "מַאֲכָל",
+        "nature": "nom",
+        "fr": "mets, plat, aliment",
+        "ref": null
+      },
+      {
+        "mot": "אכיל",
+        "nikud": "אָכִיל",
+        "nature": "adjectif",
+        "fr": "comestible",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -25,6 +25,8 @@
    - *אני מרגיש רע היום.* — Je me sens mal aujourd'hui.
    - *לא קרה שום דבר רע.* — Il n'est rien arrivé de mal.
 
+**Histoire, 2002** (Daniel Kahneman, prix Nobel d'économie) : דניאל כהנמן, שזכה ב-2002 בפרס נובל לכלכלה, חקר למה אנשים חכמים מקבלים לפעמים החלטות רעות. — Daniel Kahneman, prix Nobel d'économie en 2002, a étudié pourquoi des gens intelligents prennent parfois de mauvaises décisions.
+
 **Formes** : féminin רָעָה · pluriel רָעִים · féminin pluriel רָעוֹת
 
 **Synonymes** : גרוע (très mauvais, pire) · מרושע (méchant, malveillant)
@@ -32,6 +34,8 @@
 **Contraires** : [טוב](../../ט/טו/page.md#טוב)
 
 **Voir aussi** : רוע (la méchanceté, le mal) · [קשה](../../ק/קש/page.md#קשה)
+
+**Même racine ר-ע-ע** : הרע (hif'il, faire du mal ; empirer) · הורע (houf'al, s'aggraver, se détériorer) · רוע (méchanceté, mal) · רעה (mal, malheur) · הרעה (aggravation, détérioration) · רעוע (délabré, branlant) · לרוע המזל (par malchance, malheureusement)
 
 **Expressions**
 
@@ -45,6 +49,8 @@
 **Pour sourire** : אין חדשות רעות: יש רק חדשות שעוד לא התרגלנו אליהן. — Il n'y a pas de mauvaises nouvelles : seulement des nouvelles auxquelles on ne s'est pas encore habitué.
 
 **À savoir** : Ne pas confondre avec רֵעַ (RÉ-a), « ami, prochain », mot soutenu qui s'écrit aussi רע (ואהבת לרעך כמוך), ni avec רעב (affamé).
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [Le comparatif et le superlatif](../../../grammaire/comparatif-et-superlatif.md)
 
 **Origine** : biblique
 

@@ -19,6 +19,32 @@
     {
       "id": "הבין",
       "type": "lemme"
+    },
+    {
+      "id": "הבין",
+      "type": "passe 3ms"
+    }
+  ],
+  "הבינה": [
+    {
+      "id": "הבין",
+      "type": "passe 3fs"
+    }
+  ],
+  "הבינו": [
+    {
+      "id": "הבין",
+      "type": "passe 3p"
+    },
+    {
+      "id": "הבין",
+      "type": "imperatif p"
+    }
+  ],
+  "הביני": [
+    {
+      "id": "הבין",
+      "type": "imperatif fs"
     }
   ],
   "הביתה": [
@@ -31,12 +57,50 @@
     {
       "id": "הבין",
       "type": "imperatif"
+    },
+    {
+      "id": "הבין",
+      "type": "imperatif ms"
     }
   ],
   "הבנה": [
     {
       "id": "הבין",
       "type": "nom_action"
+    }
+  ],
+  "הבנו": [
+    {
+      "id": "הבין",
+      "type": "passe 1p"
+    }
+  ],
+  "הבנת": [
+    {
+      "id": "הבין",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "הבין",
+      "type": "passe 2fs"
+    }
+  ],
+  "הבנתי": [
+    {
+      "id": "הבין",
+      "type": "passe 1s"
+    }
+  ],
+  "הבנתם": [
+    {
+      "id": "הבין",
+      "type": "passe 2mp"
+    }
+  ],
+  "הבנתן": [
+    {
+      "id": "הבין",
+      "type": "passe 2fp"
     }
   ],
   "הוא": [
@@ -61,12 +125,32 @@
     {
       "id": "הלך",
       "type": "present"
+    },
+    {
+      "id": "הלך",
+      "type": "present ms"
+    }
+  ],
+  "הולכות": [
+    {
+      "id": "הלך",
+      "type": "present fp"
+    }
+  ],
+  "הולכים": [
+    {
+      "id": "הלך",
+      "type": "present mp"
     }
   ],
   "הולכת": [
     {
       "id": "הלך",
       "type": "present_feminin"
+    },
+    {
+      "id": "הלך",
+      "type": "present fs"
     }
   ],
   "היא": [
@@ -83,6 +167,24 @@
     {
       "id": "היה",
       "type": "imperatif"
+    },
+    {
+      "id": "היה",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "היה",
+      "type": "imperatif ms"
+    }
+  ],
+  "היו": [
+    {
+      "id": "היה",
+      "type": "passe 3p"
+    },
+    {
+      "id": "היה",
+      "type": "imperatif p"
     }
   ],
   "היום": [
@@ -91,22 +193,68 @@
       "type": "lemme"
     }
   ],
+  "היי": [
+    {
+      "id": "היה",
+      "type": "imperatif fs"
+    }
+  ],
+  "היינו": [
+    {
+      "id": "היה",
+      "type": "passe 1p"
+    }
+  ],
+  "היית": [
+    {
+      "id": "היה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "היה",
+      "type": "passe 2fs"
+    }
+  ],
   "הייתה": [
     {
       "id": "היה",
       "type": "autre"
+    },
+    {
+      "id": "היה",
+      "type": "passe 3fs"
     }
   ],
   "הייתי": [
     {
       "id": "היה",
       "type": "autre"
+    },
+    {
+      "id": "היה",
+      "type": "passe 1s"
+    }
+  ],
+  "הייתם": [
+    {
+      "id": "היה",
+      "type": "passe 2mp"
+    }
+  ],
+  "הייתן": [
+    {
+      "id": "היה",
+      "type": "passe 2fp"
     }
   ],
   "היתה": [
     {
       "id": "היה",
       "type": "autre"
+    },
+    {
+      "id": "היה",
+      "type": "passe 3fs"
     }
   ],
   "הליכה": [
@@ -119,6 +267,56 @@
     {
       "id": "הלך",
       "type": "lemme"
+    },
+    {
+      "id": "הלך",
+      "type": "passe 3ms"
+    }
+  ],
+  "הלכה": [
+    {
+      "id": "הלך",
+      "type": "passe 3fs"
+    }
+  ],
+  "הלכו": [
+    {
+      "id": "הלך",
+      "type": "passe 3p"
+    }
+  ],
+  "הלכנו": [
+    {
+      "id": "הלך",
+      "type": "passe 1p"
+    }
+  ],
+  "הלכת": [
+    {
+      "id": "הלך",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "הלך",
+      "type": "passe 2fs"
+    }
+  ],
+  "הלכתי": [
+    {
+      "id": "הלך",
+      "type": "passe 1s"
+    }
+  ],
+  "הלכתם": [
+    {
+      "id": "הלך",
+      "type": "passe 2mp"
+    }
+  ],
+  "הלכתן": [
+    {
+      "id": "הלך",
+      "type": "passe 2fp"
     }
   ],
   "הם": [

@@ -22,6 +22,8 @@
    - *קפה עם חלב, בבקשה.* — Un café au lait, s'il vous plaît.
    - *דירה עם מרפסת.* — Un appartement avec balcon.
 
+**Histoire, 1984** (Gouvernement d'union nationale, rotation Peres-Shamir) : ב-1984 הקים שמעון פרס ממשלת אחדות לאומית עם יצחק שמיר, ואחרי שנתיים התחלפו השניים בתפקיד ראש הממשלה. — En 1984, Shimon Peres forme un gouvernement d'union nationale avec Yitzhak Shamir ; au bout de deux ans, les deux hommes échangent leurs places à la tête du gouvernement.
+
 **Formes** : avec suffixe אִתִּי (avec moi) · avec suffixe אִתְּךָ (avec toi (à un homme) ; à une femme : אִתָּךְ) · avec suffixe אִתּוֹ (avec lui) · avec suffixe אִתָּהּ (avec elle) · avec suffixe אִתָּנוּ (avec nous) · avec suffixe אִתָּם (avec eux) · avec suffixe עִמִּי (avec moi (soutenu))
 
 **Synonymes** : יחד (ensemble)
@@ -42,6 +44,8 @@
 **Pour sourire** : עם חברים כאלה, מי צריך אויבים? — Avec des amis pareils, qui a besoin d'ennemis ?
 
 **À savoir** : Avec un pronom, la langue courante dit איתי, איתך, איתו… ; עימי, עימך appartiennent à la langue soutenue. Homographe : עַם (am), « peuple », comme dans עם ישראל ; sans nikud, les deux s'écrivent עם. Le moyen (« écrire avec un stylo ») se dit plutôt avec ב : לכתוב בעט.
+
+**Grammaire** : [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md)
 
 **Origine** : biblique
 

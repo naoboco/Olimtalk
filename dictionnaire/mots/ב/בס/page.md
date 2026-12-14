@@ -22,9 +22,13 @@
    - *המסמכים שלך בסדר.* — Tes documents sont en règle.
    - *הוא בחור בסדר.* — C'est un type bien.
 
+**Histoire, 1961** (Lancement de la fusée Shavit 2) : ב-5 ביולי 1961 שיגרה ישראל את "שביט 2", טיל המחקר הראשון שלה, והכול עבר בסדר. — Le 5 juillet 1961, Israël lance « Shavit 2 », sa première fusée de recherche, et tout se passe bien.
+
 **Synonymes** : [טוב](../../ט/טו/page.md#טוב) · סבבה (super, ça marche (argot, de l'arabe)) · אוקיי (OK)
 
 **Voir aussi** : סדר (ordre) · מסודר (rangé, en règle) · [כן](../../כ/כנ/page.md#כן) · [נכון](../../נ/נכ/page.md#נכון)
+
+**Même racine ס-ד-ר** : סידר (pi'el, ranger, arranger, organiser) · סודר (pou'al, être rangé, être arrangé) · הסדיר (hif'il, régler, régulariser) · הוסדר (houf'al, être réglé, être régularisé) · הסתדר (hitpa'el, s'arranger, se débrouiller ; s'entendre) · סדר (ordre ; Séder (repas de Pessah)) · סידור (arrangement, rangement ; livre de prières) · סדרה (série) · הסדר (arrangement, accord) · הסתדרות (organisation ; la Histadrout (confédération syndicale)) · מסדר (rassemblement, revue (armée) ; ordre (religieux)) · סדרן (placeur, ouvreur ; régulateur) · מסודר (rangé, organisé ; en règle) · סדיר (régulier)
 
 **Expressions**
 
@@ -38,5 +42,7 @@
 **Pour sourire** : 'יהיה בסדר': התוכנית הלאומית לכל מצב. — « Ça va aller » : le plan national pour toute situation.
 
 **À savoir** : Formé de ב (dans) et de סדר (ordre) : mot à mot « en ordre ». Accent sur SE : be-SE-der. Invariable.
+
+**Grammaire** : [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 Fiche : [בסדר.json](בסדר.json) · non relue

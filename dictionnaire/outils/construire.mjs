@@ -39,6 +39,9 @@ for (const { chemin, entree } of lireDossier('grammaire/regles')) {
   if (!e.length && chemin !== `grammaire/regles/${entree.id}.json`) erreurs.push(`${chemin} — devrait s'appeler grammaire/regles/${entree.id}.json`);
   if (!e.length) regles.set(entree.id, entree);
 }
+for (const f of parId.values()) {
+  if (f.image?.fichier && !fs.existsSync(path.join(DICO, f.image.fichier))) erreurs.push(`${cheminDe(f.id)} — image.fichier : « ${f.image.fichier} » n'existe pas`);
+}
 for (const f of parId.values()) for (const id of f.regles ?? []) if (!regles.has(id)) erreurs.push(`${cheminDe(f.id)} — regles : « ${id} » n'existe pas`);
 for (const r of regles.values()) for (const id of r.voir_aussi ?? []) if (!regles.has(id)) erreurs.push(`grammaire/regles/${r.id}.json — voir_aussi : « ${id} » n'existe pas`);
 
@@ -171,12 +174,15 @@ for (const l of lettresPresentes) {
 }
 
 // ── Grammaire ──
+// Les binyanim se lisent dans l'ordre des grammaires : la vue d'ensemble, puis pa'al, nif'al, pi'el, pu'al, hif'il, huf'al, hitpa'el.
+const ORDRE_BINYANIM = ['binyanim-vue-d-ensemble', 'binyan-paal', 'binyan-nifal', 'binyan-piel', 'binyan-pual', 'binyan-hifil', 'binyan-hufal', 'binyan-hitpael'];
+const rangBinyan = (r) => (ORDRE_BINYANIM.includes(r.id) ? ORDRE_BINYANIM.indexOf(r.id) : ORDRE_BINYANIM.length);
 const CATEGORIES = {
   ecriture: 'Écriture et lecture', mot: 'Formation des mots', nom: 'Le nom', adjectif: "L'adjectif", pronom: 'Les pronoms',
   preposition: 'Les prépositions', phrase: 'La phrase', verbe: 'Le verbe', binyan: 'Les binyanim', nombre: 'Les nombres',
 };
 const reglesTriees = [...regles.values()].sort((a, b) =>
-  Object.keys(CATEGORIES).indexOf(a.categorie) - Object.keys(CATEGORIES).indexOf(b.categorie) || a.niveau - b.niveau || ordreSimple(a.id, b.id));
+  Object.keys(CATEGORIES).indexOf(a.categorie) - Object.keys(CATEGORIES).indexOf(b.categorie) || rangBinyan(a) - rangBinyan(b) || a.niveau - b.niveau || ordreSimple(a.id, b.id));
 for (const r of reglesTriees) {
   const { navigation, ...reste } = r;
   if (reste.modele) reste.modele = { ...reste.modele, ref: refDe(cible(reste.modele)) };
@@ -264,8 +270,21 @@ sorties.set('index/liens-manquants.json', enJson(
   [...manquants].map(([mot, cite_par]) => ({ mot, cite_par: [...new Set(cite_par)] }))
     .sort((a, b) => b.cite_par.length - a.cite_par.length || ordreHe(a.mot, b.mot)),
 ));
+// Images : celles qui existent, et celles qui restent à produire, les mots les plus fréquents d'abord, avec la
+// consigne complète à donner au générateur (style commun de images/style.json + sujet de la fiche).
+const fichierStyle = path.join(DICO, 'images/style.json');
+const style = fs.existsSync(fichierStyle) ? JSON.parse(fs.readFileSync(fichierStyle, 'utf8')) : null;
+const parFrequence = (a, b) => (a.frequence?.rang ?? Infinity) - (b.frequence?.rang ?? Infinity) || comparer(a, b);
 sorties.set('index/images-a-produire.json', enJson(
-  fiches.filter((f) => f.image && !f.image.fichier).map((f) => ({ id: f.id, sujet: f.image.sujet, cible: `images/${pageDe(f.id)[0]}/${f.id}.webp` })),
+  fiches.filter((f) => f.image && !f.image.fichier).sort(parFrequence).map((f) => ({
+    id: f.id, glose: glose(f), sujet: f.image.sujet,
+    consigne: style ? style.consigne.replace('{sujet}', f.image.sujet) : f.image.sujet,
+    cible: `images/${pageDe(f.id)[0]}/${f.id}.webp`,
+  })),
+));
+const illustrees = fiches.filter((f) => f.image?.fichier);
+sorties.set('index/images.json', enJson(
+  illustrees.map((f) => ({ id: f.id, glose: glose(f), fichier: f.image.fichier, sujet: f.image.sujet, source: f.image.source ?? null, ref: cheminDe(f.id) })),
 ));
 
 // ── Histoire : les phrases d'exemple datées, mises bout à bout, font une frise ──
@@ -290,6 +309,7 @@ sorties.set('index.json', enJson({
   fiches: fiches.length,
   racines: familles.size,
   regles_de_grammaire: regles.size,
+  images: illustrees.length,
   lettres: lettresPresentes.map((l) => ({
     lettre: l, nom: NOMS_LETTRES[l], fiches: fiches.filter((f) => pageDe(f.id)[0] === l).length,
     pages: pages.filter((p) => p[0] === l).length, ref: `mots/${l}/index.json`,
@@ -306,12 +326,13 @@ sorties.set('index.json', enJson({
     niveaux: 'index/niveaux.json',
     frequence: 'index/frequence.json',
     liens_manquants: 'index/liens-manquants.json',
+    images: 'index/images.json',
     images_a_produire: 'index/images-a-produire.json',
   },
 }));
 sorties.set('SOMMAIRE.md', [
   '# Dictionnaire hébreu — sommaire', '',
-  `${fiches.length} fiches · ${familles.size} racines · ${regles.size} règles de grammaire · écrit par \`outils/construire.mjs\``, '',
+  `${fiches.length} fiches · ${familles.size} racines · ${regles.size} règles de grammaire · ${illustrees.length} images · écrit par \`outils/construire.mjs\``, '',
   "[Grammaire](GRAMMAIRE.md) · [L'histoire d'Israël par les exemples](HISTOIRE.md)", '',
   ...lettresPresentes.flatMap((l) => [
     `## ${l} · ${NOMS_LETTRES[l]}`, '',

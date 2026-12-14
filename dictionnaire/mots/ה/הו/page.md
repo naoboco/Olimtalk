@@ -21,6 +21,8 @@
    - *דוד הוא רופא.* — David est médecin.
    - *המנהל הוא האיש עם המשקפיים.* — Le directeur, c'est l'homme aux lunettes.
 
+**Histoire, 1966** (Shmuel Yosef Agnon, prix Nobel de littérature) : ב-1966 קיבל הסופר ש״י עגנון את פרס נובל לספרות. הוא הסופר הראשון שקיבל את הפרס על ספרים בעברית. — En 1966, l'écrivain Shmuel Yosef Agnon reçoit le prix Nobel de littérature. Il est le premier écrivain à recevoir ce prix pour des livres en hébreu.
+
 **Voir aussi** : [היא](../../ה/הי/page.md#היא) · [הם](../../ה/המ/page.md#הם) · [זה](../../ז/זה/page.md#זה) · [אני](../../א/אנ/page.md#אני) · [אתה](../../א/את/page.md#אתה)
 
 **Expressions**
@@ -32,6 +34,8 @@
 **Pour sourire** : הוא תמיד צודק. רק תשאלו אותו. — Il a toujours raison. Il suffit de le lui demander.
 
 **À savoir** : L'hébreu n'a pas de verbe « être » au présent : on dit דוד רופא ou דוד הוא רופא. Tout nom masculin se reprend par הוא, même une chose : השולחן? הוא בסלון (la table ? elle est au salon).
+
+**Grammaire** : [Les pronoms personnels](../../../grammaire/pronoms-personnels.md) · [Les démonstratifs : זה, זאת, אלה](../../../grammaire/demonstratifs.md) · [La phrase sans verbe « être »](../../../grammaire/phrase-sans-verbe-etre.md)
 
 **Origine** : biblique
 

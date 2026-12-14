@@ -1,13 +1,64 @@
 {
   "racine": "פ-ע-מ",
-  "sens": null,
+  "sens": "le coup, le battement ; d'où « une fois »",
+  "note": "Le verbe פָּעַם (battre, en parlant du cœur) s'écrit comme le nom פעם.",
   "mots": [
+    {
+      "mot": "נפעם",
+      "nikud": "נִפְעַם",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être ému, bouleversé",
+      "ref": null
+    },
     {
       "mot": "פעם",
       "nikud": "פַּעַם",
       "nature": "nom",
-      "fr": "fois",
+      "fr": "fois ; autrefois",
       "ref": "mots/פ/פע/פעם.json"
+    },
+    {
+      "mot": "פעימה",
+      "nikud": "פְּעִימָה",
+      "nature": "nom",
+      "fr": "battement, pulsation",
+      "ref": null
+    },
+    {
+      "mot": "פעמון",
+      "nikud": "פַּעֲמוֹן",
+      "nature": "nom",
+      "fr": "cloche, sonnette",
+      "ref": null
+    },
+    {
+      "mot": "פעמיים",
+      "nikud": "פַּעֲמַיִם",
+      "nature": "adverbe",
+      "fr": "deux fois",
+      "ref": null
+    },
+    {
+      "mot": "לפעמים",
+      "nikud": "לִפְעָמִים",
+      "nature": "adverbe",
+      "fr": "parfois, quelquefois",
+      "ref": null
+    },
+    {
+      "mot": "הפעם",
+      "nikud": "הַפַּעַם",
+      "nature": "adverbe",
+      "fr": "cette fois-ci",
+      "ref": null
+    },
+    {
+      "mot": "אף פעם",
+      "nikud": "אַף פַּעַם",
+      "nature": "locution",
+      "fr": "jamais",
+      "ref": null
     }
   ]
 }

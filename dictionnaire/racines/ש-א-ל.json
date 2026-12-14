@@ -1,14 +1,87 @@
 {
   "racine": "ש-א-ל",
-  "sens": null,
+  "sens": "demander ; emprunter",
   "mots": [
     {
       "mot": "שאל",
       "nikud": "שָׁאַל",
       "nature": "verbe",
       "binyan": "paal",
-      "fr": "demander, poser une question, interroger",
+      "fr": "demander ; emprunter",
       "ref": "mots/ש/שא/שאל.json"
+    },
+    {
+      "mot": "נשאל",
+      "nikud": "נִשְׁאַל",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être interrogé ; être demandé",
+      "ref": null
+    },
+    {
+      "mot": "השאיל",
+      "nikud": "הִשְׁאִיל",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "prêter",
+      "ref": null
+    },
+    {
+      "mot": "הושאל",
+      "nikud": "הֻשְׁאַל",
+      "nature": "verbe",
+      "binyan": "hufal",
+      "fr": "être prêté",
+      "ref": null
+    },
+    {
+      "mot": "שאלה",
+      "nikud": "שְׁאֵלָה",
+      "nature": "nom",
+      "fr": "question",
+      "ref": null
+    },
+    {
+      "mot": "שאלון",
+      "nikud": "שְׁאֵלוֹן",
+      "nature": "nom",
+      "fr": "questionnaire",
+      "ref": null
+    },
+    {
+      "mot": "שאילה",
+      "nikud": "שְׁאִילָה",
+      "nature": "nom",
+      "fr": "emprunt (d'un objet)",
+      "ref": null
+    },
+    {
+      "mot": "השאלה",
+      "nikud": "הַשְׁאָלָה",
+      "nature": "nom",
+      "fr": "prêt",
+      "ref": null
+    },
+    {
+      "mot": "מושאל",
+      "nikud": "מֻשְׁאָל",
+      "nature": "adjectif",
+      "fr": "emprunté ; figuré (sens)",
+      "ref": null
+    },
+    {
+      "mot": "משאלה",
+      "nikud": "מִשְׁאָלָה",
+      "nature": "nom",
+      "fr": "souhait, vœu",
+      "ref": null
+    },
+    {
+      "mot": "משאל",
+      "nikud": "מִשְׁאָל",
+      "nature": "nom",
+      "fr": "sondage, consultation",
+      "ref": null
     }
   ]
 }

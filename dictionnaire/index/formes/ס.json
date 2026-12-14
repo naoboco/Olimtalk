@@ -33,6 +33,22 @@
     {
       "id": "נסע",
       "type": "imperatif"
+    },
+    {
+      "id": "נסע",
+      "type": "imperatif ms"
+    }
+  ],
+  "סעו": [
+    {
+      "id": "נסע",
+      "type": "imperatif p"
+    }
+  ],
+  "סעי": [
+    {
+      "id": "נסע",
+      "type": "imperatif fs"
     }
   ],
   "ספר": [

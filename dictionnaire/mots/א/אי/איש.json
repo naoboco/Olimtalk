@@ -132,6 +132,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1950,
+      "repere": "Opération Ezra et Néhémie, les Juifs d'Irak",
+      "he": "ב-1950 וב-1951 עלו לישראל כ-120 אלף איש מעיראק במבצע עזרא ונחמיה.",
+      "fr": "En 1950 et 1951, environ 120 000 personnes immigrent d'Irak en Israël par l'opération Ezra et Néhémie."
+    }
+  ],
   "synonymes": [
     {
       "mot": "גבר",
@@ -207,7 +215,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

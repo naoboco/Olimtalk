@@ -244,9 +244,84 @@
       "ref": "mots/ב/בנ/בן.json"
     },
     "racine": "racines/ב-י-ת.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ביית",
+        "nikud": "בִּיֵּת",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "domestiquer, apprivoiser",
+        "ref": null
+      },
+      {
+        "mot": "ביתן",
+        "nikud": "בִּיתָן",
+        "nature": "nom",
+        "fr": "pavillon, stand, kiosque",
+        "ref": null
+      },
+      {
+        "mot": "ביות",
+        "nikud": "בִּיּוּת",
+        "nature": "nom",
+        "fr": "domestication",
+        "ref": null
+      },
+      {
+        "mot": "ביתי",
+        "nikud": "בֵּיתִי",
+        "nature": "adjectif",
+        "fr": "domestique, de la maison, fait maison",
+        "ref": null
+      },
+      {
+        "mot": "מבוית",
+        "nikud": "מְבֻיָּת",
+        "nature": "adjectif",
+        "fr": "domestiqué, apprivoisé",
+        "ref": null
+      },
+      {
+        "mot": "הביתה",
+        "nikud": "הַבַּיְתָה",
+        "nature": "adverbe",
+        "fr": "à la maison (en y allant)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "article-defini",
+        "titre": "L'article défini ה",
+        "ref": "grammaire/regles/article-defini.json"
+      },
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

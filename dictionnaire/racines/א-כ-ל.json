@@ -1,14 +1,7 @@
 {
   "racine": "א-כ-ל",
-  "sens": null,
+  "sens": "manger",
   "mots": [
-    {
-      "mot": "אוכל",
-      "nikud": "אֹכֶל",
-      "nature": "nom",
-      "fr": "nourriture, à manger",
-      "ref": "mots/א/או/אוכל.json"
-    },
     {
       "mot": "אכל",
       "nikud": "אָכַל",
@@ -16,6 +9,50 @@
       "binyan": "paal",
       "fr": "manger",
       "ref": "mots/א/אכ/אכל.json"
+    },
+    {
+      "mot": "נאכל",
+      "nikud": "נֶאֱכַל",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être mangé",
+      "ref": null
+    },
+    {
+      "mot": "האכיל",
+      "nikud": "הֶאֱכִיל",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "nourrir, donner à manger",
+      "ref": null
+    },
+    {
+      "mot": "אוכל",
+      "nikud": "אֹכֶל",
+      "nature": "nom",
+      "fr": "nourriture",
+      "ref": "mots/א/או/אוכל.json"
+    },
+    {
+      "mot": "אכילה",
+      "nikud": "אֲכִילָה",
+      "nature": "nom",
+      "fr": "fait de manger, alimentation",
+      "ref": null
+    },
+    {
+      "mot": "מאכל",
+      "nikud": "מַאֲכָל",
+      "nature": "nom",
+      "fr": "mets, plat, aliment",
+      "ref": null
+    },
+    {
+      "mot": "אכיל",
+      "nikud": "אָכִיל",
+      "nature": "adjectif",
+      "fr": "comestible",
+      "ref": null
     }
   ]
 }

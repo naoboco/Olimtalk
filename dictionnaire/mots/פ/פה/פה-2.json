@@ -105,6 +105,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2020,
+      "repere": "Pandémie de Covid-19 : le masque obligatoire",
+      "he": "באפריל 2020, בזמן מגפת הקורונה, כל מי שיצא מהבית היה חייב לכסות את הפה ואת האף במסכה.",
+      "fr": "En avril 2020, pendant l'épidémie de Covid-19, quiconque sortait de chez lui devait se couvrir la bouche et le nez avec un masque."
+    }
+  ],
   "synonymes": [
     {
       "mot": "פתח",
@@ -191,7 +199,23 @@
         "ref": "mots/פ/פה/פה.json"
       }
     ],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

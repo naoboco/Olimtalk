@@ -1,0 +1,243 @@
+{
+  "id": "phrase-sans-verbe-etre",
+  "titre": "La phrase sans verbe « être »",
+  "titre_he": "הַמִּשְׁפָּט הַשֵּׁמָנִי",
+  "categorie": "phrase",
+  "niveau": 0,
+  "resume": "Au présent, « être » ne se dit pas : אֲנִי עָיֵף, « je suis fatigué ». Au passé et au futur, on emploie le verbe היה.",
+  "explication": [
+    "En hébreu, une phrase peut se passer de verbe. Pour dire « je suis fatigué », « elle est enseignante », « le livre est sur la table », on pose le sujet, puis ce qu'on en dit, sans rien entre les deux.",
+    "Quand le sujet et l'attribut sont deux noms, on intercale souvent le pronom הוא, היא, הם ou הן, accordé avec le sujet : il tient lieu de « est », « sont ».",
+    "Dès qu'on quitte le présent, le verbe היה (« être ») revient, conjugué et accordé : הָיִיתִי עָיֵף, « j'étais fatigué » ; הִיא תִּהְיֶה מוֹרָה, « elle sera enseignante »."
+  ],
+  "points": [
+    {
+      "titre": "Sujet + adjectif",
+      "texte": "L'adjectif s'accorde avec le sujet et ne prend pas l'article.",
+      "exemples": [
+        {
+          "he": "אני עייף.",
+          "nikud": "אֲנִי עָיֵף.",
+          "fr": "Je suis fatigué."
+        },
+        {
+          "he": "אני עייפה.",
+          "nikud": "אֲנִי עֲיֵפָה.",
+          "fr": "Je suis fatiguée."
+        },
+        {
+          "he": "הבית גדול.",
+          "nikud": "הַבַּיִת גָּדוֹל.",
+          "fr": "La maison est grande."
+        },
+        {
+          "he": "הילדים שמחים.",
+          "nikud": "הַיְּלָדִים שְׂמֵחִים.",
+          "fr": "Les enfants sont contents."
+        }
+      ]
+    },
+    {
+      "titre": "Sujet + nom",
+      "texte": "Ni verbe, ni article indéfini.",
+      "exemples": [
+        {
+          "he": "היא מורה.",
+          "nikud": "הִיא מוֹרָה.",
+          "fr": "Elle est enseignante."
+        },
+        {
+          "he": "אני עולה חדש.",
+          "nikud": "אֲנִי עוֹלֶה חָדָשׁ.",
+          "fr": "Je suis un nouvel immigrant."
+        },
+        {
+          "he": "אנחנו חברים.",
+          "nikud": "אֲנַחְנוּ חֲבֵרִים.",
+          "fr": "Nous sommes amis."
+        }
+      ]
+    },
+    {
+      "titre": "Sujet + lieu",
+      "texte": "Pour dire où se trouve quelqu'un ou quelque chose.",
+      "exemples": [
+        {
+          "he": "הספר על השולחן.",
+          "nikud": "הַסֵּפֶר עַל הַשֻּׁלְחָן.",
+          "fr": "Le livre est sur la table."
+        },
+        {
+          "he": "אימא בעבודה.",
+          "nikud": "אִמָּא בָּעֲבוֹדָה.",
+          "fr": "Maman est au travail."
+        },
+        {
+          "he": "איפה אתה?",
+          "nikud": "אֵיפֹה אַתָּה?",
+          "fr": "Où es-tu ?"
+        }
+      ]
+    },
+    {
+      "titre": "Le pronom entre deux noms",
+      "texte": "הוא, היא, הם, הן relient le sujet à un nom, surtout si celui-ci est défini ou si la phrase est longue.",
+      "exemples": [
+        {
+          "he": "דני הוא רופא.",
+          "nikud": "דָּנִי הוּא רוֹפֵא.",
+          "fr": "Dani est médecin."
+        },
+        {
+          "he": "ירושלים היא בירת ישראל.",
+          "nikud": "יְרוּשָׁלַיִם הִיא בִּירַת יִשְׂרָאֵל.",
+          "fr": "Jérusalem est la capitale d'Israël."
+        },
+        {
+          "he": "ההורים שלי הם עולים מצרפת.",
+          "nikud": "הַהוֹרִים שֶׁלִּי הֵם עוֹלִים מִצָּרְפַת.",
+          "fr": "Mes parents sont des immigrants venus de France."
+        }
+      ]
+    },
+    {
+      "titre": "Au passé : היה",
+      "texte": "Le verbe s'accorde avec le sujet en personne, en genre et en nombre.",
+      "exemples": [
+        {
+          "he": "הייתי עייף.",
+          "nikud": "הָיִיתִי עָיֵף.",
+          "fr": "J'étais fatigué."
+        },
+        {
+          "he": "היא הייתה מורה.",
+          "nikud": "הִיא הָיְתָה מוֹרָה.",
+          "fr": "Elle était enseignante."
+        },
+        {
+          "he": "הם היו בבית.",
+          "nikud": "הֵם הָיוּ בַּבַּיִת.",
+          "fr": "Ils étaient à la maison."
+        }
+      ]
+    },
+    {
+      "titre": "Au futur : יהיה",
+      "texte": "Même accord qu'au passé.",
+      "exemples": [
+        {
+          "he": "אהיה שם בחמש.",
+          "nikud": "אֶהְיֶה שָׁם בְּחָמֵשׁ.",
+          "fr": "Je serai là-bas à cinq heures."
+        },
+        {
+          "he": "היא תהיה מורה.",
+          "nikud": "הִיא תִּהְיֶה מוֹרָה.",
+          "fr": "Elle sera enseignante."
+        },
+        {
+          "he": "יהיה בסדר.",
+          "nikud": "יִהְיֶה בְּסֵדֶר.",
+          "fr": "Ça ira. (mot à mot : ce sera en ordre)"
+        }
+      ]
+    },
+    {
+      "titre": "« C'est… » : זה",
+      "texte": "Le français « c'est » se rend par זה, accordé si un nom suit.",
+      "exemples": [
+        {
+          "he": "זה חשוב.",
+          "nikud": "זֶה חָשׁוּב.",
+          "fr": "C'est important."
+        },
+        {
+          "he": "זאת בעיה.",
+          "nikud": "זֹאת בְּעָיָה.",
+          "fr": "C'est un problème."
+        },
+        {
+          "he": "זה היה מזמן.",
+          "nikud": "זֶה הָיָה מִזְּמַן.",
+          "fr": "C'était il y a longtemps."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Chercher un mot pour « suis », « est », « sont » : au présent, il n'y en a pas. « אני הוא עייף » est une faute.",
+    "Mettre l'article sur l'adjectif attribut : הבית גדול veut dire « la maison est grande » ; הבית הגדול, « la grande maison ».",
+    "Oublier d'accorder היה : היא הייתה, הם היו.",
+    "Oublier l'accord quand c'est une femme qui parle : אני עולה חדשה, אני עייפה."
+  ],
+  "voir_aussi": [
+    "pronoms-personnels",
+    "demonstratifs",
+    "accord-de-l-adjectif",
+    "avoir-yesh-et-ein",
+    "negation",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "היא",
+      "ref": "mots/ה/הי/היא.json"
+    },
+    {
+      "mot": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    {
+      "mot": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    {
+      "mot": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/phrase-sans-verbe-etre.json",
+    "lisible": "grammaire/phrase-sans-verbe-etre.md",
+    "fiches": [
+      {
+        "mot": "אני",
+        "id": "אני",
+        "ref": "mots/א/אנ/אני.json"
+      },
+      {
+        "mot": "הוא",
+        "id": "הוא",
+        "ref": "mots/ה/הו/הוא.json"
+      },
+      {
+        "mot": "היא",
+        "id": "היא",
+        "ref": "mots/ה/הי/היא.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "הם",
+        "id": "הם",
+        "ref": "mots/ה/המ/הם.json"
+      },
+      {
+        "mot": "זה",
+        "id": "זה",
+        "ref": "mots/ז/זה/זה.json"
+      }
+    ]
+  }
+}

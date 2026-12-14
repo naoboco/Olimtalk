@@ -1,6 +1,7 @@
 {
   "racine": "ר-א-ה",
-  "sens": null,
+  "sens": "voir",
+  "note": "מַרְאָה (le miroir, féminin) a un homographe masculin de la même racine : מַרְאֶה (l'aspect, l'apparence).",
   "mots": [
     {
       "mot": "ראה",
@@ -9,6 +10,79 @@
       "binyan": "paal",
       "fr": "voir",
       "ref": "mots/ר/רא/ראה.json"
+    },
+    {
+      "mot": "נראה",
+      "nikud": "נִרְאָה",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "sembler, avoir l'air ; être vu",
+      "ref": null
+    },
+    {
+      "mot": "הראה",
+      "nikud": "הֶרְאָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "montrer",
+      "ref": null
+    },
+    {
+      "mot": "התראה",
+      "nikud": "הִתְרָאָה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se voir, se revoir",
+      "ref": null
+    },
+    {
+      "mot": "ראייה",
+      "nikud": "רְאִיָּה",
+      "nature": "nom",
+      "fr": "vue, vision",
+      "ref": null
+    },
+    {
+      "mot": "ראיה",
+      "nikud": "רְאָיָה",
+      "nature": "nom",
+      "fr": "preuve",
+      "ref": null
+    },
+    {
+      "mot": "מראה",
+      "nikud": "מַרְאָה",
+      "nature": "nom",
+      "fr": "miroir",
+      "ref": null
+    },
+    {
+      "mot": "ראי",
+      "nikud": "רְאִי",
+      "nature": "nom",
+      "fr": "miroir, glace",
+      "ref": null
+    },
+    {
+      "mot": "ראוי",
+      "nikud": "רָאוּי",
+      "nature": "adjectif",
+      "fr": "digne (de), convenable",
+      "ref": null
+    },
+    {
+      "mot": "כנראה",
+      "nikud": "כַּנִּרְאֶה",
+      "nature": "adverbe",
+      "fr": "apparemment, sans doute",
+      "ref": null
+    },
+    {
+      "mot": "להתראות",
+      "nikud": "לְהִתְרָאוֹת",
+      "nature": "interjection",
+      "fr": "au revoir",
+      "ref": null
     }
   ]
 }

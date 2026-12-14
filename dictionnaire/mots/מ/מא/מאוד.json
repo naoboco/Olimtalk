@@ -63,6 +63,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1985,
+      "repere": "Hyperinflation et plan de stabilisation",
+      "he": "ב-1984 הייתה האינפלציה בישראל גבוהה מאוד, יותר מ-400 אחוזים בשנה; תוכנית הייצוב של 1985 הורידה אותה.",
+      "fr": "En 1984, l'inflation en Israël est très élevée, plus de 400 % par an ; le plan de stabilisation de 1985 la fait baisser."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ממש",
@@ -143,7 +151,23 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "orthographe-pleine-et-nikud",
+        "titre": "Orthographe pleine et nikud",
+        "ref": "grammaire/regles/orthographe-pleine-et-nikud.json"
+      },
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

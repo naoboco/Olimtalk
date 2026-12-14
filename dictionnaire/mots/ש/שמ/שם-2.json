@@ -150,6 +150,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2007,
+      "repere": "Shimon Peres, président de l'État",
+      "he": "שמעון פרס, שנבחר ב-2007 לנשיא המדינה, נולד בפולין בשם שמעון פרסקי.",
+      "fr": "Shimon Peres, élu président de l'État en 2007, est né en Pologne sous le nom de Szymon Perski."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כינוי",
@@ -251,7 +259,23 @@
         "ref": "mots/ש/שמ/שם.json"
       }
     ],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

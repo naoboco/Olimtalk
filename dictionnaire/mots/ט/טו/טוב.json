@@ -177,6 +177,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1964,
+      "repere": "« Sallah Shabati », premier film israélien nommé aux Oscars",
+      "he": "ב-1964 יצא הסרט \"סאלח שבתי\" של אפרים קישון, עם חיים טופול. הסרט היה מועמד לפרס האוסקר לסרט הזר הטוב ביותר.",
+      "fr": "En 1964 sort le film « Sallah Shabati » d'Ephraïm Kishon, avec Haïm Topol. Le film est nommé à l'Oscar du meilleur film étranger."
+    }
+  ],
   "synonymes": [
     {
       "mot": "מצוין",
@@ -276,9 +284,82 @@
       "ref": "mots/ט/טל/טלפון.json"
     },
     "racine": "racines/ט-ו-ב.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "היטיב",
+        "nikud": "הֵיטִיב",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "faire du bien ; bien faire, améliorer",
+        "ref": null
+      },
+      {
+        "mot": "טוב",
+        "id": "טוב-2",
+        "nikud": "טוּב",
+        "nature": "nom",
+        "fr": "bonté ; ce qu'il y a de meilleur",
+        "ref": null
+      },
+      {
+        "mot": "טובה",
+        "nikud": "טוֹבָה",
+        "nature": "nom",
+        "fr": "faveur, service",
+        "ref": null
+      },
+      {
+        "mot": "טיב",
+        "nikud": "טִיב",
+        "nature": "nom",
+        "fr": "qualité, nature (d'une chose)",
+        "ref": null
+      },
+      {
+        "mot": "מיטב",
+        "nikud": "מֵיטָב",
+        "nature": "nom",
+        "fr": "le meilleur (de)",
+        "ref": null
+      },
+      {
+        "mot": "הטבה",
+        "nikud": "הֲטָבָה",
+        "nature": "nom",
+        "fr": "avantage, prime",
+        "ref": null
+      },
+      {
+        "mot": "היטב",
+        "nikud": "הֵיטֵב",
+        "nature": "adverbe",
+        "fr": "bien, comme il faut",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "comparatif-et-superlatif",
+        "titre": "Le comparatif et le superlatif",
+        "ref": "grammaire/regles/comparatif-et-superlatif.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

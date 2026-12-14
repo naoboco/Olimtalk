@@ -1,13 +1,115 @@
 {
   "racine": "א-מ-נ",
-  "sens": null,
+  "sens": "être sûr, solide : croire, se fier ; d'où entraîner",
+  "note": "אמת appartient à cette racine : le נ s'est fondu dans le ת, ce qui explique le dagesh de אֲמִתִּי. Les mots אמן (artiste), אומן (artisan) et אמנות (art) forment une autre famille.",
   "mots": [
+    {
+      "mot": "אימן",
+      "nikud": "אִמֵּן",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "entraîner, former",
+      "ref": null
+    },
+    {
+      "mot": "האמין",
+      "nikud": "הֶאֱמִין",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "croire",
+      "ref": null
+    },
+    {
+      "mot": "התאמן",
+      "nikud": "הִתְאַמֵּן",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'entraîner",
+      "ref": null
+    },
     {
       "mot": "אמת",
       "nikud": "אֱמֶת",
       "nature": "nom",
       "fr": "vérité",
       "ref": "mots/א/אמ/אמת.json"
+    },
+    {
+      "mot": "אמונה",
+      "nikud": "אֱמוּנָה",
+      "nature": "nom",
+      "fr": "foi, croyance",
+      "ref": null
+    },
+    {
+      "mot": "אמון",
+      "nikud": "אֵמוּן",
+      "nature": "nom",
+      "fr": "confiance",
+      "ref": null
+    },
+    {
+      "mot": "אימון",
+      "nikud": "אִמּוּן",
+      "nature": "nom",
+      "fr": "entraînement",
+      "ref": null
+    },
+    {
+      "mot": "מאמן",
+      "nikud": "מְאַמֵּן",
+      "nature": "nom",
+      "fr": "entraîneur, coach",
+      "ref": null
+    },
+    {
+      "mot": "נאמנות",
+      "nikud": "נֶאֱמָנוּת",
+      "nature": "nom",
+      "fr": "fidélité, loyauté",
+      "ref": null
+    },
+    {
+      "mot": "אמנה",
+      "nikud": "אֲמָנָה",
+      "nature": "nom",
+      "fr": "traité, convention, charte",
+      "ref": null
+    },
+    {
+      "mot": "אמיתי",
+      "nikud": "אֲמִתִּי",
+      "nature": "adjectif",
+      "fr": "vrai, véritable",
+      "ref": null
+    },
+    {
+      "mot": "אמין",
+      "nikud": "אָמִין",
+      "nature": "adjectif",
+      "fr": "fiable, crédible",
+      "ref": null
+    },
+    {
+      "mot": "נאמן",
+      "nikud": "נֶאֱמָן",
+      "nature": "adjectif",
+      "fr": "fidèle, loyal",
+      "ref": null
+    },
+    {
+      "mot": "אמנם",
+      "nikud": "אָמְנָם",
+      "nature": "adverbe",
+      "fr": "certes, il est vrai que",
+      "ref": null
+    },
+    {
+      "mot": "אמן",
+      "nikud": "אָמֵן",
+      "nature": "interjection",
+      "fr": "amen",
+      "ref": null
     }
   ]
 }

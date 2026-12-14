@@ -45,6 +45,139 @@
       "nikud": "הֲבָנָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "להבין",
+      "nikud": "לְהָבִין"
+    },
+    "present": {
+      "ms": {
+        "he": "מבין",
+        "nikud": "מֵבִין"
+      },
+      "fs": {
+        "he": "מבינה",
+        "nikud": "מְבִינָה"
+      },
+      "mp": {
+        "he": "מבינים",
+        "nikud": "מְבִינִים"
+      },
+      "fp": {
+        "he": "מבינות",
+        "nikud": "מְבִינוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "הבנתי",
+        "nikud": "הֵבַנְתִּי"
+      },
+      "2ms": {
+        "he": "הבנת",
+        "nikud": "הֵבַנְתָּ"
+      },
+      "2fs": {
+        "he": "הבנת",
+        "nikud": "הֵבַנְתְּ"
+      },
+      "3ms": {
+        "he": "הבין",
+        "nikud": "הֵבִין"
+      },
+      "3fs": {
+        "he": "הבינה",
+        "nikud": "הֵבִינָה"
+      },
+      "1p": {
+        "he": "הבנו",
+        "nikud": "הֵבַנּוּ"
+      },
+      "2mp": {
+        "he": "הבנתם",
+        "nikud": "הֲבַנְתֶּם"
+      },
+      "2fp": {
+        "he": "הבנתן",
+        "nikud": "הֲבַנְתֶּן"
+      },
+      "3p": {
+        "he": "הבינו",
+        "nikud": "הֵבִינוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אבין",
+        "nikud": "אָבִין"
+      },
+      "2ms": {
+        "he": "תבין",
+        "nikud": "תָּבִין"
+      },
+      "2fs": {
+        "he": "תביני",
+        "nikud": "תָּבִינִי"
+      },
+      "3ms": {
+        "he": "יבין",
+        "nikud": "יָבִין"
+      },
+      "3fs": {
+        "he": "תבין",
+        "nikud": "תָּבִין"
+      },
+      "1p": {
+        "he": "נבין",
+        "nikud": "נָבִין"
+      },
+      "2p": {
+        "he": "תבינו",
+        "nikud": "תָּבִינוּ"
+      },
+      "3p": {
+        "he": "יבינו",
+        "nikud": "יָבִינוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "הבן",
+        "nikud": "הָבֵן"
+      },
+      "fs": {
+        "he": "הביני",
+        "nikud": "הָבִינִי"
+      },
+      "p": {
+        "he": "הבינו",
+        "nikud": "הָבִינוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "לא הבנתי את השאלה, אפשר לחזור?",
+        "fr": "Je n'ai pas compris la question, vous pouvez répéter ?"
+      },
+      {
+        "temps": "present",
+        "he": "אני מבינה עברית, אבל קשה לי לדבר.",
+        "fr": "Je comprends l'hébreu, mais j'ai du mal à parler."
+      },
+      {
+        "temps": "futur",
+        "he": "כשתהיה גדול, תבין.",
+        "fr": "Quand tu seras grand, tu comprendras."
+      },
+      {
+        "temps": "infinitif",
+        "he": "קשה להבין אותו כשהוא מדבר מהר.",
+        "fr": "Il est difficile de le comprendre quand il parle vite."
+      }
+    ],
+    "note": "Racine creuse (ע״י). Au passé, le י disparaît à la 1re et à la 2e personne (הֵבַנְתִּי, הֵבַנְתָּ) ; avec la terminaison נו, les deux נ se fondent en un seul : הֵבַנּוּ. Avec אתם et אתן, la langue soignée dit הֲבַנְתֶּם, הֲבַנְתֶּן ; à l'oral on entend הֵבַנְתֶּם. L'impératif הָבֵן est rare : on dit plutôt תבין."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -128,6 +261,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1977,
+      "repere": "Le « mahapakh » : victoire de Menahem Begin aux élections",
+      "he": "ב-17 במאי 1977 הודיע חיים יבין בטלוויזיה: \"מהפך!\" כל המדינה הבינה שהליכוד של מנחם בגין ניצח בבחירות.",
+      "fr": "Le 17 mai 1977, Haïm Yavin annonce à la télévision : « Mahapakh ! » (renversement). Tout le pays comprend que le Likoud de Menahem Begin a gagné les élections."
+    }
+  ],
   "synonymes": [
     {
       "mot": "תפס",
@@ -204,9 +345,101 @@
       "ref": "mots/ה/הו/הוא.json"
     },
     "racine": "racines/ב-י-נ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "הובן",
+        "nikud": "הוּבַן",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être compris",
+        "ref": null
+      },
+      {
+        "mot": "התבונן",
+        "nikud": "הִתְבּוֹנֵן",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "observer, contempler",
+        "ref": null
+      },
+      {
+        "mot": "הבנה",
+        "nikud": "הֲבָנָה",
+        "nature": "nom",
+        "fr": "compréhension",
+        "ref": null
+      },
+      {
+        "mot": "בינה",
+        "nikud": "בִּינָה",
+        "nature": "nom",
+        "fr": "intelligence, discernement",
+        "ref": null
+      },
+      {
+        "mot": "תבונה",
+        "nikud": "תְּבוּנָה",
+        "nature": "nom",
+        "fr": "sagesse, raison",
+        "ref": null
+      },
+      {
+        "mot": "נבון",
+        "nikud": "נָבוֹן",
+        "nature": "adjectif",
+        "fr": "intelligent, avisé",
+        "ref": null
+      },
+      {
+        "mot": "מובן",
+        "nikud": "מוּבָן",
+        "nature": "adjectif",
+        "fr": "compréhensible, clair",
+        "ref": null
+      },
+      {
+        "mot": "בינוני",
+        "nikud": "בֵּינוֹנִי",
+        "nature": "adjectif",
+        "fr": "moyen",
+        "ref": null
+      },
+      {
+        "mot": "בין",
+        "nikud": "בֵּין",
+        "nature": "preposition",
+        "fr": "entre, parmi",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "binyan-hifil",
+        "titre": "Le binyan hif'il",
+        "ref": "grammaire/regles/binyan-hifil.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "binyan-hufal",
+        "titre": "Le binyan huf'al",
+        "ref": "grammaire/regles/binyan-hufal.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

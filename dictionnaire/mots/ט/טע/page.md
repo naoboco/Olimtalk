@@ -17,11 +17,15 @@
    - *עשיתי טעות בחשבון.* — J'ai fait une erreur de calcul.
    - *כולם עושים טעויות.* — Tout le monde fait des erreurs.
 
+**Histoire, 1973** (Commission Agranat) : בנובמבר 1973 הוקמה ועדת אגרנט. הוועדה בדקה אילו טעויות נעשו לפני מלחמת יום הכיפורים. — En novembre 1973, la commission Agranat est créée. Elle examine quelles erreurs ont été commises avant la guerre de Kippour.
+
 **Formes** : pluriel טָעֻיּוֹת
 
 **Synonymes** : שגיאה (faute (d'orthographe, de calcul) ; plus soutenu) · משגה (méprise ; soutenu)
 
 **Voir aussi** : טעה (se tromper) · [נכון](../../נ/נכ/page.md#נכון) · תיקן (corriger)
+
+**Même racine ט-ע-ה** : טעה (pa'al, se tromper) · הטעה (hif'il, induire en erreur, tromper) · הוטעה (houf'al, être induit en erreur) · הטעיה (tromperie, fait d'induire en erreur) · מוטעה (erroné) · מטעה (trompeur)
 
 **Expressions**
 
@@ -35,6 +39,8 @@
 **Pour sourire** : לא עשיתי טעות. מצאתי דרך חדשה שלא עובדת. — Je n'ai pas fait d'erreur. J'ai trouvé une nouvelle méthode qui ne marche pas.
 
 **À savoir** : On « fait » une erreur comme en français : לעשות טעות. « Se tromper » se dit לטעות et « par erreur » בטעות. Nom féminin : טעות קטנה.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md)
 
 **Origine** : mishnaique
 

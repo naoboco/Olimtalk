@@ -154,6 +154,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1976,
+      "repere": "Rina Mor, Miss Univers",
+      "he": "ב-1976 נבחרה רינה מור הישראלית למיס יוניברס, כלומר לאישה היפה ביותר בעולם באותה שנה.",
+      "fr": "En 1976, l'Israélienne Rina Mor est élue Miss Univers, c'est-à-dire la plus belle femme du monde cette année-là."
+    }
+  ],
   "synonymes": [
     {
       "mot": "נאה",
@@ -244,9 +252,58 @@
       "ref": "mots/י/יש/יש.json"
     },
     "racine": "racines/י-פ-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ייפה",
+        "nikud": "יִפָּה",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "embellir",
+        "ref": null
+      },
+      {
+        "mot": "התייפה",
+        "nikud": "הִתְיַפָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se faire beau, se faire belle",
+        "ref": null
+      },
+      {
+        "mot": "יופי",
+        "nikud": "יֹפִי",
+        "nature": "nom",
+        "fr": "beauté ; super !",
+        "ref": null
+      },
+      {
+        "mot": "ייפוי",
+        "nikud": "יִפּוּי",
+        "nature": "nom",
+        "fr": "embellissement ; (ייפוי כוח) procuration",
+        "ref": null
+      },
+      {
+        "mot": "יפהפה",
+        "nikud": "יְפֵהפֶה",
+        "nature": "adjectif",
+        "fr": "très beau, magnifique",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

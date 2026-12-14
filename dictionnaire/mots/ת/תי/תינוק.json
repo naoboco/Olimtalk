@@ -76,6 +76,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2010,
+      "repere": "Israël entre à l'OCDE",
+      "he": "ב-2010 הצטרפה ישראל ל-OECD, ארגון המדינות המפותחות; מכל המדינות בארגון, בישראל נולדים הכי הרבה תינוקות לכל אישה: כשלושה.",
+      "fr": "En 2010, Israël entre à l'OCDE, l'organisation des pays développés ; de tous les pays membres, c'est en Israël qu'il naît le plus de bébés par femme : environ trois."
+    }
+  ],
   "synonymes": [
     {
       "mot": "עולל",
@@ -164,9 +172,79 @@
       "ref": "mots/ת/תמ/תמיד.json"
     },
     "racine": "racines/י-נ-ק.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ינק",
+        "nikud": "יָנַק",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "téter",
+        "ref": null
+      },
+      {
+        "mot": "היניק",
+        "nikud": "הֵינִיק",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "allaiter",
+        "ref": null
+      },
+      {
+        "mot": "תינוקת",
+        "nikud": "תִּינֹקֶת",
+        "nature": "nom",
+        "fr": "bébé (fille)",
+        "ref": null
+      },
+      {
+        "mot": "תינוקי",
+        "nikud": "תִּינוֹקִי",
+        "nature": "adjectif",
+        "fr": "de bébé ; puéril",
+        "ref": null
+      },
+      {
+        "mot": "יונק",
+        "nikud": "יוֹנֵק",
+        "nature": "nom",
+        "fr": "mammifère",
+        "ref": null
+      },
+      {
+        "mot": "יניקה",
+        "nikud": "יְנִיקָה",
+        "nature": "nom",
+        "fr": "tétée, succion",
+        "ref": null
+      },
+      {
+        "mot": "הנקה",
+        "nikud": "הֲנָקָה",
+        "nature": "nom",
+        "fr": "allaitement",
+        "ref": null
+      },
+      {
+        "mot": "ינקות",
+        "nikud": "יַנְקוּת",
+        "nature": "nom",
+        "fr": "petite enfance",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

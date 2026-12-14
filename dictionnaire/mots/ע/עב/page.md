@@ -25,6 +25,8 @@
    - en : paper, assignment · es : trabajo (escrito), tarea · ru : работа (письменная), задание · ar : بحث, واجب
    - *צריך להגיש את העבודה עד יום חמישי.* — Il faut rendre le devoir avant jeudi.
 
+**Histoire, 1988** (Ofek 1, premier satellite israélien) : אחרי שנים של עבודה, שיגרה ישראל ב-19 בספטמבר 1988 את "אופק 1", הלוויין הראשון שלה. — Après des années de travail, Israël lance le 19 septembre 1988 Ofek 1, son premier satellite.
+
 **Formes** : pluriel עֲבוֹדוֹת · état construit עֲבוֹדַת
 
 **Synonymes** : משרה (poste) · תעסוקה (emploi, terme administratif) · מלאכה (ouvrage, artisanat)
@@ -32,6 +34,8 @@
 **Contraires** : חופשה (congé, vacances) · מנוחה (repos) · אבטלה (chômage)
 
 **Voir aussi** : עבד (travailler) · עובד (employé, travailleur) · משכורת (salaire) · [עשה](../../ע/עש/page.md#עשה)
+
+**Même racine ע-ב-ד** : עבד (pa'al, travailler) · עיבד (pi'el, traiter (des données), adapter (une œuvre), travailler (la terre)) · העביד (hif'il, faire travailler, employer) · עובד (travailleur, employé) · מעביד (employeur) · מעבדה (laboratoire) · עיבוד (traitement (de données) ; adaptation) · מעבד (processeur) · עבד (esclave, serviteur) · עבדות (esclavage) · עובדה (fait (ce qui est réel))
 
 **Expressions**
 
@@ -47,6 +51,8 @@
 **Pour sourire** : העבודה לא תברח; ההפסקה, לעומת זאת, נגמרת מהר. — Le travail ne se sauvera pas ; la pause, en revanche, passe vite.
 
 **À savoir** : עבודה a aussi un sens religieux ancien, « culte, service divin », d'où עבודה זרה, l'idolâtrie. Sur les formulaires, « emploi » se dit souvent תעסוקה.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

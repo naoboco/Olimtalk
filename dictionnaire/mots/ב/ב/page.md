@@ -45,6 +45,8 @@
 
 **À savoir** : S'écrit collé au mot qui suit. Avec l'article ה, les deux fusionnent : בַּבַּיִת (à la maison). Devant un shva, בְּ devient בִּ : בִּשְׁבִיל.
 
+**Grammaire** : [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md)
+
 **Origine** : biblique
 
 Fiche : [ב.json](ב.json) · non relue

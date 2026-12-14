@@ -130,6 +130,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Armistice avec l'Égypte, à Rhodes",
+      "he": "בפברואר 1949, אחרי חודשים של מלחמה, חתמו ישראל ומצרים על הסכם שביתת נשק באי רודוס.",
+      "fr": "En février 1949, après des mois de guerre, Israël et l'Égypte signent un accord d'armistice sur l'île de Rhodes."
+    }
+  ],
   "synonymes": [
     {
       "mot": "לאחר",
@@ -209,15 +217,124 @@
     "racine": "racines/א-ח-ר.json",
     "famille": [
       {
+        "mot": "איחר",
+        "nikud": "אֵחֵר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "être en retard",
+        "ref": null
+      },
+      {
+        "mot": "התאחר",
+        "nikud": "הִתְאַחֵר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "s'attarder, prendre du retard",
+        "ref": null
+      },
+      {
+        "mot": "איחור",
+        "nikud": "אִחוּר",
+        "nature": "nom",
+        "fr": "retard",
+        "ref": null
+      },
+      {
+        "mot": "אחריות",
+        "nikud": "אַחְרָיוּת",
+        "nature": "nom",
+        "fr": "responsabilité ; garantie",
+        "ref": null
+      },
+      {
+        "mot": "אחור",
+        "nikud": "אָחוֹר",
+        "nature": "nom",
+        "fr": "arrière",
+        "ref": null
+      },
+      {
         "mot": "אחר",
         "nikud": "אַחֵר",
         "nature": "adjectif",
         "fr": "autre, différent",
         "ref": "mots/א/אח/אחר.json"
+      },
+      {
+        "mot": "אחרון",
+        "nikud": "אַחֲרוֹן",
+        "nature": "adjectif",
+        "fr": "dernier",
+        "ref": null
+      },
+      {
+        "mot": "אחראי",
+        "nikud": "אַחְרַאי",
+        "nature": "adjectif",
+        "fr": "responsable",
+        "ref": null
+      },
+      {
+        "mot": "מאוחר",
+        "nikud": "מְאֻחָר",
+        "nature": "adjectif",
+        "fr": "tardif ; tard",
+        "ref": null
+      },
+      {
+        "mot": "מאחורי",
+        "nikud": "מֵאֲחוֹרֵי",
+        "nature": "preposition",
+        "fr": "derrière",
+        "ref": null
+      },
+      {
+        "mot": "אחר כך",
+        "nikud": "אַחַר כָּךְ",
+        "nature": "adverbe",
+        "fr": "ensuite, après",
+        "ref": null
+      },
+      {
+        "mot": "אחרת",
+        "nikud": "אַחֶרֶת",
+        "nature": "adverbe",
+        "fr": "autrement, sinon",
+        "ref": null
+      },
+      {
+        "mot": "אחורה",
+        "nikud": "אֲחוֹרָה",
+        "nature": "adverbe",
+        "fr": "en arrière",
+        "ref": null
+      },
+      {
+        "mot": "לאחרונה",
+        "nikud": "לָאַחֲרוֹנָה",
+        "nature": "adverbe",
+        "fr": "récemment, ces derniers temps",
+        "ref": null
       }
     ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

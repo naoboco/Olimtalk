@@ -17,7 +17,8 @@
   ],
   "fiches": 136,
   "racines": 77,
-  "regles_de_grammaire": 1,
+  "regles_de_grammaire": 31,
+  "images": 0,
   "lettres": [
     {
       "lettre": "א",
@@ -186,6 +187,7 @@
     "niveaux": "index/niveaux.json",
     "frequence": "index/frequence.json",
     "liens_manquants": "index/liens-manquants.json",
+    "images": "index/images.json",
     "images_a_produire": "index/images-a-produire.json"
   }
 }

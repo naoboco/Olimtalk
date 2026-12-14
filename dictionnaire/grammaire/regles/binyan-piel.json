@@ -1,0 +1,432 @@
+{
+  "id": "binyan-piel",
+  "titre": "Le binyan pi'el",
+  "titre_he": "בִּנְיַן פִּעֵל",
+  "categorie": "binyan",
+  "niveau": 1,
+  "resume": "Le pi'el est le deuxième grand binyan actif. On le reconnaît au redoublement de la deuxième lettre de la racine (dagesh) et, sans nikud, au י du passé : דיבר, שילם, קיבל.",
+  "explication": [
+    "Au passé, le pi'el a les voyelles i-é (דִּבֵּר, il a parlé) ; au présent, il prend le préfixe מְ (מְדַבֵּר) ; au futur, les préfixes portent un shva (יְדַבֵּר). Partout, la deuxième lettre de la racine est redoublée : c'est pourquoi ב, כ, פ s'y prononcent b, k, p.",
+    "Les grammaires l'appellent « intensif », et quelques verbes le montrent encore (שָׁבַר, casser ; שִׁבֵּר, briser en morceaux). Pour qui apprend l'hébreu d'aujourd'hui, c'est surtout le binyan d'un très grand nombre de verbes actifs ordinaires, et celui où entrent les verbes nouveaux, formés sur un nom ou sur un mot étranger.",
+    "Son passif est le pu'al, et le hitpa'el lui sert souvent de réfléchi."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "Une action à la voix active. Beaucoup de verbes de tous les jours sont au pi'el.",
+      "exemples": [
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "il a parlé"
+        },
+        {
+          "he": "שילם",
+          "nikud": "שִׁלֵּם",
+          "fr": "il a payé"
+        },
+        {
+          "he": "ביקש",
+          "nikud": "בִּקֵּשׁ",
+          "fr": "il a demandé"
+        },
+        {
+          "he": "קיבל",
+          "nikud": "קִבֵּל",
+          "fr": "il a reçu"
+        },
+        {
+          "he": "חיפש",
+          "nikud": "חִפֵּשׂ",
+          "fr": "il a cherché"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "Avec nikud : le dagesh dans la deuxième lettre de la racine. Sans nikud : un י après la première lettre au passé (דיבר), le préfixe מ au présent (מדבר). Le futur, l'impératif et l'infinitif s'écrivent sans י.",
+      "exemples": [
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "il a parlé"
+        },
+        {
+          "he": "מדבר",
+          "nikud": "מְדַבֵּר",
+          "fr": "il parle"
+        },
+        {
+          "he": "ידבר",
+          "nikud": "יְדַבֵּר",
+          "fr": "il parlera"
+        },
+        {
+          "he": "דבר",
+          "nikud": "דַּבֵּר",
+          "fr": "parle !"
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre formes à retenir",
+      "texte": "Infinitif, présent, passé, futur : avec ces quatre formes, on reconstruit tout le tableau.",
+      "exemples": [
+        {
+          "he": "לדבר",
+          "nikud": "לְדַבֵּר",
+          "fr": "parler"
+        },
+        {
+          "he": "מדבר",
+          "nikud": "מְדַבֵּר",
+          "fr": "il parle"
+        },
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "il a parlé"
+        },
+        {
+          "he": "ידבר",
+          "nikud": "יְדַבֵּר",
+          "fr": "il parlera"
+        }
+      ]
+    },
+    {
+      "titre": "Les verbes à quatre lettres et les verbes nouveaux",
+      "texte": "Une racine de quatre consonnes se conjugue au pi'el : les deux consonnes du milieu tiennent la place de la lettre redoublée. C'est le moule des verbes tirés d'un nom ou d'un mot étranger.",
+      "exemples": [
+        {
+          "he": "טלפן",
+          "nikud": "טִלְפֵּן",
+          "fr": "il a téléphoné"
+        },
+        {
+          "he": "תרגם",
+          "nikud": "תִּרְגֵּם",
+          "fr": "il a traduit"
+        },
+        {
+          "he": "ארגן",
+          "nikud": "אִרְגֵּן",
+          "fr": "il a organisé"
+        },
+        {
+          "he": "צילם",
+          "nikud": "צִלֵּם",
+          "fr": "il a photographié"
+        }
+      ]
+    },
+    {
+      "titre": "Le nom de l'action",
+      "texte": "Le nom qui désigne l'action se forme sur le schème קִטּוּל : i, lettre redoublée, ou. Sans nikud, il s'écrit avec י et ו.",
+      "exemples": [
+        {
+          "he": "דיבור",
+          "nikud": "דִּבּוּר",
+          "fr": "parole, fait de parler"
+        },
+        {
+          "he": "סיפור",
+          "nikud": "סִפּוּר",
+          "fr": "histoire, récit"
+        },
+        {
+          "he": "טיול",
+          "nikud": "טִיּוּל",
+          "fr": "promenade, excursion"
+        },
+        {
+          "he": "ביקור",
+          "nikud": "בִּקּוּר",
+          "fr": "visite"
+        },
+        {
+          "he": "שינוי",
+          "nikud": "שִׁנּוּי",
+          "fr": "changement"
+        }
+      ]
+    },
+    {
+      "titre": "Son passif et son réfléchi",
+      "texte": "Le passif du pi'el est le pu'al (voyelles u-a). Le hitpa'el exprime souvent la même action faite sur soi-même.",
+      "exemples": [
+        {
+          "he": "שילם",
+          "nikud": "שִׁלֵּם",
+          "fr": "il a payé"
+        },
+        {
+          "he": "שולם",
+          "nikud": "שֻׁלַּם",
+          "fr": "il a été payé"
+        },
+        {
+          "he": "חיתן",
+          "nikud": "חִתֵּן",
+          "fr": "il a marié (son fils, sa fille)"
+        },
+        {
+          "he": "התחתן",
+          "nikud": "הִתְחַתֵּן",
+          "fr": "il s'est marié"
+        }
+      ]
+    },
+    {
+      "titre": "Gutturales et racines faibles",
+      "texte": "Une gutturale ou un ר en deuxième position ne peuvent pas être redoublés. Devant א et ר, le i du passé s'allonge en é ; devant ה, ח, ע, rien ne change. Les racines en ל״ה finissent par ־ָה au passé et par ־וֹת à l'infinitif (חִכָּה, לְחַכּוֹת).",
+      "exemples": [
+        {
+          "he": "בירך",
+          "nikud": "בֵּרֵךְ",
+          "fr": "il a béni"
+        },
+        {
+          "he": "תיאר",
+          "nikud": "תֵּאֵר",
+          "fr": "il a décrit"
+        },
+        {
+          "he": "מיהר",
+          "nikud": "מִהֵר",
+          "fr": "il s'est dépêché"
+        },
+        {
+          "he": "שיחק",
+          "nikud": "שִׂחֵק",
+          "fr": "il a joué"
+        },
+        {
+          "he": "חיכה",
+          "nikud": "חִכָּה",
+          "fr": "il a attendu"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "דיבר",
+    "nikud": "דִּבֵּר",
+    "fr": "parler",
+    "ref": "mots/ד/די/דיבר.json"
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "לדבר",
+      "nikud": "לְדַבֵּר"
+    },
+    "present": {
+      "ms": {
+        "he": "מדבר",
+        "nikud": "מְדַבֵּר"
+      },
+      "fs": {
+        "he": "מדברת",
+        "nikud": "מְדַבֶּרֶת"
+      },
+      "mp": {
+        "he": "מדברים",
+        "nikud": "מְדַבְּרִים"
+      },
+      "fp": {
+        "he": "מדברות",
+        "nikud": "מְדַבְּרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "דיברתי",
+        "nikud": "דִּבַּרְתִּי"
+      },
+      "2ms": {
+        "he": "דיברת",
+        "nikud": "דִּבַּרְתָּ"
+      },
+      "2fs": {
+        "he": "דיברת",
+        "nikud": "דִּבַּרְתְּ"
+      },
+      "3ms": {
+        "he": "דיבר",
+        "nikud": "דִּבֵּר"
+      },
+      "3fs": {
+        "he": "דיברה",
+        "nikud": "דִּבְּרָה"
+      },
+      "1p": {
+        "he": "דיברנו",
+        "nikud": "דִּבַּרְנוּ"
+      },
+      "2mp": {
+        "he": "דיברתם",
+        "nikud": "דִּבַּרְתֶּם"
+      },
+      "2fp": {
+        "he": "דיברתן",
+        "nikud": "דִּבַּרְתֶּן"
+      },
+      "3p": {
+        "he": "דיברו",
+        "nikud": "דִּבְּרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אדבר",
+        "nikud": "אֲדַבֵּר"
+      },
+      "2ms": {
+        "he": "תדבר",
+        "nikud": "תְּדַבֵּר"
+      },
+      "2fs": {
+        "he": "תדברי",
+        "nikud": "תְּדַבְּרִי"
+      },
+      "3ms": {
+        "he": "ידבר",
+        "nikud": "יְדַבֵּר"
+      },
+      "3fs": {
+        "he": "תדבר",
+        "nikud": "תְּדַבֵּר"
+      },
+      "1p": {
+        "he": "נדבר",
+        "nikud": "נְדַבֵּר"
+      },
+      "2p": {
+        "he": "תדברו",
+        "nikud": "תְּדַבְּרוּ"
+      },
+      "3p": {
+        "he": "ידברו",
+        "nikud": "יְדַבְּרוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "דבר",
+        "nikud": "דַּבֵּר"
+      },
+      "fs": {
+        "he": "דברי",
+        "nikud": "דַּבְּרִי"
+      },
+      "p": {
+        "he": "דברו",
+        "nikud": "דַּבְּרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "דיברתי עם הרופאה אתמול.",
+        "fr": "J'ai parlé avec la médecin hier."
+      },
+      {
+        "temps": "present",
+        "he": "אתם מדברים עברית בבית?",
+        "fr": "Vous parlez hébreu à la maison ?"
+      },
+      {
+        "temps": "futur",
+        "he": "נדבר על זה אחרי הישיבה.",
+        "fr": "Nous en parlerons après la réunion."
+      },
+      {
+        "temps": "imperatif",
+        "he": "דברי איתו, הוא יבין.",
+        "fr": "Parle-lui (à une femme), il comprendra."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני רוצה לדבר עם המנהל.",
+        "fr": "Je voudrais parler au directeur."
+      }
+    ],
+    "note": "Au passé, le é de דִּבֵּר devient a dès que la terminaison commence par une consonne : דִּבַּרְתִּי, דִּבַּרְנוּ. Sans nikud, seul le passé prend un י. À l'oral, le futur remplace souvent l'impératif : תדבר איתו."
+  },
+  "pieges": [
+    "Écrire le י partout : il n'apparaît qu'au passé (דיבר, דיברתי). On écrit מדבר, ידבר, לדבר.",
+    "Confondre deux verbes de même racine : לָמַד (apprendre, pa'al) et לִמֵּד (enseigner, pi'el) ; סָפַר (compter) et סִפֵּר (raconter).",
+    "Oublier la préposition : דיבר עם (parler avec), ביקש מ (demander à), חיכה ל (attendre quelqu'un), טיפל ב (s'occuper de).",
+    "Prononcer v, kh ou f la deuxième lettre de la racine : à cause du dagesh, c'est b, k, p (דיבר, סיכם, סיפר)."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "binyan-pual",
+    "binyan-hitpael",
+    "racines-faibles",
+    "verbes-et-prepositions",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "דיבר",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "שילם",
+      "note": "payer",
+      "ref": null
+    },
+    {
+      "mot": "ביקש",
+      "note": "demander",
+      "ref": null
+    },
+    {
+      "mot": "קיבל",
+      "note": "recevoir",
+      "ref": null
+    },
+    {
+      "mot": "חיפש",
+      "note": "chercher",
+      "ref": null
+    },
+    {
+      "mot": "סיפר",
+      "note": "raconter",
+      "ref": null
+    },
+    {
+      "mot": "לימד",
+      "note": "enseigner",
+      "ref": null
+    },
+    {
+      "mot": "חיכה",
+      "note": "attendre",
+      "ref": null
+    },
+    {
+      "mot": "ניסה",
+      "note": "essayer",
+      "ref": null
+    },
+    {
+      "mot": "טייל",
+      "note": "se promener, voyager",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-piel.json",
+    "lisible": "grammaire/binyan-piel.md",
+    "fiches": [
+      {
+        "mot": "דיבר",
+        "id": "דיבר",
+        "ref": "mots/ד/די/דיבר.json"
+      }
+    ]
+  }
+}

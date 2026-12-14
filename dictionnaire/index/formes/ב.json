@@ -13,12 +13,80 @@
     {
       "id": "בא",
       "type": "present"
+    },
+    {
+      "id": "בא",
+      "type": "present ms"
+    },
+    {
+      "id": "בא",
+      "type": "passe 3ms"
     }
   ],
   "באה": [
     {
       "id": "בא",
       "type": "present_feminin"
+    },
+    {
+      "id": "בא",
+      "type": "present fs"
+    },
+    {
+      "id": "בא",
+      "type": "passe 3fs"
+    }
+  ],
+  "באו": [
+    {
+      "id": "בא",
+      "type": "passe 3p"
+    }
+  ],
+  "באות": [
+    {
+      "id": "בא",
+      "type": "present fp"
+    }
+  ],
+  "באים": [
+    {
+      "id": "בא",
+      "type": "present mp"
+    }
+  ],
+  "באנו": [
+    {
+      "id": "בא",
+      "type": "passe 1p"
+    }
+  ],
+  "באת": [
+    {
+      "id": "בא",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "בא",
+      "type": "passe 2fs"
+    }
+  ],
+  "באתי": [
+    {
+      "id": "בא",
+      "type": "passe 1s"
+    }
+  ],
+  "באתם": [
+    {
+      "id": "בא",
+      "type": "passe 2mp"
+    }
+  ],
+  "באתן": [
+    {
+      "id": "בא",
+      "type": "passe 2fp"
     }
   ],
   "בבקשה": [
@@ -49,6 +117,22 @@
     {
       "id": "בא",
       "type": "imperatif"
+    },
+    {
+      "id": "בא",
+      "type": "imperatif ms"
+    }
+  ],
+  "בואו": [
+    {
+      "id": "בא",
+      "type": "imperatif p"
+    }
+  ],
+  "בואי": [
+    {
+      "id": "בא",
+      "type": "imperatif fs"
     }
   ],
   "בוקר": [

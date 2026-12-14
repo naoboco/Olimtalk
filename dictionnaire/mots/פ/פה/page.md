@@ -17,6 +17,8 @@
    - *מה אתה עושה פה?* — Qu'est-ce que tu fais ici ?
    - *יש פה מישהו שמדבר צרפתית?* — Y a-t-il ici quelqu'un qui parle français ?
 
+**Histoire, 2019** (L'Eurovision à Tel-Aviv) : במאי 2019 נערך האירוויזיון פה, בישראל: אלפי אורחים מכל אירופה הגיעו לתל אביב. — En mai 2019, l'Eurovision a lieu ici, en Israël : des milliers de visiteurs venus de toute l'Europe arrivent à Tel-Aviv.
+
 **Synonymes** : כאן (même sens, un peu plus soutenu)
 
 **Contraires** : [שם](../../ש/שמ/page.md#שם) (là-bas)
@@ -58,6 +60,8 @@ Fiche : [פה.json](פה.json) · non relue
    - en : opening, mouth (of) · es : boca (de), abertura · ru : отверстие, устье · ar : فتحة, فوهة
    - *אבן גדולה סגרה את פי הבאר.* — Une grosse pierre fermait l'ouverture du puits.
 
+**Histoire, 2020** (Pandémie de Covid-19 : le masque obligatoire) : באפריל 2020, בזמן מגפת הקורונה, כל מי שיצא מהבית היה חייב לכסות את הפה ואת האף במסכה. — En avril 2020, pendant l'épidémie de Covid-19, quiconque sortait de chez lui devait se couvrir la bouche et le nez avec un masque.
+
 **Formes** : pluriel פִּיּוֹת · état construit פִּי · avec suffixe פִּיו (sa bouche (à lui))
 
 **Synonymes** : פתח (ouverture (sens 2))
@@ -77,6 +81,8 @@ Fiche : [פה.json](פה.json) · non relue
 **Pour sourire** : יש לו פה גדול; חבל שהאוזניים שלו לא באותו גודל. — Il a une grande bouche ; dommage que ses oreilles ne soient pas de la même taille.
 
 **À savoir** : S'écrit comme פֹּה (po), « ici ». À l'état construit, פֶּה devient פִּי : פי הבאר. De là viennent לפי et על פי (selon, d'après).
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [Les prépositions avec un pronom](../../../grammaire/prepositions-avec-suffixes.md)
 
 **Origine** : biblique
 

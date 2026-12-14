@@ -22,11 +22,15 @@
    - *צריך לקבוע תור מראש.* — Il faut prendre rendez-vous à l'avance.
    - *לא הייתי צריך לומר את זה.* — Je n'aurais pas dû dire ça.
 
+**Histoire, 2011** (Le tramway de Jérusalem) : ב-2011 נפתחה הרכבת הקלה בירושלים, מפסגת זאב עד הר הרצל: כבר לא צריך אוטובוס כדי לחצות את העיר. — En 2011 ouvre le tramway de Jérusalem, de Pisgat Zeev au mont Herzl : on n'a plus besoin de bus pour traverser la ville.
+
 **Formes** : féminin צְרִיכָה · pluriel צְרִיכִים · féminin pluriel צְרִיכוֹת
 
 **Synonymes** : חייב (obligé de, plus fort) · זקוק (avoir besoin de, plus soutenu)
 
 **Voir aussi** : צורך (besoin) · [יכול](../../י/יכ/page.md#יכול) · [רצה](../../ר/רצ/page.md#רצה) · [אפשר](../../א/אפ/page.md#אפשר)
+
+**Même racine צ-ר-כ** : צרך (pa'al, consommer) · נצרך (nif'al, avoir besoin (de) ; être consommé) · הצריך (hif'il, nécessiter, exiger) · הצטרך (hitpa'el, avoir besoin de, devoir) · צורך (besoin, nécessité) · צריכה (consommation) · צרכן (consommateur) · צרכנייה (supérette, coopérative) · מצרך (denrée, produit) · תצרוכת (consommation (quantité consommée))
 
 **Expressions**
 
@@ -39,6 +43,8 @@
 **Pour sourire** : אני לא צריך הרבה: רק קצת יותר ממה שיש לי. — Je n'ai pas besoin de grand-chose : juste un peu plus que ce que j'ai.
 
 **À savoir** : Ce n'est pas un verbe mais un adjectif : il s'accorde (צריך, צריכה, צריכים, צריכות) et passe au passé et au futur avec היה : הייתי צריך (j'ai dû, j'aurais dû), אהיה צריך (je devrai). Sans sujet, צריך signifie « il faut ».
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : mishnaique
 

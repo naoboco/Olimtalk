@@ -1,0 +1,338 @@
+{
+  "id": "lettres-prefixes",
+  "titre": "Les lettres-préfixes",
+  "titre_he": "אוֹתִיּוֹת הַשִּׁמּוּשׁ",
+  "categorie": "mot",
+  "niveau": 0,
+  "resume": "Sept petits mots d'une seule lettre s'écrivent collés au mot qui suit : ה (le), ו (et), ב (dans), ל (à, pour), כ (comme), מ (de), ש (que). Pour chercher un mot dans le dictionnaire, on les retire.",
+  "explication": [
+    "En français, « et », « le », « dans », « à », « de », « que » sont des mots séparés. En hébreu, leurs équivalents ne font qu'une lettre et s'attachent au début du mot suivant, sans espace : ובבית, « et dans la maison », s'écrit en un seul mot.",
+    "Pour les retenir, on dit משה וכלב, « Moïse et Caleb » : la formule réunit les sept lettres. Chacune a sa fiche dans le dictionnaire.",
+    "Leur voyelle change selon la première lettre du mot. À l'oral courant, on simplifie beaucoup : be, le, ve presque partout. Au début, il suffit de savoir reconnaître ces lettres et les retirer ; la vocalisation exacte compte pour l'écrit vocalisé et pour la lecture soignée."
+  ],
+  "points": [
+    {
+      "titre": "Les sept lettres",
+      "texte": "L'article ה a sa propre règle. Les six autres : ו (et), ב (dans, à, avec), ל (à, vers, pour), כ (comme), מ (de, depuis), ש (que, qui).",
+      "exemples": [
+        {
+          "he": "והילד",
+          "nikud": "וְהַיֶּלֶד",
+          "fr": "et l'enfant : ו (et), puis ה (le)"
+        },
+        {
+          "he": "בירושלים",
+          "nikud": "בִּירוּשָׁלַיִם",
+          "fr": "à Jérusalem : ב"
+        },
+        {
+          "he": "לתל אביב",
+          "nikud": "לְתֵל אָבִיב",
+          "fr": "à Tel-Aviv, vers Tel-Aviv : ל"
+        },
+        {
+          "he": "כילד",
+          "nikud": "כְּיֶלֶד",
+          "fr": "comme un enfant, quand j'étais enfant : כ"
+        },
+        {
+          "he": "מפה",
+          "nikud": "מִפֹּה",
+          "fr": "d'ici : מ"
+        },
+        {
+          "he": "שבא",
+          "nikud": "שֶׁבָּא",
+          "fr": "qui est venu : ש"
+        }
+      ]
+    },
+    {
+      "titre": "ב, ל, כ : la voyelle de base et ses variantes",
+      "texte": "Voyelle de base : un shva (be, le, ke). Devant une consonne qui porte déjà un shva, elle devient i. Devant une gutturale à voyelle très brève (hataf), elle prend la voyelle de celle-ci. Après le préfixe, ב, כ, פ perdent leur point : on dit be-vayit.",
+      "exemples": [
+        {
+          "he": "בבית",
+          "nikud": "בְּבַיִת",
+          "fr": "dans une maison (be-vayit)"
+        },
+        {
+          "he": "כחבר",
+          "nikud": "כְּחָבֵר",
+          "fr": "comme un ami, en ami"
+        },
+        {
+          "he": "לשאלה",
+          "nikud": "לִשְׁאֵלָה",
+          "fr": "à une question (li-, devant un shva)"
+        },
+        {
+          "he": "לילדים",
+          "nikud": "לִילָדִים",
+          "fr": "à des enfants (li-, devant יְ)"
+        },
+        {
+          "he": "באמת",
+          "nikud": "בֶּאֱמֶת",
+          "fr": "vraiment, « en vérité » (bè-, devant אֱ)"
+        },
+        {
+          "he": "לאנשים",
+          "nikud": "לַאֲנָשִׁים",
+          "fr": "à des gens (la-, devant אֲ)"
+        }
+      ]
+    },
+    {
+      "titre": "ב, ל, כ avec l'article : une seule syllabe",
+      "texte": "Quand ב, ל ou כ précède l'article ה, le ה ne s'écrit plus : sa voyelle a passe sur la préposition. Sans nikud, בבית peut donc se lire be-vayit (dans une maison) ou ba-bayit (dans la maison, à la maison) : la phrase tranche. Après ו, מ et ש, au contraire, le ה de l'article reste écrit.",
+      "exemples": [
+        {
+          "he": "בבית",
+          "nikud": "בַּבַּיִת",
+          "fr": "dans la maison, à la maison"
+        },
+        {
+          "he": "לילד",
+          "nikud": "לַיֶּלֶד",
+          "fr": "à l'enfant, pour l'enfant"
+        },
+        {
+          "he": "בעיר",
+          "nikud": "בָּעִיר",
+          "fr": "dans la ville, en ville"
+        },
+        {
+          "he": "והבית",
+          "nikud": "וְהַבַּיִת",
+          "fr": "et la maison"
+        },
+        {
+          "he": "מהבית",
+          "nikud": "מֵהַבַּיִת",
+          "fr": "de la maison"
+        },
+        {
+          "he": "שהילד",
+          "nikud": "שֶׁהַיֶּלֶד",
+          "fr": "que l'enfant"
+        }
+      ]
+    },
+    {
+      "titre": "ו et מ : leurs variantes",
+      "texte": "ו se dit en général ve ; il devient ou devant ב, ו, מ, פ et devant une consonne à shva, et prend la voyelle d'un hataf. מ, forme courte de מן, se dit mi et redouble la consonne suivante ; devant א, ה, ח, ע, ר, il se dit mé.",
+      "exemples": [
+        {
+          "he": "וילד",
+          "nikud": "וְיֶלֶד",
+          "fr": "et un enfant (ve)"
+        },
+        {
+          "he": "ובית",
+          "nikud": "וּבַיִת",
+          "fr": "et une maison (ou, devant ב)"
+        },
+        {
+          "he": "ושלושה",
+          "nikud": "וּשְׁלוֹשָׁה",
+          "fr": "et trois (ou, devant un shva)"
+        },
+        {
+          "he": "ואני",
+          "nikud": "וַאֲנִי",
+          "fr": "et moi (va, devant אֲ)"
+        },
+        {
+          "he": "מתל אביב",
+          "nikud": "מִתֵּל אָבִיב",
+          "fr": "de Tel-Aviv (mi)"
+        },
+        {
+          "he": "מאיפה",
+          "nikud": "מֵאֵיפֹה",
+          "fr": "d'où (mé, devant א)"
+        }
+      ]
+    },
+    {
+      "titre": "ש et כש",
+      "texte": "ש (ché) introduit une proposition : « que », « qui ». כש (kché) veut dire « quand », « lorsque ». Ils se collent au premier mot de la proposition, quel qu'il soit.",
+      "exemples": [
+        {
+          "he": "אני חושב שהוא בא",
+          "nikud": "אֲנִי חוֹשֵׁב שֶׁהוּא בָּא",
+          "fr": "Je pense qu'il vient."
+        },
+        {
+          "he": "הספר שקניתי",
+          "nikud": "הַסֵּפֶר שֶׁקָּנִיתִי",
+          "fr": "le livre que j'ai acheté"
+        },
+        {
+          "he": "כשהגענו",
+          "nikud": "כְּשֶׁהִגַּעְנוּ",
+          "fr": "quand nous sommes arrivés"
+        },
+        {
+          "he": "כשיש זמן",
+          "nikud": "כְּשֶׁיֵּשׁ זְמַן",
+          "fr": "quand on a le temps"
+        }
+      ]
+    },
+    {
+      "titre": "Plusieurs préfixes à la suite",
+      "texte": "Ils s'empilent dans un ordre fixe : d'abord ו, puis ש ou כש, puis ב, ל, כ, מ, enfin l'article ה.",
+      "exemples": [
+        {
+          "he": "וכשהגענו",
+          "nikud": "וּכְשֶׁהִגַּעְנוּ",
+          "fr": "et quand nous sommes arrivés"
+        },
+        {
+          "he": "שבבית",
+          "nikud": "שֶׁבַּבַּיִת",
+          "fr": "qui est dans la maison"
+        },
+        {
+          "he": "ומהעבודה",
+          "nikud": "וּמֵהָעֲבוֹדָה",
+          "fr": "et du travail"
+        },
+        {
+          "he": "ולילדים",
+          "nikud": "וְלַיְּלָדִים",
+          "fr": "et aux enfants"
+        }
+      ]
+    },
+    {
+      "titre": "Les retirer pour chercher dans le dictionnaire",
+      "texte": "Un mot introuvable commence peut-être par un préfixe. On retire ו, ה, ב, ל, כ, מ, ש un à un jusqu'à trouver une entrée. Attention : ces lettres peuvent aussi appartenir au mot.",
+      "exemples": [
+        {
+          "he": "ובבוקר",
+          "nikud": "וּבַבֹּקֶר",
+          "fr": "et le matin : ו, puis ב avec l'article, puis בוקר"
+        },
+        {
+          "he": "משפחה",
+          "nikud": "מִשְׁפָּחָה",
+          "fr": "famille : ici le מ fait partie du mot"
+        },
+        {
+          "he": "לב",
+          "nikud": "לֵב",
+          "fr": "cœur : ici le ל fait partie du mot"
+        },
+        {
+          "he": "שלום",
+          "nikud": "שָׁלוֹם",
+          "fr": "paix : ici le ש fait partie du mot"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Écrire ces lettres à part, avec un espace : on écrit בבית, jamais ב בית.",
+    "Oublier que בבית, לילד, כילד cachent peut-être un article : ba-bayit, la-yéled.",
+    "Écrire le ה de l'article après ב, ל, כ : on écrit בבית, non בהבית. Après מ, au contraire, il reste : מהבית.",
+    "Chercher dans le dictionnaire le mot avec son préfixe : ולילדים se trouve à ילד."
+  ],
+  "voir_aussi": [
+    "article-defini",
+    "prepositions-avec-suffixes",
+    "subordonnees-avec-she",
+    "alphabet-et-lettres-finales",
+    "orthographe-pleine-et-nikud"
+  ],
+  "mots": [
+    {
+      "mot": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    },
+    {
+      "mot": "ו",
+      "ref": "mots/ו/ו/ו.json"
+    },
+    {
+      "mot": "ב",
+      "ref": "mots/ב/ב/ב.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "כ",
+      "ref": null
+    },
+    {
+      "mot": "מ",
+      "ref": "mots/מ/מ/מ.json"
+    },
+    {
+      "mot": "ש",
+      "ref": "mots/ש/ש/ש.json"
+    },
+    {
+      "mot": "כש",
+      "ref": null
+    },
+    {
+      "mot": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/lettres-prefixes.json",
+    "lisible": "grammaire/lettres-prefixes.md",
+    "fiches": [
+      {
+        "mot": "ב",
+        "id": "ב",
+        "ref": "mots/ב/ב/ב.json"
+      },
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "ה",
+        "id": "ה",
+        "ref": "mots/ה/ה/ה.json"
+      },
+      {
+        "mot": "ו",
+        "id": "ו",
+        "ref": "mots/ו/ו/ו.json"
+      },
+      {
+        "mot": "ילד",
+        "id": "ילד",
+        "ref": "mots/י/יל/ילד.json"
+      },
+      {
+        "mot": "ל",
+        "id": "ל",
+        "ref": "mots/ל/ל/ל.json"
+      },
+      {
+        "mot": "מ",
+        "id": "מ",
+        "ref": "mots/מ/מ/מ.json"
+      },
+      {
+        "mot": "ש",
+        "id": "ש",
+        "ref": "mots/ש/ש/ש.json"
+      }
+    ]
+  }
+}

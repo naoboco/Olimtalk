@@ -1,0 +1,359 @@
+{
+  "id": "binyan-pual",
+  "titre": "Le binyan pu'al",
+  "titre_he": "בִּנְיַן פֻּעַל",
+  "categorie": "binyan",
+  "niveau": 3,
+  "resume": "Le pu'al est le passif du pi'el : voyelles u-a et, sans nikud, un ו après la première lettre (בוטל, il a été annulé). Il n'a ni infinitif ni impératif ; son participe sert d'adjectif.",
+  "explication": [
+    "Le pu'al reprend le pi'el en le retournant : mêmes lettres, même dagesh dans la deuxième lettre de la racine, mais les voyelles u-a. בִּטֵּל (il a annulé) donne בֻּטַּל (il a été annulé).",
+    "Il n'a ni infinitif ni impératif : on ne peut pas ordonner à une chose d'« être annulée ». Il se conjugue au passé, au présent et au futur.",
+    "On le rencontre surtout à l'écrit : journaux, annonces, lettres de l'administration. À l'oral, on préfère une phrase active sans sujet exprimé : ביטלו את הטיסה, « on a annulé le vol ». Son présent, en revanche, s'entend partout : c'est un participe qui sert d'adjectif (מְסֻדָּר, rangé ; מְיֻחָד, spécial)."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "Le passif du pi'el : quelqu'un a fait l'action, la chose ou la personne l'a subie.",
+      "exemples": [
+        {
+          "he": "בוטל",
+          "nikud": "בֻּטַּל",
+          "fr": "il a été annulé"
+        },
+        {
+          "he": "שולם",
+          "nikud": "שֻׁלַּם",
+          "fr": "il a été payé"
+        },
+        {
+          "he": "תוקן",
+          "nikud": "תֻּקַּן",
+          "fr": "il a été réparé"
+        },
+        {
+          "he": "סודר",
+          "nikud": "סֻדַּר",
+          "fr": "il a été rangé, arrangé"
+        },
+        {
+          "he": "פוטר",
+          "nikud": "פֻּטַּר",
+          "fr": "il a été licencié"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "Avec nikud : u sous la première lettre de la racine, a sous la deuxième, qui porte un dagesh. Sans nikud : un ו après la première lettre de la racine, à tous les temps.",
+      "exemples": [
+        {
+          "he": "בוטל",
+          "nikud": "בֻּטַּל",
+          "fr": "il a été annulé"
+        },
+        {
+          "he": "מבוטל",
+          "nikud": "מְבֻטָּל",
+          "fr": "il est annulé"
+        },
+        {
+          "he": "יבוטל",
+          "nikud": "יְבֻטַּל",
+          "fr": "il sera annulé"
+        }
+      ]
+    },
+    {
+      "titre": "Les trois formes à retenir",
+      "texte": "Présent, passé, futur. Il n'y a pas d'infinitif.",
+      "exemples": [
+        {
+          "he": "מבוטל",
+          "nikud": "מְבֻטָּל",
+          "fr": "il est annulé"
+        },
+        {
+          "he": "בוטל",
+          "nikud": "בֻּטַּל",
+          "fr": "il a été annulé"
+        },
+        {
+          "he": "יבוטל",
+          "nikud": "יְבֻטַּל",
+          "fr": "il sera annulé"
+        }
+      ]
+    },
+    {
+      "titre": "Le participe, un adjectif de tous les jours",
+      "texte": "Le présent du pu'al décrit le résultat d'une action : c'est la forme qu'on entend le plus. Il s'accorde comme un adjectif : מְסֻדָּר, מְסֻדֶּרֶת, מְסֻדָּרִים, מְסֻדָּרוֹת. Beaucoup d'adjectifs courants ont cette forme, même quand le verbe ne s'emploie plus guère.",
+      "exemples": [
+        {
+          "he": "מסודר",
+          "nikud": "מְסֻדָּר",
+          "fr": "rangé, organisé ; en règle"
+        },
+        {
+          "he": "מיוחד",
+          "nikud": "מְיֻחָד",
+          "fr": "spécial, particulier"
+        },
+        {
+          "he": "מצוין",
+          "nikud": "מְצֻיָּן",
+          "fr": "excellent"
+        },
+        {
+          "he": "מסוכן",
+          "nikud": "מְסֻכָּן",
+          "fr": "dangereux"
+        },
+        {
+          "he": "משוגע",
+          "nikud": "מְשֻׁגָּע",
+          "fr": "fou"
+        }
+      ]
+    },
+    {
+      "titre": "Son pendant actif",
+      "texte": "Chaque verbe au pu'al répond à un verbe au pi'el. Celui qui fait l'action s'ajoute avec על ידי (« par »).",
+      "exemples": [
+        {
+          "he": "ביטל",
+          "nikud": "בִּטֵּל",
+          "fr": "il a annulé"
+        },
+        {
+          "he": "בוטל",
+          "nikud": "בֻּטַּל",
+          "fr": "il a été annulé"
+        },
+        {
+          "he": "הפגישה בוטלה על ידי המנהל.",
+          "fr": "La réunion a été annulée par le directeur."
+        },
+        {
+          "he": "ביטלו את הפגישה.",
+          "fr": "On a annulé la réunion (la tournure préférée à l'oral)."
+        }
+      ]
+    },
+    {
+      "titre": "Devant une gutturale ou ר",
+      "texte": "Ces lettres ne peuvent pas être redoublées. Devant א et ר, le u devient o ; devant ה, ח, ע, il reste u. Dans les deux cas, on écrit un ו sans nikud.",
+      "exemples": [
+        {
+          "he": "מבורך",
+          "nikud": "מְבֹרָךְ",
+          "fr": "béni"
+        },
+        {
+          "he": "מתואר",
+          "nikud": "מְתֹאָר",
+          "fr": "décrit"
+        },
+        {
+          "he": "מפורש",
+          "nikud": "מְפֹרָשׁ",
+          "fr": "explicite"
+        },
+        {
+          "he": "מאוחר",
+          "nikud": "מְאֻחָר",
+          "fr": "tard, tardif"
+        },
+        {
+          "he": "מנוהל",
+          "nikud": "מְנֻהָל",
+          "fr": "géré, dirigé"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "בוטל",
+    "nikud": "בֻּטַּל",
+    "fr": "être annulé",
+    "ref": null
+  },
+  "conjugaison": {
+    "present": {
+      "ms": {
+        "he": "מבוטל",
+        "nikud": "מְבֻטָּל"
+      },
+      "fs": {
+        "he": "מבוטלת",
+        "nikud": "מְבֻטֶּלֶת"
+      },
+      "mp": {
+        "he": "מבוטלים",
+        "nikud": "מְבֻטָּלִים"
+      },
+      "fp": {
+        "he": "מבוטלות",
+        "nikud": "מְבֻטָּלוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "בוטלתי",
+        "nikud": "בֻּטַּלְתִּי"
+      },
+      "2ms": {
+        "he": "בוטלת",
+        "nikud": "בֻּטַּלְתָּ"
+      },
+      "2fs": {
+        "he": "בוטלת",
+        "nikud": "בֻּטַּלְתְּ"
+      },
+      "3ms": {
+        "he": "בוטל",
+        "nikud": "בֻּטַּל"
+      },
+      "3fs": {
+        "he": "בוטלה",
+        "nikud": "בֻּטְּלָה"
+      },
+      "1p": {
+        "he": "בוטלנו",
+        "nikud": "בֻּטַּלְנוּ"
+      },
+      "2mp": {
+        "he": "בוטלתם",
+        "nikud": "בֻּטַּלְתֶּם"
+      },
+      "2fp": {
+        "he": "בוטלתן",
+        "nikud": "בֻּטַּלְתֶּן"
+      },
+      "3p": {
+        "he": "בוטלו",
+        "nikud": "בֻּטְּלוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אבוטל",
+        "nikud": "אֲבֻטַּל"
+      },
+      "2ms": {
+        "he": "תבוטל",
+        "nikud": "תְּבֻטַּל"
+      },
+      "2fs": {
+        "he": "תבוטלי",
+        "nikud": "תְּבֻטְּלִי"
+      },
+      "3ms": {
+        "he": "יבוטל",
+        "nikud": "יְבֻטַּל"
+      },
+      "3fs": {
+        "he": "תבוטל",
+        "nikud": "תְּבֻטַּל"
+      },
+      "1p": {
+        "he": "נבוטל",
+        "nikud": "נְבֻטַּל"
+      },
+      "2p": {
+        "he": "תבוטלו",
+        "nikud": "תְּבֻטְּלוּ"
+      },
+      "3p": {
+        "he": "יבוטלו",
+        "nikud": "יְבֻטְּלוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "הטיסה בוטלה בגלל השביתה.",
+        "fr": "Le vol a été annulé à cause de la grève."
+      },
+      {
+        "temps": "present",
+        "he": "התור שלך מבוטל, צריך לקבוע תור חדש.",
+        "fr": "Ton rendez-vous est annulé, il faut en prendre un nouveau."
+      },
+      {
+        "temps": "futur",
+        "he": "אם לא תשלם עד מחר, ההזמנה תבוטל.",
+        "fr": "Si tu ne paies pas d'ici demain, la commande sera annulée."
+      },
+      {
+        "temps": "passe",
+        "he": "כל השיעורים בוטלו היום.",
+        "fr": "Tous les cours ont été annulés aujourd'hui."
+      }
+    ],
+    "note": "Pas d'infinitif ni d'impératif. Sans nikud, toutes les formes prennent un ו : בוטל, מבוטל, יבוטל. Pour une chose, seules les 3ᵉˢ personnes servent ; la 1ʳᵉ et la 2ᵉ s'emploient avec des verbes comme פֻּטַּר (être licencié) : פֻּטַּרְתִּי, j'ai été licencié."
+  },
+  "pieges": [
+    "Chercher un infinitif : il n'y en a pas. Après un autre verbe, on passe par l'actif : אפשר לבטל את ההזמנה, « on peut annuler la commande ».",
+    "Confondre מְבֻטָּל (annulé, pu'al) et מְבַטֵּל (qui annule, pi'el). Sans nikud, le ו fait la différence : מבוטל, מבטל.",
+    "Traduire מדובר ב… mot à mot : c'est une tournure figée, « il s'agit de… » (מדובר בבעיה רצינית, « il s'agit d'un problème sérieux »)."
+  ],
+  "voir_aussi": [
+    "binyan-piel",
+    "binyanim-vue-d-ensemble",
+    "binyan-hufal",
+    "accord-de-l-adjectif",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "בוטל",
+      "note": "être annulé",
+      "ref": null
+    },
+    {
+      "mot": "שולם",
+      "note": "être payé",
+      "ref": null
+    },
+    {
+      "mot": "תוקן",
+      "note": "être réparé",
+      "ref": null
+    },
+    {
+      "mot": "פוטר",
+      "note": "être licencié",
+      "ref": null
+    },
+    {
+      "mot": "מסודר",
+      "note": "rangé, en règle (participe)",
+      "ref": null
+    },
+    {
+      "mot": "מיוחד",
+      "note": "spécial (participe)",
+      "ref": null
+    },
+    {
+      "mot": "מצוין",
+      "note": "excellent (participe)",
+      "ref": null
+    },
+    {
+      "mot": "מסוכן",
+      "note": "dangereux (participe)",
+      "ref": null
+    },
+    {
+      "mot": "משוגע",
+      "note": "fou (participe)",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-pual.json",
+    "lisible": "grammaire/binyan-pual.md",
+    "fiches": []
+  }
+}

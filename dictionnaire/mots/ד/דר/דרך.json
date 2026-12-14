@@ -156,6 +156,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1948,
+      "repere": "La « route de Birmanie » vers Jérusalem",
+      "he": "ב-1948, בזמן המצור על ירושלים, נסללה \"דרך בורמה\": דרך חדשה בהרים, שהביאה לעיר אוכל וציוד.",
+      "fr": "En 1948, pendant le siège de Jérusalem, on trace la « route de Birmanie » : un nouveau chemin dans les collines, qui apporte à la ville vivres et matériel."
+    }
+  ],
   "synonymes": [
     {
       "mot": "כביש",
@@ -252,9 +260,85 @@
       "ref": "mots/ה/ה/ה.json"
     },
     "racine": "racines/ד-ר-כ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "דרך",
+        "id": "דרך-2",
+        "nikud": "דָּרַךְ",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "marcher sur, fouler ; armer (une arme)",
+        "ref": null
+      },
+      {
+        "mot": "הדריך",
+        "nikud": "הִדְרִיךְ",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "guider, encadrer, former",
+        "ref": null
+      },
+      {
+        "mot": "מדריך",
+        "nikud": "מַדְרִיךְ",
+        "nature": "nom",
+        "fr": "guide, moniteur ; manuel",
+        "ref": null
+      },
+      {
+        "mot": "הדרכה",
+        "nikud": "הַדְרָכָה",
+        "nature": "nom",
+        "fr": "encadrement, formation ; visite guidée",
+        "ref": null
+      },
+      {
+        "mot": "תדריך",
+        "nikud": "תַּדְרִיךְ",
+        "nature": "nom",
+        "fr": "briefing, consignes",
+        "ref": null
+      },
+      {
+        "mot": "מדרכה",
+        "nikud": "מִדְרָכָה",
+        "nature": "nom",
+        "fr": "trottoir",
+        "ref": null
+      },
+      {
+        "mot": "דרכון",
+        "nikud": "דַּרְכּוֹן",
+        "nature": "nom",
+        "fr": "passeport",
+        "ref": null
+      },
+      {
+        "mot": "דרוך",
+        "nikud": "דָּרוּךְ",
+        "nature": "adjectif",
+        "fr": "tendu, en alerte ; armé (arme)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

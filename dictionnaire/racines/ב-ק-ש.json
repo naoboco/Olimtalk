@@ -1,12 +1,49 @@
 {
   "racine": "ב-ק-ש",
-  "sens": null,
+  "sens": "demander, chercher",
   "mots": [
+    {
+      "mot": "ביקש",
+      "nikud": "בִּקֵּשׁ",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "demander, prier ; chercher à",
+      "ref": null
+    },
+    {
+      "mot": "התבקש",
+      "nikud": "הִתְבַּקֵּשׁ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "être prié de ; s'imposer",
+      "ref": null
+    },
+    {
+      "mot": "בקשה",
+      "nikud": "בַּקָּשָׁה",
+      "nature": "nom",
+      "fr": "demande, requête",
+      "ref": null
+    },
+    {
+      "mot": "מבקש",
+      "nikud": "מְבַקֵּשׁ",
+      "nature": "nom",
+      "fr": "demandeur, requérant",
+      "ref": null
+    },
+    {
+      "mot": "מבוקש",
+      "nikud": "מְבֻקָּשׁ",
+      "nature": "adjectif",
+      "fr": "demandé, recherché",
+      "ref": null
+    },
     {
       "mot": "בבקשה",
       "nikud": "בְּבַקָּשָׁה",
       "nature": "interjection",
-      "fr": "s'il vous plaît, s'il te plaît",
+      "fr": "s'il vous plaît ; je vous en prie",
       "ref": "mots/ב/בב/בבקשה.json"
     }
   ]

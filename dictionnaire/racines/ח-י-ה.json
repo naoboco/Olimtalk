@@ -1,13 +1,80 @@
 {
   "racine": "ח-י-ה",
-  "sens": null,
+  "sens": "vivre",
+  "note": "Les dictionnaires notent aussi cette racine ח-י-י. Le pluriel חיים, « la vie », n'a pas de singulier.",
   "mots": [
+    {
+      "mot": "חי",
+      "nikud": "חַי",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "vivre",
+      "ref": null
+    },
+    {
+      "mot": "החיה",
+      "nikud": "הֶחֱיָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "ranimer, faire revivre",
+      "ref": null
+    },
     {
       "mot": "חיים",
       "nikud": "חַיִּים",
       "nature": "nom",
       "fr": "vie",
       "ref": "mots/ח/חי/חיים.json"
+    },
+    {
+      "mot": "חיה",
+      "nikud": "חַיָּה",
+      "nature": "nom",
+      "fr": "animal, bête",
+      "ref": null
+    },
+    {
+      "mot": "חיות",
+      "nikud": "חִיּוּת",
+      "nature": "nom",
+      "fr": "vitalité",
+      "ref": null
+    },
+    {
+      "mot": "מחיה",
+      "nikud": "מִחְיָה",
+      "nature": "nom",
+      "fr": "subsistance, moyens d'existence",
+      "ref": null
+    },
+    {
+      "mot": "תחייה",
+      "nikud": "תְּחִיָּה",
+      "nature": "nom",
+      "fr": "renaissance, résurrection",
+      "ref": null
+    },
+    {
+      "mot": "החייאה",
+      "nikud": "הַחְיָאָה",
+      "nature": "nom",
+      "fr": "réanimation",
+      "ref": null
+    },
+    {
+      "mot": "חי",
+      "id": "חי-2",
+      "nikud": "חַי",
+      "nature": "adjectif",
+      "fr": "vivant",
+      "ref": null
+    },
+    {
+      "mot": "חיוני",
+      "nikud": "חִיּוּנִי",
+      "nature": "adjectif",
+      "fr": "vital, essentiel",
+      "ref": null
     }
   ]
 }

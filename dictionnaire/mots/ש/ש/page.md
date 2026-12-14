@@ -26,6 +26,8 @@
    - *שיהיה לך יום טוב!* — Bonne journée ! (mot à mot : que tu aies une bonne journée)
    - *שיבוא מחר.* — Qu'il vienne demain.
 
+**Histoire, 2011** (Dan Shechtman, prix Nobel de chimie) : דן שכטמן, שזכה ב-2011 בפרס נובל לכימיה, גילה סוג חדש של גבישים, שמדענים רבים אמרו שהוא בלתי אפשרי. — Dan Shechtman, qui a reçu le prix Nobel de chimie en 2011, a découvert un nouveau type de cristaux, que beaucoup de scientifiques disaient impossible.
+
 **Synonymes** : אשר (qui, que : plus soutenu) · [כי](../../כ/כי/page.md#כי) (que, après un verbe : soutenu)
 
 **Voir aussi** : [של](../../ש/של/page.md#של) · [מה](../../מ/מה/page.md#מה) · [מי](../../מ/מי/page.md#מי)
@@ -44,6 +46,8 @@
 **Pour sourire** : הוא אמר שהיא אמרה שהם אמרו שזה לא נכון. בעברית זה נשמע הגיוני. — Il a dit qu'elle avait dit qu'ils avaient dit que ce n'était pas vrai. En hébreu, cela paraît logique.
 
 **À savoir** : S'écrit toujours collé au mot suivant, dont la première lettre prend un dagesh : שֶׁכָּתַב. L'hébreu ne le sous-entend jamais et l'emploie pour « que » comme pour « qui » : הילד שבא, « l'enfant qui est venu ».
+
+**Grammaire** : [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md) · [ש : « que », « qui » et les subordonnées](../../../grammaire/subordonnees-avec-she.md)
 
 **Origine** : biblique · rare dans la Bible, où domine אשר ; générale depuis l'hébreu de la Michna
 

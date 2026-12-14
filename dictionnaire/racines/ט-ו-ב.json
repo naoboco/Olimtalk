@@ -1,13 +1,65 @@
 {
   "racine": "ט-ו-ב",
-  "sens": null,
+  "sens": "bon, bien",
+  "note": "Le verbe et ses dérivés (היטיב, היטב, מיטב, הטבה) se forment sur la racine sœur י-ט-ב.",
   "mots": [
+    {
+      "mot": "היטיב",
+      "nikud": "הֵיטִיב",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "faire du bien ; bien faire, améliorer",
+      "ref": null
+    },
+    {
+      "mot": "טוב",
+      "id": "טוב-2",
+      "nikud": "טוּב",
+      "nature": "nom",
+      "fr": "bonté ; ce qu'il y a de meilleur",
+      "ref": null
+    },
+    {
+      "mot": "טובה",
+      "nikud": "טוֹבָה",
+      "nature": "nom",
+      "fr": "faveur, service",
+      "ref": null
+    },
+    {
+      "mot": "טיב",
+      "nikud": "טִיב",
+      "nature": "nom",
+      "fr": "qualité, nature (d'une chose)",
+      "ref": null
+    },
+    {
+      "mot": "מיטב",
+      "nikud": "מֵיטָב",
+      "nature": "nom",
+      "fr": "le meilleur (de)",
+      "ref": null
+    },
+    {
+      "mot": "הטבה",
+      "nikud": "הֲטָבָה",
+      "nature": "nom",
+      "fr": "avantage, prime",
+      "ref": null
+    },
     {
       "mot": "טוב",
       "nikud": "טוֹב",
       "nature": "adjectif",
       "fr": "bon",
       "ref": "mots/ט/טו/טוב.json"
+    },
+    {
+      "mot": "היטב",
+      "nikud": "הֵיטֵב",
+      "nature": "adverbe",
+      "fr": "bien, comme il faut",
+      "ref": null
     }
   ]
 }

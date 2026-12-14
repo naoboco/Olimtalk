@@ -27,12 +27,32 @@
     {
       "id": "עזר",
       "type": "present"
+    },
+    {
+      "id": "עזר",
+      "type": "present ms"
+    }
+  ],
+  "עוזרות": [
+    {
+      "id": "עזר",
+      "type": "present fp"
+    }
+  ],
+  "עוזרים": [
+    {
+      "id": "עזר",
+      "type": "present mp"
     }
   ],
   "עוזרת": [
     {
       "id": "עזר",
       "type": "present_feminin"
+    },
+    {
+      "id": "עזר",
+      "type": "present fs"
     }
   ],
   "עולה": [
@@ -65,12 +85,36 @@
     {
       "id": "עשה",
       "type": "present_feminin"
+    },
+    {
+      "id": "עשה",
+      "type": "present ms"
+    },
+    {
+      "id": "עשה",
+      "type": "present fs"
+    }
+  ],
+  "עושות": [
+    {
+      "id": "עשה",
+      "type": "present fp"
+    }
+  ],
+  "עושים": [
+    {
+      "id": "עשה",
+      "type": "present mp"
     }
   ],
   "עזור": [
     {
       "id": "עזר",
       "type": "imperatif"
+    },
+    {
+      "id": "עזר",
+      "type": "imperatif ms"
     }
   ],
   "עזר": [
@@ -81,12 +125,74 @@
     {
       "id": "עזר",
       "type": "imperatif"
+    },
+    {
+      "id": "עזר",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "עזר",
+      "type": "imperatif ms"
     }
   ],
   "עזרה": [
     {
       "id": "עזר",
       "type": "nom_action"
+    },
+    {
+      "id": "עזר",
+      "type": "passe 3fs"
+    }
+  ],
+  "עזרו": [
+    {
+      "id": "עזר",
+      "type": "passe 3p"
+    },
+    {
+      "id": "עזר",
+      "type": "imperatif p"
+    }
+  ],
+  "עזרי": [
+    {
+      "id": "עזר",
+      "type": "imperatif fs"
+    }
+  ],
+  "עזרנו": [
+    {
+      "id": "עזר",
+      "type": "passe 1p"
+    }
+  ],
+  "עזרת": [
+    {
+      "id": "עזר",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "עזר",
+      "type": "passe 2fs"
+    }
+  ],
+  "עזרתי": [
+    {
+      "id": "עזר",
+      "type": "passe 1s"
+    }
+  ],
+  "עזרתם": [
+    {
+      "id": "עזר",
+      "type": "passe 2mp"
+    }
+  ],
+  "עזרתן": [
+    {
+      "id": "עזר",
+      "type": "passe 2fp"
     }
   ],
   "עימי": [
@@ -193,12 +299,36 @@
     {
       "id": "עשה",
       "type": "imperatif"
+    },
+    {
+      "id": "עשה",
+      "type": "passe 3ms"
+    },
+    {
+      "id": "עשה",
+      "type": "imperatif ms"
+    }
+  ],
+  "עשו": [
+    {
+      "id": "עשה",
+      "type": "passe 3p"
+    },
+    {
+      "id": "עשה",
+      "type": "imperatif p"
     }
   ],
   "עשוי": [
     {
       "id": "עשה",
       "type": "participe_passif"
+    }
+  ],
+  "עשי": [
+    {
+      "id": "עשה",
+      "type": "imperatif fs"
     }
   ],
   "עשיה": [
@@ -211,6 +341,46 @@
     {
       "id": "עשה",
       "type": "nom_action"
+    }
+  ],
+  "עשינו": [
+    {
+      "id": "עשה",
+      "type": "passe 1p"
+    }
+  ],
+  "עשית": [
+    {
+      "id": "עשה",
+      "type": "passe 2ms"
+    },
+    {
+      "id": "עשה",
+      "type": "passe 2fs"
+    }
+  ],
+  "עשיתי": [
+    {
+      "id": "עשה",
+      "type": "passe 1s"
+    }
+  ],
+  "עשיתם": [
+    {
+      "id": "עשה",
+      "type": "passe 2mp"
+    }
+  ],
+  "עשיתן": [
+    {
+      "id": "עשה",
+      "type": "passe 2fp"
+    }
+  ],
+  "עשתה": [
+    {
+      "id": "עשה",
+      "type": "passe 3fs"
     }
   ]
 }

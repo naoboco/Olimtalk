@@ -1,0 +1,298 @@
+{
+  "id": "binyanim-vue-d-ensemble",
+  "titre": "Les sept binyanim",
+  "titre_he": "שִׁבְעַת הַבִּנְיָנִים",
+  "categorie": "binyan",
+  "niveau": 1,
+  "resume": "Tout verbe hébreu est une racine coulée dans l'un de sept moules, les binyanim. Le binyan fixe les voyelles et les préfixes du verbe, et donne souvent une indication de sens : actif, passif, causatif, réfléchi.",
+  "explication": [
+    "Un verbe hébreu est fait de deux choses : une racine, en général trois consonnes, qui porte l'idée (כ-ת-ב, écrire), et un binyan, un moule de voyelles et de préfixes dans lequel la racine est coulée. Il y a sept binyanim. Leurs noms sont le verbe פעל (« agir ») conjugué dans chacun d'eux : pa'al, nif'al, pi'el, pu'al, hif'il, huf'al, hitpa'el.",
+    "Trois sont actifs (pa'al, pi'el, hif'il), trois sont leurs passifs (nif'al, pu'al, huf'al), et le septième, le hitpa'el, exprime le plus souvent une action que l'on fait sur soi-même ou les uns avec les autres.",
+    "Le binyan fixe toute la conjugaison : qui connaît le tableau d'un binyan sait conjuguer tous ses verbes réguliers. C'est pourquoi le dictionnaire donne, pour chaque verbe, son binyan, puis quatre formes : infinitif, présent, passé, futur. Les verbes y sont rangés au passé, à la 3ᵉ personne du masculin singulier (« il a écrit »), la forme la plus nue."
+  ],
+  "points": [
+    {
+      "titre": "Trois binyanim actifs",
+      "texte": "Le pa'al porte le sens simple de la racine. Le pi'el est un autre moule actif, très productif. Le hif'il a souvent le sens de « faire faire » : c'est le causatif.",
+      "exemples": [
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit (pa'al)"
+        },
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "il a parlé (pi'el)"
+        },
+        {
+          "he": "הזמין",
+          "nikud": "הִזְמִין",
+          "fr": "il a invité, il a commandé (hif'il)"
+        }
+      ]
+    },
+    {
+      "titre": "Trois passifs",
+      "texte": "À chaque actif son passif : le nif'al pour le pa'al, le pu'al pour le pi'el, le huf'al pour le hif'il. Le pu'al et le huf'al n'ont ni infinitif ni impératif.",
+      "exemples": [
+        {
+          "he": "נכתב",
+          "nikud": "נִכְתַּב",
+          "fr": "il a été écrit (nif'al)"
+        },
+        {
+          "he": "דובר",
+          "nikud": "דֻּבַּר",
+          "fr": "il a été dit, convenu (pu'al)"
+        },
+        {
+          "he": "הוזמן",
+          "nikud": "הֻזְמַן",
+          "fr": "il a été invité, commandé (huf'al)"
+        }
+      ]
+    },
+    {
+      "titre": "Le hitpa'el : sur soi-même, l'un avec l'autre, devenir",
+      "texte": "Une action que le sujet fait sur lui-même (s'habiller, se laver), que plusieurs font ensemble (s'écrire), ou un changement d'état (s'habituer).",
+      "exemples": [
+        {
+          "he": "התלבש",
+          "nikud": "הִתְלַבֵּשׁ",
+          "fr": "il s'est habillé"
+        },
+        {
+          "he": "התרחץ",
+          "nikud": "הִתְרַחֵץ",
+          "fr": "il s'est lavé"
+        },
+        {
+          "he": "התחתן",
+          "nikud": "הִתְחַתֵּן",
+          "fr": "il s'est marié"
+        },
+        {
+          "he": "התרגל",
+          "nikud": "הִתְרַגֵּל",
+          "fr": "il s'est habitué"
+        }
+      ]
+    },
+    {
+      "titre": "Du simple au causatif",
+      "texte": "Le hif'il fait souvent passer de « faire » à « faire faire » : manger, faire manger ; entrer, faire entrer.",
+      "exemples": [
+        {
+          "he": "אכל",
+          "nikud": "אָכַל",
+          "fr": "il a mangé"
+        },
+        {
+          "he": "האכיל",
+          "nikud": "הֶאֱכִיל",
+          "fr": "il a nourri, il a fait manger"
+        },
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנַס",
+          "fr": "il est entré"
+        },
+        {
+          "he": "הכניס",
+          "nikud": "הִכְנִיס",
+          "fr": "il a fait entrer, il a introduit"
+        }
+      ]
+    },
+    {
+      "titre": "Les reconnaître sans nikud",
+      "texte": "Au passé, chaque binyan a sa silhouette. Le pa'al n'a que les lettres de la racine (כתב). Le huf'al commence par הו (הוזמן). Les cinq autres :",
+      "exemples": [
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנַס",
+          "fr": "nif'al : נ devant la racine"
+        },
+        {
+          "he": "דיבר",
+          "nikud": "דִּבֵּר",
+          "fr": "pi'el : י après la première lettre"
+        },
+        {
+          "he": "בוטל",
+          "nikud": "בֻּטַּל",
+          "fr": "pu'al : ו après la première lettre"
+        },
+        {
+          "he": "הזמין",
+          "nikud": "הִזְמִין",
+          "fr": "hif'il : ה devant, י avant la dernière lettre"
+        },
+        {
+          "he": "התלבש",
+          "nikud": "הִתְלַבֵּשׁ",
+          "fr": "hitpa'el : הת devant la racine"
+        }
+      ]
+    },
+    {
+      "titre": "Une racine, plusieurs binyanim",
+      "texte": "Passer une racine d'un binyan à l'autre donne une famille de verbes. Voici la racine כ-ת-ב. Toutes les cases ne sont pas remplies : une racine n'existe que dans certains binyanim.",
+      "exemples": [
+        {
+          "he": "כתב",
+          "nikud": "כָּתַב",
+          "fr": "il a écrit (pa'al)"
+        },
+        {
+          "he": "נכתב",
+          "nikud": "נִכְתַּב",
+          "fr": "il a été écrit (nif'al)"
+        },
+        {
+          "he": "הכתיב",
+          "nikud": "הִכְתִּיב",
+          "fr": "il a dicté (hif'il)"
+        },
+        {
+          "he": "הוכתב",
+          "nikud": "הֻכְתַּב",
+          "fr": "il a été dicté (huf'al)"
+        },
+        {
+          "he": "התכתב",
+          "nikud": "הִתְכַּתֵּב",
+          "fr": "il a correspondu, échangé des messages (hitpa'el)"
+        }
+      ]
+    },
+    {
+      "titre": "Le sens n'est pas automatique",
+      "texte": "Le binyan donne une piste, pas une certitude. Des verbes au nif'al sont actifs, des verbes au hif'il n'ont rien de causatif, et la plupart des verbes au pi'el n'ont rien d'« intensif ». On apprend chaque verbe avec son binyan.",
+      "exemples": [
+        {
+          "he": "נשאר",
+          "nikud": "נִשְׁאַר",
+          "fr": "il est resté (nif'al, mais actif)"
+        },
+        {
+          "he": "התחיל",
+          "nikud": "הִתְחִיל",
+          "fr": "il a commencé (hif'il, sans idée de « faire faire »)"
+        },
+        {
+          "he": "ביקש",
+          "nikud": "בִּקֵּשׁ",
+          "fr": "il a demandé (pi'el, sans idée d'intensité)"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Déduire le sens d'un verbe de son seul binyan. Le binyan donne une piste, le dictionnaire donne le sens.",
+    "Fabriquer un verbe en changeant une racine de binyan : toutes les combinaisons n'existent pas.",
+    "Chercher un verbe à l'infinitif : le dictionnaire le range au passé, à la 3ᵉ personne du masculin singulier. Pour לדבר, chercher דיבר.",
+    "Croire que le passif est aussi courant qu'en français : à l'oral, l'hébreu préfère une phrase active sans sujet exprimé (אמרו לי, « on m'a dit »)."
+  ],
+  "voir_aussi": [
+    "binyan-paal",
+    "binyan-nifal",
+    "binyan-piel",
+    "binyan-pual",
+    "binyan-hifil",
+    "binyan-hufal",
+    "binyan-hitpael",
+    "racine-et-scheme",
+    "temps-du-verbe",
+    "racines-faibles"
+  ],
+  "mots": [
+    {
+      "mot": "אהב",
+      "note": "pa'al",
+      "ref": "mots/א/אה/אהב.json"
+    },
+    {
+      "mot": "אכל",
+      "note": "pa'al",
+      "ref": "mots/א/אכ/אכל.json"
+    },
+    {
+      "mot": "למד",
+      "note": "pa'al",
+      "ref": "mots/ל/למ/למד.json"
+    },
+    {
+      "mot": "עשה",
+      "note": "pa'al",
+      "ref": "mots/ע/עש/עשה.json"
+    },
+    {
+      "mot": "דיבר",
+      "note": "pi'el",
+      "ref": "mots/ד/די/דיבר.json"
+    },
+    {
+      "mot": "הבין",
+      "note": "hif'il",
+      "ref": "mots/ה/הב/הבין.json"
+    },
+    {
+      "mot": "כתב",
+      "note": "pa'al : écrire",
+      "ref": null
+    },
+    {
+      "mot": "נכנס",
+      "note": "nif'al : entrer",
+      "ref": null
+    },
+    {
+      "mot": "הזמין",
+      "note": "hif'il : inviter, commander",
+      "ref": null
+    },
+    {
+      "mot": "התלבש",
+      "note": "hitpa'el : s'habiller",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyanim-vue-d-ensemble.json",
+    "lisible": "grammaire/binyanim-vue-d-ensemble.md",
+    "fiches": [
+      {
+        "mot": "אהב",
+        "id": "אהב",
+        "ref": "mots/א/אה/אהב.json"
+      },
+      {
+        "mot": "אכל",
+        "id": "אכל",
+        "ref": "mots/א/אכ/אכל.json"
+      },
+      {
+        "mot": "דיבר",
+        "id": "דיבר",
+        "ref": "mots/ד/די/דיבר.json"
+      },
+      {
+        "mot": "הבין",
+        "id": "הבין",
+        "ref": "mots/ה/הב/הבין.json"
+      },
+      {
+        "mot": "למד",
+        "id": "למד",
+        "ref": "mots/ל/למ/למד.json"
+      },
+      {
+        "mot": "עשה",
+        "id": "עשה",
+        "ref": "mots/ע/עש/עשה.json"
+      }
+    ]
+  }
+}

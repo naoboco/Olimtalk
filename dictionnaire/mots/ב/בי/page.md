@@ -32,6 +32,8 @@
 
 **Voir aussi** : [משפחה](../../מ/מש/page.md#משפחה) · חדר · דלת
 
+**Même racine ב-י-ת** : ביית (pi'el, domestiquer, apprivoiser) · ביתן (pavillon, stand, kiosque) · ביות (domestication) · ביתי (domestique, de la maison, fait maison) · מבוית (domestiqué, apprivoisé) · הביתה (à la maison (en y allant))
+
 **Expressions**
 
 - בית ספר — école (mot à mot : maison du livre)
@@ -46,6 +48,8 @@
 **Pour sourire** : אין כמו בבית, במיוחד כשהאורחים הולכים. — On n'est nulle part aussi bien que chez soi, surtout quand les invités s'en vont.
 
 **À savoir** : Nom masculin malgré sa finale en ת. Pluriel irrégulier : בָּתִּים (ba-TIM). À l'état construit : בֵּית (beit), d'où בית ספר.
+
+**Grammaire** : [Le genre et le pluriel des noms](../../../grammaire/genre-et-pluriel-des-noms.md) · [L'état construit (smikhout)](../../../grammaire/etat-construit.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md) · [L'alphabet et les lettres finales](../../../grammaire/alphabet-et-lettres-finales.md) · [L'article défini ה](../../../grammaire/article-defini.md) · [Les lettres-préfixes](../../../grammaire/lettres-prefixes.md)
 
 **Origine** : biblique
 

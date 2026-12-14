@@ -174,6 +174,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2021,
+      "repere": "Isaac Herzog, président de l'État",
+      "he": "ב-2021 הגיע תורו של יצחק הרצוג: הוא נבחר לנשיא המדינה, כמו אביו, חיים הרצוג, לפניו.",
+      "fr": "En 2021 vient le tour d'Isaac Herzog : il est élu président de l'État, comme son père, Haïm Herzog, avant lui."
+    }
+  ],
   "synonymes": [
     {
       "mot": "פגישה",
@@ -265,9 +273,64 @@
       "ref": "mots/ת/תי/תינוק.json"
     },
     "racine": "racines/ת-ו-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "תר",
+        "nikud": "תָּר",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "parcourir, explorer",
+        "ref": null
+      },
+      {
+        "mot": "בתור",
+        "nikud": "בְּתוֹר",
+        "nature": "preposition",
+        "fr": "en tant que, comme",
+        "ref": null
+      },
+      {
+        "mot": "תורן",
+        "nikud": "תּוֹרָן",
+        "nature": "nom",
+        "fr": "personne de service, de garde",
+        "ref": null
+      },
+      {
+        "mot": "תורנות",
+        "nikud": "תּוֹרָנוּת",
+        "nature": "nom",
+        "fr": "tour de service, garde",
+        "ref": null
+      },
+      {
+        "mot": "תייר",
+        "nikud": "תַּיָּר",
+        "nature": "nom",
+        "fr": "touriste",
+        "ref": null
+      },
+      {
+        "mot": "תיירות",
+        "nikud": "תַּיָּרוּת",
+        "nature": "nom",
+        "fr": "tourisme",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

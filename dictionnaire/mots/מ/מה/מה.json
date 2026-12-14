@@ -131,6 +131,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1993,
+      "repere": "Accords d'Oslo",
+      "he": "מה קרה ב-13 בספטמבר 1993? בוושינגטון נחתמו הסכמי אוסלו, ויצחק רבין ויאסר ערפאת לחצו ידיים.",
+      "fr": "Que s'est-il passé le 13 septembre 1993 ? Les accords d'Oslo sont signés à Washington, et Yitzhak Rabin et Yasser Arafat se serrent la main."
+    }
+  ],
   "synonymes": [],
   "antonymes": [],
   "voir_aussi": [
@@ -214,7 +222,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "complement-d-objet-direct",
+        "titre": "את, la marque du complément d'objet direct",
+        "ref": "grammaire/regles/complement-d-objet-direct.json"
+      },
+      {
+        "regle": "questions",
+        "titre": "Poser une question",
+        "ref": "grammaire/regles/questions.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

@@ -1,13 +1,57 @@
 {
   "racine": "ק-ש-ה",
-  "sens": null,
+  "sens": "être dur, difficile",
   "mots": [
+    {
+      "mot": "הקשה",
+      "nikud": "הִקְשָׁה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "rendre difficile ; durcir ; objecter",
+      "ref": null
+    },
+    {
+      "mot": "התקשה",
+      "nikud": "הִתְקַשָּׁה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "avoir du mal (à) ; durcir",
+      "ref": null
+    },
     {
       "mot": "קשה",
       "nikud": "קָשֶׁה",
       "nature": "adjectif",
-      "fr": "difficile, dur",
+      "fr": "difficile ; dur",
       "ref": "mots/ק/קש/קשה.json"
+    },
+    {
+      "mot": "קושי",
+      "nikud": "קֹשִׁי",
+      "nature": "nom",
+      "fr": "difficulté",
+      "ref": null
+    },
+    {
+      "mot": "בקושי",
+      "nikud": "בְּקֹשִׁי",
+      "nature": "adverbe",
+      "fr": "à peine, difficilement",
+      "ref": null
+    },
+    {
+      "mot": "קושיה",
+      "nikud": "קֻשְׁיָה",
+      "nature": "nom",
+      "fr": "question difficile, objection",
+      "ref": null
+    },
+    {
+      "mot": "קשות",
+      "nikud": "קָשׁוֹת",
+      "nature": "adverbe",
+      "fr": "durement, gravement",
+      "ref": null
     }
   ]
 }

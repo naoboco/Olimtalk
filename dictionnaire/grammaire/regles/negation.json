@@ -1,0 +1,279 @@
+{
+  "id": "negation",
+  "titre": "La négation : לא, אין, אל",
+  "titre_he": "הַשְּׁלִילָה",
+  "categorie": "phrase",
+  "niveau": 0,
+  "resume": "לא se place devant ce qu'on nie ; אין nie l'existence et la possession ; אל, suivi du futur, sert à interdire.",
+  "explication": [
+    "La négation ordinaire est לֹא, placé juste devant le verbe, l'adjectif ou le mot nié. Un seul mot suffit : il n'y a pas de « ne… pas ».",
+    "Pour dire « il n'y a pas » ou « je n'ai pas », on emploie אֵין, le contraire de יֵשׁ. Dans la langue soignée, אין nie aussi le présent : אֵינֶנִּי יוֹדֵעַ, « je ne sais pas ».",
+    "L'interdiction ne se fait pas avec l'impératif : on dit אַל suivi du futur, אַל תֵּלֵךְ, « ne pars pas ».",
+    "Les mots comme « personne », « rien », « jamais » demandent toujours לא ou אין dans la même phrase."
+  ],
+  "points": [
+    {
+      "titre": "לא devant le verbe",
+      "texte": "À tous les temps, לא précède le verbe.",
+      "exemples": [
+        {
+          "he": "אני לא יודע.",
+          "nikud": "אֲנִי לֹא יוֹדֵעַ.",
+          "fr": "Je ne sais pas."
+        },
+        {
+          "he": "הוא לא הבין.",
+          "nikud": "הוּא לֹא הֵבִין.",
+          "fr": "Il n'a pas compris."
+        },
+        {
+          "he": "לא נלך מחר.",
+          "nikud": "לֹא נֵלֵךְ מָחָר.",
+          "fr": "Nous n'irons pas demain."
+        }
+      ]
+    },
+    {
+      "titre": "לא devant un adjectif ou un autre mot",
+      "texte": "לא veut dire à la fois « non » et « ne… pas ».",
+      "exemples": [
+        {
+          "he": "זה לא טוב.",
+          "nikud": "זֶה לֹא טוֹב.",
+          "fr": "Ce n'est pas bien."
+        },
+        {
+          "he": "לא עכשיו.",
+          "nikud": "לֹא עַכְשָׁו.",
+          "fr": "Pas maintenant."
+        },
+        {
+          "he": "לא רחוק",
+          "nikud": "לֹא רָחוֹק",
+          "fr": "pas loin"
+        },
+        {
+          "he": "לא, תודה.",
+          "nikud": "לֹא, תּוֹדָה.",
+          "fr": "Non, merci."
+        }
+      ]
+    },
+    {
+      "titre": "אין : il n'y a pas, ne pas avoir",
+      "texte": "אין est la négation de יש.",
+      "exemples": [
+        {
+          "he": "אין מקום.",
+          "nikud": "אֵין מָקוֹם.",
+          "fr": "Il n'y a pas de place."
+        },
+        {
+          "he": "אין לי זמן.",
+          "nikud": "אֵין לִי זְמַן.",
+          "fr": "Je n'ai pas le temps."
+        },
+        {
+          "he": "אין דבר.",
+          "nikud": "אֵין דָּבָר.",
+          "fr": "Ce n'est rien, peu importe."
+        }
+      ]
+    },
+    {
+      "titre": "אין devant le présent, en langue soignée",
+      "texte": "Dans les textes écrits, אין peut nier un verbe au présent ; il prend alors un suffixe : אינני, אינך, אינו, אינה, איננו, אינם. Sur les panneaux, אין suivi d'un nom ou d'un infinitif exprime l'interdiction.",
+      "exemples": [
+        {
+          "he": "אינני יודע.",
+          "nikud": "אֵינֶנִּי יוֹדֵעַ.",
+          "fr": "Je ne sais pas."
+        },
+        {
+          "he": "הוא אינו נמצא.",
+          "nikud": "הוּא אֵינוֹ נִמְצָא.",
+          "fr": "Il n'est pas là."
+        },
+        {
+          "he": "אין כניסה.",
+          "nikud": "אֵין כְּנִיסָה.",
+          "fr": "Entrée interdite."
+        },
+        {
+          "he": "אין לעשן.",
+          "nikud": "אֵין לְעַשֵּׁן.",
+          "fr": "Défense de fumer."
+        }
+      ]
+    },
+    {
+      "titre": "אל + futur : l'interdiction",
+      "texte": "Pour dire à quelqu'un de ne pas faire quelque chose. Le verbe est au futur, accordé avec la personne à qui l'on parle.",
+      "exemples": [
+        {
+          "he": "אל תלך.",
+          "nikud": "אַל תֵּלֵךְ.",
+          "fr": "Ne pars pas. (à un homme)"
+        },
+        {
+          "he": "אל תשכחי.",
+          "nikud": "אַל תִּשְׁכְּחִי.",
+          "fr": "N'oublie pas. (à une femme)"
+        },
+        {
+          "he": "אל תדאגו.",
+          "nikud": "אַל תִּדְאֲגוּ.",
+          "fr": "Ne vous inquiétez pas."
+        }
+      ]
+    },
+    {
+      "titre": "Personne, rien, jamais : toujours avec לא ou אין",
+      "texte": "אף אחד (personne), שום דבר ou כלום (rien), אף פעם (jamais) ne suffisent pas à nier : la phrase garde לא ou אין.",
+      "exemples": [
+        {
+          "he": "אף אחד לא בא.",
+          "nikud": "אַף אֶחָד לֹא בָּא.",
+          "fr": "Personne n'est venu."
+        },
+        {
+          "he": "לא ראיתי שום דבר.",
+          "nikud": "לֹא רָאִיתִי שׁוּם דָּבָר.",
+          "fr": "Je n'ai rien vu."
+        },
+        {
+          "he": "אף פעם לא הייתי שם.",
+          "nikud": "אַף פַּעַם לֹא הָיִיתִי שָׁם.",
+          "fr": "Je n'y suis jamais allé."
+        },
+        {
+          "he": "אין לי כלום.",
+          "nikud": "אֵין לִי כְּלוּם.",
+          "fr": "Je n'ai rien."
+        }
+      ]
+    },
+    {
+      "titre": "בלי, בלתי, אי : « sans », « in- », « non- »",
+      "texte": "בלי se met devant un nom ou un infinitif ; בלתי devant un adjectif ; אי devant un nom, et dans אי אפשר.",
+      "exemples": [
+        {
+          "he": "בלי סוכר",
+          "nikud": "בְּלִי סֻכָּר",
+          "fr": "sans sucre"
+        },
+        {
+          "he": "בלתי אפשרי",
+          "nikud": "בִּלְתִּי אֶפְשָׁרִי",
+          "fr": "impossible"
+        },
+        {
+          "he": "אי אפשר",
+          "nikud": "אִי אֶפְשָׁר",
+          "fr": "il est impossible, on ne peut pas"
+        },
+        {
+          "he": "אי־הבנה",
+          "nikud": "אִי־הֲבָנָה",
+          "fr": "un malentendu"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Traduire « je n'ai pas » par « לא יש לי » : on dit אין לי.",
+    "Interdire avec לא et l'impératif : « לא לך » n'existe pas, on dit אל תלך.",
+    "Oublier לא après אף אחד ou אף פעם : « אף אחד בא » est une faute, il faut אף אחד לא בא.",
+    "Confondre לא (« non ») et לו (« à lui ») : même prononciation, lo."
+  ],
+  "voir_aussi": [
+    "avoir-yesh-et-ein",
+    "phrase-sans-verbe-etre",
+    "questions",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "לא",
+      "ref": "mots/ל/לא/לא.json"
+    },
+    {
+      "mot": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    {
+      "mot": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    {
+      "mot": "אפשר",
+      "note": "אי אפשר : il est impossible",
+      "ref": "mots/א/אפ/אפשר.json"
+    },
+    {
+      "mot": "אחד",
+      "note": "אף אחד : personne",
+      "ref": "mots/א/אח/אחד.json"
+    },
+    {
+      "mot": "פעם",
+      "note": "אף פעם : jamais",
+      "ref": "mots/פ/פע/פעם.json"
+    },
+    {
+      "mot": "דבר",
+      "note": "שום דבר : rien",
+      "ref": "mots/ד/דב/דבר.json"
+    },
+    {
+      "mot": "אל",
+      "note": "la négation de l'interdiction (al), à ne pas confondre avec אל, « vers »",
+      "ref": null
+    },
+    {
+      "mot": "בלי",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/negation.json",
+    "lisible": "grammaire/negation.md",
+    "fiches": [
+      {
+        "mot": "אחד",
+        "id": "אחד",
+        "ref": "mots/א/אח/אחד.json"
+      },
+      {
+        "mot": "אין",
+        "id": "אין",
+        "ref": "mots/א/אי/אין.json"
+      },
+      {
+        "mot": "אפשר",
+        "id": "אפשר",
+        "ref": "mots/א/אפ/אפשר.json"
+      },
+      {
+        "mot": "דבר",
+        "id": "דבר",
+        "ref": "mots/ד/דב/דבר.json"
+      },
+      {
+        "mot": "יש",
+        "id": "יש",
+        "ref": "mots/י/יש/יש.json"
+      },
+      {
+        "mot": "לא",
+        "id": "לא",
+        "ref": "mots/ל/לא/לא.json"
+      },
+      {
+        "mot": "פעם",
+        "id": "פעם",
+        "ref": "mots/פ/פע/פעם.json"
+      }
+    ]
+  }
+}

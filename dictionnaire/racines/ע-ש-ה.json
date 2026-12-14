@@ -1,6 +1,6 @@
 {
   "racine": "ע-ש-ה",
-  "sens": null,
+  "sens": "faire",
   "mots": [
     {
       "mot": "עשה",
@@ -9,6 +9,77 @@
       "binyan": "paal",
       "fr": "faire",
       "ref": "mots/ע/עש/עשה.json"
+    },
+    {
+      "mot": "נעשה",
+      "nikud": "נַעֲשָׂה",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être fait ; devenir",
+      "ref": null
+    },
+    {
+      "mot": "עשייה",
+      "nikud": "עֲשִׂיָּה",
+      "nature": "nom",
+      "fr": "action, fait de faire",
+      "ref": null
+    },
+    {
+      "mot": "מעשה",
+      "nikud": "מַעֲשֶׂה",
+      "nature": "nom",
+      "fr": "acte, action ; histoire",
+      "ref": null
+    },
+    {
+      "mot": "תעשייה",
+      "nikud": "תַּעֲשִׂיָּה",
+      "nature": "nom",
+      "fr": "industrie",
+      "ref": null
+    },
+    {
+      "mot": "תעשיין",
+      "nikud": "תַּעֲשִׂיָּן",
+      "nature": "nom",
+      "fr": "industriel (personne)",
+      "ref": null
+    },
+    {
+      "mot": "מעשייה",
+      "nikud": "מַעֲשִׂיָּה",
+      "nature": "nom",
+      "fr": "conte",
+      "ref": null
+    },
+    {
+      "mot": "עשוי",
+      "nikud": "עָשׂוּי",
+      "nature": "adjectif",
+      "fr": "fait (de) ; susceptible de",
+      "ref": null
+    },
+    {
+      "mot": "מעשי",
+      "nikud": "מַעֲשִׂי",
+      "nature": "adjectif",
+      "fr": "pratique",
+      "ref": null
+    },
+    {
+      "mot": "תעשייתי",
+      "nikud": "תַּעֲשִׂיָּתִי",
+      "nature": "adjectif",
+      "fr": "industriel",
+      "ref": null
+    },
+    {
+      "mot": "למעשה",
+      "nikud": "לְמַעֲשֶׂה",
+      "nature": "adverbe",
+      "fr": "en fait, en pratique",
+      "ref": null
     }
   ]
 }

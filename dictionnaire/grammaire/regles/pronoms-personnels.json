@@ -1,0 +1,236 @@
+{
+  "id": "pronoms-personnels",
+  "titre": "Les pronoms personnels",
+  "titre_he": "כִּנּוּיֵי הַגּוּף",
+  "categorie": "pronom",
+  "niveau": 0,
+  "resume": "Dix pronoms sujets : « tu », « vous », « ils » distinguent le masculin du féminin, et il n'y a pas de vouvoiement.",
+  "explication": [
+    "L'hébreu a dix pronoms sujets. « Je » (אֲנִי) et « nous » (אֲנַחְנוּ) valent pour les deux genres ; à la deuxième et à la troisième personne, on choisit entre masculin et féminin, au singulier comme au pluriel.",
+    "On tutoie tout le monde : son médecin, son employeur, un inconnu dans la rue. אַתֶּם ne s'adresse qu'à plusieurs personnes. Pour un groupe où il y a des hommes et des femmes, on emploie le masculin.",
+    "Au passé et au futur, la terminaison du verbe dit déjà la personne : on omet souvent le pronom aux première et deuxième personnes. Au présent, le verbe ne marque que le genre et le nombre : le pronom est nécessaire."
+  ],
+  "points": [
+    {
+      "titre": "Le singulier",
+      "texte": "Cinq pronoms. אני se dit pour un homme comme pour une femme : c'est le verbe ou l'adjectif qui s'accorde.",
+      "exemples": [
+        {
+          "he": "אני",
+          "nikud": "אֲנִי",
+          "fr": "je, moi"
+        },
+        {
+          "he": "אתה",
+          "nikud": "אַתָּה",
+          "fr": "tu, toi (à un homme)"
+        },
+        {
+          "he": "את",
+          "nikud": "אַתְּ",
+          "fr": "tu, toi (à une femme)"
+        },
+        {
+          "he": "הוא",
+          "nikud": "הוּא",
+          "fr": "il, lui"
+        },
+        {
+          "he": "היא",
+          "nikud": "הִיא",
+          "fr": "elle"
+        }
+      ]
+    },
+    {
+      "titre": "Le pluriel",
+      "texte": "Cinq pronoms. Les féminins אתן et הן s'emploient pour un groupe composé uniquement de femmes ; à l'oral, on entend souvent אתם et הם à leur place.",
+      "exemples": [
+        {
+          "he": "אנחנו",
+          "nikud": "אֲנַחְנוּ",
+          "fr": "nous"
+        },
+        {
+          "he": "אתם",
+          "nikud": "אַתֶּם",
+          "fr": "vous (à des hommes, ou à un groupe mixte)"
+        },
+        {
+          "he": "אתן",
+          "nikud": "אַתֶּן",
+          "fr": "vous (à des femmes)"
+        },
+        {
+          "he": "הם",
+          "nikud": "הֵם",
+          "fr": "ils, eux"
+        },
+        {
+          "he": "הן",
+          "nikud": "הֵן",
+          "fr": "elles"
+        }
+      ]
+    },
+    {
+      "titre": "Avec ou sans pronom",
+      "texte": "Au passé et au futur, le pronom des première et deuxième personnes est facultatif ; on le met pour insister. À la troisième personne et au présent, on le garde.",
+      "exemples": [
+        {
+          "he": "כתבתי מכתב.",
+          "nikud": "כָּתַבְתִּי מִכְתָּב.",
+          "fr": "J'ai écrit une lettre."
+        },
+        {
+          "he": "אני כותב מכתב.",
+          "nikud": "אֲנִי כּוֹתֵב מִכְתָּב.",
+          "fr": "J'écris une lettre. (un homme)"
+        },
+        {
+          "he": "אני כותבת מכתב.",
+          "nikud": "אֲנִי כּוֹתֶבֶת מִכְתָּב.",
+          "fr": "J'écris une lettre. (une femme)"
+        },
+        {
+          "he": "הוא כתב מכתב.",
+          "nikud": "הוּא כָּתַב מִכְתָּב.",
+          "fr": "Il a écrit une lettre."
+        }
+      ]
+    },
+    {
+      "titre": "Le pronom à la place de « est »",
+      "texte": "Entre deux noms, הוא, היא, הם ou הן tient la place du verbe « être » au présent et s'accorde avec le sujet.",
+      "exemples": [
+        {
+          "he": "דני הוא רופא.",
+          "nikud": "דָּנִי הוּא רוֹפֵא.",
+          "fr": "Dani est médecin."
+        },
+        {
+          "he": "רחל היא המורה שלי.",
+          "nikud": "רָחֵל הִיא הַמּוֹרָה שֶׁלִּי.",
+          "fr": "Rachel est mon enseignante."
+        }
+      ]
+    },
+    {
+      "titre": "Après une préposition",
+      "texte": "Un pronom ne suit jamais une préposition : il devient un suffixe collé à elle.",
+      "exemples": [
+        {
+          "he": "לי",
+          "nikud": "לִי",
+          "fr": "à moi"
+        },
+        {
+          "he": "איתך",
+          "nikud": "אִתְּךָ",
+          "fr": "avec toi (à un homme)"
+        },
+        {
+          "he": "שלנו",
+          "nikud": "שֶׁלָּנוּ",
+          "fr": "à nous, notre"
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Chercher un « vous » de politesse : il n'existe pas. On dit אתה ou את à tout le monde.",
+    "Dire אתה à une femme. Sans nikud, את (« tu ») s'écrit comme את, la marque du complément d'objet : le contexte tranche.",
+    "Oublier le pronom au présent : כותב מכתב ne dit pas qui écrit.",
+    "Dire « ל אני » ou « עם הוא » : après une préposition, le pronom devient un suffixe (לי, איתו)."
+  ],
+  "voir_aussi": [
+    "prepositions-avec-suffixes",
+    "phrase-sans-verbe-etre",
+    "demonstratifs",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "אני",
+      "ref": "mots/א/אנ/אני.json"
+    },
+    {
+      "mot": "אתה",
+      "ref": "mots/א/את/אתה.json"
+    },
+    {
+      "mot": "את",
+      "id": "את-2",
+      "ref": "mots/א/את/את-2.json"
+    },
+    {
+      "mot": "הוא",
+      "ref": "mots/ה/הו/הוא.json"
+    },
+    {
+      "mot": "היא",
+      "ref": "mots/ה/הי/היא.json"
+    },
+    {
+      "mot": "אנחנו",
+      "ref": "mots/א/אנ/אנחנו.json"
+    },
+    {
+      "mot": "אתם",
+      "ref": null
+    },
+    {
+      "mot": "אתן",
+      "ref": null
+    },
+    {
+      "mot": "הם",
+      "ref": "mots/ה/המ/הם.json"
+    },
+    {
+      "mot": "הן",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/pronoms-personnels.json",
+    "lisible": "grammaire/pronoms-personnels.md",
+    "fiches": [
+      {
+        "mot": "אנחנו",
+        "id": "אנחנו",
+        "ref": "mots/א/אנ/אנחנו.json"
+      },
+      {
+        "mot": "אני",
+        "id": "אני",
+        "ref": "mots/א/אנ/אני.json"
+      },
+      {
+        "mot": "את",
+        "id": "את-2",
+        "ref": "mots/א/את/את-2.json"
+      },
+      {
+        "mot": "אתה",
+        "id": "אתה",
+        "ref": "mots/א/את/אתה.json"
+      },
+      {
+        "mot": "הוא",
+        "id": "הוא",
+        "ref": "mots/ה/הו/הוא.json"
+      },
+      {
+        "mot": "היא",
+        "id": "היא",
+        "ref": "mots/ה/הי/היא.json"
+      },
+      {
+        "mot": "הם",
+        "id": "הם",
+        "ref": "mots/ה/המ/הם.json"
+      }
+    ]
+  }
+}

@@ -1,13 +1,50 @@
 {
   "racine": "י-פ-ה",
-  "sens": null,
+  "sens": "beauté",
   "mots": [
+    {
+      "mot": "ייפה",
+      "nikud": "יִפָּה",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "embellir",
+      "ref": null
+    },
+    {
+      "mot": "התייפה",
+      "nikud": "הִתְיַפָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se faire beau, se faire belle",
+      "ref": null
+    },
+    {
+      "mot": "יופי",
+      "nikud": "יֹפִי",
+      "nature": "nom",
+      "fr": "beauté ; super !",
+      "ref": null
+    },
+    {
+      "mot": "ייפוי",
+      "nikud": "יִפּוּי",
+      "nature": "nom",
+      "fr": "embellissement ; (ייפוי כוח) procuration",
+      "ref": null
+    },
     {
       "mot": "יפה",
       "nikud": "יָפֶה",
       "nature": "adjectif",
       "fr": "beau, joli",
       "ref": "mots/י/יפ/יפה.json"
+    },
+    {
+      "mot": "יפהפה",
+      "nikud": "יְפֵהפֶה",
+      "nature": "adjectif",
+      "fr": "très beau, magnifique",
+      "ref": null
     }
   ]
 }

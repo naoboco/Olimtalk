@@ -1,0 +1,222 @@
+{
+  "id": "avoir-yesh-et-ein",
+  "titre": "« Avoir » : יש לי, אין לי",
+  "titre_he": "יֵשׁ לִי, אֵין לִי",
+  "categorie": "phrase",
+  "niveau": 0,
+  "resume": "L'hébreu n'a pas de verbe « avoir » : on dit יֵשׁ לִי, mot à mot « il y a à moi », et אֵין לִי pour la négation.",
+  "explication": [
+    "יֵשׁ veut dire « il y a », אֵין « il n'y a pas ». Pour dire « j'ai », on ajoute la préposition ל et la personne : יֵשׁ לִי אָח, mot à mot « il y a à moi un frère ».",
+    "La personne qui possède est donc introduite par ל (לִי, לְךָ, לְדָנִי), et la chose possédée est le sujet grammatical de la phrase.",
+    "Au passé et au futur, יש et אין cèdent la place au verbe היה, qui s'accorde avec la chose possédée : הָיְתָה לִי מְכוֹנִית, « j'avais une voiture »."
+  ],
+  "points": [
+    {
+      "titre": "יש, אין : « il y a », « il n'y a pas »",
+      "texte": "Les deux mots sont invariables et se placent en tête.",
+      "exemples": [
+        {
+          "he": "יש זמן.",
+          "nikud": "יֵשׁ זְמַן.",
+          "fr": "On a le temps. (mot à mot : il y a du temps)"
+        },
+        {
+          "he": "אין בעיה.",
+          "nikud": "אֵין בְּעָיָה.",
+          "fr": "Il n'y a pas de problème."
+        },
+        {
+          "he": "יש פה בנק?",
+          "nikud": "יֵשׁ פֹּה בַּנְק?",
+          "fr": "Y a-t-il une banque ici ?"
+        },
+        {
+          "he": "אין מים חמים.",
+          "nikud": "אֵין מַיִם חַמִּים.",
+          "fr": "Il n'y a pas d'eau chaude."
+        }
+      ]
+    },
+    {
+      "titre": "יש ל… : avoir",
+      "texte": "Le possesseur suit ל : un suffixe pour un pronom, le nom lui-même sinon.",
+      "exemples": [
+        {
+          "he": "יש לי אח.",
+          "nikud": "יֵשׁ לִי אָח.",
+          "fr": "J'ai un frère."
+        },
+        {
+          "he": "יש לך זמן?",
+          "nikud": "יֵשׁ לְךָ זְמַן?",
+          "fr": "Tu as le temps ? (à un homme)"
+        },
+        {
+          "he": "יש לדני רכב.",
+          "nikud": "יֵשׁ לְדָנִי רֶכֶב.",
+          "fr": "Dani a une voiture."
+        },
+        {
+          "he": "יש לנו שלושה ילדים.",
+          "nikud": "יֵשׁ לָנוּ שְׁלוֹשָׁה יְלָדִים.",
+          "fr": "Nous avons trois enfants."
+        }
+      ]
+    },
+    {
+      "titre": "אין ל… : ne pas avoir",
+      "texte": "אין remplace יש ; on n'ajoute pas לא.",
+      "exemples": [
+        {
+          "he": "אין לי כסף.",
+          "nikud": "אֵין לִי כֶּסֶף.",
+          "fr": "Je n'ai pas d'argent."
+        },
+        {
+          "he": "אין לנו זמן.",
+          "nikud": "אֵין לָנוּ זְמַן.",
+          "fr": "Nous n'avons pas le temps."
+        },
+        {
+          "he": "אין לה תור.",
+          "nikud": "אֵין לָהּ תּוֹר.",
+          "fr": "Elle n'a pas de rendez-vous."
+        }
+      ]
+    },
+    {
+      "titre": "Au passé : היה, הייתה, היו",
+      "texte": "Le verbe s'accorde avec la chose possédée : masculin, féminin ou pluriel. La négation se fait avec לא.",
+      "exemples": [
+        {
+          "he": "היה לי כלב.",
+          "nikud": "הָיָה לִי כֶּלֶב.",
+          "fr": "J'avais un chien."
+        },
+        {
+          "he": "הייתה לי מכונית.",
+          "nikud": "הָיְתָה לִי מְכוֹנִית.",
+          "fr": "J'avais une voiture."
+        },
+        {
+          "he": "היו לנו שאלות.",
+          "nikud": "הָיוּ לָנוּ שְׁאֵלוֹת.",
+          "fr": "Nous avions des questions."
+        },
+        {
+          "he": "לא היה לי זמן.",
+          "nikud": "לֹא הָיָה לִי זְמַן.",
+          "fr": "Je n'ai pas eu le temps."
+        }
+      ]
+    },
+    {
+      "titre": "Au futur : יהיה, תהיה, יהיו",
+      "texte": "Même accord qu'au passé.",
+      "exemples": [
+        {
+          "he": "יהיה לי זמן מחר.",
+          "nikud": "יִהְיֶה לִי זְמַן מָחָר.",
+          "fr": "J'aurai du temps demain."
+        },
+        {
+          "he": "תהיה לך הזדמנות.",
+          "nikud": "תִּהְיֶה לְךָ הִזְדַּמְּנוּת.",
+          "fr": "Tu auras une occasion. (à un homme)"
+        },
+        {
+          "he": "לא יהיו לנו בעיות.",
+          "nikud": "לֹא יִהְיוּ לָנוּ בְּעָיוֹת.",
+          "fr": "Nous n'aurons pas de problèmes."
+        }
+      ]
+    },
+    {
+      "titre": "Avec une chose définie : יש לי את…",
+      "texte": "Dans la langue parlée, quand la chose possédée est définie, on met את devant elle. La langue écrite soignée l'évite et tourne la phrase autrement.",
+      "exemples": [
+        {
+          "he": "יש לי את הספר.",
+          "nikud": "יֵשׁ לִי אֶת הַסֵּפֶר.",
+          "fr": "J'ai le livre. (oral)"
+        },
+        {
+          "he": "יש לך את המספר שלו?",
+          "nikud": "יֵשׁ לְךָ אֶת הַמִּסְפָּר שֶׁלּוֹ?",
+          "fr": "Tu as son numéro ? (oral)"
+        },
+        {
+          "he": "הספר אצלי.",
+          "nikud": "הַסֵּפֶר אֶצְלִי.",
+          "fr": "Le livre est chez moi, c'est moi qui l'ai."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Dire « אני יש » : la personne se met après ל, יש לי.",
+    "Nier avec לא au présent : « לא יש לי » est une faute, on dit אין לי. Au passé et au futur, en revanche : לא היה לי, לא יהיה לי.",
+    "Accorder היה avec le possesseur : dans הייתה לי מכונית, le verbe est au féminin parce que מכונית est féminin, quel que soit le possesseur.",
+    "Traduire « j'ai faim », « j'ai froid », « j'ai trente ans » avec יש : on dit אני רעב, קר לי, אני בן שלושים."
+  ],
+  "voir_aussi": [
+    "prepositions-avec-suffixes",
+    "negation",
+    "phrase-sans-verbe-etre",
+    "complement-d-objet-direct",
+    "possession"
+  ],
+  "mots": [
+    {
+      "mot": "יש",
+      "ref": "mots/י/יש/יש.json"
+    },
+    {
+      "mot": "אין",
+      "ref": "mots/א/אי/אין.json"
+    },
+    {
+      "mot": "ל",
+      "ref": "mots/ל/ל/ל.json"
+    },
+    {
+      "mot": "היה",
+      "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "של",
+      "ref": "mots/ש/של/של.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/avoir-yesh-et-ein.json",
+    "lisible": "grammaire/avoir-yesh-et-ein.md",
+    "fiches": [
+      {
+        "mot": "אין",
+        "id": "אין",
+        "ref": "mots/א/אי/אין.json"
+      },
+      {
+        "mot": "היה",
+        "id": "היה",
+        "ref": "mots/ה/הי/היה.json"
+      },
+      {
+        "mot": "יש",
+        "id": "יש",
+        "ref": "mots/י/יש/יש.json"
+      },
+      {
+        "mot": "ל",
+        "id": "ל",
+        "ref": "mots/ל/ל/ל.json"
+      },
+      {
+        "mot": "של",
+        "id": "של",
+        "ref": "mots/ש/של/של.json"
+      }
+    ]
+  }
+}

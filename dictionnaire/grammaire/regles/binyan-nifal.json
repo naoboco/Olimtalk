@@ -1,0 +1,393 @@
+{
+  "id": "binyan-nifal",
+  "titre": "Le binyan nif'al",
+  "titre_he": "בִּנְיַן נִפְעַל",
+  "categorie": "binyan",
+  "niveau": 2,
+  "resume": "Le nif'al se reconnaît à son נ au passé et au présent (נִכְנַס). C'est le passif du pa'al, mais aussi le binyan de verbes actifs très courants : entrer, rester, se rencontrer.",
+  "explication": [
+    "Au passé et au présent, un נִ se place devant la racine : נִכְנַס, il est entré. Au futur, à l'impératif et à l'infinitif, ce נ disparaît ; il laisse sa trace dans la première lettre de la racine, qui est redoublée (dagesh) : יִכָּנֵס, לְהִכָּנֵס.",
+    "On le présente comme le passif du pa'al, et il l'est souvent : כָּתַב (il a écrit) donne נִכְתַּב (il a été écrit). Mais beaucoup de verbes de tous les jours sont au nif'al avec un sens actif : entrer, rester, rencontrer quelqu'un, se souvenir, combattre.",
+    "Sans nikud, les formes à dagesh s'écrivent avec un י après le préfixe : ייכנס, היכנס, להיכנס."
+  ],
+  "points": [
+    {
+      "titre": "Ce qu'il exprime",
+      "texte": "Le passif du pa'al, ou une action qui se fait d'elle-même (la porte s'est ouverte, le verre s'est cassé). Et aussi des verbes actifs, qu'il faut simplement apprendre au nif'al.",
+      "exemples": [
+        {
+          "he": "נכתב",
+          "nikud": "נִכְתַּב",
+          "fr": "il a été écrit"
+        },
+        {
+          "he": "נשבר",
+          "nikud": "נִשְׁבַּר",
+          "fr": "il s'est cassé, il a été cassé"
+        },
+        {
+          "he": "נפתח",
+          "nikud": "נִפְתַּח",
+          "fr": "il s'est ouvert, il a été ouvert"
+        },
+        {
+          "he": "נשאר",
+          "nikud": "נִשְׁאַר",
+          "fr": "il est resté"
+        },
+        {
+          "he": "נפגש",
+          "nikud": "נִפְגַּשׁ",
+          "fr": "il a rencontré (quelqu'un), il l'a retrouvé"
+        }
+      ]
+    },
+    {
+      "titre": "Comment le reconnaître",
+      "texte": "Passé et présent : נִ devant la racine. Futur, impératif et infinitif : plus de נ, mais un dagesh dans la première lettre de la racine, suivie d'un a.",
+      "exemples": [
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנַס",
+          "fr": "il est entré"
+        },
+        {
+          "he": "ייכנס",
+          "nikud": "יִכָּנֵס",
+          "fr": "il entrera"
+        },
+        {
+          "he": "היכנס",
+          "nikud": "הִכָּנֵס",
+          "fr": "entre !"
+        },
+        {
+          "he": "להיכנס",
+          "nikud": "לְהִכָּנֵס",
+          "fr": "entrer"
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre formes à retenir",
+      "texte": "Infinitif, présent, passé, futur : avec ces quatre formes, on reconstruit tout le tableau.",
+      "exemples": [
+        {
+          "he": "להיכנס",
+          "nikud": "לְהִכָּנֵס",
+          "fr": "entrer"
+        },
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנָס",
+          "fr": "il entre"
+        },
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנַס",
+          "fr": "il est entré"
+        },
+        {
+          "he": "ייכנס",
+          "nikud": "יִכָּנֵס",
+          "fr": "il entrera"
+        }
+      ]
+    },
+    {
+      "titre": "Passé ou présent : une seule voyelle",
+      "texte": "À la 3ᵉ personne du masculin singulier, le passé a un patah (נִכְנַס) et le présent un kamatz (נִכְנָס). Les deux se prononcent de la même façon et s'écrivent pareil sans nikud : הוא נכנס veut dire « il entre » ou « il est entré », le contexte décide. Au féminin, la différence s'entend.",
+      "exemples": [
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנַס",
+          "fr": "il est entré"
+        },
+        {
+          "he": "נכנס",
+          "nikud": "נִכְנָס",
+          "fr": "il entre"
+        },
+        {
+          "he": "נכנסה",
+          "nikud": "נִכְנְסָה",
+          "fr": "elle est entrée"
+        },
+        {
+          "he": "נכנסת",
+          "nikud": "נִכְנֶסֶת",
+          "fr": "elle entre"
+        }
+      ]
+    },
+    {
+      "titre": "Son pendant actif",
+      "texte": "Le nif'al sert de passif au pa'al. Celui qui fait l'action s'ajoute avec על ידי (« par »). À l'oral, la phrase passive reste rare : on dit plutôt סגרו את הכביש, « on a fermé la route ».",
+      "exemples": [
+        {
+          "he": "סגר",
+          "nikud": "סָגַר",
+          "fr": "il a fermé"
+        },
+        {
+          "he": "נסגר",
+          "nikud": "נִסְגַּר",
+          "fr": "il a été fermé, il s'est fermé"
+        },
+        {
+          "he": "מכר",
+          "nikud": "מָכַר",
+          "fr": "il a vendu"
+        },
+        {
+          "he": "נמכר",
+          "nikud": "נִמְכַּר",
+          "fr": "il a été vendu"
+        },
+        {
+          "he": "הכביש נסגר על ידי המשטרה.",
+          "fr": "La route a été fermée par la police."
+        }
+      ]
+    },
+    {
+      "titre": "Gutturales et racines faibles",
+      "texte": "Devant une gutturale (א, ה, ח, ע), le préfixe du passé et du présent est נֶ au lieu de נִ. Au futur, à l'impératif et à l'infinitif, une gutturale ou un ר ne peuvent pas porter de dagesh : le préfixe prend alors la voyelle é. Les racines qui commencent par י ont נוֹ au passé. Celles qui finissent par ה suivent leur modèle habituel (נִרְאָה, נִרְאֶה, יֵרָאֶה).",
+      "exemples": [
+        {
+          "he": "נעלם",
+          "nikud": "נֶעֱלַם",
+          "fr": "il a disparu"
+        },
+        {
+          "he": "ייעלם",
+          "nikud": "יֵעָלֵם",
+          "fr": "il disparaîtra"
+        },
+        {
+          "he": "יירדם",
+          "nikud": "יֵרָדֵם",
+          "fr": "il s'endormira"
+        },
+        {
+          "he": "נולד",
+          "nikud": "נוֹלַד",
+          "fr": "il est né"
+        },
+        {
+          "he": "נראה",
+          "nikud": "נִרְאָה",
+          "fr": "il a semblé ; il a été vu"
+        }
+      ]
+    }
+  ],
+  "modele": {
+    "mot": "נכנס",
+    "nikud": "נִכְנַס",
+    "fr": "entrer",
+    "ref": null
+  },
+  "conjugaison": {
+    "infinitif": {
+      "he": "להיכנס",
+      "nikud": "לְהִכָּנֵס"
+    },
+    "present": {
+      "ms": {
+        "he": "נכנס",
+        "nikud": "נִכְנָס"
+      },
+      "fs": {
+        "he": "נכנסת",
+        "nikud": "נִכְנֶסֶת"
+      },
+      "mp": {
+        "he": "נכנסים",
+        "nikud": "נִכְנָסִים"
+      },
+      "fp": {
+        "he": "נכנסות",
+        "nikud": "נִכְנָסוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "נכנסתי",
+        "nikud": "נִכְנַסְתִּי"
+      },
+      "2ms": {
+        "he": "נכנסת",
+        "nikud": "נִכְנַסְתָּ"
+      },
+      "2fs": {
+        "he": "נכנסת",
+        "nikud": "נִכְנַסְתְּ"
+      },
+      "3ms": {
+        "he": "נכנס",
+        "nikud": "נִכְנַס"
+      },
+      "3fs": {
+        "he": "נכנסה",
+        "nikud": "נִכְנְסָה"
+      },
+      "1p": {
+        "he": "נכנסנו",
+        "nikud": "נִכְנַסְנוּ"
+      },
+      "2mp": {
+        "he": "נכנסתם",
+        "nikud": "נִכְנַסְתֶּם"
+      },
+      "2fp": {
+        "he": "נכנסתן",
+        "nikud": "נִכְנַסְתֶּן"
+      },
+      "3p": {
+        "he": "נכנסו",
+        "nikud": "נִכְנְסוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אכנס",
+        "nikud": "אֶכָּנֵס"
+      },
+      "2ms": {
+        "he": "תיכנס",
+        "nikud": "תִּכָּנֵס"
+      },
+      "2fs": {
+        "he": "תיכנסי",
+        "nikud": "תִּכָּנְסִי"
+      },
+      "3ms": {
+        "he": "ייכנס",
+        "nikud": "יִכָּנֵס"
+      },
+      "3fs": {
+        "he": "תיכנס",
+        "nikud": "תִּכָּנֵס"
+      },
+      "1p": {
+        "he": "ניכנס",
+        "nikud": "נִכָּנֵס"
+      },
+      "2p": {
+        "he": "תיכנסו",
+        "nikud": "תִּכָּנְסוּ"
+      },
+      "3p": {
+        "he": "ייכנסו",
+        "nikud": "יִכָּנְסוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "היכנס",
+        "nikud": "הִכָּנֵס"
+      },
+      "fs": {
+        "he": "היכנסי",
+        "nikud": "הִכָּנְסִי"
+      },
+      "p": {
+        "he": "היכנסו",
+        "nikud": "הִכָּנְסוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "נכנסנו לבניין דרך הדלת האחורית.",
+        "fr": "Nous sommes entrés dans l'immeuble par la porte de derrière."
+      },
+      {
+        "temps": "present",
+        "he": "היא נכנסת למשרד בשמונה בבוקר.",
+        "fr": "Elle entre au bureau à huit heures du matin."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר ניכנס לדירה החדשה.",
+        "fr": "Demain, nous emménagerons dans le nouvel appartement."
+      },
+      {
+        "temps": "imperatif",
+        "he": "היכנסו בבקשה, הדלת פתוחה.",
+        "fr": "Entrez, je vous en prie, la porte est ouverte."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אפשר להיכנס?",
+        "fr": "On peut entrer ?"
+      }
+    ],
+    "note": "Sans nikud, le futur, l'impératif et l'infinitif prennent un י après le préfixe (ייכנס, היכנס, להיכנס), sauf à la 1ʳᵉ personne du futur, אֶכָּנֵס, qui s'écrit אכנס. À l'oral, le futur remplace souvent l'impératif : תיכנס !"
+  },
+  "pieges": [
+    "Croire que tout nif'al est un passif : נכנס (entrer), נשאר (rester), נפגש (rencontrer), נלחם (combattre), נזכר (se souvenir) sont actifs.",
+    "Confondre נכתב (nif'al au passé : « il a été écrit ») et נכתוב (pa'al au futur : « nous écrirons »). Le נ est tantôt la marque du nif'al, tantôt celle de « nous » au futur.",
+    "Oublier la préposition : נכנס ל (entrer dans), נפגש עם (rencontrer), נזכר ב (se souvenir de), נהנה מ (profiter de), נלחם ב (combattre)."
+  ],
+  "voir_aussi": [
+    "binyanim-vue-d-ensemble",
+    "binyan-paal",
+    "racines-faibles",
+    "verbes-et-prepositions",
+    "temps-du-verbe"
+  ],
+  "mots": [
+    {
+      "mot": "נכנס",
+      "note": "entrer",
+      "ref": null
+    },
+    {
+      "mot": "נשאר",
+      "note": "rester",
+      "ref": null
+    },
+    {
+      "mot": "נפגש",
+      "note": "rencontrer, se rencontrer",
+      "ref": null
+    },
+    {
+      "mot": "נזכר",
+      "note": "se souvenir, se rappeler soudain",
+      "ref": null
+    },
+    {
+      "mot": "נמצא",
+      "note": "se trouver ; être trouvé",
+      "ref": null
+    },
+    {
+      "mot": "נראה",
+      "note": "sembler ; être vu",
+      "ref": null
+    },
+    {
+      "mot": "נולד",
+      "note": "naître",
+      "ref": null
+    },
+    {
+      "mot": "נלחם",
+      "note": "combattre",
+      "ref": null
+    },
+    {
+      "mot": "נהנה",
+      "note": "profiter, prendre plaisir",
+      "ref": null
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/binyan-nifal.json",
+    "lisible": "grammaire/binyan-nifal.md",
+    "fiches": []
+  }
+}

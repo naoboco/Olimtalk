@@ -1,13 +1,69 @@
 {
   "racine": "ר-א-ש",
-  "sens": null,
+  "sens": "la tête ; ce qui vient en premier",
   "mots": [
     {
       "mot": "ראש",
       "nikud": "רֹאשׁ",
       "nature": "nom",
-      "fr": "tête",
+      "fr": "tête ; chef",
       "ref": "mots/ר/רא/ראש.json"
+    },
+    {
+      "mot": "ראשי",
+      "nikud": "רָאשִׁי",
+      "nature": "adjectif",
+      "fr": "principal",
+      "ref": null
+    },
+    {
+      "mot": "ראשון",
+      "nikud": "רִאשׁוֹן",
+      "nature": "adjectif",
+      "fr": "premier",
+      "ref": null
+    },
+    {
+      "mot": "ראשוני",
+      "nikud": "רִאשׁוֹנִי",
+      "nature": "adjectif",
+      "fr": "initial, primaire",
+      "ref": null
+    },
+    {
+      "mot": "ראשית",
+      "nikud": "רֵאשִׁית",
+      "nature": "nom",
+      "fr": "début, commencement",
+      "ref": null
+    },
+    {
+      "mot": "ראשות",
+      "nikud": "רָאשׁוּת",
+      "nature": "nom",
+      "fr": "direction, présidence",
+      "ref": null
+    },
+    {
+      "mot": "מראש",
+      "nikud": "מֵרֹאשׁ",
+      "nature": "adverbe",
+      "fr": "à l'avance",
+      "ref": null
+    },
+    {
+      "mot": "ראש ממשלה",
+      "nikud": "רֹאשׁ מֶמְשָׁלָה",
+      "nature": "locution",
+      "fr": "Premier ministre",
+      "ref": null
+    },
+    {
+      "mot": "יושב ראש",
+      "nikud": "יוֹשֵׁב רֹאשׁ",
+      "nature": "locution",
+      "fr": "président (d'une assemblée, d'une séance)",
+      "ref": null
     }
   ]
 }

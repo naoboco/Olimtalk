@@ -108,6 +108,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 2011,
+      "repere": "L'été de la protestation sociale",
+      "he": "בקיץ 2011 הקימו צעירים אוהלים בשדרות רוטשילד בתל אביב ומחו על מחירי הדירות.",
+      "fr": "À l'été 2011, des jeunes montent des tentes sur le boulevard Rothschild, à Tel-Aviv, et protestent contre le prix des logements."
+    }
+  ],
   "synonymes": [
     {
       "mot": "קטן",
@@ -182,9 +190,66 @@
       "ref": "mots/צ/צר/צריך.json"
     },
     "racine": "racines/צ-ע-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "ציער",
+        "nikud": "צִעֵר",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "peiner, chagriner",
+        "ref": null
+      },
+      {
+        "mot": "הצעיר",
+        "nikud": "הִצְעִיר",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "rajeunir",
+        "ref": null
+      },
+      {
+        "mot": "הצטער",
+        "nikud": "הִצְטַעֵר",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "regretter, être désolé",
+        "ref": null
+      },
+      {
+        "mot": "צער",
+        "nikud": "צַעַר",
+        "nature": "nom",
+        "fr": "peine, chagrin, regret",
+        "ref": null
+      },
+      {
+        "mot": "מצער",
+        "nikud": "מְצַעֵר",
+        "nature": "adjectif",
+        "fr": "regrettable, désolant",
+        "ref": null
+      },
+      {
+        "mot": "לצערי",
+        "nikud": "לְצַעֲרִי",
+        "nature": "adverbe",
+        "fr": "malheureusement (« à mon regret »)",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "accord-de-l-adjectif",
+        "titre": "L'accord de l'adjectif",
+        "ref": "grammaire/regles/accord-de-l-adjectif.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

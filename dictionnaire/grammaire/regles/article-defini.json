@@ -1,0 +1,343 @@
+{
+  "id": "article-defini",
+  "titre": "L'article défini ה",
+  "titre_he": "הֵא הַיְּדִיעָה",
+  "categorie": "nom",
+  "niveau": 0,
+  "resume": "L'hébreu n'a qu'un article, ה, « le, la, les », invariable et collé au nom. Il n'a pas d'article indéfini : בית veut dire « maison » ou « une maison ».",
+  "explication": [
+    "Pour dire « le », « la » ou « les », on colle ה au début du nom : בית, une maison ; הבית, la maison. L'article ne change ni au féminin ni au pluriel. Il se prononce ha ; dans l'écriture vocalisée, la consonne qui suit est redoublée, d'où le point dans הַבַּיִת.",
+    "« Un », « une », « des » ne se traduisent pas : le nom seul suffit. ילד, c'est « un enfant » ; ילדים, « des enfants ».",
+    "Particularité : quand le nom a l'article, l'adjectif qui le suit et le démonstratif le prennent aussi. C'est ce qui distingue « la grande maison » (הבית הגדול) de « la maison est grande » (הבית גדול)."
+  ],
+  "points": [
+    {
+      "titre": "Avec ou sans article",
+      "texte": "Sans article, le nom est indéfini ; avec ה, il est défini. La forme est la même au masculin, au féminin et au pluriel.",
+      "exemples": [
+        {
+          "he": "בית",
+          "nikud": "בַּיִת",
+          "fr": "une maison"
+        },
+        {
+          "he": "הבית",
+          "nikud": "הַבַּיִת",
+          "fr": "la maison"
+        },
+        {
+          "he": "ילדה",
+          "nikud": "יַלְדָּה",
+          "fr": "une fille"
+        },
+        {
+          "he": "הילדה",
+          "nikud": "הַיַּלְדָּה",
+          "fr": "la fille"
+        },
+        {
+          "he": "ילדים",
+          "nikud": "יְלָדִים",
+          "fr": "des enfants"
+        },
+        {
+          "he": "הילדים",
+          "nikud": "הַיְּלָדִים",
+          "fr": "les enfants"
+        }
+      ]
+    },
+    {
+      "titre": "L'adjectif et le démonstratif prennent aussi l'article",
+      "texte": "Après un nom défini, l'adjectif et le démonstratif répètent l'article. Sans cette répétition, on obtient une phrase : « … est … ».",
+      "exemples": [
+        {
+          "he": "הבית הגדול",
+          "nikud": "הַבַּיִת הַגָּדוֹל",
+          "fr": "la grande maison"
+        },
+        {
+          "he": "הילדה הקטנה",
+          "nikud": "הַיַּלְדָּה הַקְּטַנָּה",
+          "fr": "la petite fille"
+        },
+        {
+          "he": "הבית הזה",
+          "nikud": "הַבַּיִת הַזֶּה",
+          "fr": "cette maison"
+        },
+        {
+          "he": "השנה הזאת",
+          "nikud": "הַשָּׁנָה הַזֹּאת",
+          "fr": "cette année-ci"
+        },
+        {
+          "he": "הבית גדול",
+          "nikud": "הַבַּיִת גָּדוֹל",
+          "fr": "La maison est grande."
+        }
+      ]
+    },
+    {
+      "titre": "Devant א, ע, ר, ה, ח : la voyelle change",
+      "texte": "Ces lettres ne se redoublent pas. Devant א, ר et le plus souvent ע, l'article se vocalise הָ ; devant ה et ח, il reste הַ ; dans quelques cas, il devient הֶ. À l'oral, on dit toujours ha : cela ne compte que pour l'écrit vocalisé.",
+      "exemples": [
+        {
+          "he": "האיש",
+          "nikud": "הָאִישׁ",
+          "fr": "l'homme"
+        },
+        {
+          "he": "העיר",
+          "nikud": "הָעִיר",
+          "fr": "la ville"
+        },
+        {
+          "he": "הראש",
+          "nikud": "הָרֹאשׁ",
+          "fr": "la tête"
+        },
+        {
+          "he": "החודש",
+          "nikud": "הַחֹדֶשׁ",
+          "fr": "le mois"
+        },
+        {
+          "he": "החבר",
+          "nikud": "הֶחָבֵר",
+          "fr": "l'ami"
+        },
+        {
+          "he": "הערים",
+          "nikud": "הֶעָרִים",
+          "fr": "les villes"
+        }
+      ]
+    },
+    {
+      "titre": "Après ב, ל, כ : l'article se fond",
+      "texte": "Après les prépositions ב, ל, כ, le ה disparaît de l'écriture et laisse sa voyelle à la préposition. Après les autres préfixes (ו, מ, ש), il reste.",
+      "exemples": [
+        {
+          "he": "בבית",
+          "nikud": "בַּבַּיִת",
+          "fr": "dans la maison, à la maison"
+        },
+        {
+          "he": "לעבודה",
+          "nikud": "לָעֲבוֹדָה",
+          "fr": "au travail"
+        },
+        {
+          "he": "בבוקר",
+          "nikud": "בַּבֹּקֶר",
+          "fr": "le matin"
+        },
+        {
+          "he": "מהבית",
+          "nikud": "מֵהַבַּיִת",
+          "fr": "de la maison"
+        },
+        {
+          "he": "והילד",
+          "nikud": "וְהַיֶּלֶד",
+          "fr": "et l'enfant"
+        }
+      ]
+    },
+    {
+      "titre": "Pas d'article quand le nom est déjà défini",
+      "texte": "Un nom propre, un nom qui porte un suffixe possessif et le premier nom d'un état construit sont déjà définis : ils ne prennent pas l'article. Dans un état construit, l'article se place devant le second nom. Quelques noms de lieux, en revanche, portent toujours l'article : הנגב, הגליל, הכנרת.",
+      "exemples": [
+        {
+          "he": "ישראל",
+          "nikud": "יִשְׂרָאֵל",
+          "fr": "Israël"
+        },
+        {
+          "he": "דוד",
+          "nikud": "דָּוִד",
+          "fr": "David"
+        },
+        {
+          "he": "אחי",
+          "nikud": "אָחִי",
+          "fr": "mon frère"
+        },
+        {
+          "he": "בית הספר",
+          "nikud": "בֵּית הַסֵּפֶר",
+          "fr": "l'école"
+        },
+        {
+          "he": "יום ההולדת",
+          "nikud": "יוֹם הַהֻלֶּדֶת",
+          "fr": "l'anniversaire"
+        }
+      ]
+    },
+    {
+      "titre": "L'article là où le français dit « ce » ou « mon »",
+      "texte": "Avec les mots de temps, l'article veut dire « ce » : היום, aujourd'hui, mot à mot « le jour ». Et pour une partie du corps, là où le français dit « j'ai mal à la tête », l'hébreu dit « la tête me fait mal ».",
+      "exemples": [
+        {
+          "he": "היום",
+          "nikud": "הַיּוֹם",
+          "fr": "aujourd'hui"
+        },
+        {
+          "he": "השנה",
+          "nikud": "הַשָּׁנָה",
+          "fr": "cette année"
+        },
+        {
+          "he": "הערב",
+          "nikud": "הָעֶרֶב",
+          "fr": "ce soir"
+        },
+        {
+          "he": "כואב לי הראש",
+          "nikud": "כּוֹאֵב לִי הָרֹאשׁ",
+          "fr": "J'ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "titre": "Le complément défini demande את",
+      "texte": "Dès que le complément d'objet direct est défini (article, nom propre, possessif), il est précédé du petit mot את, qui ne se traduit pas.",
+      "exemples": [
+        {
+          "he": "אני רואה בית",
+          "nikud": "אֲנִי רוֹאֶה בַּיִת",
+          "fr": "Je vois une maison."
+        },
+        {
+          "he": "אני רואה את הבית",
+          "nikud": "אֲנִי רוֹאֶה אֶת הַבַּיִת",
+          "fr": "Je vois la maison."
+        }
+      ]
+    }
+  ],
+  "pieges": [
+    "Chercher à traduire « un » ou « une » : יש לי אח suffit pour « j'ai un frère » ; אחד veut dire « un seul ».",
+    "Oublier l'article sur l'adjectif : « la grande maison » se dit הבית הגדול ; הבית גדול est une phrase complète, « la maison est grande ».",
+    "Mettre l'article sur le premier nom d'un état construit : on écrit בית הספר. La forme הבית ספר s'entend à l'oral relâché, mais ne s'écrit pas.",
+    "Mettre l'article sur un nom à suffixe possessif : אחי, « mon frère », jamais האחי."
+  ],
+  "voir_aussi": [
+    "lettres-prefixes",
+    "accord-de-l-adjectif",
+    "demonstratifs",
+    "etat-construit",
+    "complement-d-objet-direct",
+    "possession"
+  ],
+  "mots": [
+    {
+      "mot": "ה",
+      "ref": "mots/ה/ה/ה.json"
+    },
+    {
+      "mot": "בית",
+      "ref": "mots/ב/בי/בית.json"
+    },
+    {
+      "mot": "ילד",
+      "ref": "mots/י/יל/ילד.json"
+    },
+    {
+      "mot": "עיר",
+      "ref": "mots/ע/עי/עיר.json"
+    },
+    {
+      "mot": "איש",
+      "ref": "mots/א/אי/איש.json"
+    },
+    {
+      "mot": "ראש",
+      "ref": "mots/ר/רא/ראש.json"
+    },
+    {
+      "mot": "היום",
+      "ref": "mots/ה/הי/היום.json"
+    },
+    {
+      "mot": "שנה",
+      "ref": "mots/ש/שנ/שנה.json"
+    },
+    {
+      "mot": "זה",
+      "ref": "mots/ז/זה/זה.json"
+    },
+    {
+      "mot": "את",
+      "ref": "mots/א/את/את.json"
+    },
+    {
+      "mot": "גדול",
+      "ref": "mots/ג/גד/גדול.json"
+    }
+  ],
+  "navigation": {
+    "chemin": "grammaire/regles/article-defini.json",
+    "lisible": "grammaire/article-defini.md",
+    "fiches": [
+      {
+        "mot": "איש",
+        "id": "איש",
+        "ref": "mots/א/אי/איש.json"
+      },
+      {
+        "mot": "את",
+        "id": "את",
+        "ref": "mots/א/את/את.json"
+      },
+      {
+        "mot": "בית",
+        "id": "בית",
+        "ref": "mots/ב/בי/בית.json"
+      },
+      {
+        "mot": "גדול",
+        "id": "גדול",
+        "ref": "mots/ג/גד/גדול.json"
+      },
+      {
+        "mot": "ה",
+        "id": "ה",
+        "ref": "mots/ה/ה/ה.json"
+      },
+      {
+        "mot": "היום",
+        "id": "היום",
+        "ref": "mots/ה/הי/היום.json"
+      },
+      {
+        "mot": "זה",
+        "id": "זה",
+        "ref": "mots/ז/זה/זה.json"
+      },
+      {
+        "mot": "ילד",
+        "id": "ילד",
+        "ref": "mots/י/יל/ילד.json"
+      },
+      {
+        "mot": "עיר",
+        "id": "עיר",
+        "ref": "mots/ע/עי/עיר.json"
+      },
+      {
+        "mot": "ראש",
+        "id": "ראש",
+        "ref": "mots/ר/רא/ראש.json"
+      },
+      {
+        "mot": "שנה",
+        "id": "שנה",
+        "ref": "mots/ש/שנ/שנה.json"
+      }
+    ]
+  }
+}

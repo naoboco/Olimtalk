@@ -180,6 +180,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1949,
+      "repere": "Yigaël Yadin, chef d'état-major à 32 ans",
+      "he": "ב-1949 התמנה יגאל ידין לרמטכ״ל השני של צה״ל; הוא היה רק בן 32.",
+      "fr": "En 1949, Yigaël Yadin est nommé deuxième chef d'état-major de Tsahal ; il n'a que 32 ans."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ילד",
@@ -276,7 +284,18 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

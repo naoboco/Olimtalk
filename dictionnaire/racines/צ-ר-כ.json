@@ -1,13 +1,87 @@
 {
   "racine": "צ-ר-כ",
-  "sens": null,
+  "sens": "le besoin",
   "mots": [
+    {
+      "mot": "צרך",
+      "nikud": "צָרַךְ",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "consommer",
+      "ref": null
+    },
+    {
+      "mot": "נצרך",
+      "nikud": "נִצְרַךְ",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "avoir besoin (de) ; être consommé",
+      "ref": null
+    },
+    {
+      "mot": "הצריך",
+      "nikud": "הִצְרִיךְ",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "nécessiter, exiger",
+      "ref": null
+    },
+    {
+      "mot": "הצטרך",
+      "nikud": "הִצְטָרֵךְ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "avoir besoin de, devoir",
+      "ref": null
+    },
     {
       "mot": "צריך",
       "nikud": "צָרִיךְ",
       "nature": "adjectif",
-      "fr": "avoir besoin de",
+      "fr": "qui a besoin, qui doit",
       "ref": "mots/צ/צר/צריך.json"
+    },
+    {
+      "mot": "צורך",
+      "nikud": "צֹרֶךְ",
+      "nature": "nom",
+      "fr": "besoin, nécessité",
+      "ref": null
+    },
+    {
+      "mot": "צריכה",
+      "nikud": "צְרִיכָה",
+      "nature": "nom",
+      "fr": "consommation",
+      "ref": null
+    },
+    {
+      "mot": "צרכן",
+      "nikud": "צַרְכָן",
+      "nature": "nom",
+      "fr": "consommateur",
+      "ref": null
+    },
+    {
+      "mot": "צרכנייה",
+      "nikud": "צַרְכָנִיָּה",
+      "nature": "nom",
+      "fr": "supérette, coopérative",
+      "ref": null
+    },
+    {
+      "mot": "מצרך",
+      "nikud": "מִצְרָךְ",
+      "nature": "nom",
+      "fr": "denrée, produit",
+      "ref": null
+    },
+    {
+      "mot": "תצרוכת",
+      "nikud": "תִּצְרֹכֶת",
+      "nature": "nom",
+      "fr": "consommation (quantité consommée)",
+      "ref": null
     }
   ]
 }

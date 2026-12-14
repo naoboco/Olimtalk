@@ -49,6 +49,144 @@
       "nikud": "עֲשִׂיָּה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לעשות",
+      "nikud": "לַעֲשׂוֹת"
+    },
+    "present": {
+      "ms": {
+        "he": "עושה",
+        "nikud": "עוֹשֶׂה"
+      },
+      "fs": {
+        "he": "עושה",
+        "nikud": "עוֹשָׂה"
+      },
+      "mp": {
+        "he": "עושים",
+        "nikud": "עוֹשִׂים"
+      },
+      "fp": {
+        "he": "עושות",
+        "nikud": "עוֹשׂוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "עשיתי",
+        "nikud": "עָשִׂיתִי"
+      },
+      "2ms": {
+        "he": "עשית",
+        "nikud": "עָשִׂיתָ"
+      },
+      "2fs": {
+        "he": "עשית",
+        "nikud": "עָשִׂית"
+      },
+      "3ms": {
+        "he": "עשה",
+        "nikud": "עָשָׂה"
+      },
+      "3fs": {
+        "he": "עשתה",
+        "nikud": "עָשְׂתָה"
+      },
+      "1p": {
+        "he": "עשינו",
+        "nikud": "עָשִׂינוּ"
+      },
+      "2mp": {
+        "he": "עשיתם",
+        "nikud": "עֲשִׂיתֶם"
+      },
+      "2fp": {
+        "he": "עשיתן",
+        "nikud": "עֲשִׂיתֶן"
+      },
+      "3p": {
+        "he": "עשו",
+        "nikud": "עָשׂוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אעשה",
+        "nikud": "אֶעֱשֶׂה"
+      },
+      "2ms": {
+        "he": "תעשה",
+        "nikud": "תַּעֲשֶׂה"
+      },
+      "2fs": {
+        "he": "תעשי",
+        "nikud": "תַּעֲשִׂי"
+      },
+      "3ms": {
+        "he": "יעשה",
+        "nikud": "יַעֲשֶׂה"
+      },
+      "3fs": {
+        "he": "תעשה",
+        "nikud": "תַּעֲשֶׂה"
+      },
+      "1p": {
+        "he": "נעשה",
+        "nikud": "נַעֲשֶׂה"
+      },
+      "2p": {
+        "he": "תעשו",
+        "nikud": "תַּעֲשׂוּ"
+      },
+      "3p": {
+        "he": "יעשו",
+        "nikud": "יַעֲשׂוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "עשה",
+        "nikud": "עֲשֵׂה"
+      },
+      "fs": {
+        "he": "עשי",
+        "nikud": "עֲשִׂי"
+      },
+      "p": {
+        "he": "עשו",
+        "nikud": "עֲשׂוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "מה עשית בסוף השבוע?",
+        "fr": "Qu'as-tu fait ce week-end ?"
+      },
+      {
+        "temps": "present",
+        "he": "מה אתם עושים הערב?",
+        "fr": "Que faites-vous ce soir ?"
+      },
+      {
+        "temps": "futur",
+        "he": "אני אעשה את זה מחר.",
+        "fr": "Je le ferai demain."
+      },
+      {
+        "temps": "imperatif",
+        "he": "עשי לי טובה, סגרי את החלון.",
+        "fr": "Rends-moi service, ferme la fenêtre."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אין מה לעשות.",
+        "fr": "Il n'y a rien à faire."
+      }
+    ],
+    "note": "Verbe en ל״ה à première lettre gutturale. Le ה final devient י devant les terminaisons du passé (עָשִׂיתִי), ת au féminin (עָשְׂתָה), et tombe devant une terminaison en voyelle (עָשׂוּ, תַּעֲשִׂי) ; l'infinitif est en ־וֹת (לַעֲשׂוֹת). Au présent, masculin et féminin s'écrivent pareil : עושה (עוֹשֶׂה, עוֹשָׂה). À l'oral, le futur remplace l'impératif : תעשה, תעשי, תעשו."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -180,6 +318,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1994,
+      "repere": "Traité de paix avec la Jordanie",
+      "he": "ב-26 באוקטובר 1994 עשתה ישראל שלום עם ירדן, בטקס בערבה עם יצחק רבין והמלך חוסיין.",
+      "fr": "Le 26 octobre 1994, Israël fait la paix avec la Jordanie, lors d'une cérémonie dans la Arava en présence de Yitzhak Rabin et du roi Hussein."
+    }
+  ],
   "synonymes": [
     {
       "mot": "ביצע",
@@ -273,13 +419,105 @@
       "ref": "mots/פ/פה/פה.json"
     },
     "racine": "racines/ע-ש-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נעשה",
+        "nikud": "נַעֲשָׂה",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être fait ; devenir",
+        "ref": null
+      },
+      {
+        "mot": "עשייה",
+        "nikud": "עֲשִׂיָּה",
+        "nature": "nom",
+        "fr": "action, fait de faire",
+        "ref": null
+      },
+      {
+        "mot": "מעשה",
+        "nikud": "מַעֲשֶׂה",
+        "nature": "nom",
+        "fr": "acte, action ; histoire",
+        "ref": null
+      },
+      {
+        "mot": "תעשייה",
+        "nikud": "תַּעֲשִׂיָּה",
+        "nature": "nom",
+        "fr": "industrie",
+        "ref": null
+      },
+      {
+        "mot": "תעשיין",
+        "nikud": "תַּעֲשִׂיָּן",
+        "nature": "nom",
+        "fr": "industriel (personne)",
+        "ref": null
+      },
+      {
+        "mot": "מעשייה",
+        "nikud": "מַעֲשִׂיָּה",
+        "nature": "nom",
+        "fr": "conte",
+        "ref": null
+      },
+      {
+        "mot": "עשוי",
+        "nikud": "עָשׂוּי",
+        "nature": "adjectif",
+        "fr": "fait (de) ; susceptible de",
+        "ref": null
+      },
+      {
+        "mot": "מעשי",
+        "nikud": "מַעֲשִׂי",
+        "nature": "adjectif",
+        "fr": "pratique",
+        "ref": null
+      },
+      {
+        "mot": "תעשייתי",
+        "nikud": "תַּעֲשִׂיָּתִי",
+        "nature": "adjectif",
+        "fr": "industriel",
+        "ref": null
+      },
+      {
+        "mot": "למעשה",
+        "nikud": "לְמַעֲשֶׂה",
+        "nature": "adverbe",
+        "fr": "en fait, en pratique",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "alphabet-et-lettres-finales",
+        "titre": "L'alphabet et les lettres finales",
+        "ref": "grammaire/regles/alphabet-et-lettres-finales.json"
+      },
+      {
+        "regle": "binyanim-vue-d-ensemble",
+        "titre": "Les sept binyanim",
+        "ref": "grammaire/regles/binyanim-vue-d-ensemble.json"
       }
     ]
   },

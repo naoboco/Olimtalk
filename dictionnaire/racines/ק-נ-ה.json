@@ -1,6 +1,7 @@
 {
   "racine": "ק-נ-ה",
-  "sens": null,
+  "sens": "acquérir, acheter",
+  "note": "קָנֶה (le roseau, la tige) s'écrit comme le verbe : c'est un autre mot.",
   "mots": [
     {
       "mot": "קנה",
@@ -9,6 +10,50 @@
       "binyan": "paal",
       "fr": "acheter",
       "ref": "mots/ק/קנ/קנה.json"
+    },
+    {
+      "mot": "נקנה",
+      "nikud": "נִקְנָה",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être acheté",
+      "ref": null
+    },
+    {
+      "mot": "הקנה",
+      "nikud": "הִקְנָה",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "conférer, transmettre (un savoir, un droit)",
+      "ref": null
+    },
+    {
+      "mot": "קנייה",
+      "nikud": "קְנִיָּה",
+      "nature": "nom",
+      "fr": "achat (au pluriel : les courses)",
+      "ref": null
+    },
+    {
+      "mot": "קונה",
+      "nikud": "קוֹנֶה",
+      "nature": "nom",
+      "fr": "acheteur, client",
+      "ref": null
+    },
+    {
+      "mot": "קניין",
+      "nikud": "קִנְיָן",
+      "nature": "nom",
+      "fr": "bien, propriété",
+      "ref": null
+    },
+    {
+      "mot": "קניון",
+      "nikud": "קַנְיוֹן",
+      "nature": "nom",
+      "fr": "centre commercial",
+      "ref": null
     }
   ]
 }

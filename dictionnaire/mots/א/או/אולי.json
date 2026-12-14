@@ -50,7 +50,7 @@
       },
       "exemples": [
         {
-          "he": "אולי יירד גשם מחר.",
+          "he": "אולי ירד גשם מחר.",
           "fr": "Il pleuvra peut-être demain."
         },
         {
@@ -95,6 +95,14 @@
           "fr": "Tu ne veux pas t'asseoir ?"
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 1961,
+      "repere": "Procès Eichmann à Jérusalem",
+      "he": "משפט אייכמן, שנפתח בירושלים ב-1961, הוא אולי המשפט המפורסם ביותר בתולדות המדינה.",
+      "fr": "Le procès Eichmann, ouvert à Jérusalem en 1961, est peut-être le procès le plus célèbre de l'histoire du pays."
     }
   ],
   "synonymes": [

@@ -1,6 +1,6 @@
 {
   "racine": "ל-ק-ח",
-  "sens": null,
+  "sens": "prendre",
   "mots": [
     {
       "mot": "לקח",
@@ -9,6 +9,58 @@
       "binyan": "paal",
       "fr": "prendre",
       "ref": "mots/ל/לק/לקח.json"
+    },
+    {
+      "mot": "נלקח",
+      "nikud": "נִלְקַח",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être pris, être emmené",
+      "ref": null
+    },
+    {
+      "mot": "התלקח",
+      "nikud": "הִתְלַקֵּחַ",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "s'enflammer, s'embraser",
+      "ref": null
+    },
+    {
+      "mot": "לקיחה",
+      "nikud": "לְקִיחָה",
+      "nature": "nom",
+      "fr": "prise, fait de prendre",
+      "ref": null
+    },
+    {
+      "mot": "לקוח",
+      "nikud": "לָקוֹחַ",
+      "nature": "nom",
+      "fr": "client",
+      "ref": null
+    },
+    {
+      "mot": "לקח",
+      "id": "לקח-2",
+      "nikud": "לֶקַח",
+      "nature": "nom",
+      "fr": "leçon (que l'on tire d'une expérience)",
+      "ref": null
+    },
+    {
+      "mot": "מקח",
+      "nikud": "מִקָּח",
+      "nature": "nom",
+      "fr": "achat, marché (עמד על המקח : marchander)",
+      "ref": null
+    },
+    {
+      "mot": "מלקחיים",
+      "nikud": "מֶלְקָחַיִם",
+      "nature": "nom",
+      "fr": "pince, tenailles",
+      "ref": null
     }
   ]
 }

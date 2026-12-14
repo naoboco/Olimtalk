@@ -136,6 +136,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1998,
+      "repere": "Dana International gagne l'Eurovision",
+      "he": "ב-1998 זכתה דנה אינטרנשיונל במקום הראשון באירוויזיון עם השיר \"דיווה\".",
+      "fr": "En 1998, Dana International remporte la première place à l'Eurovision avec la chanson « Diva »."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אתר",
@@ -226,9 +234,131 @@
       "ref": "mots/מ/מש/משפחה.json"
     },
     "racine": "racines/ק-ו-מ.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "קם",
+        "nikud": "קָם",
+        "nature": "verbe",
+        "binyan": "paal",
+        "fr": "se lever",
+        "ref": null
+      },
+      {
+        "mot": "קיים",
+        "id": "קיים-2",
+        "nikud": "קִיֵּם",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "tenir (une promesse), accomplir ; organiser",
+        "ref": null
+      },
+      {
+        "mot": "הקים",
+        "nikud": "הֵקִים",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "fonder, créer, ériger",
+        "ref": null
+      },
+      {
+        "mot": "הוקם",
+        "nikud": "הוּקַם",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être fondé, être érigé",
+        "ref": null
+      },
+      {
+        "mot": "התקיים",
+        "nikud": "הִתְקַיֵּם",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "avoir lieu ; exister",
+        "ref": null
+      },
+      {
+        "mot": "התקומם",
+        "nikud": "הִתְקוֹמֵם",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se révolter, se soulever",
+        "ref": null
+      },
+      {
+        "mot": "קומה",
+        "nikud": "קוֹמָה",
+        "nature": "nom",
+        "fr": "étage ; taille (d'une personne)",
+        "ref": null
+      },
+      {
+        "mot": "הקמה",
+        "nikud": "הֲקָמָה",
+        "nature": "nom",
+        "fr": "fondation, création",
+        "ref": null
+      },
+      {
+        "mot": "קיום",
+        "nikud": "קִיּוּם",
+        "nature": "nom",
+        "fr": "existence ; accomplissement",
+        "ref": null
+      },
+      {
+        "mot": "תקומה",
+        "nikud": "תְּקוּמָה",
+        "nature": "nom",
+        "fr": "renaissance, relèvement",
+        "ref": null
+      },
+      {
+        "mot": "יקום",
+        "nikud": "יְקוּם",
+        "nature": "nom",
+        "fr": "univers",
+        "ref": null
+      },
+      {
+        "mot": "קיים",
+        "nikud": "קַיָּם",
+        "nature": "adjectif",
+        "fr": "existant",
+        "ref": null
+      },
+      {
+        "mot": "מקומי",
+        "nikud": "מְקוֹמִי",
+        "nature": "adjectif",
+        "fr": "local",
+        "ref": null
+      },
+      {
+        "mot": "במקום",
+        "nikud": "בִּמְקוֹם",
+        "nature": "preposition",
+        "fr": "à la place de, au lieu de",
+        "ref": null
+      }
+    ],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "genre-et-pluriel-des-noms",
+        "titre": "Le genre et le pluriel des noms",
+        "ref": "grammaire/regles/genre-et-pluriel-des-noms.json"
+      },
+      {
+        "regle": "etat-construit",
+        "titre": "L'état construit (smikhout)",
+        "ref": "grammaire/regles/etat-construit.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,

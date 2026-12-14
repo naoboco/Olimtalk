@@ -45,6 +45,144 @@
       "nikud": "שְׁאֵלָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לשאול",
+      "nikud": "לִשְׁאֹל"
+    },
+    "present": {
+      "ms": {
+        "he": "שואל",
+        "nikud": "שׁוֹאֵל"
+      },
+      "fs": {
+        "he": "שואלת",
+        "nikud": "שׁוֹאֶלֶת"
+      },
+      "mp": {
+        "he": "שואלים",
+        "nikud": "שׁוֹאֲלִים"
+      },
+      "fp": {
+        "he": "שואלות",
+        "nikud": "שׁוֹאֲלוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "שאלתי",
+        "nikud": "שָׁאַלְתִּי"
+      },
+      "2ms": {
+        "he": "שאלת",
+        "nikud": "שָׁאַלְתָּ"
+      },
+      "2fs": {
+        "he": "שאלת",
+        "nikud": "שָׁאַלְתְּ"
+      },
+      "3ms": {
+        "he": "שאל",
+        "nikud": "שָׁאַל"
+      },
+      "3fs": {
+        "he": "שאלה",
+        "nikud": "שָׁאֲלָה"
+      },
+      "1p": {
+        "he": "שאלנו",
+        "nikud": "שָׁאַלְנוּ"
+      },
+      "2mp": {
+        "he": "שאלתם",
+        "nikud": "שְׁאַלְתֶּם"
+      },
+      "2fp": {
+        "he": "שאלתן",
+        "nikud": "שְׁאַלְתֶּן"
+      },
+      "3p": {
+        "he": "שאלו",
+        "nikud": "שָׁאֲלוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אשאל",
+        "nikud": "אֶשְׁאַל"
+      },
+      "2ms": {
+        "he": "תשאל",
+        "nikud": "תִּשְׁאַל"
+      },
+      "2fs": {
+        "he": "תשאלי",
+        "nikud": "תִּשְׁאֲלִי"
+      },
+      "3ms": {
+        "he": "ישאל",
+        "nikud": "יִשְׁאַל"
+      },
+      "3fs": {
+        "he": "תשאל",
+        "nikud": "תִּשְׁאַל"
+      },
+      "1p": {
+        "he": "נשאל",
+        "nikud": "נִשְׁאַל"
+      },
+      "2p": {
+        "he": "תשאלו",
+        "nikud": "תִּשְׁאֲלוּ"
+      },
+      "3p": {
+        "he": "ישאלו",
+        "nikud": "יִשְׁאֲלוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "שאל",
+        "nikud": "שְׁאַל"
+      },
+      "fs": {
+        "he": "שאלי",
+        "nikud": "שַׁאֲלִי"
+      },
+      "p": {
+        "he": "שאלו",
+        "nikud": "שַׁאֲלוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "שאלתי את המורה שאלה.",
+        "fr": "J'ai posé une question au professeur."
+      },
+      {
+        "temps": "present",
+        "he": "הילדים שואלים הרבה שאלות.",
+        "fr": "Les enfants posent beaucoup de questions."
+      },
+      {
+        "temps": "futur",
+        "he": "אשאל את הרופא מה לעשות.",
+        "fr": "Je demanderai au médecin quoi faire."
+      },
+      {
+        "temps": "imperatif",
+        "he": "שאל את הנהג איפה לרדת.",
+        "fr": "Demande au chauffeur où descendre."
+      },
+      {
+        "temps": "infinitif",
+        "he": "אפשר לשאול אותך משהו?",
+        "fr": "Je peux te demander quelque chose ?"
+      }
+    ],
+    "note": "Le א est une gutturale : il prend un hataf là où les autres verbes ont un shva (שָׁאֲלָה, שׁוֹאֲלִים, יִשְׁאֲלוּ), et le futur est en a (יִשְׁאַל). La personne à qui l'on demande est complément direct : שאל את הרופא. À l'oral, le futur sert d'impératif : תשאל אותו (demande-lui)."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -127,6 +265,14 @@
           "fr": "J'ai emprunté un livre à la bibliothèque."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 2005,
+      "repere": "Robert Aumann, prix Nobel d'économie",
+      "he": "ישראל אומן, שזכה ב-2005 בפרס נובל לכלכלה, שאל איך אנשים ומדינות בוחרים בין סכסוך לשיתוף פעולה.",
+      "fr": "Robert (Israël) Aumann, prix Nobel d'économie en 2005, a demandé comment les personnes et les États choisissent entre le conflit et la coopération."
     }
   ],
   "synonymes": [
@@ -220,13 +366,97 @@
       "ref": "mots/ש/של/של.json"
     },
     "racine": "racines/ש-א-ל.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נשאל",
+        "nikud": "נִשְׁאַל",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être interrogé ; être demandé",
+        "ref": null
+      },
+      {
+        "mot": "השאיל",
+        "nikud": "הִשְׁאִיל",
+        "nature": "verbe",
+        "binyan": "hifil",
+        "fr": "prêter",
+        "ref": null
+      },
+      {
+        "mot": "הושאל",
+        "nikud": "הֻשְׁאַל",
+        "nature": "verbe",
+        "binyan": "hufal",
+        "fr": "être prêté",
+        "ref": null
+      },
+      {
+        "mot": "שאלה",
+        "nikud": "שְׁאֵלָה",
+        "nature": "nom",
+        "fr": "question",
+        "ref": null
+      },
+      {
+        "mot": "שאלון",
+        "nikud": "שְׁאֵלוֹן",
+        "nature": "nom",
+        "fr": "questionnaire",
+        "ref": null
+      },
+      {
+        "mot": "שאילה",
+        "nikud": "שְׁאִילָה",
+        "nature": "nom",
+        "fr": "emprunt (d'un objet)",
+        "ref": null
+      },
+      {
+        "mot": "השאלה",
+        "nikud": "הַשְׁאָלָה",
+        "nature": "nom",
+        "fr": "prêt",
+        "ref": null
+      },
+      {
+        "mot": "מושאל",
+        "nikud": "מֻשְׁאָל",
+        "nature": "adjectif",
+        "fr": "emprunté ; figuré (sens)",
+        "ref": null
+      },
+      {
+        "mot": "משאלה",
+        "nikud": "מִשְׁאָלָה",
+        "nature": "nom",
+        "fr": "souhait, vœu",
+        "ref": null
+      },
+      {
+        "mot": "משאל",
+        "nikud": "מִשְׁאָל",
+        "nature": "nom",
+        "fr": "sondage, consultation",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "verbes-et-prepositions",
+        "titre": "Les verbes et leurs prépositions",
+        "ref": "grammaire/regles/verbes-et-prepositions.json"
       }
     ]
   },

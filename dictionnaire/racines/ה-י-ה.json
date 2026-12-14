@@ -1,6 +1,7 @@
 {
   "racine": "ה-י-ה",
-  "sens": null,
+  "sens": "être, exister",
+  "note": "Les mots en ו (הווה, הוויה, היווה, התהווה) viennent de la racine sœur ה-ו-ה, de même sens.",
   "mots": [
     {
       "mot": "היה",
@@ -9,6 +10,44 @@
       "binyan": "paal",
       "fr": "être",
       "ref": "mots/ה/הי/היה.json"
+    },
+    {
+      "mot": "נהיה",
+      "nikud": "נִהְיָה",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "devenir",
+      "ref": null
+    },
+    {
+      "mot": "היווה",
+      "nikud": "הִוָּה",
+      "nature": "verbe",
+      "binyan": "piel",
+      "fr": "constituer, représenter",
+      "ref": null
+    },
+    {
+      "mot": "התהווה",
+      "nikud": "הִתְהַוָּה",
+      "nature": "verbe",
+      "binyan": "hitpael",
+      "fr": "se former, prendre naissance",
+      "ref": null
+    },
+    {
+      "mot": "הווה",
+      "nikud": "הֹוֶה",
+      "nature": "nom",
+      "fr": "le présent",
+      "ref": null
+    },
+    {
+      "mot": "הוויה",
+      "nikud": "הֲוָיָה",
+      "nature": "nom",
+      "fr": "existence, être ; ambiance",
+      "ref": null
     }
   ]
 }

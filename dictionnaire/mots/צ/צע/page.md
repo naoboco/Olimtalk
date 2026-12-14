@@ -20,6 +20,8 @@
    - en : young person, youth · es : joven · ru : молодой человек, юноша · ar : شاب
    - *הרבה צעירים מטיילים בעולם אחרי הצבא.* — Beaucoup de jeunes voyagent à travers le monde après l'armée.
 
+**Histoire, 2011** (L'été de la protestation sociale) : בקיץ 2011 הקימו צעירים אוהלים בשדרות רוטשילד בתל אביב ומחו על מחירי הדירות. — À l'été 2011, des jeunes montent des tentes sur le boulevard Rothschild, à Tel-Aviv, et protestent contre le prix des logements.
+
 **Formes** : féminin צְעִירָה · pluriel צְעִירִים · féminin pluriel צְעִירוֹת
 
 **Synonymes** : [קטן](../../ק/קט/page.md#קטן) (petit, cadet)
@@ -27,6 +29,8 @@
 **Contraires** : זקן (vieux) · מבוגר (âgé, adulte)
 
 **Voir aussi** : [ילד](../../י/יל/page.md#ילד) · נוער (la jeunesse, les adolescents) · [חדש](../../ח/חד/page.md#חדש)
+
+**Même racine צ-ע-ר** : ציער (pi'el, peiner, chagriner) · הצעיר (hif'il, rajeunir) · הצטער (hitpa'el, regretter, être désolé) · צער (peine, chagrin, regret) · מצער (regrettable, désolant) · לצערי (malheureusement (« à mon regret »))
 
 **Expressions**
 
@@ -36,6 +40,8 @@
 - צעיר לנצח — éternellement jeune
 
 **Pour sourire** : כולם רוצים לחיות הרבה שנים, אבל להישאר צעירים. — Tout le monde veut vivre longtemps, mais rester jeune.
+
+**Grammaire** : [L'accord de l'adjectif](../../../grammaire/accord-de-l-adjectif.md) · [La racine et le schème](../../../grammaire/racine-et-scheme.md)
 
 **Origine** : biblique
 

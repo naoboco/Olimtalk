@@ -44,6 +44,126 @@
       "note": "elle était, elle a été"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "להיות",
+      "nikud": "לִהְיוֹת"
+    },
+    "passe": {
+      "1s": {
+        "he": "הייתי",
+        "nikud": "הָיִיתִי"
+      },
+      "2ms": {
+        "he": "היית",
+        "nikud": "הָיִיתָ"
+      },
+      "2fs": {
+        "he": "היית",
+        "nikud": "הָיִית"
+      },
+      "3ms": {
+        "he": "היה",
+        "nikud": "הָיָה"
+      },
+      "3fs": {
+        "he": "הייתה",
+        "nikud": "הָיְתָה"
+      },
+      "1p": {
+        "he": "היינו",
+        "nikud": "הָיִינוּ"
+      },
+      "2mp": {
+        "he": "הייתם",
+        "nikud": "הֱיִיתֶם"
+      },
+      "2fp": {
+        "he": "הייתן",
+        "nikud": "הֱיִיתֶן"
+      },
+      "3p": {
+        "he": "היו",
+        "nikud": "הָיוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אהיה",
+        "nikud": "אֶהְיֶה"
+      },
+      "2ms": {
+        "he": "תהיה",
+        "nikud": "תִּהְיֶה"
+      },
+      "2fs": {
+        "he": "תהיי",
+        "nikud": "תִּהְיִי"
+      },
+      "3ms": {
+        "he": "יהיה",
+        "nikud": "יִהְיֶה"
+      },
+      "3fs": {
+        "he": "תהיה",
+        "nikud": "תִּהְיֶה"
+      },
+      "1p": {
+        "he": "נהיה",
+        "nikud": "נִהְיֶה"
+      },
+      "2p": {
+        "he": "תהיו",
+        "nikud": "תִּהְיוּ"
+      },
+      "3p": {
+        "he": "יהיו",
+        "nikud": "יִהְיוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "היה",
+        "nikud": "הֱיֵה"
+      },
+      "fs": {
+        "he": "היי",
+        "nikud": "הֱיִי"
+      },
+      "p": {
+        "he": "היו",
+        "nikud": "הֱיוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "אתמול הייתי בירושלים.",
+        "fr": "Hier, j'étais à Jérusalem."
+      },
+      {
+        "temps": "passe",
+        "he": "לא היה לי זמן.",
+        "fr": "Je n'ai pas eu le temps."
+      },
+      {
+        "temps": "futur",
+        "he": "מחר יהיה חם.",
+        "fr": "Demain, il fera chaud."
+      },
+      {
+        "temps": "imperatif",
+        "he": "היו שלום, נתראה בשנה הבאה!",
+        "fr": "Au revoir, à l'année prochaine !"
+      },
+      {
+        "temps": "infinitif",
+        "he": "אני רוצה להיות רופאה.",
+        "fr": "Je veux être médecin."
+      }
+    ],
+    "note": "Au présent, « être » ne se dit pas : אני עייף (je suis fatigué) ; c'est pourquoi le tableau n'a pas de présent. Le participe הֹוֶה est rare et littéraire ; il a donné le nom הווה, « le présent ». Au passé, אתם et אתן se disent en langue soignée הֱיִיתֶם, הֱיִיתֶן ; à l'oral, הָיִיתֶם. L'impératif reste dans des formules (היה שלום) ; ailleurs on emploie le futur : תהיה בשקט!"
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -167,6 +287,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1963,
+      "repere": "Lévi Eshkol, troisième Premier ministre",
+      "he": "לוי אשכול היה ראש הממשלה השלישי של ישראל, מ-1963 עד מותו ב-1969.",
+      "fr": "Lévi Eshkol a été le troisième Premier ministre d'Israël, de 1963 à sa mort en 1969."
+    }
+  ],
   "synonymes": [
     {
       "mot": "התקיים",
@@ -242,13 +370,77 @@
       "ref": "mots/ה/הי/היום.json"
     },
     "racine": "racines/ה-י-ה.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נהיה",
+        "nikud": "נִהְיָה",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "devenir",
+        "ref": null
+      },
+      {
+        "mot": "היווה",
+        "nikud": "הִוָּה",
+        "nature": "verbe",
+        "binyan": "piel",
+        "fr": "constituer, représenter",
+        "ref": null
+      },
+      {
+        "mot": "התהווה",
+        "nikud": "הִתְהַוָּה",
+        "nature": "verbe",
+        "binyan": "hitpael",
+        "fr": "se former, prendre naissance",
+        "ref": null
+      },
+      {
+        "mot": "הווה",
+        "nikud": "הֹוֶה",
+        "nature": "nom",
+        "fr": "le présent",
+        "ref": null
+      },
+      {
+        "mot": "הוויה",
+        "nikud": "הֲוָיָה",
+        "nature": "nom",
+        "fr": "existence, être ; ambiance",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "avoir-yesh-et-ein",
+        "titre": "« Avoir » : יש לי, אין לי",
+        "ref": "grammaire/regles/avoir-yesh-et-ein.json"
+      },
+      {
+        "regle": "phrase-sans-verbe-etre",
+        "titre": "La phrase sans verbe « être »",
+        "ref": "grammaire/regles/phrase-sans-verbe-etre.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

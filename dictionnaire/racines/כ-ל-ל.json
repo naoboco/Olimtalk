@@ -1,13 +1,94 @@
 {
   "racine": "כ-ל-ל",
-  "sens": null,
+  "sens": "tout, totalité ; inclure",
   "mots": [
+    {
+      "mot": "כלל",
+      "id": "כלל-2",
+      "nikud": "כָּלַל",
+      "nature": "verbe",
+      "binyan": "paal",
+      "fr": "inclure, comprendre",
+      "ref": null
+    },
+    {
+      "mot": "נכלל",
+      "nikud": "נִכְלַל",
+      "nature": "verbe",
+      "binyan": "nifal",
+      "fr": "être inclus",
+      "ref": null
+    },
+    {
+      "mot": "הכליל",
+      "nikud": "הִכְלִיל",
+      "nature": "verbe",
+      "binyan": "hifil",
+      "fr": "généraliser",
+      "ref": null
+    },
     {
       "mot": "כל",
       "nikud": "כָּל",
       "nature": "pronom",
-      "fr": "chaque, tout",
+      "fr": "tout, chaque",
       "ref": "mots/כ/כל/כל.json"
+    },
+    {
+      "mot": "כלל",
+      "nikud": "כְּלָל",
+      "nature": "nom",
+      "fr": "règle ; ensemble",
+      "ref": null
+    },
+    {
+      "mot": "מכלול",
+      "nikud": "מִכְלוֹל",
+      "nature": "nom",
+      "fr": "ensemble, totalité",
+      "ref": null
+    },
+    {
+      "mot": "מכללה",
+      "nikud": "מִכְלָלָה",
+      "nature": "nom",
+      "fr": "collège universitaire, institut d'enseignement supérieur",
+      "ref": null
+    },
+    {
+      "mot": "הכללה",
+      "nikud": "הַכְלָלָה",
+      "nature": "nom",
+      "fr": "généralisation",
+      "ref": null
+    },
+    {
+      "mot": "כללי",
+      "nikud": "כְּלָלִי",
+      "nature": "adjectif",
+      "fr": "général",
+      "ref": null
+    },
+    {
+      "mot": "כולל",
+      "nikud": "כּוֹלֵל",
+      "nature": "adjectif",
+      "fr": "global, tout compris ; y compris",
+      "ref": null
+    },
+    {
+      "mot": "בכלל",
+      "nikud": "בִּכְלָל",
+      "nature": "adverbe",
+      "fr": "en général ; du tout",
+      "ref": null
+    },
+    {
+      "mot": "כליל",
+      "nikud": "כָּלִיל",
+      "nature": "adverbe",
+      "fr": "entièrement, complètement",
+      "ref": null
     }
   ]
 }

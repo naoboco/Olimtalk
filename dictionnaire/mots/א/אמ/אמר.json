@@ -45,6 +45,144 @@
       "nikud": "אֲמִירָה"
     }
   ],
+  "conjugaison": {
+    "infinitif": {
+      "he": "לומר",
+      "nikud": "לוֹמַר"
+    },
+    "present": {
+      "ms": {
+        "he": "אומר",
+        "nikud": "אוֹמֵר"
+      },
+      "fs": {
+        "he": "אומרת",
+        "nikud": "אוֹמֶרֶת"
+      },
+      "mp": {
+        "he": "אומרים",
+        "nikud": "אוֹמְרִים"
+      },
+      "fp": {
+        "he": "אומרות",
+        "nikud": "אוֹמְרוֹת"
+      }
+    },
+    "passe": {
+      "1s": {
+        "he": "אמרתי",
+        "nikud": "אָמַרְתִּי"
+      },
+      "2ms": {
+        "he": "אמרת",
+        "nikud": "אָמַרְתָּ"
+      },
+      "2fs": {
+        "he": "אמרת",
+        "nikud": "אָמַרְתְּ"
+      },
+      "3ms": {
+        "he": "אמר",
+        "nikud": "אָמַר"
+      },
+      "3fs": {
+        "he": "אמרה",
+        "nikud": "אָמְרָה"
+      },
+      "1p": {
+        "he": "אמרנו",
+        "nikud": "אָמַרְנוּ"
+      },
+      "2mp": {
+        "he": "אמרתם",
+        "nikud": "אֲמַרְתֶּם"
+      },
+      "2fp": {
+        "he": "אמרתן",
+        "nikud": "אֲמַרְתֶּן"
+      },
+      "3p": {
+        "he": "אמרו",
+        "nikud": "אָמְרוּ"
+      }
+    },
+    "futur": {
+      "1s": {
+        "he": "אומר",
+        "nikud": "אֹמַר"
+      },
+      "2ms": {
+        "he": "תאמר",
+        "nikud": "תֹּאמַר"
+      },
+      "2fs": {
+        "he": "תאמרי",
+        "nikud": "תֹּאמְרִי"
+      },
+      "3ms": {
+        "he": "יאמר",
+        "nikud": "יֹאמַר"
+      },
+      "3fs": {
+        "he": "תאמר",
+        "nikud": "תֹּאמַר"
+      },
+      "1p": {
+        "he": "נאמר",
+        "nikud": "נֹאמַר"
+      },
+      "2p": {
+        "he": "תאמרו",
+        "nikud": "תֹּאמְרוּ"
+      },
+      "3p": {
+        "he": "יאמרו",
+        "nikud": "יֹאמְרוּ"
+      }
+    },
+    "imperatif": {
+      "ms": {
+        "he": "אמור",
+        "nikud": "אֱמֹר"
+      },
+      "fs": {
+        "he": "אמרי",
+        "nikud": "אִמְרִי"
+      },
+      "p": {
+        "he": "אמרו",
+        "nikud": "אִמְרוּ"
+      }
+    },
+    "exemples": [
+      {
+        "temps": "passe",
+        "he": "אמרתי לו שאני מאחרת.",
+        "fr": "Je lui ai dit que j'étais en retard."
+      },
+      {
+        "temps": "present",
+        "he": "כולם אומרים שהסרט מצוין.",
+        "fr": "Tout le monde dit que le film est excellent."
+      },
+      {
+        "temps": "futur",
+        "he": "מה יאמרו השכנים?",
+        "fr": "Que diront les voisins ?"
+      },
+      {
+        "temps": "imperatif",
+        "he": "אמור לי מי חבריך ואומר לך מי אתה.",
+        "fr": "Dis-moi qui sont tes amis, je te dirai qui tu es. (proverbe)"
+      },
+      {
+        "temps": "infinitif",
+        "he": "קשה לומר מתי האוטובוס יגיע.",
+        "fr": "Difficile de dire quand le bus arrivera."
+      }
+    ],
+    "note": "Racine en א : au futur, le א ne se prononce plus (yo-MAR) et, à la première personne, les deux א n'en font qu'un : אֹמַר, écrit אומר comme le présent. L'infinitif est irrégulier : לוֹמַר. Dans la langue parlée, le futur, l'impératif et l'infinitif sont remplacés par ceux de הגיד : אגיד, תגיד, להגיד."
+  },
   "registre": "courant",
   "niveau": 0,
   "frequence": {
@@ -132,6 +270,14 @@
           "fr": "Cela veut dire que le bureau est fermé demain."
         }
       ]
+    }
+  ],
+  "histoire": [
+    {
+      "annee": 1960,
+      "repere": "Capture d'Adolf Eichmann",
+      "he": "ב-23 במאי 1960 אמר דוד בן-גוריון בכנסת שאדולף אייכמן נתפס ונמצא בישראל.",
+      "fr": "Le 23 mai 1960, David Ben Gourion dit à la Knesset qu'Adolf Eichmann a été capturé et se trouve en Israël."
     }
   ],
   "synonymes": [
@@ -223,13 +369,77 @@
       "ref": "mots/א/אמ/אמת.json"
     },
     "racine": "racines/א-מ-ר.json",
-    "famille": [],
+    "famille": [
+      {
+        "mot": "נאמר",
+        "nikud": "נֶאֱמַר",
+        "nature": "verbe",
+        "binyan": "nifal",
+        "fr": "être dit",
+        "ref": null
+      },
+      {
+        "mot": "אמירה",
+        "nikud": "אֲמִירָה",
+        "nature": "nom",
+        "fr": "parole, propos, déclaration",
+        "ref": null
+      },
+      {
+        "mot": "אמרה",
+        "nikud": "אִמְרָה",
+        "nature": "nom",
+        "fr": "dicton, maxime",
+        "ref": null
+      },
+      {
+        "mot": "מאמר",
+        "nikud": "מַאֲמָר",
+        "nature": "nom",
+        "fr": "article (de journal, de revue)",
+        "ref": null
+      },
+      {
+        "mot": "אמור",
+        "nikud": "אָמוּר",
+        "nature": "adjectif",
+        "fr": "censé, supposé ; susmentionné",
+        "ref": null
+      },
+      {
+        "mot": "כלומר",
+        "nikud": "כְּלוֹמַר",
+        "nature": "adverbe",
+        "fr": "c'est-à-dire",
+        "ref": null
+      }
+    ],
     "homographes": [],
     "grammaire": [
       {
         "regle": "binyan-paal",
         "titre": "Le binyan pa'al",
         "ref": "grammaire/regles/binyan-paal.json"
+      },
+      {
+        "regle": "racines-faibles",
+        "titre": "Les racines faibles (gzarot)",
+        "ref": "grammaire/regles/racines-faibles.json"
+      },
+      {
+        "regle": "racine-et-scheme",
+        "titre": "La racine et le schème",
+        "ref": "grammaire/regles/racine-et-scheme.json"
+      },
+      {
+        "regle": "subordonnees-avec-she",
+        "titre": "ש : « que », « qui » et les subordonnées",
+        "ref": "grammaire/regles/subordonnees-avec-she.json"
+      },
+      {
+        "regle": "temps-du-verbe",
+        "titre": "Les temps du verbe",
+        "ref": "grammaire/regles/temps-du-verbe.json"
       }
     ]
   },

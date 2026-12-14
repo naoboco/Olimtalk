@@ -171,6 +171,14 @@
       ]
     }
   ],
+  "histoire": [
+    {
+      "annee": 1986,
+      "repere": "Natan Sharansky arrive en Israël",
+      "he": "ב-1986 יצא נתן שרנסקי מהכלא בברית המועצות והגיע לישראל.",
+      "fr": "En 1986, Natan Sharansky sort de prison en Union soviétique et arrive en Israël."
+    }
+  ],
   "synonymes": [
     {
       "mot": "אל",
@@ -244,7 +252,28 @@
     "racine": null,
     "famille": [],
     "homographes": [],
-    "grammaire": []
+    "grammaire": [
+      {
+        "regle": "lettres-prefixes",
+        "titre": "Les lettres-préfixes",
+        "ref": "grammaire/regles/lettres-prefixes.json"
+      },
+      {
+        "regle": "prepositions-avec-suffixes",
+        "titre": "Les prépositions avec un pronom",
+        "ref": "grammaire/regles/prepositions-avec-suffixes.json"
+      },
+      {
+        "regle": "avoir-yesh-et-ein",
+        "titre": "« Avoir » : יש לי, אין לי",
+        "ref": "grammaire/regles/avoir-yesh-et-ein.json"
+      },
+      {
+        "regle": "possession",
+        "titre": "La possession",
+        "ref": "grammaire/regles/possession.json"
+      }
+    ]
   },
   "meta": {
     "schema": 1,
